@@ -67,10 +67,6 @@ def render_pagina(mensagem: str = "", erro: str = "", editando: dict | None = No
     cancel_link = ' <a href="/" style="margin-left:10px; font-size:0.85rem;">[cancelar edição]</a>' if is_edit else ""
 
     status_atual = e.get("status", "Lançado")
-    status_options = ""
-    for st in ("Lançado", "Em desenvolvimento", "Demo", "Game Jam", "Edital"):
-        sel = " selected" if st == status_atual else ""
-        status_options += f"<option{sel}>{st}</option>"
 
     linhas = []
     for j in jogos:
@@ -183,8 +179,16 @@ def render_pagina(mensagem: str = "", erro: str = "", editando: dict | None = No
 
         <div class="row2">
           <div>
-            <label>Status *</label>
-            <select name="status">{status_options}</select>
+            <label>Status (ou nome do Edital) *</label>
+            <input name="status" list="status-sugestoes" required value="{esc(status_atual)}" placeholder="Ex: Lançado ou Edital Paulo Gustavo CE">
+            <datalist id="status-sugestoes">
+              <option value="Lançado">
+              <option value="Em desenvolvimento">
+              <option value="Demo">
+              <option value="Game Jam">
+              <option value="Edital Secult CE">
+              <option value="Edital Paulo Gustavo CE">
+            </datalist>
           </div>
           <div>
             <label>Plataformas (separadas por vírgula)</label>
