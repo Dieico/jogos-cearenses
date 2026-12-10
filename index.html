@@ -75,6 +75,18 @@
     <hr class="dir-hr" />
 
     <main id="catalogo">
+      <div class="search-bar">
+        <label for="search-input" class="search-label">Buscar:</label>
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder="título, estúdio, cidade, ano, loja..."
+          autocomplete="off"
+        />
+        <button type="button" id="clear-search-btn" class="link-btn" hidden>[limpar]</button>
+      </div>
+
       <div class="table-wrap">
         <table class="dir-table" aria-describedby="hero-title">
           <thead>

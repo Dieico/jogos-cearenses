@@ -6,6 +6,7 @@
   const state = {
     jogos: [],
     atualizadoEm: "",
+    busca: "",
     sortKey: "titulo",
     sortDir: "asc",
   };
@@ -14,6 +15,8 @@
     statJogos: document.getElementById("stat-jogos"),
     statEstudios: document.getElementById("stat-estudios"),
     statCidades: document.getElementById("stat-cidades"),
+    searchInput: document.getElementById("search-input"),
+    clearSearchBtn: document.getElementById("clear-search-btn"),
     catalogTbody: document.getElementById("catalog-tbody"),
     sortButtons: document.querySelectorAll(".sort-btn"),
     errorState: document.getElementById("error-state"),
@@ -141,11 +144,30 @@
     URL.revokeObjectURL(url);
   }
 
-  function getSortedGames() {
+  function getFilteredAndSortedGames() {
+    const query = normalizeText(state.busca);
+    const filtered = query
+      ? state.jogos.filter((jogo) => {
+          const haystack = normalizeText(
+            [
+              jogo.titulo,
+              jogo.estudio,
+              jogo.cidade,
+              jogo.ano,
+              jogo.status,
+              ...(jogo.generos || []),
+              ...(jogo.plataformas || []),
+              getStoresText(jogo.links),
+            ].join(" ")
+          );
+          return haystack.includes(query);
+        })
+      : [...state.jogos];
+
     const { sortKey, sortDir } = state;
     const multiplier = sortDir === "asc" ? 1 : -1;
 
-    return [...state.jogos].sort((a, b) => {
+    return filtered.sort((a, b) => {
       if (sortKey === "ano") {
         const numA = Number(a.ano) || 0;
         const numB = Number(b.ano) || 0;
@@ -159,6 +181,10 @@
       if (cmp !== 0) return cmp * multiplier;
       return String(a.titulo || "").localeCompare(String(b.titulo || ""), "pt-BR");
     });
+  }
+
+  function getSortedGames() {
+    return getFilteredAndSortedGames();
   }
 
   function updateSortHeaders() {
@@ -666,8 +692,23 @@
 
   function renderCatalog() {
     updateSortHeaders();
-    const sorted = getSortedGames();
+    els.clearSearchBtn.hidden = !state.busca;
+
+    const sorted = getFilteredAndSortedGames();
     els.catalogTbody.innerHTML = "";
+
+    if (sorted.length === 0) {
+      const tr = document.createElement("tr");
+      const td = document.createElement("td");
+      td.colSpan = 9;
+      td.className = "empty-row-cell";
+      td.textContent = state.busca
+        ? `Nenhum jogo encontrado para "${state.busca}".`
+        : "Nenhum jogo catalogado.";
+      tr.appendChild(td);
+      els.catalogTbody.appendChild(tr);
+      return;
+    }
 
     const fragment = document.createDocumentFragment();
     sorted.forEach((jogo) => fragment.appendChild(createTableRow(jogo)));
@@ -732,6 +773,18 @@
     els.openTimelineBtn.addEventListener("click", openTimelineModal);
     els.downloadCsvBtn.addEventListener("click", downloadCsv);
     els.retryBtn.addEventListener("click", loadCatalog);
+
+    els.searchInput.addEventListener("input", (event) => {
+      state.busca = event.target.value;
+      renderCatalog();
+    });
+
+    els.clearSearchBtn.addEventListener("click", () => {
+      state.busca = "";
+      els.searchInput.value = "";
+      els.searchInput.focus();
+      renderCatalog();
+    });
 
     els.detailModal.addEventListener("click", (event) => {
       if (event.target === els.detailModal || event.target.closest("[data-close-detail]")) {
