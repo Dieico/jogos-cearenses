@@ -6,6 +6,7 @@
   --accent: #7ab8ff;
   --border: #2e2e2e;
   --row-hover: rgba(255, 255, 255, 0.05);
+  --cover-bg: #1a1a1a;
 
   --radius: 0px;
   --row-pad: 10px;
@@ -22,6 +23,7 @@
   --accent: #0b57d0;
   --border: #d0cdc4;
   --row-hover: rgba(0, 0, 0, 0.04);
+  --cover-bg: #ebe8e0;
 }
 
 *,
@@ -335,7 +337,7 @@ textarea:focus-visible {
   border: 1px solid var(--border);
   border-radius: var(--radius);
   overflow: hidden;
-  background: var(--surface);
+  background: var(--cover-bg);
   display: grid;
   place-items: center;
   flex-shrink: 0;
@@ -344,7 +346,7 @@ textarea:focus-visible {
 .cover-thumb img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   display: block;
 }
 
@@ -490,7 +492,7 @@ textarea:focus-visible {
 
 .detail-cover {
   aspect-ratio: 16 / 8;
-  background: var(--bg);
+  background: var(--cover-bg);
   border-bottom: 1px solid var(--border);
   overflow: hidden;
 }
@@ -498,7 +500,7 @@ textarea:focus-visible {
 .detail-cover img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   display: block;
 }
 

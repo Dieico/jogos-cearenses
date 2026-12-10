@@ -58,6 +58,42 @@
     </footer>
   </div>
 
+  <!-- Modal: Detalhes do Jogo -->
+  <div id="detail-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog modal-detail" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+      <button type="button" class="modal-close" data-close-detail aria-label="Fechar detalhes">
+        [x]
+      </button>
+      <div id="detail-cover" class="detail-cover"></div>
+      <div class="detail-body">
+        <p class="detail-meta-line">
+          <span id="detail-status"></span>
+          <span aria-hidden="true">·</span>
+          <span id="detail-meta-inline"></span>
+        </p>
+        <h2 id="detail-title"></h2>
+        <p id="detail-studio" class="detail-studio"></p>
+        <p id="detail-synopsis" class="detail-synopsis"></p>
+
+        <div class="detail-kv">
+          <div>
+            <strong>Gêneros:</strong>
+            <span id="detail-genres"></span>
+          </div>
+          <div>
+            <strong>Plataformas:</strong>
+            <span id="detail-platforms"></span>
+          </div>
+        </div>
+
+        <div id="detail-links-wrap" class="detail-links-wrap">
+          <strong>Links:</strong>
+          <span id="detail-links" class="detail-links"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <script src="./timeline.js" defer></script>
 </body>
 </html>

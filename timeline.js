@@ -32,6 +32,17 @@
     timelineChart: document.getElementById("timeline-chart"),
     errorState: document.getElementById("error-state"),
     errorMessage: document.getElementById("error-message"),
+    detailModal: document.getElementById("detail-modal"),
+    detailCover: document.getElementById("detail-cover"),
+    detailStatus: document.getElementById("detail-status"),
+    detailMetaInline: document.getElementById("detail-meta-inline"),
+    detailTitle: document.getElementById("detail-title"),
+    detailStudio: document.getElementById("detail-studio"),
+    detailSynopsis: document.getElementById("detail-synopsis"),
+    detailGenres: document.getElementById("detail-genres"),
+    detailPlatforms: document.getElementById("detail-platforms"),
+    detailLinksWrap: document.getElementById("detail-links-wrap"),
+    detailLinks: document.getElementById("detail-links"),
   };
 
   let jogos = [];
@@ -174,6 +185,112 @@
     autoScrollRafId = requestAnimationFrame(step);
   }
 
+  function sanitizeColor(hex) {
+    return /^#[0-9a-fA-F]{6}$/.test(hex || "") ? hex : "#2A4365";
+  }
+
+  function buildDetailCover(jogo) {
+    const wrapper = document.createElement("div");
+    wrapper.style.width = "100%";
+    wrapper.style.height = "100%";
+
+    const renderFallback = () => {
+      wrapper.innerHTML = "";
+      const fallback = document.createElement("div");
+      fallback.className = "detail-cover-fallback";
+      fallback.style.backgroundColor = sanitizeColor(jogo.cor_destaque);
+
+      const title = document.createElement("span");
+      title.className = "detail-cover-fallback-title";
+      title.textContent = jogo.titulo || "Sem título";
+
+      const studio = document.createElement("span");
+      studio.className = "detail-cover-fallback-studio";
+      studio.textContent = jogo.estudio || "Desenvolvedor independente";
+
+      fallback.append(title, studio);
+      wrapper.appendChild(fallback);
+    };
+
+    if (jogo.capa && String(jogo.capa).trim()) {
+      const img = document.createElement("img");
+      img.src = jogo.capa.trim();
+      img.alt = `Capa de ${jogo.titulo || "jogo"}`;
+      img.loading = "lazy";
+      img.addEventListener("error", renderFallback);
+      wrapper.appendChild(img);
+    } else {
+      renderFallback();
+    }
+
+    return wrapper;
+  }
+
+  function openDetailModal(jogo) {
+    els.detailCover.innerHTML = "";
+    els.detailCover.appendChild(buildDetailCover(jogo));
+
+    els.detailStatus.textContent = jogo.status || "Sem status";
+    const inlineParts = [
+      jogo.cidade ? `${jogo.cidade}, CE` : "",
+      getReleaseLabel(jogo),
+    ].filter(Boolean);
+    els.detailMetaInline.textContent = inlineParts.join(" · ");
+
+    els.detailTitle.textContent = jogo.titulo || "Sem título";
+    els.detailStudio.textContent = jogo.estudio ? `Por ${jogo.estudio}` : "";
+
+    if (jogo.sinopse && String(jogo.sinopse).trim()) {
+      els.detailSynopsis.textContent = jogo.sinopse.trim();
+      els.detailSynopsis.hidden = false;
+    } else {
+      els.detailSynopsis.textContent = "";
+      els.detailSynopsis.hidden = true;
+    }
+
+    els.detailGenres.textContent = (jogo.generos || []).join(", ") || "—";
+    els.detailPlatforms.textContent = (jogo.plataformas || []).join(", ") || "—";
+
+    els.detailLinks.innerHTML = "";
+    const entries = Object.entries(jogo.links || {}).filter(
+      ([, url]) => Boolean(url && String(url).trim())
+    );
+    const steamUrl = jogo.links && jogo.links.steam ? String(jogo.links.steam).trim() : "";
+    const steamAppIdMatch = steamUrl.match(/\/app\/(\d+)/);
+
+    if (entries.length > 0 || steamAppIdMatch) {
+      els.detailLinksWrap.hidden = false;
+      entries.forEach(([key, url]) => {
+        const a = document.createElement("a");
+        a.href = url.trim();
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.textContent = `${STORE_LABELS[key] || key} ↗`;
+        els.detailLinks.appendChild(a);
+      });
+      if (steamAppIdMatch) {
+        const gamalyticLink = document.createElement("a");
+        gamalyticLink.href = `https://gamalytic.com/game/${steamAppIdMatch[1]}`;
+        gamalyticLink.target = "_blank";
+        gamalyticLink.rel = "noopener noreferrer";
+        gamalyticLink.textContent = "Gamalytic ↗";
+        els.detailLinks.appendChild(gamalyticLink);
+      }
+    } else {
+      els.detailLinksWrap.hidden = true;
+    }
+
+    els.detailModal.hidden = false;
+    document.body.style.overflow = "hidden";
+    const closeBtn = els.detailModal.querySelector("[data-close-detail]");
+    if (closeBtn) closeBtn.focus();
+  }
+
+  function closeDetailModal() {
+    els.detailModal.hidden = true;
+    document.body.style.overflow = "";
+  }
+
   function playEntranceAnimation() {
     if (!trackEl) return;
     stopAutoScroll();
@@ -261,10 +378,6 @@
     track.className = "tl-track";
     trackEl = track;
 
-    const selectedStrip = document.createElement("div");
-    selectedStrip.className = "tl-selected-strip";
-    selectedStrip.hidden = true;
-
     const allBubbles = [];
     const yearGroupEls = new Map();
     let didDrag = false;
@@ -276,56 +389,7 @@
         bubble.classList.toggle("is-selected", active);
         node.classList.toggle("is-selected", active);
       });
-
-      selectedStrip.innerHTML = "";
-      selectedStrip.hidden = false;
-
-      const coverBox = document.createElement("div");
-      coverBox.className = "tl-selected-cover";
-      const renderCoverFallback = () => {
-        coverBox.innerHTML = "";
-        const span = document.createElement("span");
-        span.className = "cover-thumb-fallback";
-        span.textContent = getInitials(jogo.titulo);
-        coverBox.appendChild(span);
-      };
-      if (jogo.capa && String(jogo.capa).trim()) {
-        const img = document.createElement("img");
-        img.src = jogo.capa.trim();
-        img.alt = `Capa de ${jogo.titulo || "jogo"}`;
-        img.addEventListener("error", renderCoverFallback);
-        coverBox.appendChild(img);
-      } else {
-        renderCoverFallback();
-      }
-
-      const info = document.createElement("div");
-      info.className = "tl-selected-info";
-
-      const title = document.createElement("h3");
-      title.className = "tl-selected-title";
-      title.textContent = jogo.titulo || "Sem título";
-
-      const meta1 = document.createElement("p");
-      meta1.className = "tl-selected-meta";
-      meta1.textContent = [jogo.estudio, jogo.cidade, getReleaseLabel(jogo), jogo.status]
-        .filter(Boolean)
-        .join(" · ");
-
-      const lojas = getStoresText(jogo.links);
-      const plataformas = (jogo.plataformas || []).join(", ");
-      const meta2 = document.createElement("p");
-      meta2.className = "tl-selected-meta";
-      meta2.textContent = [
-        plataformas ? `Plataformas: ${plataformas}` : "",
-        lojas ? `Lojas: ${lojas}` : "",
-      ]
-        .filter(Boolean)
-        .join(" | ");
-
-      info.append(title, meta1);
-      if (meta2.textContent) info.appendChild(meta2);
-      selectedStrip.append(coverBox, info);
+      openDetailModal(jogo);
     };
 
     years.forEach((year, yearIdx) => {
@@ -502,7 +566,7 @@
     });
 
     scrollWrap.appendChild(track);
-    els.timelineChart.append(toolbar, scrollWrap, selectedStrip);
+    els.timelineChart.append(toolbar, scrollWrap);
     playEntranceAnimation();
   }
 
@@ -525,5 +589,18 @@
   initTheme();
   els.themeToggle.addEventListener("click", toggleTheme);
   els.replayBtn.addEventListener("click", playEntranceAnimation);
+
+  els.detailModal.addEventListener("click", (event) => {
+    if (event.target === els.detailModal || event.target.closest("[data-close-detail]")) {
+      closeDetailModal();
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !els.detailModal.hidden) {
+      closeDetailModal();
+    }
+  });
+
   loadData();
 })();
