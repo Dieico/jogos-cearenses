@@ -245,6 +245,55 @@
     return box;
   }
 
+  const PT_MONTHS = {
+    jan: 1,
+    fev: 2,
+    mar: 3,
+    abr: 4,
+    mai: 5,
+    jun: 6,
+    jul: 7,
+    ago: 8,
+    set: 9,
+    out: 10,
+    nov: 11,
+    dez: 12,
+  };
+
+  function getDateSortKey(dataLancamento) {
+    if (!dataLancamento) return Number.POSITIVE_INFINITY;
+    const text = normalizeText(dataLancamento);
+
+    // Ex: "14 mai. 2026" ou "21 jan 2021"
+    const dayMonthMatch = text.match(/\b(\d{1,2})\s*(?:de\s*)?(jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)[a-z.]*\b/);
+    if (dayMonthMatch) {
+      const day = Number(dayMonthMatch[1]) || 1;
+      const month = PT_MONTHS[dayMonthMatch[2]] || 12;
+      return month * 100 + day;
+    }
+
+    // Ex: "mai. 2026"
+    const monthOnlyMatch = text.match(/\b(jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)[a-z.]*\b/);
+    if (monthOnlyMatch) {
+      return (PT_MONTHS[monthOnlyMatch[1]] || 12) * 100 + 32;
+    }
+
+    // Ex: "1.º trimestre de 2027"
+    const quarterMatch = text.match(/\b([1-4])[oº.]*\s*trimestre\b/);
+    if (quarterMatch) {
+      return Number(quarterMatch[1]) * 3 * 100 + 50;
+    }
+
+    return Number.POSITIVE_INFINITY;
+  }
+
+  function getReleaseLabel(jogo, fallbackYear) {
+    if (jogo.data_lancamento && String(jogo.data_lancamento).trim()) {
+      return String(jogo.data_lancamento).trim();
+    }
+    return jogo.ano ? String(jogo.ano) : fallbackYear || "";
+  }
+
   function renderTimeline() {
     const byYear = new Map();
     state.jogos.forEach((jogo) => {
@@ -359,7 +408,7 @@
 
       const meta1 = document.createElement("p");
       meta1.className = "tl-selected-meta";
-      meta1.textContent = [jogo.estudio, jogo.cidade, jogo.ano, jogo.status]
+      meta1.textContent = [jogo.estudio, jogo.cidade, getReleaseLabel(jogo), jogo.status]
         .filter(Boolean)
         .join(" · ");
 
@@ -395,7 +444,11 @@
       const jogosDoAno = byYear
         .get(year)
         .slice()
-        .sort((a, b) => String(a.titulo || "").localeCompare(String(b.titulo || ""), "pt-BR"));
+        .sort((a, b) => {
+          const dateDiff = getDateSortKey(a.data_lancamento) - getDateSortKey(b.data_lancamento);
+          if (dateDiff !== 0) return dateDiff;
+          return String(a.titulo || "").localeCompare(String(b.titulo || ""), "pt-BR");
+        });
 
       const group = document.createElement("div");
       group.className = "tl-year-group";
@@ -439,7 +492,7 @@
         const ttTitle = document.createElement("strong");
         ttTitle.textContent = jogo.titulo || "Sem título";
         const ttMeta = document.createElement("span");
-        ttMeta.textContent = [jogo.estudio, year].filter(Boolean).join(" · ");
+        ttMeta.textContent = [jogo.estudio, getReleaseLabel(jogo, year)].filter(Boolean).join(" · ");
 
         tooltip.append(ttTitle, ttMeta);
         bubble.append(media, tooltip);
@@ -573,7 +626,10 @@
     els.detailCover.appendChild(buildDetailCover(jogo));
 
     els.detailStatus.textContent = jogo.status || "Sem status";
-    const inlineParts = [jogo.cidade ? `${jogo.cidade}, CE` : "", jogo.ano].filter(Boolean);
+    const inlineParts = [
+      jogo.cidade ? `${jogo.cidade}, CE` : "",
+      getReleaseLabel(jogo),
+    ].filter(Boolean);
     els.detailMetaInline.textContent = inlineParts.join(" · ");
 
     els.detailTitle.textContent = jogo.titulo || "Sem título";
