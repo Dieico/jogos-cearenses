@@ -971,19 +971,19 @@ textarea:focus-visible {
 /* Timeline Entrance Animations */
 .tl-track.is-animating::before {
   transform-origin: left center;
-  animation: tlLineGrow 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation: tlLineGrow var(--line-duration, 3500ms) linear forwards;
 }
 
 .tl-track.is-animating .tl-year-label {
   opacity: 0;
-  animation: tlFadeUp 0.4s ease forwards;
+  animation: tlFadeUp 0.5s ease forwards;
   animation-delay: var(--year-delay, 0ms);
 }
 
 .tl-track.is-animating .tl-bubble-node {
   opacity: 0;
-  animation: tlPopIn 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-  animation-delay: var(--node-delay, 180ms);
+  animation: tlPopIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation-delay: var(--node-delay, 200ms);
 }
 
 @keyframes tlLineGrow {

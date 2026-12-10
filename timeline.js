@@ -36,6 +36,9 @@
 
   let jogos = [];
   let trackEl = null;
+  let scrollWrapEl = null;
+  let totalAnimDurationMs = 3000;
+  let autoScrollRafId = null;
 
   function normalizeText(value) {
     return String(value || "")
@@ -123,12 +126,62 @@
     updateThemeToggleLabel(next);
   }
 
+  function stopAutoScroll() {
+    if (autoScrollRafId !== null) {
+      cancelAnimationFrame(autoScrollRafId);
+      autoScrollRafId = null;
+    }
+  }
+
+  function startAutoScroll() {
+    stopAutoScroll();
+    if (!scrollWrapEl) return;
+
+    scrollWrapEl.scrollLeft = 0;
+    const startTime = performance.now();
+    const duration = Math.max(1200, totalAnimDurationMs);
+
+    const step = (now) => {
+      if (!scrollWrapEl) {
+        autoScrollRafId = null;
+        return;
+      }
+      const maxScroll = scrollWrapEl.scrollWidth - scrollWrapEl.clientWidth;
+      if (maxScroll <= 0) {
+        autoScrollRafId = null;
+        return;
+      }
+
+      const elapsed = now - startTime;
+      const progress = Math.min(1, elapsed / duration);
+      // Smooth slight ease-in-out while keeping pace with the growing line
+      const eased =
+        progress < 0.1
+          ? (progress / 0.1) * 0.08
+          : progress > 0.9
+          ? 0.92 + ((progress - 0.9) / 0.1) * 0.08
+          : 0.08 + ((progress - 0.1) / 0.8) * 0.84;
+
+      scrollWrapEl.scrollLeft = maxScroll * eased;
+
+      if (progress < 1) {
+        autoScrollRafId = requestAnimationFrame(step);
+      } else {
+        autoScrollRafId = null;
+      }
+    };
+
+    autoScrollRafId = requestAnimationFrame(step);
+  }
+
   function playEntranceAnimation() {
     if (!trackEl) return;
+    stopAutoScroll();
     trackEl.classList.remove("is-animating");
     // Force reflow so the CSS animation restarts cleanly
     void trackEl.offsetWidth;
     trackEl.classList.add("is-animating");
+    startAutoScroll();
   }
 
   function renderTimeline() {
@@ -202,6 +255,7 @@
 
     const scrollWrap = document.createElement("div");
     scrollWrap.className = "tl-axis-scroll tl-axis-scroll-full";
+    scrollWrapEl = scrollWrap;
 
     const track = document.createElement("div");
     track.className = "tl-track";
@@ -280,6 +334,7 @@
       jumpBtn.className = "tl-jump-btn";
       jumpBtn.textContent = year;
       jumpBtn.addEventListener("click", () => {
+        stopAutoScroll();
         const target = yearGroupEls.get(year);
         if (target) {
           target.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
@@ -298,7 +353,9 @@
 
       const group = document.createElement("div");
       group.className = "tl-year-group";
-      group.style.setProperty("--year-delay", `${Math.min(yearIdx * 70, 900)}ms`);
+      const STEP_MS = 140;
+      const START_DELAY_MS = 180;
+      group.style.setProperty("--year-delay", `${START_DELAY_MS + nodeIndex * STEP_MS}ms`);
       yearGroupEls.set(year, group);
 
       const bubbles = document.createElement("div");
@@ -323,7 +380,7 @@
       slots.forEach((slotJogos) => {
         const node = document.createElement("div");
         node.className = "tl-bubble-node";
-        node.style.setProperty("--node-delay", `${Math.min(180 + nodeIndex * 32, 1600)}ms`);
+        node.style.setProperty("--node-delay", `${START_DELAY_MS + nodeIndex * STEP_MS}ms`);
         nodeIndex += 1;
 
         const stack = document.createElement("div");
@@ -398,9 +455,13 @@
       track.appendChild(group);
     });
 
+    totalAnimDurationMs = Math.max(1800, 180 + nodeIndex * 140 + 400);
+    track.style.setProperty("--line-duration", `${totalAnimDurationMs}ms`);
+
     scrollWrap.addEventListener(
       "wheel",
       (event) => {
+        stopAutoScroll();
         event.preventDefault();
         const delta = event.deltaY < 0 ? 0.15 : -0.15;
         setZoom(zoom + delta);
@@ -408,11 +469,14 @@
       { passive: false }
     );
 
+    scrollWrap.addEventListener("touchstart", stopAutoScroll, { passive: true });
+
     let isDragging = false;
     let startX = 0;
     let startScrollLeft = 0;
 
     scrollWrap.addEventListener("mousedown", (event) => {
+      stopAutoScroll();
       if (event.button !== 0) return;
       isDragging = true;
       didDrag = false;
