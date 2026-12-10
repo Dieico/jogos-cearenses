@@ -606,7 +606,10 @@
     const entries = Object.entries(jogo.links || {}).filter(
       ([, url]) => Boolean(url && String(url).trim())
     );
-    if (entries.length > 0) {
+    const steamUrl = jogo.links && jogo.links.steam ? String(jogo.links.steam).trim() : "";
+    const steamAppIdMatch = steamUrl.match(/\/app\/(\d+)/);
+
+    if (entries.length > 0 || steamAppIdMatch) {
       els.detailLinksWrap.hidden = false;
       entries.forEach(([key, url]) => {
         const a = document.createElement("a");
@@ -616,6 +619,14 @@
         a.textContent = `${STORE_LABELS[key] || key} ↗`;
         els.detailLinks.appendChild(a);
       });
+      if (steamAppIdMatch) {
+        const gamalyticLink = document.createElement("a");
+        gamalyticLink.href = `https://gamalytic.com/game/${steamAppIdMatch[1]}`;
+        gamalyticLink.target = "_blank";
+        gamalyticLink.rel = "noopener noreferrer";
+        gamalyticLink.textContent = "Gamalytic ↗";
+        els.detailLinks.appendChild(gamalyticLink);
+      }
     } else {
       els.detailLinksWrap.hidden = true;
     }
