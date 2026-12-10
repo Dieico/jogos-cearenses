@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Sisteminha local para cadastrar, importar da Steam e remover jogos em data/jogos.json.
+Sisteminha local para cadastrar, editar, importar da Steam e remover jogos em data/jogos.json.
 Sem dependências externas — usa apenas a biblioteca padrão do Python.
 
 Uso:
@@ -8,13 +8,14 @@ Uso:
 Depois abra: http://127.0.0.1:8001
 """
 
+import html
 import json
 import re
 import unicodedata
 from datetime import date
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
-from urllib.parse import parse_qs
+from urllib.parse import parse_qs, urlparse
 
 from importar_steam import buscar_dados_steam, extrair_appid, montar_jogo
 
@@ -28,6 +29,10 @@ def slugify(texto: str) -> str:
     texto = unicodedata.normalize("NFKD", texto).encode("ascii", "ignore").decode("ascii")
     texto = re.sub(r"[^a-zA-Z0-9]+", "-", texto.lower()).strip("-")
     return texto or "jogo"
+
+
+def esc(valor: object) -> str:
+    return html.escape(str(valor if valor is not None else ""), quote=True)
 
 
 def carregar_catalogo() -> dict:
@@ -44,30 +49,46 @@ def salvar_catalogo(catalogo: dict) -> None:
     )
 
 
-def render_pagina(mensagem: str = "", erro: str = "") -> str:
+def render_pagina(mensagem: str = "", erro: str = "", editando: dict | None = None) -> str:
     catalogo = carregar_catalogo()
     jogos = catalogo.get("jogos", [])
 
     aviso_html = ""
     if mensagem:
-        aviso_html = f'<div class="msg ok">{mensagem}</div>'
+        aviso_html = f'<div class="msg ok">{esc(mensagem)}</div>'
     elif erro:
-        aviso_html = f'<div class="msg err">{erro}</div>'
+        aviso_html = f'<div class="msg err">{esc(erro)}</div>'
+
+    e = editando or {}
+    links_e = e.get("links") or {}
+    is_edit = bool(editando)
+    form_title = f"Editar: {e.get('titulo', '')}" if is_edit else "+ Cadastrar manualmente"
+    btn_label = "Salvar alterações" if is_edit else "Salvar no catálogo"
+    cancel_link = ' <a href="/" style="margin-left:10px; font-size:0.85rem;">[cancelar edição]</a>' if is_edit else ""
+
+    status_atual = e.get("status", "Lançado")
+    status_options = ""
+    for st in ("Lançado", "Em desenvolvimento", "Demo", "Game Jam"):
+        sel = " selected" if st == status_atual else ""
+        status_options += f"<option{sel}>{st}</option>"
 
     linhas = []
     for j in jogos:
+        jid = esc(j.get("id", ""))
+        jtit = esc(j.get("titulo", ""))
         linhas.append(
             f"""
             <tr>
-              <td>{j.get("titulo", "")}</td>
-              <td>{j.get("estudio", "")}</td>
-              <td>{j.get("cidade", "")}</td>
-              <td>{j.get("ano", "")}</td>
-              <td>{j.get("status", "")}</td>
-              <td>{", ".join(j.get("plataformas", []))}</td>
-              <td>
-                <form method="POST" action="/remover" style="margin:0" onsubmit="return confirm('Remover {j.get('titulo', '')}?')">
-                  <input type="hidden" name="id" value="{j.get('id', '')}">
+              <td>{jtit}</td>
+              <td>{esc(j.get("estudio", ""))}</td>
+              <td>{esc(j.get("cidade", ""))}</td>
+              <td>{esc(j.get("ano", ""))}</td>
+              <td>{esc(j.get("status", ""))}</td>
+              <td>{esc(", ".join(j.get("plataformas", [])))}</td>
+              <td style="white-space:nowrap;">
+                <a href="/?editar={jid}" class="btn-edit">[editar]</a>
+                <form method="POST" action="/remover" style="display:inline; margin:0" onsubmit="return confirm('Remover {jtit}?')">
+                  <input type="hidden" name="id" value="{jid}">
                   <button type="submit" class="btn-del">[remover]</button>
                 </form>
               </td>
@@ -87,33 +108,38 @@ def render_pagina(mensagem: str = "", erro: str = "") -> str:
     body {{
       background: #121212; color: #e6e6e6;
       font-family: Consolas, 'JetBrains Mono', monospace;
-      max-width: 980px; margin: 24px auto; padding: 0 16px;
+      max-width: 1040px; margin: 24px auto; padding: 0 16px;
       line-height: 1.5;
     }}
     h1, h2 {{ font-size: 1.15rem; margin: 0 0 12px; }}
     hr {{ border: 0; border-top: 1px solid #333; margin: 20px 0; }}
-    .grid {{ display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }}
-    @media (max-width: 720px) {{ .grid {{ grid-template-columns: 1fr; }} }}
+    .grid {{ display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 16px; }}
+    @media (max-width: 780px) {{ .grid {{ grid-template-columns: 1fr; }} }}
     .box {{ border: 1px solid #333; padding: 14px; background: #181818; }}
-    label {{ display: block; font-size: 0.85rem; margin: 8px 0 4px; color: #bbb; }}
-    input, select {{
+    .box.editing {{ border-color: #7ab8ff; }}
+    .row2 {{ display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }}
+    label {{ display: block; font-size: 0.82rem; margin: 8px 0 3px; color: #bbb; }}
+    input, select, textarea {{
       width: 100%; box-sizing: border-box; padding: 7px 8px;
       background: #101010; color: #eee; border: 1px solid #444;
-      font-family: inherit; font-size: 0.9rem;
+      font-family: inherit; font-size: 0.88rem;
     }}
+    textarea {{ resize: vertical; min-height: 64px; }}
     button {{
       margin-top: 12px; padding: 8px 14px; cursor: pointer;
       background: #7ab8ff; color: #111; border: 0; font-family: inherit; font-weight: bold;
     }}
     button:hover {{ opacity: 0.9; }}
+    .btn-edit {{ color: #7ab8ff; text-decoration: none; margin-right: 6px; }}
+    .btn-edit:hover {{ text-decoration: underline; }}
     .btn-del {{
-      margin: 0; padding: 2px 6px; background: transparent;
+      margin: 0; padding: 2px 4px; background: transparent;
       color: #ff7b7b; font-weight: normal;
     }}
     .msg {{ padding: 10px 12px; margin-bottom: 16px; border: 1px solid; font-size: 0.9rem; }}
     .msg.ok {{ border-color: #4caf50; color: #9be79f; background: #142416; }}
     .msg.err {{ border-color: #f44336; color: #ff9b94; background: #261414; }}
-    table {{ width: 100%; border-collapse: collapse; font-size: 0.88rem; }}
+    table {{ width: 100%; border-collapse: collapse; font-size: 0.86rem; }}
     th, td {{ text-align: left; padding: 6px 8px; border-bottom: 1px solid #2a2a2a; }}
     th {{ color: #999; }}
     a {{ color: #7ab8ff; }}
@@ -128,36 +154,73 @@ def render_pagina(mensagem: str = "", erro: str = "") -> str:
   {aviso_html}
 
   <div class="grid">
-    <div class="box">
-      <h2>+ Cadastrar manualmente</h2>
-      <form method="POST" action="/adicionar">
-        <label>Nome do jogo *</label>
-        <input name="titulo" required placeholder="Ex: Cordels & Spells">
+    <div class="box {'editing' if is_edit else ''}">
+      <h2>{esc(form_title)}</h2>
+      <form method="POST" action="/salvar">
+        <input type="hidden" name="original_id" value="{esc(e.get('id', ''))}">
 
-        <label>Estúdio / Dev *</label>
-        <input name="estudio" required placeholder="Ex: Supernova Games">
+        <div class="row2">
+          <div>
+            <label>Nome do jogo *</label>
+            <input name="titulo" required value="{esc(e.get('titulo', ''))}" placeholder="Ex: Cordels & Spells">
+          </div>
+          <div>
+            <label>Estúdio / Dev *</label>
+            <input name="estudio" required value="{esc(e.get('estudio', ''))}" placeholder="Ex: Supernova Games">
+          </div>
+        </div>
 
-        <label>Cidade *</label>
-        <input name="cidade" value="Fortaleza" required>
+        <div class="row2">
+          <div>
+            <label>Cidade *</label>
+            <input name="cidade" required value="{esc(e.get('cidade', 'Fortaleza'))}">
+          </div>
+          <div>
+            <label>Ano *</label>
+            <input name="ano" type="number" required value="{esc(e.get('ano', date.today().year))}">
+          </div>
+        </div>
 
-        <label>Ano *</label>
-        <input name="ano" type="number" value="{date.today().year}" required>
+        <div class="row2">
+          <div>
+            <label>Status *</label>
+            <select name="status">{status_options}</select>
+          </div>
+          <div>
+            <label>Plataformas (separadas por vírgula)</label>
+            <input name="plataformas" value="{esc(', '.join(e.get('plataformas', ['PC'])))}" placeholder="PC, Android, Web">
+          </div>
+        </div>
 
-        <label>Status *</label>
-        <select name="status">
-          <option>Lançado</option>
-          <option>Em desenvolvimento</option>
-          <option>Demo</option>
-          <option>Game Jam</option>
-        </select>
+        <div class="row2">
+          <div>
+            <label>Gêneros (separados por vírgula)</label>
+            <input name="generos" value="{esc(', '.join(e.get('generos', ['Indie'])))}" placeholder="Ação, Aventura">
+          </div>
+          <div>
+            <label>URL da Capa (imagem)</label>
+            <input name="capa" value="{esc(e.get('capa', ''))}" placeholder="https://...">
+          </div>
+        </div>
 
-        <label>Plataformas (separadas por vírgula)</label>
-        <input name="plataformas" value="PC" placeholder="PC, Android, Web">
+        <label>Sinopse</label>
+        <textarea name="sinopse" placeholder="Descrição curta do jogo...">{esc(e.get('sinopse', ''))}</textarea>
 
-        <label>Gêneros (separados por vírgula)</label>
-        <input name="generos" value="Indie" placeholder="Ação, Aventura">
+        <div class="row2">
+          <div>
+            <label>Link Steam</label>
+            <input name="link_steam" value="{esc(links_e.get('steam', ''))}" placeholder="https://store.steampowered.com/app/...">
+          </div>
+          <div>
+            <label>Link Itch.io</label>
+            <input name="link_itch" value="{esc(links_e.get('itch', ''))}" placeholder="https://....itch.io/...">
+          </div>
+        </div>
 
-        <button type="submit">Salvar no catálogo</button>
+        <label>Site / Outro link</label>
+        <input name="link_site" value="{esc(links_e.get('site', ''))}" placeholder="https://...">
+
+        <button type="submit">{btn_label}</button>{cancel_link}
       </form>
     </div>
 
@@ -173,7 +236,7 @@ def render_pagina(mensagem: str = "", erro: str = "") -> str:
         <button type="submit">Puxar da Steam e salvar</button>
       </form>
       <p style="color:#888; font-size:0.82rem; margin-top:14px;">
-        Puxa automaticamente nome, estúdio, ano, status, gêneros e plataformas usando a API pública da Steam.
+        Puxa automaticamente nome, estúdio, ano, status, gêneros, capa e plataformas usando a API pública da Steam.
       </p>
     </div>
   </div>
@@ -189,7 +252,7 @@ def render_pagina(mensagem: str = "", erro: str = "") -> str:
         <th>Ano</th>
         <th>Status</th>
         <th>Plataformas</th>
-        <th>Ação</th>
+        <th>Ações</th>
       </tr>
     </thead>
     <tbody>
@@ -201,8 +264,8 @@ def render_pagina(mensagem: str = "", erro: str = "") -> str:
 
 
 class AdminHandler(BaseHTTPRequestHandler):
-    def _send_html(self, html: str, status: int = 200) -> None:
-        body = html.encode("utf-8")
+    def _send_html(self, body_str: str, status: int = 200) -> None:
+        body = body_str.encode("utf-8")
         self.send_response(status)
         self.send_header("Content-Type", "text/html; charset=utf-8")
         self.send_header("Content-Length", str(len(body)))
@@ -210,7 +273,17 @@ class AdminHandler(BaseHTTPRequestHandler):
         self.wfile.write(body)
 
     def do_GET(self) -> None:
-        self._send_html(render_pagina())
+        parsed = urlparse(self.path)
+        params = parse_qs(parsed.query)
+        editar_id = params.get("editar", [""])[0].strip()
+        editando = None
+        if editar_id:
+            catalogo = carregar_catalogo()
+            for j in catalogo.get("jogos", []):
+                if j.get("id") == editar_id:
+                    editando = j
+                    break
+        self._send_html(render_pagina(editando=editando))
 
     def do_POST(self) -> None:
         length = int(self.headers.get("Content-Length", "0"))
@@ -221,14 +294,25 @@ class AdminHandler(BaseHTTPRequestHandler):
             catalogo = carregar_catalogo()
             jogos = catalogo.get("jogos", [])
 
-            if self.path == "/adicionar":
+            if self.path in ("/salvar", "/adicionar"):
                 titulo = form.get("titulo", "")
                 estudio = form.get("estudio", "")
                 if not titulo or not estudio:
                     raise ValueError("Preencha pelo menos Nome do jogo e Estúdio.")
 
+                original_id = form.get("original_id", "")
+                existing = next((j for j in jogos if j.get("id") == original_id), None) if original_id else None
+
+                links = dict((existing or {}).get("links") or {})
+                for key, field in (("steam", "link_steam"), ("itch", "link_itch"), ("site", "link_site")):
+                    val = form.get(field, "")
+                    if val:
+                        links[key] = val
+                    else:
+                        links.pop(key, None)
+
                 novo = {
-                    "id": slugify(titulo),
+                    "id": original_id or slugify(titulo),
                     "titulo": titulo,
                     "estudio": estudio,
                     "cidade": form.get("cidade") or "Fortaleza",
@@ -236,22 +320,30 @@ class AdminHandler(BaseHTTPRequestHandler):
                     "status": form.get("status") or "Lançado",
                     "generos": [g.strip() for g in form.get("generos", "Indie").split(",") if g.strip()] or ["Indie"],
                     "plataformas": [p.strip() for p in form.get("plataformas", "PC").split(",") if p.strip()] or ["PC"],
-                    "sinopse": "",
-                    "capa": "",
-                    "cor_destaque": "#C83E2B",
-                    "links": {},
+                    "sinopse": form.get("sinopse", ""),
+                    "capa": form.get("capa", ""),
+                    "cor_destaque": (existing or {}).get("cor_destaque", "#7AB8FF"),
+                    "links": links,
                 }
-                jogos = [j for j in jogos if j.get("id") != novo["id"]]
-                jogos.append(novo)
+
+                if existing:
+                    idx = jogos.index(existing)
+                    jogos[idx] = novo
+                    msg = f"Alterações em '{titulo}' salvas com sucesso!"
+                else:
+                    jogos = [j for j in jogos if j.get("id") != novo["id"]]
+                    jogos.append(novo)
+                    msg = f"Jogo '{titulo}' salvo com sucesso!"
+
                 catalogo["jogos"] = jogos
                 salvar_catalogo(catalogo)
-                self._send_html(render_pagina(mensagem=f"Jogo '{titulo}' salvo com sucesso!"))
+                self._send_html(render_pagina(mensagem=msg))
                 return
 
             if self.path == "/steam":
                 appid = extrair_appid(form.get("steam_input", ""))
                 dados = buscar_dados_steam(appid)
-                novo = montar_jogo(appid, dados, form.get("cidade") or "Fortaleza", "#C83E2B", None)
+                novo = montar_jogo(appid, dados, form.get("cidade") or "Fortaleza", "#7AB8FF", None)
                 jogos = [j for j in jogos if j.get("id") != novo["id"]]
                 jogos.append(novo)
                 catalogo["jogos"] = jogos
