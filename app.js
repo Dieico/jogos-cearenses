@@ -20,6 +20,8 @@
     errorMessage: document.getElementById("error-message"),
     retryBtn: document.getElementById("retry-btn"),
     lastUpdated: document.getElementById("last-updated"),
+    topLastUpdated: document.getElementById("top-last-updated"),
+    topUpdatedSep: document.getElementById("top-updated-sep"),
     themeToggle: document.getElementById("theme-toggle"),
     openTimelineBtn: document.getElementById("open-timeline-btn"),
     timelineModal: document.getElementById("timeline-modal"),
@@ -52,7 +54,7 @@
   function formatDateBR(isoDate) {
     if (!isoDate || !/^\d{4}-\d{2}-\d{2}$/.test(isoDate)) return "";
     const [year, month, day] = isoDate.split("-");
-    return `Atualizado em ${day}/${month}/${year}.`;
+    return `${day}/${month}/${year}`;
   }
 
   function initEmailLinks() {
@@ -702,7 +704,19 @@
       state.atualizadoEm = data.atualizado_em || "";
 
       updateStats(state.jogos);
-      els.lastUpdated.textContent = formatDateBR(state.atualizadoEm);
+      const formattedDate = formatDateBR(state.atualizadoEm);
+      if (formattedDate) {
+        els.lastUpdated.textContent = `Última atualização: ${formattedDate}.`;
+        if (els.topLastUpdated) {
+          els.topLastUpdated.innerHTML = `Última atualização: <strong>${formattedDate}</strong>`;
+          els.topLastUpdated.hidden = false;
+        }
+        if (els.topUpdatedSep) els.topUpdatedSep.hidden = false;
+      } else {
+        els.lastUpdated.textContent = "";
+        if (els.topLastUpdated) els.topLastUpdated.hidden = true;
+        if (els.topUpdatedSep) els.topUpdatedSep.hidden = true;
+      }
       renderCatalog();
     } catch (error) {
       els.catalogTbody.innerHTML = "";
