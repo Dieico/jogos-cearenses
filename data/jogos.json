@@ -1651,6 +1651,321 @@
       "links": {
         "itch": "https://rebuild-studio.itch.io/sertania"
       }
+    },
+    {
+      "id": "astercys-holandajam-winner",
+      "titulo": "Astercys [HOLANDAJAM WINNER]",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/astercysprototype"
+      }
+    },
+    {
+      "id": "augustin-pistol-lowpoly",
+      "titulo": "Augustin Pistol - LowPoly",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/augustin-pistol-lowpoly"
+      }
+    },
+    {
+      "id": "avoren",
+      "titulo": "Avoren",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "Tudo pela Companhia!",
+      "capa": "https://img.itch.zone/aW1nLzE5MzE0NjU5LmdpZg==/original/YkpzEr.gif",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/avoren"
+      }
+    },
+    {
+      "id": "brushens-1",
+      "titulo": "Brushens 1",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "some brushes to use in aseprite",
+      "capa": "https://img.itch.zone/aW1nLzEyNjQ0MjQwLmdpZg==/original/gw4WmY.gif",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/brushens-1"
+      }
+    },
+    {
+      "id": "cucurucu",
+      "titulo": "CUCURUCU",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "hi mom",
+      "capa": "https://img.itch.zone/aW1nLzIwMzY4NTc5LmdpZg==/original/jCKqIj.gif",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/cucurucu"
+      }
+    },
+    {
+      "id": "cyles",
+      "titulo": "Cyles",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/cyles"
+      }
+    },
+    {
+      "id": "filmustus",
+      "titulo": "Filmustus",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "POV of the POV",
+      "capa": "https://img.itch.zone/aW1nLzE0MjQwOTE2LmdpZg==/original/tbvQTc.gif",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/filmustus"
+      }
+    },
+    {
+      "id": "histerya",
+      "titulo": "Histerya",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/histerya"
+      }
+    },
+    {
+      "id": "home-survivor-2000",
+      "titulo": "Home Survivor 2000",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "you game",
+      "capa": "https://img.itch.zone/aW1nLzE3NTkzMzAyLnBuZw==/original/WxssIU.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/home-survivor-2000"
+      }
+    },
+    {
+      "id": "lipsu-draw",
+      "titulo": "LIPSU DRAW",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "Alternative experimental painter",
+      "capa": "https://img.itch.zone/aW1nLzE1OTk3ODM1LmdpZg==/original/aFjZgV.gif",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/lipsu"
+      }
+    },
+    {
+      "id": "onyongami",
+      "titulo": "Onyongami",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/onyongami"
+      }
+    },
+    {
+      "id": "phorartia",
+      "titulo": "Phorartia",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "confuse card game",
+      "capa": "https://img.itch.zone/aW1nLzE0MDUyMTA4LmdpZg==/original/XGXvQw.gif",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/phorartia"
+      }
+    },
+    {
+      "id": "sea-har",
+      "titulo": "Sea-Har",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/sea-har"
+      }
+    },
+    {
+      "id": "the-encounter",
+      "titulo": "The Encounter",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/the-encounter"
+      }
+    },
+    {
+      "id": "vavalos",
+      "titulo": "Vavalos",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/vavalos"
+      }
     }
   ]
 }
