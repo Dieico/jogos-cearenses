@@ -143,6 +143,11 @@
                   Status <span class="sort-indicator" aria-hidden="true"></span>
                 </button>
               </th>
+              <th scope="col" aria-sort="none">
+                <button type="button" class="sort-btn" data-sort="financiamento">
+                  Financiamento <span class="sort-indicator" aria-hidden="true"></span>
+                </button>
+              </th>
               <th scope="col">Plataformas</th>
               <th scope="col" aria-sort="none">
                 <button type="button" class="sort-btn" data-sort="lojas">
@@ -202,6 +207,10 @@
             <strong>Plataformas:</strong>
             <span id="detail-platforms"></span>
           </div>
+          <div id="detail-funding-wrap" hidden>
+            <strong>Financiamento:</strong>
+            <span id="detail-funding"></span>
+          </div>
         </div>
 
         <div id="detail-links-wrap" class="detail-links-wrap">
@@ -253,20 +262,41 @@
               <input type="text" name="Ano" placeholder="Ex: 2026" />
             </label>
             <label class="cf-field">
-              <span>Status ou Nome do Edital</span>
-              <input type="text" name="Status ou Edital" placeholder="Ex: Lançado, Demo, Game Jam, Edital..." />
+              <span>Status *</span>
+              <select name="status" required>
+                <option value="Lançado">Lançado</option>
+                <option value="Em desenvolvimento">Em desenvolvimento</option>
+                <option value="Demo">Demo</option>
+                <option value="Game Jam">Game Jam</option>
+              </select>
             </label>
             <label class="cf-field">
               <span>Plataformas</span>
               <input type="text" name="Plataformas" placeholder="Ex: PC, Web, Mobile" />
             </label>
             <label class="cf-field cf-full">
+              <span>Tipo de Financiamento</span>
+              <input
+                type="text"
+                name="financiamento"
+                list="form-financiamento-opcoes"
+                placeholder="Ex: Independente ou Lei Paulo Gustavo (Secult CE)"
+              />
+              <datalist id="form-financiamento-opcoes">
+                <option value="Independente"></option>
+                <option value="Lei Paulo Gustavo (Secult CE)"></option>
+                <option value="Lei Paulo Gustavo (Secultfor)"></option>
+                <option value="Lei Aldir Blanc"></option>
+                <option value="Edital Secult CE"></option>
+              </datalist>
+            </label>
+            <label class="cf-field cf-full">
               <span>Link da imagem da capa</span>
               <input type="url" name="capa" placeholder="https://..." />
             </label>
             <label class="cf-field cf-full">
-              <span>Links do jogo (Steam, Itch.io, Site, Instagram — um por linha)</span>
-              <textarea name="links" rows="3" placeholder="https://store.steampowered.com/...&#10;https://estudio.itch.io/jogo"></textarea>
+              <span>Links para acessar a página do jogo *</span>
+              <textarea name="links" rows="3" required placeholder="https://store.steampowered.com/...&#10;https://estudio.itch.io/jogo"></textarea>
             </label>
             <label class="cf-field cf-full">
               <span>Descrição / Sinopse</span>

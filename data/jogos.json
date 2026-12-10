@@ -24,7 +24,8 @@
       "cor_destaque": "#E05A47",
       "links": {
         "steam": "https://store.steampowered.com/app/1829270/RoadOut/"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "magical-blush",
@@ -49,7 +50,8 @@
         "itch": "",
         "site": ""
       },
-      "data_lancamento": "10 set. 2026"
+      "data_lancamento": "10 set. 2026",
+      "financiamento": ""
     },
     {
       "id": "muse",
@@ -74,7 +76,8 @@
         "itch": "",
         "site": ""
       },
-      "data_lancamento": "Em breve"
+      "data_lancamento": "Em breve",
+      "financiamento": ""
     },
     {
       "id": "stellar-howl-galactic-repairs",
@@ -98,7 +101,8 @@
         "itch": "",
         "site": ""
       },
-      "data_lancamento": "Em breve"
+      "data_lancamento": "Em breve",
+      "financiamento": ""
     },
     {
       "id": "85top-traffic-madness",
@@ -123,7 +127,8 @@
         "itch": "",
         "site": ""
       },
-      "data_lancamento": "Por anunciar"
+      "data_lancamento": "Por anunciar",
+      "financiamento": ""
     },
     {
       "id": "empty-heaven-liminal-dream",
@@ -148,7 +153,8 @@
         "itch": "",
         "site": ""
       },
-      "data_lancamento": "Por anunciar"
+      "data_lancamento": "Por anunciar",
+      "financiamento": ""
     },
     {
       "id": "vem-exu",
@@ -173,7 +179,8 @@
         "itch": "",
         "site": ""
       },
-      "data_lancamento": "1.º trimestre de 2027"
+      "data_lancamento": "1.º trimestre de 2027",
+      "financiamento": ""
     },
     {
       "id": "pontos-culturais-fortaleza",
@@ -181,7 +188,7 @@
       "estudio": "Studio Bravika",
       "cidade": "Fortaleza",
       "ano": 2024,
-      "status": "Lei Paulo Gustavo (Secult CE)",
+      "status": "Lançado",
       "generos": [
         "Puzzle",
         "Educativo"
@@ -197,7 +204,8 @@
         "steam": "",
         "itch": "https://studiobravika.itch.io/pontos-culturais-capitulo-fortaleza",
         "site": ""
-      }
+      },
+      "financiamento": "Lei Paulo Gustavo (Secult CE)"
     },
     {
       "id": "herois-do-ceara",
@@ -205,7 +213,7 @@
       "estudio": "Studio Bravika",
       "cidade": "Fortaleza",
       "ano": 2024,
-      "status": "Lei Paulo Gustavo (Secult CE)",
+      "status": "Lançado",
       "generos": [
         "Ação",
         "Shoot 'em up",
@@ -222,7 +230,8 @@
         "steam": "",
         "itch": "https://studiobravika.itch.io/heroisdoceara",
         "site": ""
-      }
+      },
+      "financiamento": "Lei Paulo Gustavo (Secult CE)"
     },
     {
       "id": "bode-ioio-a-aventura",
@@ -230,7 +239,7 @@
       "estudio": "Studio Bravika",
       "cidade": "Fortaleza",
       "ano": 2024,
-      "status": "Lei Paulo Gustavo (Secult CE)",
+      "status": "Lançado",
       "generos": [
         "Aventura",
         "Plataforma"
@@ -246,7 +255,8 @@
         "steam": "",
         "itch": "https://studiobravika.itch.io/bode-io-io-a-aventura",
         "site": ""
-      }
+      },
+      "financiamento": "Lei Paulo Gustavo (Secult CE)"
     },
     {
       "id": "cordels-and-spells",
@@ -271,7 +281,8 @@
         "itch": "",
         "site": ""
       },
-      "data_lancamento": "9 set. 2026"
+      "data_lancamento": "9 set. 2026",
+      "financiamento": ""
     },
     {
       "id": "farm-break",
@@ -296,7 +307,8 @@
         "itch": "",
         "site": ""
       },
-      "data_lancamento": "2027"
+      "data_lancamento": "2027",
+      "financiamento": ""
     },
     {
       "id": "a-taca-magica",
@@ -317,7 +329,8 @@
       "cor_destaque": "#B5838D",
       "links": {
         "site": "https://bojoga.com.br/artigos/retroplay/computadores/a-taca-magica-pisc-1990/"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "buxim-chei",
@@ -340,7 +353,8 @@
         "steam": "",
         "itch": "https://rastrolabs.itch.io/buxin-chei",
         "site": ""
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "cage-alone-with-you",
@@ -363,7 +377,8 @@
         "steam": "",
         "itch": "https://l-duck-studio.itch.io/cage-alone-with-you",
         "site": ""
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "project-1bit",
@@ -386,7 +401,8 @@
         "steam": "",
         "itch": "",
         "site": ""
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "yablue-e-nakared",
@@ -409,7 +425,8 @@
         "steam": "",
         "itch": "",
         "site": ""
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "patrulha-pet",
@@ -417,7 +434,7 @@
       "estudio": "Instituto Bojogá",
       "cidade": "Fortaleza",
       "ano": 2022,
-      "status": "Lei Paulo Gustavo (Secult CE)",
+      "status": "Lançado",
       "generos": [
         "Simulação",
         "Educativo"
@@ -431,7 +448,8 @@
       "cor_destaque": "#52B788",
       "links": {
         "site": "https://bojoga.com.br/solucoes/produtos/patrulha-pet/"
-      }
+      },
+      "financiamento": "Lei Paulo Gustavo (Secult CE)"
     },
     {
       "id": "gametrunfo-quest",
@@ -453,7 +471,8 @@
       "cor_destaque": "#4895EF",
       "links": {
         "site": "https://bojoga.com.br/solucoes/produtos/gametrunfo-quest/"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "river-attack",
@@ -477,7 +496,8 @@
       "links": {
         "steam": "https://store.steampowered.com/app/1415630/"
       },
-      "data_lancamento": "23 out. 2020"
+      "data_lancamento": "23 out. 2020",
+      "financiamento": ""
     },
     {
       "id": "dragon-mission",
@@ -499,7 +519,8 @@
       "links": {
         "steam": "https://store.steampowered.com/app/1479540/"
       },
-      "data_lancamento": "21 jan. 2021"
+      "data_lancamento": "21 jan. 2021",
+      "financiamento": ""
     },
     {
       "id": "teodoro",
@@ -521,7 +542,8 @@
       "links": {
         "steam": "https://store.steampowered.com/app/1482130/"
       },
-      "data_lancamento": "7 mar. 2021"
+      "data_lancamento": "7 mar. 2021",
+      "financiamento": ""
     },
     {
       "id": "hamster-on-rails",
@@ -546,7 +568,8 @@
         "steam": "https://store.steampowered.com/app/1722660/",
         "site": "https://dxgameworks.com/game/hamster-on-rails"
       },
-      "data_lancamento": "26 out. 2023"
+      "data_lancamento": "26 out. 2023",
+      "financiamento": ""
     },
     {
       "id": "the-alchemist-shop-an-apprentice-s-life",
@@ -569,7 +592,8 @@
         "steam": "https://store.steampowered.com/app/1746700/",
         "site": "https://www.lumoentertainment.com/game/the-alchemist-shop"
       },
-      "data_lancamento": "22 ago. 2022"
+      "data_lancamento": "22 ago. 2022",
+      "financiamento": ""
     },
     {
       "id": "cupid-nonogram",
@@ -593,7 +617,8 @@
         "steam": "https://store.steampowered.com/app/1787160/",
         "site": "http://supernova.games/"
       },
-      "data_lancamento": "19 nov. 2021"
+      "data_lancamento": "19 nov. 2021",
+      "financiamento": ""
     },
     {
       "id": "box-s-dream",
@@ -616,7 +641,8 @@
       "links": {
         "steam": "https://store.steampowered.com/app/1837630/"
       },
-      "data_lancamento": "14 jan. 2022"
+      "data_lancamento": "14 jan. 2022",
+      "financiamento": ""
     },
     {
       "id": "arsene-bomber-cosmic",
@@ -639,7 +665,8 @@
       "links": {
         "steam": "https://store.steampowered.com/app/2792270/"
       },
-      "data_lancamento": "8 abr. 2024"
+      "data_lancamento": "8 abr. 2024",
+      "financiamento": ""
     },
     {
       "id": "don-t-stop-looking",
@@ -663,7 +690,8 @@
       "links": {
         "steam": "https://store.steampowered.com/app/3151880/"
       },
-      "data_lancamento": "Em breve"
+      "data_lancamento": "Em breve",
+      "financiamento": ""
     },
     {
       "id": "high-five",
@@ -683,7 +711,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "google_play": "https://play.google.com/store/apps/details?id=com.AstrumGames.HighFive"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "love-rider",
@@ -703,7 +732,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "google_play": "https://play.google.com/store/apps/details?id=com.SupernovaGames.LoveRider"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "meu-dinheiro-meu-negocio",
@@ -723,7 +753,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "google_play": "https://play.google.com/store/apps/details?id=com.gameplanja.meudinheiromeunegocio"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "cats-solary",
@@ -744,7 +775,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://action5.itch.io/cats-solary"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "sale-away",
@@ -765,7 +797,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://adonaidio.itch.io/sale-away"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "quintaanoite",
@@ -786,7 +819,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://alexandersheep.itch.io/quintaanoite"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "dungeon-unleashed",
@@ -807,7 +841,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://amazing-block.itch.io/dungeon-unleashed"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "cara-nova-ja",
@@ -828,7 +863,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://cururugames.itch.io/cara-nova-ja"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "astercys",
@@ -849,7 +885,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://elsenyh.itch.io/astercys"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "tomatotal",
@@ -870,7 +907,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://elsenyh.itch.io/tomatotal"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "block-on-block",
@@ -891,7 +929,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://erizon18.itch.io/block-on-block"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "spaceinspector",
@@ -912,7 +951,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://erizon18.itch.io/spaceinspector"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "merge-clean",
@@ -933,7 +973,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://gabriel-pereira-dev.itch.io/merge-clean"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "tower-shield",
@@ -954,7 +995,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://gustavorochadev.itch.io/tower-shield"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "adon",
@@ -975,7 +1017,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://igda-fortaleza.itch.io/adon"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "aeternum-agonia",
@@ -996,7 +1039,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://igda-fortaleza.itch.io/aeternum-agonia"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "all-hail-the-lich",
@@ -1017,7 +1061,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://igda-fortaleza.itch.io/all-hail-the-lich"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "analog-tale",
@@ -1038,7 +1083,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://igda-fortaleza.itch.io/analog-tale"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "battle-beetle",
@@ -1059,7 +1105,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://igda-fortaleza.itch.io/battle-beetle"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "bus-experience",
@@ -1080,7 +1127,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://igda-fortaleza.itch.io/bus-experience"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "cell-swarm",
@@ -1101,7 +1149,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://igda-fortaleza.itch.io/cell-swarm"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "cyberluz",
@@ -1122,7 +1171,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://igda-fortaleza.itch.io/cyberluz"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "cybertoothy-adventures",
@@ -1143,7 +1193,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://igda-fortaleza.itch.io/cybertoothy-adventures"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "festa-em-grupo",
@@ -1164,7 +1215,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://igda-fortaleza.itch.io/festa-em-grupo"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "horror-in-whitechapel",
@@ -1185,7 +1237,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://igda-fortaleza.itch.io/horror-in-whitechapel"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "manima",
@@ -1206,7 +1259,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://igda-fortaleza.itch.io/manima"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "medonho",
@@ -1227,7 +1281,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://igda-fortaleza.itch.io/medonho"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "project-market",
@@ -1248,7 +1303,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://igda-fortaleza.itch.io/project-market"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "sanctuary",
@@ -1269,7 +1325,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://igda-fortaleza.itch.io/sanctuary"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "shaman-heart",
@@ -1290,7 +1347,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://igda-fortaleza.itch.io/shaman-heart"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "sliding",
@@ -1311,7 +1369,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://igda-fortaleza.itch.io/sliding"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "space-opera",
@@ -1332,7 +1391,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://igda-fortaleza.itch.io/space-opera"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "square-wiser",
@@ -1353,7 +1413,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://igda-fortaleza.itch.io/square-wiser"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "sukeban-sisters",
@@ -1374,7 +1435,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://igda-fortaleza.itch.io/sukeban-sisters"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "zipzaprun",
@@ -1395,7 +1457,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://impietuoso.itch.io/zipzaprun"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "misso-ca",
@@ -1416,7 +1479,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://isaac36.itch.io/misso-ca"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "memorias",
@@ -1437,7 +1501,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://jeffersonjales.itch.io/memorias"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "fena-tactical-operations",
@@ -1458,7 +1523,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://loboguarah.itch.io/fena-tactical-operations"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "nozama-cafe",
@@ -1479,7 +1545,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://loboguarah.itch.io/nozama-cafe"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "queen-slayer",
@@ -1500,7 +1567,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://loboguarah.itch.io/queen-slayer"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "lilfella",
@@ -1521,7 +1589,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://luruska.itch.io/lilfella"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "haroldjam-2024",
@@ -1542,7 +1611,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://nate-the-bard.itch.io/haroldjam-2024"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "red-reality",
@@ -1563,7 +1633,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://tharlless.itch.io/red-reality"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "nostalgic-lane",
@@ -1584,7 +1655,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://tim-p.itch.io/nostalgic-lane"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "gatos-de-rua",
@@ -1592,7 +1664,7 @@
       "estudio": "Rebuild Studio",
       "cidade": "Fortaleza",
       "ano": 2024,
-      "status": "Lei Paulo Gustavo (Secult CE)",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -1605,7 +1677,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://rebuild-studio.itch.io/gatos-de-rua"
-      }
+      },
+      "financiamento": "Lei Paulo Gustavo (Secult CE)"
     },
     {
       "id": "qg-queer-the-game",
@@ -1613,7 +1686,7 @@
       "estudio": "Rebuild Studio",
       "cidade": "Fortaleza",
       "ano": 2024,
-      "status": "Edital",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -1626,7 +1699,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://rebuild-studio.itch.io/qgqueer"
-      }
+      },
+      "financiamento": "Edital"
     },
     {
       "id": "sertania",
@@ -1634,7 +1708,7 @@
       "estudio": "Rebuild Studio",
       "cidade": "Fortaleza",
       "ano": 2024,
-      "status": "Lei Paulo Gustavo (Secult CE)",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -1647,7 +1721,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://rebuild-studio.itch.io/sertania"
-      }
+      },
+      "financiamento": "Lei Paulo Gustavo (Secult CE)"
     },
     {
       "id": "astercys-holandajam-winner",
@@ -1668,7 +1743,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://elsenyh.itch.io/astercysprototype"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "augustin-pistol-lowpoly",
@@ -1689,7 +1765,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://elsenyh.itch.io/augustin-pistol-lowpoly"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "avoren",
@@ -1710,7 +1787,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://elsenyh.itch.io/avoren"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "brushens-1",
@@ -1731,7 +1809,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://elsenyh.itch.io/brushens-1"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "cucurucu",
@@ -1752,7 +1831,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://elsenyh.itch.io/cucurucu"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "cyles",
@@ -1773,7 +1853,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://elsenyh.itch.io/cyles"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "filmustus",
@@ -1794,7 +1875,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://elsenyh.itch.io/filmustus"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "histerya",
@@ -1815,7 +1897,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://elsenyh.itch.io/histerya"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "home-survivor-2000",
@@ -1836,7 +1919,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://elsenyh.itch.io/home-survivor-2000"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "lipsu-draw",
@@ -1857,7 +1941,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://elsenyh.itch.io/lipsu"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "onyongami",
@@ -1878,7 +1963,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://elsenyh.itch.io/onyongami"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "phorartia",
@@ -1899,7 +1985,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://elsenyh.itch.io/phorartia"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "sea-har",
@@ -1920,7 +2007,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://elsenyh.itch.io/sea-har"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "the-encounter",
@@ -1941,7 +2029,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://elsenyh.itch.io/the-encounter"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "vavalos",
@@ -1962,7 +2051,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://elsenyh.itch.io/vavalos"
-      }
+      },
+      "financiamento": ""
     },
     {
       "id": "roads-of-yby",
@@ -1983,7 +2073,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://redtwig.itch.io/roads-of-yby"
-      }
+      },
+      "financiamento": ""
     }
   ]
 }

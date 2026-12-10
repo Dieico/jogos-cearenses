@@ -229,22 +229,30 @@ def render_pagina(mensagem: str = "", erro: str = "", editando: dict | None = No
 
         <div class="row2">
           <div>
-            <label>Status (ou nome do Edital) *</label>
-            <input name="status" list="status-sugestoes" required value="{esc(status_atual)}" placeholder="Ex: Lançado ou Edital Paulo Gustavo CE">
+            <label>Status *</label>
+            <input name="status" list="status-sugestoes" required value="{esc(status_atual)}" placeholder="Ex: Lançado">
             <datalist id="status-sugestoes">
               <option value="Lançado">
               <option value="Em desenvolvimento">
               <option value="Demo">
               <option value="Game Jam">
-              <option value="Edital Secult CE">
-              <option value="Edital Paulo Gustavo CE">
             </datalist>
           </div>
           <div>
-            <label>Plataformas (separadas por vírgula)</label>
-            <input name="plataformas" value="{esc(', '.join(e.get('plataformas', ['PC'])))}" placeholder="PC, Android, Web">
+            <label>Financiamento / Edital (opcional)</label>
+            <input name="financiamento" list="financiamento-sugestoes" value="{esc(e.get('financiamento', ''))}" placeholder="Ex: Lei Paulo Gustavo (Secult CE)">
+            <datalist id="financiamento-sugestoes">
+              <option value="Lei Paulo Gustavo (Secult CE)">
+              <option value="Lei Paulo Gustavo (Secultfor)">
+              <option value="Lei Aldir Blanc">
+              <option value="Edital Secult CE">
+              <option value="Edital">
+            </datalist>
           </div>
         </div>
+
+        <label>Plataformas (separadas por vírgula)</label>
+        <input name="plataformas" value="{esc(', '.join(e.get('plataformas', ['PC'])))}" placeholder="PC, Android, Web">
 
         <div class="row2">
           <div>
@@ -387,6 +395,7 @@ class AdminHandler(BaseHTTPRequestHandler):
                     "cidade": form.get("cidade") or "Fortaleza",
                     "ano": int(form.get("ano") or date.today().year),
                     "status": form.get("status") or "Lançado",
+                    "financiamento": form.get("financiamento", ""),
                     "generos": [g.strip() for g in form.get("generos", "Indie").split(",") if g.strip()] or ["Indie"],
                     "plataformas": [p.strip() for p in form.get("plataformas", "PC").split(",") if p.strip()] or ["PC"],
                     "sinopse": form.get("sinopse", ""),

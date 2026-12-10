@@ -8,11 +8,11 @@
   --row-hover: rgba(0, 0, 0, 0.04);
   --cover-bg: #ebe8e0;
 
-  --radius: 0px;
-  --row-pad: 10px;
+  --radius: 10px;
+  --row-pad: 4px;
 
-  --font-display: "JetBrains Mono", Consolas, monospace;
-  --font-body: "JetBrains Mono", Consolas, monospace;
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
 }
 
 *,
@@ -595,6 +595,7 @@ textarea:focus-visible {
 }
 
 .cf-field input,
+.cf-field select,
 .cf-field textarea {
   width: 100%;
   background: var(--bg);

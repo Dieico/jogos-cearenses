@@ -39,6 +39,8 @@
     detailSynopsis: document.getElementById("detail-synopsis"),
     detailGenres: document.getElementById("detail-genres"),
     detailPlatforms: document.getElementById("detail-platforms"),
+    detailFundingWrap: document.getElementById("detail-funding-wrap"),
+    detailFunding: document.getElementById("detail-funding"),
     detailLinksWrap: document.getElementById("detail-links-wrap"),
     detailLinks: document.getElementById("detail-links"),
   };
@@ -230,6 +232,16 @@
 
     els.detailGenres.textContent = (jogo.generos || []).join(", ") || "—";
     els.detailPlatforms.textContent = (jogo.plataformas || []).join(", ") || "—";
+
+    if (els.detailFundingWrap && els.detailFunding) {
+      if (jogo.financiamento && String(jogo.financiamento).trim()) {
+        els.detailFunding.textContent = String(jogo.financiamento).trim();
+        els.detailFundingWrap.hidden = false;
+      } else {
+        els.detailFunding.textContent = "";
+        els.detailFundingWrap.hidden = true;
+      }
+    }
 
     els.detailLinks.innerHTML = "";
     const entries = Object.entries(jogo.links || {}).filter(

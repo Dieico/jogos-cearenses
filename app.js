@@ -14,10 +14,10 @@
     accent: "#0b57d0",
     text: "#161616",
     border: "#d0cdc4",
-    fontDisplay: '"JetBrains Mono", Consolas, monospace',
-    fontBody: '"JetBrains Mono", Consolas, monospace',
-    radius: 0,
-    rowPad: 10,
+    fontDisplay: '"Space Grotesk", system-ui, sans-serif',
+    fontBody: '"Inter", system-ui, sans-serif',
+    radius: 10,
+    rowPad: 4,
     heroTitle: DEFAULT_HERO_TITLE,
     heroSubtitle: DEFAULT_HERO_SUBTITLE,
   };
@@ -68,6 +68,8 @@
     detailSynopsis: document.getElementById("detail-synopsis"),
     detailGenres: document.getElementById("detail-genres"),
     detailPlatforms: document.getElementById("detail-platforms"),
+    detailFundingWrap: document.getElementById("detail-funding-wrap"),
+    detailFunding: document.getElementById("detail-funding"),
     detailLinksWrap: document.getElementById("detail-links-wrap"),
     detailLinks: document.getElementById("detail-links"),
 
@@ -168,6 +170,7 @@
   const STORE_LABELS = {
     steam: "Steam",
     itch: "Itch.io",
+    google_play: "Google Play",
     site: "Site",
     instagram: "Instagram",
   };
@@ -196,13 +199,14 @@
   }
 
   function downloadCsv() {
-    const headers = ["Jogo", "Estúdio", "Cidade", "Ano", "Status", "Plataformas", "Lojas", "Links"];
+    const headers = ["Jogo", "Estúdio", "Cidade", "Ano", "Status", "Financiamento", "Plataformas", "Lojas", "Links"];
     const rows = getSortedGames().map((jogo) => [
       jogo.titulo || "",
       jogo.estudio || "",
       jogo.cidade || "",
       jogo.ano ? String(jogo.ano) : "",
       jogo.status || "",
+      jogo.financiamento || "",
       (jogo.plataformas || []).join(", "),
       getStoresText(jogo.links),
       getLinksList(jogo.links).join(" | "),
@@ -233,6 +237,7 @@
               jogo.cidade,
               jogo.ano,
               jogo.status,
+              jogo.financiamento,
               ...(jogo.generos || []),
               ...(jogo.plataformas || []),
               getStoresText(jogo.links),
@@ -803,6 +808,24 @@
       els.detailPlatforms.textContent = "—";
     }
 
+    if (els.detailFundingWrap && els.detailFunding) {
+      els.detailFunding.innerHTML = "";
+      if (jogo.financiamento && String(jogo.financiamento).trim()) {
+        const fundBtn = document.createElement("button");
+        fundBtn.type = "button";
+        fundBtn.className = "cell-filter-btn";
+        fundBtn.textContent = jogo.financiamento.trim();
+        fundBtn.addEventListener("click", () => {
+          closeDetailModal();
+          openFundingModal(jogo.financiamento.trim());
+        });
+        els.detailFunding.appendChild(fundBtn);
+        els.detailFundingWrap.hidden = false;
+      } else {
+        els.detailFundingWrap.hidden = true;
+      }
+    }
+
     els.detailLinks.innerHTML = "";
     const entries = Object.entries(jogo.links || {}).filter(
       ([, url]) => Boolean(url && String(url).trim())
@@ -935,6 +958,15 @@
     );
   }
 
+  function openFundingModal(fundingName) {
+    const targetNorm = normalizeText(fundingName);
+    const matches = state.jogos.filter(
+      (j) => normalizeText(j.financiamento) === targetNorm
+    );
+    const countLabel = `${matches.length} ${matches.length === 1 ? "jogo" : "jogos"}`;
+    openCollectionModal(`Financiamento: ${fundingName}`, countLabel, matches);
+  }
+
   function openStatusModal(statusName) {
     const targetNorm = normalizeText(statusName);
     const matches = state.jogos.filter((j) => normalizeText(j.status) === targetNorm);
@@ -1032,6 +1064,21 @@
       tdStatus.textContent = "—";
     }
 
+    // Financiamento (clicável quando preenchido)
+    const tdFinanciamento = document.createElement("td");
+    tdFinanciamento.className = "cell-muted";
+    if (jogo.financiamento && String(jogo.financiamento).trim()) {
+      const fundText = String(jogo.financiamento).trim();
+      const fundBtn = document.createElement("button");
+      fundBtn.type = "button";
+      fundBtn.className = "cell-filter-btn";
+      fundBtn.textContent = fundText;
+      fundBtn.addEventListener("click", () => openFundingModal(fundText));
+      tdFinanciamento.appendChild(fundBtn);
+    } else {
+      tdFinanciamento.textContent = "—";
+    }
+
     // Plataformas (cada plataforma clicável separadamente)
     const tdPlat = document.createElement("td");
     tdPlat.className = "cell-muted";
@@ -1050,27 +1097,27 @@
       tdPlat.textContent = "—";
     }
 
-    // Lojas (cada loja clicável separadamente; "—" fica texto simples)
+    // Lojas (links diretos para cada loja; "—" fica texto simples)
     const tdLojas = document.createElement("td");
     tdLojas.className = "cell-muted";
-    const storeLabels = Object.entries(jogo.links || {})
-      .filter(([, url]) => Boolean(url && String(url).trim()))
-      .map(([key]) => STORE_LABELS[key] || key);
-    if (storeLabels.length > 0) {
-      storeLabels.forEach((storeLabel, idx) => {
+    const storeEntries = Object.entries(jogo.links || {}).filter(
+      ([, url]) => Boolean(url && String(url).trim())
+    );
+    if (storeEntries.length > 0) {
+      storeEntries.forEach(([key, url], idx) => {
         if (idx > 0) tdLojas.appendChild(document.createTextNode(", "));
-        const storeBtn = document.createElement("button");
-        storeBtn.type = "button";
-        storeBtn.className = "cell-filter-btn";
-        storeBtn.textContent = storeLabel;
-        storeBtn.addEventListener("click", () => openStoreModal(storeLabel));
-        tdLojas.appendChild(storeBtn);
+        const storeLink = document.createElement("a");
+        storeLink.href = String(url).trim();
+        storeLink.target = "_blank";
+        storeLink.rel = "noopener noreferrer";
+        storeLink.textContent = STORE_LABELS[key] || key;
+        tdLojas.appendChild(storeLink);
       });
     } else {
       tdLojas.textContent = "—";
     }
 
-    tr.append(tdCapa, tdJogo, tdEstudio, tdCidade, tdAno, tdStatus, tdPlat, tdLojas);
+    tr.append(tdCapa, tdJogo, tdEstudio, tdCidade, tdAno, tdStatus, tdFinanciamento, tdPlat, tdLojas);
     return tr;
   }
 
@@ -1084,7 +1131,7 @@
     if (sorted.length === 0) {
       const tr = document.createElement("tr");
       const td = document.createElement("td");
-      td.colSpan = 8;
+      td.colSpan = 9;
       td.className = "empty-row-cell";
       td.textContent = state.busca
         ? `Nenhum jogo encontrado para "${state.busca}".`
