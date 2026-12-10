@@ -422,28 +422,36 @@
       group.style.setProperty("--year-delay", `${START_DELAY_MS + nodeIndex * STEP_MS}ms`);
       yearGroupEls.set(year, group);
 
-      const bubbles = document.createElement("div");
-      bubbles.className = "tl-bubbles";
+      const laneAbove = document.createElement("div");
+      laneAbove.className = "tl-lane-above";
 
-      const slots = [];
-      const daySlotMap = new Map();
-      jogosDoAno.forEach((jogo) => {
-        const dayKey = getExactDayKey(jogo.data_lancamento);
-        if (dayKey) {
-          if (!daySlotMap.has(dayKey)) {
-            const list = [];
-            daySlotMap.set(dayKey, list);
-            slots.push(list);
+      const laneBelow = document.createElement("div");
+      laneBelow.className = "tl-lane-below";
+
+      const isInDev = (jogo) => normalizeText(jogo.status) === "em desenvolvimento";
+
+      const buildSlots = (list) => {
+        const slots = [];
+        const daySlotMap = new Map();
+        list.forEach((jogo) => {
+          const dayKey = getExactDayKey(jogo.data_lancamento);
+          if (dayKey) {
+            if (!daySlotMap.has(dayKey)) {
+              const bucket = [];
+              daySlotMap.set(dayKey, bucket);
+              slots.push(bucket);
+            }
+            daySlotMap.get(dayKey).push(jogo);
+          } else {
+            slots.push([jogo]);
           }
-          daySlotMap.get(dayKey).push(jogo);
-        } else {
-          slots.push([jogo]);
-        }
-      });
+        });
+        return slots;
+      };
 
-      slots.forEach((slotJogos) => {
+      const renderSlotNode = (slotJogos, isBelow) => {
         const node = document.createElement("div");
-        node.className = "tl-bubble-node";
+        node.className = isBelow ? "tl-bubble-node tl-node-below" : "tl-bubble-node";
         node.style.setProperty("--node-delay", `${START_DELAY_MS + nodeIndex * STEP_MS}ms`);
         nodeIndex += 1;
 
@@ -507,15 +515,28 @@
         stemDot.className = "tl-stem-dot";
         stemDot.setAttribute("aria-hidden", "true");
 
-        node.append(stack, stem, stemDot);
-        bubbles.appendChild(node);
-      });
+        if (isBelow) {
+          node.append(stemDot, stem, stack);
+        } else {
+          node.append(stack, stem, stemDot);
+        }
+        return node;
+      };
 
+      const aboveSlots = buildSlots(jogosDoAno.filter((j) => !isInDev(j)));
+      const belowSlots = buildSlots(jogosDoAno.filter((j) => isInDev(j)));
+
+      aboveSlots.forEach((slot) => laneAbove.appendChild(renderSlotNode(slot, false)));
+      belowSlots.forEach((slot) => laneBelow.appendChild(renderSlotNode(slot, true)));
+
+      const yearAxisRow = document.createElement("div");
+      yearAxisRow.className = "tl-year-axis-row";
       const yearLabel = document.createElement("span");
       yearLabel.className = "tl-year-label";
       yearLabel.textContent = year;
+      yearAxisRow.appendChild(yearLabel);
 
-      group.append(bubbles, yearLabel);
+      group.append(laneAbove, yearAxisRow, laneBelow);
       track.appendChild(group);
     });
 
