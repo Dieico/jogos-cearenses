@@ -163,10 +163,10 @@
         "Android"
       ],
       "sinopse": "Conto interativo quase sem textos baseado no livro Contos de Exu, com direção de arte inspirada em xilogravura e literatura de cordel. Em uma jornada contemplativa acompanhada de percussão afro-brasileira, acompanhe um menino que transforma sua raiva em tempestade noturna.",
-      "capa": "",
+      "capa": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4605020/18aa361847730ab8f0338d85d42af27436e90403/capsule_616x353.jpg?t=1796037701",
       "cor_destaque": "#C1292E",
       "links": {
-        "steam": "",
+        "steam": "https://store.steampowered.com/app/4605020/",
         "itch": "",
         "site": ""
       }
@@ -187,11 +187,11 @@
         "PC"
       ],
       "sinopse": "Jogo educativo de quebra-cabeças dedicado à preservação cultural e ao turismo na capital cearense. Navegue por um mapa interativo de Fortaleza, resolva desafios rápidos e descubra curiosidades históricas sobre os principais pontos turísticos da cidade.",
-      "capa": "",
+      "capa": "https://img.itch.zone/aW1nLzI1MDg5NzEwLnBuZw==/original/UUFUIc.png",
       "cor_destaque": "#E76F51",
       "links": {
         "steam": "",
-        "itch": "https://studiobravika.itch.io",
+        "itch": "https://studiobravika.itch.io/pontos-culturais-capitulo-fortaleza",
         "site": ""
       }
     },
@@ -212,11 +212,11 @@
         "PC"
       ],
       "sinopse": "Jogo de ação frenética no estilo shoot 'em up com identidade regional cearense. Enfrente uma invasão alienígena controlando personagens inspirados na cultura local, coletando power-ups e escolhendo melhorias estratégicas antes de cada partida.",
-      "capa": "",
+      "capa": "https://img.itch.zone/aW1nLzIyOTM4Njc3LnBuZw==/original/qqbpoU.png",
       "cor_destaque": "#E9C46A",
       "links": {
         "steam": "",
-        "itch": "https://studiobravika.itch.io",
+        "itch": "https://studiobravika.itch.io/heroisdoceara",
         "site": ""
       }
     },
