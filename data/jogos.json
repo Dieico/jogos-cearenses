@@ -7,7 +7,7 @@
       "estudio": "Rastrolabs Game Studio",
       "cidade": "Fortaleza",
       "ano": 2026,
-      "status": "Em desenvolvimento",
+      "status": "Lançado",
       "generos": [
         "Ação",
         "Aventura",
@@ -23,11 +23,8 @@
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1829270/4f5fc13866347b72f67401c3b7401f44d80bd5db/header.jpg?t=1783398726",
       "cor_destaque": "#E05A47",
       "links": {
-        "steam": "https://store.steampowered.com/app/1829270/RoadOut/",
-        "itch": "",
-        "site": ""
-      },
-      "data_lancamento": "14 mai. 2026"
+        "steam": "https://store.steampowered.com/app/1829270/RoadOut/"
+      }
     },
     {
       "id": "magical-blush",
@@ -1965,6 +1962,27 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://elsenyh.itch.io/vavalos"
+      }
+    },
+    {
+      "id": "roads-of-yby",
+      "titulo": "Roads of Yby",
+      "estudio": "redtwig",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzIxOTY0MzQ3LnBuZw==/original/DooqAw.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://redtwig.itch.io/roads-of-yby"
       }
     }
   ]

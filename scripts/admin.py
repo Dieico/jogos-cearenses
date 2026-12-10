@@ -11,6 +11,7 @@ Depois abra: http://127.0.0.1:8001
 import html
 import json
 import re
+import subprocess
 import unicodedata
 import urllib.request
 from datetime import date
@@ -188,9 +189,13 @@ def render_pagina(mensagem: str = "", erro: str = "", editando: dict | None = No
 </head>
 <body>
   <h1>Admin Local — /jogos-cearenses/</h1>
-  <p style="margin:0 0 12px; color:#aaa; font-size:0.9rem;">
-    Salva direto em <code>data/jogos.json</code> ({len(jogos)} jogos cadastrados) ·
-    <a href="http://127.0.0.1:8000" target="_blank">abrir site público</a>
+  <p style="margin:0 0 12px; color:#aaa; font-size:0.9rem; display:flex; flex-wrap:wrap; align-items:center; gap:10px;">
+    <span>Salva direto em <code>data/jogos.json</code> ({len(jogos)} jogos cadastrados) ·
+    <a href="http://127.0.0.1:8000" target="_blank">abrir site local</a> ·
+    <a href="https://jogoscearenses.com.br" target="_blank">abrir site no ar</a></span>
+    <form method="POST" action="/publicar" style="display:inline; margin:0;">
+      <button type="submit" style="margin:0; padding:5px 12px; background:#4caf50; color:#fff;">Publicar no GitHub (git push)</button>
+    </form>
   </p>
   {aviso_html}
 
@@ -422,6 +427,25 @@ class AdminHandler(BaseHTTPRequestHandler):
                 catalogo["jogos"] = jogos
                 salvar_catalogo(catalogo)
                 self._send_html(render_pagina(mensagem=f"Jogo '{novo['titulo']}' importado do Itch.io e salvo!"))
+                return
+
+            if self.path == "/publicar":
+                subprocess.run(["git", "add", "."], cwd=str(ROOT_DIR), check=True, capture_output=True, text=True)
+                status_out = subprocess.run(["git", "status", "--porcelain"], cwd=str(ROOT_DIR), check=True, capture_output=True, text=True).stdout.strip()
+                if status_out:
+                    subprocess.run(
+                        ["git", "commit", "-m", f"Atualizar catalogo Jogos Cearenses ({date.today()})"],
+                        cwd=str(ROOT_DIR),
+                        check=True,
+                        capture_output=True,
+                        text=True,
+                    )
+                push = subprocess.run(["git", "push"], cwd=str(ROOT_DIR), capture_output=True, text=True)
+                if push.returncode != 0:
+                    err_msg = (push.stderr or push.stdout or "Falha no git push").strip()
+                    self._send_html(render_pagina(erro=f"Erro ao publicar no GitHub: {err_msg}"), status=500)
+                    return
+                self._send_html(render_pagina(mensagem="Publicado no GitHub com sucesso! Em ~1 minuto as alterações aparecem em https://jogoscearenses.com.br."))
                 return
 
             if self.path == "/remover":
