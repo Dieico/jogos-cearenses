@@ -1,0 +1,68 @@
+# Checklist de Datas — Jogos do Itch.io
+
+Jogos do **Itch.io** ainda sem data exata: **63**.
+Abra o link, confira a data e edite nos campos **Dia / Mês / Ano** em **http://127.0.0.1:8001**.
+
+- [ ] **Pontos Culturais: Capítulo Fortaleza** (Studio Bravika, ano atual: `2024`) — https://studiobravika.itch.io/pontos-culturais-capitulo-fortaleza
+- [ ] **Heróis do Ceará** (Studio Bravika, ano atual: `2024`) — https://studiobravika.itch.io/heroisdoceara
+- [ ] **Bode Ioiô: A Aventura** (Studio Bravika, ano atual: `2024`) — https://studiobravika.itch.io/bode-io-io-a-aventura
+- [ ] **Buxim Chei** (Rastrolabs Game Studio, ano atual: `2024`) — https://rastrolabs.itch.io/buxin-chei
+- [ ] **Cage: Alone With You** (L. Duck Studio, ano atual: `2024`) — https://l-duck-studio.itch.io/cage-alone-with-you
+- [ ] **Cats Solary** (Action5, ano atual: `2024`) — https://action5.itch.io/cats-solary
+- [ ] **Sale Away** (Adonaidio, ano atual: `2024`) — https://adonaidio.itch.io/sale-away
+- [ ] **Dungeon Unleashed** (Amazing Block, ano atual: `2024`) — https://amazing-block.itch.io/dungeon-unleashed
+- [ ] **Cara Nova Ja** (Cururugames, ano atual: `2024`) — https://cururugames.itch.io/cara-nova-ja
+- [ ] **Astercys** (Elsenyh, ano atual: `2024`) — https://elsenyh.itch.io/astercys
+- [ ] **Tomatotal** (Elsenyh, ano atual: `2024`) — https://elsenyh.itch.io/tomatotal
+- [ ] **Block On Block** (Erizon18, ano atual: `2024`) — https://erizon18.itch.io/block-on-block
+- [ ] **Spaceinspector** (Erizon18, ano atual: `2024`) — https://erizon18.itch.io/spaceinspector
+- [ ] **Merge Clean** (Gabriel Pereira Dev, ano atual: `2024`) — https://gabriel-pereira-dev.itch.io/merge-clean
+- [ ] **Tower Shield** (Gustavorochadev, ano atual: `2024`) — https://gustavorochadev.itch.io/tower-shield
+- [ ] **Adon** (IGDA Fortaleza (Game Jam), ano atual: `2024`) — https://igda-fortaleza.itch.io/adon
+- [ ] **Aeternum Agonia** (IGDA Fortaleza (Game Jam), ano atual: `2024`) — https://igda-fortaleza.itch.io/aeternum-agonia
+- [ ] **All Hail The Lich** (IGDA Fortaleza (Game Jam), ano atual: `2024`) — https://igda-fortaleza.itch.io/all-hail-the-lich
+- [ ] **Analog Tale** (IGDA Fortaleza (Game Jam), ano atual: `2024`) — https://igda-fortaleza.itch.io/analog-tale
+- [ ] **Battle Beetle** (IGDA Fortaleza (Game Jam), ano atual: `2024`) — https://igda-fortaleza.itch.io/battle-beetle
+- [ ] **Bus Experience** (IGDA Fortaleza (Game Jam), ano atual: `2024`) — https://igda-fortaleza.itch.io/bus-experience
+- [ ] **Cell Swarm** (IGDA Fortaleza (Game Jam), ano atual: `2024`) — https://igda-fortaleza.itch.io/cell-swarm
+- [ ] **Cyberluz** (IGDA Fortaleza (Game Jam), ano atual: `2024`) — https://igda-fortaleza.itch.io/cyberluz
+- [ ] **Cybertoothy Adventures** (IGDA Fortaleza (Game Jam), ano atual: `2024`) — https://igda-fortaleza.itch.io/cybertoothy-adventures
+- [ ] **Festa Em Grupo** (IGDA Fortaleza (Game Jam), ano atual: `2024`) — https://igda-fortaleza.itch.io/festa-em-grupo
+- [ ] **Horror In Whitechapel** (IGDA Fortaleza (Game Jam), ano atual: `2024`) — https://igda-fortaleza.itch.io/horror-in-whitechapel
+- [ ] **Manima** (IGDA Fortaleza (Game Jam), ano atual: `2024`) — https://igda-fortaleza.itch.io/manima
+- [ ] **Medonho** (IGDA Fortaleza (Game Jam), ano atual: `2024`) — https://igda-fortaleza.itch.io/medonho
+- [ ] **Project Market** (IGDA Fortaleza (Game Jam), ano atual: `2024`) — https://igda-fortaleza.itch.io/project-market
+- [ ] **Sanctuary** (IGDA Fortaleza (Game Jam), ano atual: `2024`) — https://igda-fortaleza.itch.io/sanctuary
+- [ ] **Shaman Heart** (IGDA Fortaleza (Game Jam), ano atual: `2024`) — https://igda-fortaleza.itch.io/shaman-heart
+- [ ] **Sliding** (IGDA Fortaleza (Game Jam), ano atual: `2024`) — https://igda-fortaleza.itch.io/sliding
+- [ ] **Space Opera** (IGDA Fortaleza (Game Jam), ano atual: `2024`) — https://igda-fortaleza.itch.io/space-opera
+- [ ] **Square Wiser** (IGDA Fortaleza (Game Jam), ano atual: `2024`) — https://igda-fortaleza.itch.io/square-wiser
+- [ ] **Sukeban Sisters** (IGDA Fortaleza (Game Jam), ano atual: `2024`) — https://igda-fortaleza.itch.io/sukeban-sisters
+- [ ] **Zipzaprun** (Impietuoso, ano atual: `2024`) — https://impietuoso.itch.io/zipzaprun
+- [ ] **Misso Ca** (Isaac36, ano atual: `2024`) — https://isaac36.itch.io/misso-ca
+- [ ] **Memorias** (Jeffersonjales, ano atual: `2024`) — https://jeffersonjales.itch.io/memorias
+- [ ] **Fena Tactical Operations** (Loboguarah, ano atual: `2024`) — https://loboguarah.itch.io/fena-tactical-operations
+- [ ] **Nozama Cafe** (Loboguarah, ano atual: `2024`) — https://loboguarah.itch.io/nozama-cafe
+- [ ] **Queen Slayer** (Loboguarah, ano atual: `2024`) — https://loboguarah.itch.io/queen-slayer
+- [ ] **Lilfella** (Luruska, ano atual: `2024`) — https://luruska.itch.io/lilfella
+- [ ] **Haroldjam 2024** (Nate The Bard, ano atual: `2024`) — https://nate-the-bard.itch.io/haroldjam-2024
+- [ ] **Red Reality** (Tharlless, ano atual: `2024`) — https://tharlless.itch.io/red-reality
+- [ ] **Nostalgic Lane** (Tim P, ano atual: `2024`) — https://tim-p.itch.io/nostalgic-lane
+- [ ] **Gatos de Rua** (Rebuild Studio, ano atual: `2024`) — https://rebuild-studio.itch.io/gatos-de-rua
+- [ ] **QG Queer The Game** (Rebuild Studio, ano atual: `2024`) — https://rebuild-studio.itch.io/qgqueer
+- [ ] **Sertania** (Rebuild Studio, ano atual: `2024`) — https://rebuild-studio.itch.io/sertania
+- [ ] **Astercys [HOLANDAJAM WINNER]** (Elsenyh, ano atual: `2024`) — https://elsenyh.itch.io/astercysprototype
+- [ ] **Augustin Pistol - LowPoly** (Elsenyh, ano atual: `2024`) — https://elsenyh.itch.io/augustin-pistol-lowpoly
+- [ ] **Avoren** (Elsenyh, ano atual: `2024`) — https://elsenyh.itch.io/avoren
+- [ ] **Brushens 1** (Elsenyh, ano atual: `2024`) — https://elsenyh.itch.io/brushens-1
+- [ ] **CUCURUCU** (Elsenyh, ano atual: `2024`) — https://elsenyh.itch.io/cucurucu
+- [ ] **Cyles** (Elsenyh, ano atual: `2024`) — https://elsenyh.itch.io/cyles
+- [ ] **Filmustus** (Elsenyh, ano atual: `2024`) — https://elsenyh.itch.io/filmustus
+- [ ] **Histerya** (Elsenyh, ano atual: `2024`) — https://elsenyh.itch.io/histerya
+- [ ] **Home Survivor 2000** (Elsenyh, ano atual: `2024`) — https://elsenyh.itch.io/home-survivor-2000
+- [ ] **LIPSU DRAW** (Elsenyh, ano atual: `2024`) — https://elsenyh.itch.io/lipsu
+- [ ] **Onyongami** (Elsenyh, ano atual: `2024`) — https://elsenyh.itch.io/onyongami
+- [ ] **Phorartia** (Elsenyh, ano atual: `2024`) — https://elsenyh.itch.io/phorartia
+- [ ] **Sea-Har** (Elsenyh, ano atual: `2024`) — https://elsenyh.itch.io/sea-har
+- [ ] **The Encounter** (Elsenyh, ano atual: `2024`) — https://elsenyh.itch.io/the-encounter
+- [ ] **Vavalos** (Elsenyh, ano atual: `2024`) — https://elsenyh.itch.io/vavalos

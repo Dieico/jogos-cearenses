@@ -4,6 +4,7 @@
   const VISUAL_CONFIG_KEY = "jogos-cearenses-visual-config";
   const IS_LOCAL =
     location.hostname === "127.0.0.1" || location.hostname === "localhost";
+  const IS_ADMIN_LOCAL = IS_LOCAL && location.port === "8001";
 
   const DEFAULT_HERO_TITLE = "Índice de /jogos-cearenses/";
   const DEFAULT_HERO_SUBTITLE =
@@ -30,6 +31,8 @@
     busca: "",
     sortKey: "titulo",
     sortDir: "asc",
+    editMode: false,
+    lastSavedCell: null,
   };
 
   const els = {
@@ -38,6 +41,7 @@
     statCidades: document.getElementById("stat-cidades"),
     searchInput: document.getElementById("search-input"),
     clearSearchBtn: document.getElementById("clear-search-btn"),
+    catalogTable: document.querySelector(".dir-table"),
     catalogTbody: document.getElementById("catalog-tbody"),
     sortButtons: document.querySelectorAll(".sort-btn"),
     errorState: document.getElementById("error-state"),
@@ -46,6 +50,9 @@
     lastUpdated: document.getElementById("last-updated"),
     topLastUpdated: document.getElementById("top-last-updated"),
     topUpdatedSep: document.getElementById("top-updated-sep"),
+    editModeBtn: document.getElementById("edit-mode-btn"),
+    adminPanelLink: document.getElementById("admin-panel-link"),
+    publishGitBtn: document.getElementById("publish-git-btn"),
     openAboutBtn: document.getElementById("open-about-btn"),
     aboutModal: document.getElementById("about-modal"),
     randomGameBtn: document.getElementById("random-game-btn"),
@@ -1001,6 +1008,107 @@
     }
   }
 
+  function getEditableFieldValue(jogo, field) {
+    if (field === "data_lancamento") {
+      return jogo.data_lancamento || (jogo.ano ? String(jogo.ano) : "");
+    }
+    if (field === "plataformas") {
+      return (jogo.plataformas || []).join(", ");
+    }
+    return jogo[field] ? String(jogo[field]) : "";
+  }
+
+  function startInlineEdit(td, jogo, field) {
+    if (td.querySelector(".inline-edit-input")) return;
+
+    const initialValue = getEditableFieldValue(jogo, field);
+    const originalNodes = Array.from(td.childNodes);
+
+    const input = document.createElement("input");
+    input.type = "text";
+    input.className = "inline-edit-input";
+    input.value = initialValue;
+
+    td.innerHTML = "";
+    td.appendChild(input);
+    input.focus();
+    input.select();
+
+    let finished = false;
+
+    const restore = () => {
+      td.innerHTML = "";
+      originalNodes.forEach((n) => td.appendChild(n));
+    };
+
+    const commit = async () => {
+      if (finished) return;
+      finished = true;
+
+      const nextValue = input.value.trim();
+      if (nextValue === initialValue.trim()) {
+        restore();
+        return;
+      }
+
+      input.disabled = true;
+      try {
+        const res = await fetch("/api/inline-update", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ id: jogo.id, field, value: nextValue }),
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) {
+          throw new Error(data.error || `HTTP ${res.status}`);
+        }
+        const idx = state.jogos.findIndex((j) => j.id === jogo.id);
+        if (idx !== -1 && data.jogo) {
+          state.jogos[idx] = data.jogo;
+        }
+        state.lastSavedCell = { id: jogo.id, field };
+        updateStats(state.jogos);
+        renderCatalog();
+      } catch (err) {
+        console.error("Erro ao salvar edição inline:", err);
+        restore();
+      }
+    };
+
+    input.addEventListener("keydown", (event) => {
+      if (event.key === "Enter") {
+        event.preventDefault();
+        commit();
+      } else if (event.key === "Escape") {
+        event.preventDefault();
+        finished = true;
+        restore();
+      }
+    });
+
+    input.addEventListener("blur", () => {
+      commit();
+    });
+  }
+
+  function makeCellEditable(td, jogo, field) {
+    if (!state.editMode) return;
+    td.dataset.editField = field;
+    if (
+      state.lastSavedCell &&
+      state.lastSavedCell.id === jogo.id &&
+      state.lastSavedCell.field === field
+    ) {
+      td.classList.add("cell-saved");
+    }
+    td.addEventListener("click", (event) => {
+      if (event.target.closest(".inline-edit-input")) return;
+      event.preventDefault();
+      event.stopPropagation();
+      startInlineEdit(td, jogo, field);
+    });
+  }
+
   function createTableRow(jogo) {
     const tr = document.createElement("tr");
 
@@ -1009,27 +1117,35 @@
     tdCapa.className = "col-cover";
     tdCapa.appendChild(buildCoverThumb(jogo));
 
-    // Jogo (clicável para abrir modal de detalhes)
+    // Jogo (clicável para abrir modal de detalhes, ou edição inline)
     const tdJogo = document.createElement("td");
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "game-link-btn";
+    if (state.editMode) {
+      tdJogo.textContent = jogo.titulo || "Sem título";
+      makeCellEditable(tdJogo, jogo, "titulo");
+    } else {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "game-link-btn";
 
-    const marker = document.createElement("span");
-    marker.className = "row-marker";
-    marker.setAttribute("aria-hidden", "true");
-    marker.textContent = "▸";
-    btn.appendChild(marker);
+      const marker = document.createElement("span");
+      marker.className = "row-marker";
+      marker.setAttribute("aria-hidden", "true");
+      marker.textContent = "▸";
+      btn.appendChild(marker);
 
-    const nameSpan = document.createElement("span");
-    nameSpan.textContent = jogo.titulo || "Sem título";
-    btn.appendChild(nameSpan);
-    btn.addEventListener("click", () => openDetailModal(jogo));
-    tdJogo.appendChild(btn);
+      const nameSpan = document.createElement("span");
+      nameSpan.textContent = jogo.titulo || "Sem título";
+      btn.appendChild(nameSpan);
+      btn.addEventListener("click", () => openDetailModal(jogo));
+      tdJogo.appendChild(btn);
+    }
 
-    // Estúdio (clicável para abrir modal do estúdio)
+    // Estúdio (clicável para abrir modal do estúdio, ou edição inline)
     const tdEstudio = document.createElement("td");
-    if (jogo.estudio && String(jogo.estudio).trim()) {
+    if (state.editMode) {
+      tdEstudio.textContent = jogo.estudio || "—";
+      makeCellEditable(tdEstudio, jogo, "estudio");
+    } else if (jogo.estudio && String(jogo.estudio).trim()) {
       const studioBtn = document.createElement("button");
       studioBtn.type = "button";
       studioBtn.className = "studio-link-btn";
@@ -1044,16 +1160,25 @@
     const tdCidade = document.createElement("td");
     tdCidade.className = "cell-muted";
     tdCidade.textContent = jogo.cidade || "—";
+    makeCellEditable(tdCidade, jogo, "cidade");
 
-    // Ano
+    // Ano / data_lancamento
     const tdAno = document.createElement("td");
     tdAno.className = "col-num cell-muted";
-    tdAno.textContent = jogo.ano ? String(jogo.ano) : "—";
+    tdAno.textContent = state.editMode
+      ? jogo.data_lancamento || (jogo.ano ? String(jogo.ano) : "—")
+      : jogo.ano
+      ? String(jogo.ano)
+      : "—";
+    makeCellEditable(tdAno, jogo, "data_lancamento");
 
-    // Status (clicável)
+    // Status (clicável, ou edição inline)
     const tdStatus = document.createElement("td");
     tdStatus.className = "cell-status";
-    if (jogo.status && String(jogo.status).trim()) {
+    if (state.editMode) {
+      tdStatus.textContent = jogo.status || "—";
+      makeCellEditable(tdStatus, jogo, "status");
+    } else if (jogo.status && String(jogo.status).trim()) {
       const statusBtn = document.createElement("button");
       statusBtn.type = "button";
       statusBtn.className = "cell-filter-btn";
@@ -1064,10 +1189,16 @@
       tdStatus.textContent = "—";
     }
 
-    // Financiamento (clicável quando preenchido)
+    // Financiamento (clicável quando preenchido, ou edição inline)
     const tdFinanciamento = document.createElement("td");
     tdFinanciamento.className = "cell-muted";
-    if (jogo.financiamento && String(jogo.financiamento).trim()) {
+    if (state.editMode) {
+      tdFinanciamento.textContent =
+        jogo.financiamento && String(jogo.financiamento).trim()
+          ? String(jogo.financiamento).trim()
+          : "—";
+      makeCellEditable(tdFinanciamento, jogo, "financiamento");
+    } else if (jogo.financiamento && String(jogo.financiamento).trim()) {
       const fundText = String(jogo.financiamento).trim();
       const fundBtn = document.createElement("button");
       fundBtn.type = "button";
@@ -1079,11 +1210,14 @@
       tdFinanciamento.textContent = "—";
     }
 
-    // Plataformas (cada plataforma clicável separadamente)
+    // Plataformas (cada plataforma clicável separadamente, ou edição inline)
     const tdPlat = document.createElement("td");
     tdPlat.className = "cell-muted";
     const plats = jogo.plataformas || [];
-    if (plats.length > 0) {
+    if (state.editMode) {
+      tdPlat.textContent = plats.join(", ") || "—";
+      makeCellEditable(tdPlat, jogo, "plataformas");
+    } else if (plats.length > 0) {
       plats.forEach((plat, idx) => {
         if (idx > 0) tdPlat.appendChild(document.createTextNode(", "));
         const platBtn = document.createElement("button");
@@ -1124,6 +1258,9 @@
   function renderCatalog() {
     updateSortHeaders();
     els.clearSearchBtn.hidden = !state.busca;
+    if (els.catalogTable) {
+      els.catalogTable.classList.toggle("is-edit-mode", state.editMode);
+    }
 
     const sorted = getFilteredAndSortedGames();
     els.catalogTbody.innerHTML = "";
@@ -1138,12 +1275,14 @@
         : "Nenhum jogo catalogado.";
       tr.appendChild(td);
       els.catalogTbody.appendChild(tr);
+      state.lastSavedCell = null;
       return;
     }
 
     const fragment = document.createDocumentFragment();
     sorted.forEach((jogo) => fragment.appendChild(createTableRow(jogo)));
     els.catalogTbody.appendChild(fragment);
+    state.lastSavedCell = null;
   }
 
   function applyVisualConfig(config) {
@@ -1390,6 +1529,49 @@
         renderCatalog();
       });
     });
+
+    if (IS_ADMIN_LOCAL) {
+      if (els.editModeBtn) {
+        els.editModeBtn.hidden = false;
+        els.editModeBtn.addEventListener("click", () => {
+          state.editMode = !state.editMode;
+          els.editModeBtn.textContent = state.editMode
+            ? "[modo edição: ON]"
+            : "[modo edição: OFF]";
+          els.editModeBtn.classList.toggle("edit-mode-active", state.editMode);
+          renderCatalog();
+        });
+      }
+
+      if (els.adminPanelLink) {
+        els.adminPanelLink.hidden = false;
+      }
+
+      if (els.publishGitBtn) {
+        els.publishGitBtn.hidden = false;
+        els.publishGitBtn.addEventListener("click", async () => {
+          const original = "[publicar no GitHub]";
+          els.publishGitBtn.disabled = true;
+          els.publishGitBtn.textContent = "[Publicando...]";
+          try {
+            const res = await fetch("/api/publish", { method: "POST" });
+            const data = await res.json().catch(() => ({}));
+            if (!res.ok || data.ok === false) {
+              throw new Error(data.error || `HTTP ${res.status}`);
+            }
+            els.publishGitBtn.textContent = "[Publicado!]";
+          } catch (err) {
+            console.error("Erro ao publicar:", err);
+            els.publishGitBtn.textContent = "[Erro ao publicar]";
+          } finally {
+            setTimeout(() => {
+              els.publishGitBtn.disabled = false;
+              els.publishGitBtn.textContent = original;
+            }, 2200);
+          }
+        });
+      }
+    }
 
     if (IS_LOCAL && els.openEditorBtn) {
       els.openEditorBtn.addEventListener("click", () => toggleVisualEditor());

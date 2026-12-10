@@ -2,32 +2,6 @@
   "atualizado_em": "2026-12-10",
   "jogos": [
     {
-      "id": "roadout",
-      "titulo": "RoadOut",
-      "estudio": "Rastrolabs Game Studio",
-      "cidade": "Fortaleza",
-      "ano": 2026,
-      "status": "Lançado",
-      "generos": [
-        "Ação",
-        "Aventura",
-        "Corrida"
-      ],
-      "plataformas": [
-        "PC",
-        "PlayStation",
-        "Xbox",
-        "Nintendo Switch"
-      ],
-      "sinopse": "RPG de ação pós-apocalíptico que mistura exploração de masmorras e combate veicular em um mundo aberto devastado. Como Claire, uma mercenária de aluguel, você cumpre contratos, melhora seu carro e enfrenta gangues rivais na Dead Zone.",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1829270/4f5fc13866347b72f67401c3b7401f44d80bd5db/header.jpg?t=1783398726",
-      "cor_destaque": "#E05A47",
-      "links": {
-        "steam": "https://store.steampowered.com/app/1829270/RoadOut/"
-      },
-      "financiamento": ""
-    },
-    {
       "id": "magical-blush",
       "titulo": "Magical Blush",
       "estudio": "Alkacer Game Studio",
@@ -238,7 +212,7 @@
       "titulo": "Bode Ioiô: A Aventura",
       "estudio": "Studio Bravika",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2026,
       "status": "Lançado",
       "generos": [
         "Aventura",
@@ -256,7 +230,8 @@
         "itch": "https://studiobravika.itch.io/bode-io-io-a-aventura",
         "site": ""
       },
-      "financiamento": "Lei Paulo Gustavo (Secult CE)"
+      "financiamento": "Lei Paulo Gustavo (Secult CE)",
+      "data_lancamento": "Jan 15, 2026"
     },
     {
       "id": "cordels-and-spells",
@@ -337,7 +312,7 @@
       "titulo": "Buxim Chei",
       "estudio": "Rastrolabs Game Studio",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2025,
       "status": "Game Jam",
       "generos": [
         "Casual",
@@ -354,14 +329,15 @@
         "itch": "https://rastrolabs.itch.io/buxin-chei",
         "site": ""
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Jan 27, 2025"
     },
     {
       "id": "cage-alone-with-you",
       "titulo": "Cage: Alone With You",
       "estudio": "L. Duck Studio",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2025,
       "status": "Demo",
       "generos": [
         "Terror Psicológico",
@@ -378,7 +354,8 @@
         "itch": "https://l-duck-studio.itch.io/cage-alone-with-you",
         "site": ""
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Aug 10, 2025"
     },
     {
       "id": "project-1bit",
@@ -761,7 +738,7 @@
       "titulo": "Cats Solary",
       "estudio": "Action5",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -776,7 +753,8 @@
       "links": {
         "itch": "https://action5.itch.io/cats-solary"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Oct 22, 2023"
     },
     {
       "id": "sale-away",
@@ -820,7 +798,8 @@
       "links": {
         "itch": "https://alexandersheep.itch.io/quintaanoite"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "3 fev. 2022"
     },
     {
       "id": "dungeon-unleashed",
@@ -849,7 +828,7 @@
       "titulo": "Cara Nova Ja",
       "estudio": "Cururugames",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2026,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -864,7 +843,8 @@
       "links": {
         "itch": "https://cururugames.itch.io/cara-nova-ja"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Feb 01, 2026"
     },
     {
       "id": "astercys",
@@ -886,7 +866,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/astercys"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Jan 28, 2024"
     },
     {
       "id": "tomatotal",
@@ -930,7 +911,8 @@
       "links": {
         "itch": "https://erizon18.itch.io/block-on-block"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Aug 20, 2024"
     },
     {
       "id": "spaceinspector",
@@ -1003,7 +985,7 @@
       "titulo": "Adon",
       "estudio": "IGDA Fortaleza (Game Jam)",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Game Jam",
       "generos": [
         "Indie"
@@ -1018,7 +1000,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/adon"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Aug 09, 2023"
     },
     {
       "id": "aeternum-agonia",
@@ -1040,7 +1023,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/aeternum-agonia"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Aug 03, 2024"
     },
     {
       "id": "all-hail-the-lich",
@@ -1062,14 +1046,15 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/all-hail-the-lich"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Aug 03, 2024"
     },
     {
       "id": "analog-tale",
       "titulo": "Analog Tale",
       "estudio": "IGDA Fortaleza (Game Jam)",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Game Jam",
       "generos": [
         "Indie"
@@ -1084,7 +1069,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/analog-tale"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Apr 08, 2023"
     },
     {
       "id": "battle-beetle",
@@ -1106,14 +1092,15 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/battle-beetle"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Apr 06, 2024"
     },
     {
       "id": "bus-experience",
       "titulo": "Bus Experience",
       "estudio": "IGDA Fortaleza (Game Jam)",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Game Jam",
       "generos": [
         "Indie"
@@ -1128,7 +1115,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/bus-experience"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Aug 12, 2023"
     },
     {
       "id": "cell-swarm",
@@ -1150,14 +1138,15 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/cell-swarm"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Apr 05, 2024"
     },
     {
       "id": "cyberluz",
       "titulo": "Cyberluz",
       "estudio": "IGDA Fortaleza (Game Jam)",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Game Jam",
       "generos": [
         "Indie"
@@ -1172,14 +1161,15 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/cyberluz"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Mar 05, 2023"
     },
     {
       "id": "cybertoothy-adventures",
       "titulo": "Cybertoothy Adventures",
       "estudio": "IGDA Fortaleza (Game Jam)",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Game Jam",
       "generos": [
         "Indie"
@@ -1194,7 +1184,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/cybertoothy-adventures"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Aug 12, 2023"
     },
     {
       "id": "festa-em-grupo",
@@ -1729,7 +1720,7 @@
       "titulo": "Astercys [HOLANDAJAM WINNER]",
       "estudio": "Elsenyh",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -1744,14 +1735,15 @@
       "links": {
         "itch": "https://elsenyh.itch.io/astercysprototype"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "May 21, 2023"
     },
     {
       "id": "augustin-pistol-lowpoly",
       "titulo": "Augustin Pistol - LowPoly",
       "estudio": "Elsenyh",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2026,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -1766,7 +1758,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/augustin-pistol-lowpoly"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Feb 22, 2026"
     },
     {
       "id": "avoren",
@@ -1788,14 +1781,15 @@
       "links": {
         "itch": "https://elsenyh.itch.io/avoren"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Dec 29, 2024"
     },
     {
       "id": "brushens-1",
       "titulo": "Brushens 1",
       "estudio": "Elsenyh",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -1810,14 +1804,15 @@
       "links": {
         "itch": "https://elsenyh.itch.io/brushens-1"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Jul 01, 2023"
     },
     {
       "id": "cucurucu",
       "titulo": "CUCURUCU",
       "estudio": "Elsenyh",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2025,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -1832,7 +1827,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/cucurucu"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Mar 21, 2025"
     },
     {
       "id": "cyles",
@@ -1854,7 +1850,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/cyles"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Feb 14, 2024"
     },
     {
       "id": "filmustus",
@@ -2059,8 +2056,10 @@
       "titulo": "Roads of Yby",
       "estudio": "redtwig",
       "cidade": "Fortaleza",
-      "ano": 2026,
+      "ano": 2025,
+      "data_lancamento": "22 jun. 2025",
       "status": "Lançado",
+      "financiamento": "",
       "generos": [
         "Indie"
       ],
@@ -2073,8 +2072,53 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://redtwig.itch.io/roads-of-yby"
+      }
+    },
+    {
+      "id": "the-deep-horde",
+      "titulo": "The Deep Horde",
+      "estudio": "Frozen Brain",
+      "cidade": "Fortaleza",
+      "ano": 2027,
+      "status": "Em desenvolvimento",
+      "generos": [
+        "Ação",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Blast through endless swarms of Lovecraftian horrors and grow absurdly powerful! Level up, unlock new investigators, wake the Old Gods and fight your way down to what dreams beneath the sea!",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636090/265606eb9e283f57a6c803a2b9a338cb9ac59ce8/header.jpg?t=1796904287",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "steam": "https://store.steampowered.com/app/5636090/"
       },
-      "financiamento": ""
+      "data_lancamento": "Janeiro de 2027"
+    },
+    {
+      "id": "roadout",
+      "titulo": "RoadOut",
+      "estudio": "Rastrolabs Game Studio",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "14 mai. 2026",
+      "status": "Lançado",
+      "financiamento": "",
+      "generos": [
+        "Ação",
+        "RPG"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Raise hell in this post-apocalyptic action RPG that mixes rotatable dungeon exploration and top-down racing mechanics. You’re Claire, a mercenary who survives by executing sabotage, delivery and murder contracts in The Dead Zone. Work for hire, thrash rival gangs and race for glory!",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1829270/4f5fc13866347b72f67401c3b7401f44d80bd5db/header.jpg?t=1783398726",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "steam": "https://store.steampowered.com/app/1829270/",
+        "site": "https://roadout.dangenentertainment.com"
+      }
     }
   ]
 }

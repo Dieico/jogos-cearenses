@@ -10,6 +10,7 @@ Depois abra: http://127.0.0.1:8001
 
 import html
 import json
+import mimetypes
 import re
 import subprocess
 import unicodedata
@@ -17,7 +18,7 @@ import urllib.request
 from datetime import date
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
-from urllib.parse import parse_qs, urlparse
+from urllib.parse import parse_qs, unquote, urlparse
 
 from importar_steam import buscar_dados_steam, extrair_appid, montar_jogo
 
@@ -111,6 +112,32 @@ def render_pagina(mensagem: str = "", erro: str = "", editando: dict | None = No
     form_title = f"Editar: {e.get('titulo', '')}" if is_edit else "+ Cadastrar manualmente"
     btn_label = "Salvar alterações" if is_edit else "Salvar no catálogo"
     cancel_link = ' <a href="/" style="margin-left:10px; font-size:0.85rem;">[cancelar edição]</a>' if is_edit else ""
+
+    # Quebrar data_lancamento em dia / mês / ano ao editar
+    meses_lista = [
+        ("", "Mês (opc.)"),
+        ("jan.", "Janeiro"), ("fev.", "Fevereiro"), ("mar.", "Março"),
+        ("abr.", "Abril"), ("mai.", "Maio"), ("jun.", "Junho"),
+        ("jul.", "Julho"), ("ago.", "Agosto"), ("set.", "Setembro"),
+        ("out.", "Outubro"), ("nov.", "Novembro"), ("dez.", "Dezembro"),
+    ]
+    raw_dl = str(e.get("data_lancamento") or "").strip().lower()
+    dia_val = ""
+    mes_val = ""
+    ano_val_form = e.get("ano", date.today().year)
+    m_dm = re.search(r"(\d{1,2})\s+(jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)\.?", raw_dl)
+    if m_dm:
+        dia_val = m_dm.group(1)
+        mes_val = m_dm.group(2) + "."
+    else:
+        m_m = re.search(r"\b(jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)\.?", raw_dl)
+        if m_m:
+            mes_val = m_m.group(1) + "."
+
+    mes_options = ""
+    for val, lbl in meses_lista:
+        sel = " selected" if val == mes_val else ""
+        mes_options += f'<option value="{val}"{sel}>{lbl}</option>'
 
     status_atual = e.get("status", "Lançado")
 
@@ -216,15 +243,14 @@ def render_pagina(mensagem: str = "", erro: str = "", editando: dict | None = No
           </div>
         </div>
 
-        <div class="row2">
-          <div>
-            <label>Cidade *</label>
-            <input name="cidade" required value="{esc(e.get('cidade', 'Fortaleza'))}">
-          </div>
-          <div>
-            <label>Ano *</label>
-            <input name="ano" type="number" required value="{esc(e.get('ano', date.today().year))}">
-          </div>
+        <label>Cidade *</label>
+        <input name="cidade" required value="{esc(e.get('cidade', 'Fortaleza'))}">
+
+        <label>Data de lançamento (Dia e Mês opcionais, Ano obrigatório *)</label>
+        <div style="display:grid; grid-template-columns: 0.7fr 1.2fr 1fr; gap:8px;">
+          <input name="dia" type="number" min="1" max="31" value="{esc(dia_val)}" placeholder="Dia">
+          <select name="mes">{mes_options}</select>
+          <input name="ano" type="number" min="1970" max="2040" required value="{esc(ano_val_form)}" placeholder="Ano *">
         </div>
 
         <div class="row2">
@@ -349,22 +375,128 @@ class AdminHandler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(body)
 
+    def _send_json(self, payload: dict, status: int = 200) -> None:
+        body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+        self.send_response(status)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+
+    def _serve_static(self, rel_path: str) -> bool:
+        clean = unquote(rel_path).lstrip("/") or "index.html"
+        target = (ROOT_DIR / clean).resolve()
+        if not str(target).startswith(str(ROOT_DIR.resolve())) or not target.is_file():
+            return False
+        ctype, _ = mimetypes.guess_type(str(target))
+        data = target.read_bytes()
+        self.send_response(200)
+        self.send_header("Content-Type", (ctype or "application/octet-stream") + ("; charset=utf-8" if (ctype or "").startswith(("text/", "application/javascript", "application/json")) else ""))
+        self.send_header("Content-Length", str(len(data)))
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+        self.wfile.write(data)
+        return True
+
     def do_GET(self) -> None:
         parsed = urlparse(self.path)
         params = parse_qs(parsed.query)
-        editar_id = params.get("editar", [""])[0].strip()
-        editando = None
-        if editar_id:
-            catalogo = carregar_catalogo()
-            for j in catalogo.get("jogos", []):
-                if j.get("id") == editar_id:
-                    editando = j
-                    break
-        self._send_html(render_pagina(editando=editando))
+
+        # Painel admin completo em /admin (ou quando vier ?editar=...)
+        if parsed.path == "/admin" or "editar" in params:
+            editar_id = params.get("editar", [""])[0].strip()
+            editando = None
+            if editar_id:
+                catalogo = carregar_catalogo()
+                for j in catalogo.get("jogos", []):
+                    if j.get("id") == editar_id:
+                        editando = j
+                        break
+            self._send_html(render_pagina(editando=editando))
+            return
+
+        # Serve o próprio site estático em http://127.0.0.1:8001/
+        if self._serve_static(parsed.path):
+            return
+        self._send_html("Arquivo não encontrado.", status=404)
 
     def do_POST(self) -> None:
         length = int(self.headers.get("Content-Length", "0"))
         raw = self.rfile.read(length).decode("utf-8")
+
+        # API JSON para edição inline direto na tabela
+        if self.path == "/api/inline-update":
+            try:
+                body = json.loads(raw)
+                jid = str(body.get("id") or "").strip()
+                field = str(body.get("field") or "").strip()
+                value = str(body.get("value") or "").strip()
+                catalogo = carregar_catalogo()
+                jogos = catalogo.get("jogos", [])
+                alvo = next((j for j in jogos if j.get("id") == jid), None)
+                if not alvo:
+                    self._send_json({"ok": False, "error": "Jogo não encontrado"}, status=404)
+                    return
+
+                if field in ("titulo", "estudio", "cidade", "status", "financiamento"):
+                    if field in ("titulo", "estudio") and not value:
+                        self._send_json({"ok": False, "error": "Campo obrigatório"}, status=400)
+                        return
+                    alvo[field] = value
+                elif field == "plataformas":
+                    alvo["plataformas"] = [p.strip() for p in value.split(",") if p.strip()] or ["PC"]
+                elif field == "data_lancamento":
+                    mons = ["", "jan.", "fev.", "mar.", "abr.", "mai.", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."]
+                    m_dmy = re.fullmatch(r"(\d{1,2})/(\d{1,2})/((?:19|20)\d{2})", value)
+                    m_my = re.fullmatch(r"(\d{1,2})/((?:19|20)\d{2})", value)
+                    if m_dmy and 1 <= int(m_dmy.group(2)) <= 12:
+                        d_i, m_i, y_i = int(m_dmy.group(1)), int(m_dmy.group(2)), int(m_dmy.group(3))
+                        alvo["ano"] = y_i
+                        alvo["data_lancamento"] = f"{d_i} {mons[m_i]} {y_i}"
+                    elif m_my and 1 <= int(m_my.group(1)) <= 12:
+                        m_i, y_i = int(m_my.group(1)), int(m_my.group(2))
+                        alvo["ano"] = y_i
+                        alvo["data_lancamento"] = f"{mons[m_i]} {y_i}"
+                    else:
+                        m_ano = re.search(r"(19|20)\d{2}", value)
+                        if m_ano:
+                            alvo["ano"] = int(m_ano.group(0))
+                        if re.fullmatch(r"(19|20)\d{2}", value):
+                            alvo["data_lancamento"] = ""
+                        else:
+                            alvo["data_lancamento"] = value
+                else:
+                    self._send_json({"ok": False, "error": "Campo inválido"}, status=400)
+                    return
+
+                salvar_catalogo(catalogo)
+                self._send_json({"ok": True, "jogo": alvo})
+            except Exception as exc:
+                self._send_json({"ok": False, "error": str(exc)}, status=400)
+            return
+
+        if self.path == "/api/publish":
+            try:
+                subprocess.run(["git", "add", "."], cwd=str(ROOT_DIR), check=True, capture_output=True, text=True)
+                status_out = subprocess.run(["git", "status", "--porcelain"], cwd=str(ROOT_DIR), check=True, capture_output=True, text=True).stdout.strip()
+                if status_out:
+                    subprocess.run(
+                        ["git", "commit", "-m", f"Atualizar catalogo Jogos Cearenses ({date.today()})"],
+                        cwd=str(ROOT_DIR),
+                        check=True,
+                        capture_output=True,
+                        text=True,
+                    )
+                push = subprocess.run(["git", "push"], cwd=str(ROOT_DIR), capture_output=True, text=True)
+                if push.returncode != 0:
+                    err_msg = (push.stderr or push.stdout or "Falha no git push").strip()
+                    self._send_json({"ok": False, "error": err_msg}, status=500)
+                    return
+                self._send_json({"ok": True, "message": "Publicado no GitHub!"})
+            except Exception as exc:
+                self._send_json({"ok": False, "error": str(exc)}, status=500)
+            return
+
         form = {k: v[0].strip() for k, v in parse_qs(raw).items()}
 
         try:
@@ -388,12 +520,23 @@ class AdminHandler(BaseHTTPRequestHandler):
                     else:
                         links.pop(key, None)
 
+                ano_val = int(form.get("ano") or date.today().year)
+                dia_str = form.get("dia", "").strip()
+                mes_str = form.get("mes", "").strip()
+                if dia_str and mes_str:
+                    data_lanc = f"{int(dia_str)} {mes_str} {ano_val}"
+                elif mes_str:
+                    data_lanc = f"{mes_str} {ano_val}"
+                else:
+                    data_lanc = ""
+
                 novo = {
                     "id": original_id or slugify(titulo),
                     "titulo": titulo,
                     "estudio": estudio,
                     "cidade": form.get("cidade") or "Fortaleza",
-                    "ano": int(form.get("ano") or date.today().year),
+                    "ano": ano_val,
+                    "data_lancamento": data_lanc,
                     "status": form.get("status") or "Lançado",
                     "financiamento": form.get("financiamento", ""),
                     "generos": [g.strip() for g in form.get("generos", "Indie").split(",") if g.strip()] or ["Indie"],

@@ -315,6 +315,44 @@ textarea:focus-visible {
   background: var(--row-hover);
 }
 
+.edit-mode-active {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.dir-table.is-edit-mode td[data-edit-field] {
+  cursor: text;
+}
+
+.dir-table.is-edit-mode td[data-edit-field]:hover {
+  outline: 1px dashed var(--accent);
+  outline-offset: -2px;
+}
+
+.inline-edit-input {
+  width: 100%;
+  min-width: 90px;
+  background: var(--surface);
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  padding: 0.2rem 0.4rem;
+  font-size: 0.84rem;
+  color: var(--text);
+}
+
+.cell-saved {
+  animation: cellSavedFlash 1s ease;
+}
+
+@keyframes cellSavedFlash {
+  0% {
+    background-color: rgba(34, 197, 94, 0.35);
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
 .dir-table td {
   padding: var(--row-pad) 0.65rem;
   vertical-align: top;
