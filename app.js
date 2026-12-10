@@ -44,6 +44,11 @@
     detailPlatforms: document.getElementById("detail-platforms"),
     detailLinksWrap: document.getElementById("detail-links-wrap"),
     detailLinks: document.getElementById("detail-links"),
+
+    studioModal: document.getElementById("studio-modal"),
+    studioModalTitle: document.getElementById("studio-modal-title"),
+    studioModalMeta: document.getElementById("studio-modal-meta"),
+    studioGamesList: document.getElementById("studio-games-list"),
   };
 
   function normalizeText(value) {
@@ -572,7 +577,19 @@
     els.detailMetaInline.textContent = inlineParts.join(" · ");
 
     els.detailTitle.textContent = jogo.titulo || "Sem título";
-    els.detailStudio.textContent = jogo.estudio ? `Por ${jogo.estudio}` : "";
+    els.detailStudio.innerHTML = "";
+    if (jogo.estudio) {
+      els.detailStudio.appendChild(document.createTextNode("Por "));
+      const studioBtn = document.createElement("button");
+      studioBtn.type = "button";
+      studioBtn.className = "detail-studio-btn";
+      studioBtn.textContent = jogo.estudio;
+      studioBtn.addEventListener("click", () => {
+        closeDetailModal();
+        openStudioModal(jogo.estudio);
+      });
+      els.detailStudio.appendChild(studioBtn);
+    }
 
     if (jogo.sinopse && String(jogo.sinopse).trim()) {
       els.detailSynopsis.textContent = jogo.sinopse.trim();
@@ -611,7 +628,72 @@
 
   function closeDetailModal() {
     els.detailModal.hidden = true;
-    if (els.timelineModal.hidden) {
+    if (els.timelineModal.hidden && els.studioModal.hidden) {
+      document.body.style.overflow = "";
+    }
+  }
+
+  function openStudioModal(estudioName) {
+    const targetNorm = normalizeText(estudioName);
+    const jogosDoEstudio = state.jogos
+      .filter((j) => normalizeText(j.estudio) === targetNorm)
+      .sort((a, b) => (Number(b.ano) || 0) - (Number(a.ano) || 0) || String(a.titulo || "").localeCompare(String(b.titulo || ""), "pt-BR"));
+
+    const cidades = Array.from(new Set(jogosDoEstudio.map((j) => j.cidade).filter(Boolean)));
+    const countLabel = `${jogosDoEstudio.length} ${jogosDoEstudio.length === 1 ? "jogo" : "jogos"}`;
+
+    els.studioModalTitle.textContent = estudioName;
+    els.studioModalMeta.textContent = [cidades.join(", "), countLabel].filter(Boolean).join(" · ");
+    els.studioGamesList.innerHTML = "";
+
+    jogosDoEstudio.forEach((jogo) => {
+      const item = document.createElement("div");
+      item.className = "studio-game-item";
+
+      const thumb = buildCoverThumb(jogo);
+
+      const info = document.createElement("div");
+      info.className = "studio-game-info";
+
+      const titleBtn = document.createElement("button");
+      titleBtn.type = "button";
+      titleBtn.className = "game-link-btn";
+      titleBtn.textContent = jogo.titulo || "Sem título";
+      titleBtn.addEventListener("click", () => {
+        closeStudioModal();
+        openDetailModal(jogo);
+      });
+
+      const meta1 = document.createElement("p");
+      meta1.className = "studio-game-meta";
+      meta1.textContent = [jogo.ano, jogo.status].filter(Boolean).join(" · ");
+
+      const plataformas = (jogo.plataformas || []).join(", ");
+      const lojas = getStoresText(jogo.links);
+      const meta2 = document.createElement("p");
+      meta2.className = "studio-game-meta";
+      meta2.textContent = [
+        plataformas ? `Plataformas: ${plataformas}` : "",
+        lojas ? `Lojas: ${lojas}` : "",
+      ]
+        .filter(Boolean)
+        .join(" | ");
+
+      info.append(titleBtn, meta1);
+      if (meta2.textContent) info.appendChild(meta2);
+      item.append(thumb, info);
+      els.studioGamesList.appendChild(item);
+    });
+
+    els.studioModal.hidden = false;
+    document.body.style.overflow = "hidden";
+    const closeBtn = els.studioModal.querySelector("[data-close-studio]");
+    if (closeBtn) closeBtn.focus();
+  }
+
+  function closeStudioModal() {
+    els.studioModal.hidden = true;
+    if (els.timelineModal.hidden && els.detailModal.hidden) {
       document.body.style.overflow = "";
     }
   }
@@ -642,9 +724,18 @@
     btn.addEventListener("click", () => openDetailModal(jogo));
     tdJogo.appendChild(btn);
 
-    // Estúdio
+    // Estúdio (clicável para abrir modal do estúdio)
     const tdEstudio = document.createElement("td");
-    tdEstudio.textContent = jogo.estudio || "—";
+    if (jogo.estudio && String(jogo.estudio).trim()) {
+      const studioBtn = document.createElement("button");
+      studioBtn.type = "button";
+      studioBtn.className = "studio-link-btn";
+      studioBtn.textContent = jogo.estudio;
+      studioBtn.addEventListener("click", () => openStudioModal(jogo.estudio));
+      tdEstudio.appendChild(studioBtn);
+    } else {
+      tdEstudio.textContent = "—";
+    }
 
     // Cidade
     const tdCidade = document.createElement("td");
@@ -792,6 +883,12 @@
       }
     });
 
+    els.studioModal.addEventListener("click", (event) => {
+      if (event.target === els.studioModal || event.target.closest("[data-close-studio]")) {
+        closeStudioModal();
+      }
+    });
+
     els.timelineModal.addEventListener("click", (event) => {
       if (event.target === els.timelineModal || event.target.closest("[data-close-timeline]")) {
         closeTimelineModal();
@@ -801,6 +898,7 @@
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape") {
         if (!els.detailModal.hidden) closeDetailModal();
+        if (!els.studioModal.hidden) closeStudioModal();
         if (!els.timelineModal.hidden) closeTimelineModal();
       }
     });
