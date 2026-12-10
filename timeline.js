@@ -292,6 +292,13 @@
     document.body.style.overflow = "";
   }
 
+  function skipEntranceAnimation() {
+    stopAutoScroll();
+    if (trackEl) {
+      trackEl.classList.remove("is-animating");
+    }
+  }
+
   function playEntranceAnimation() {
     if (!trackEl) return;
     stopAutoScroll();
@@ -302,7 +309,7 @@
     startAutoScroll();
   }
 
-  function renderTimeline() {
+  function renderTimeline(animate = false) {
     const byYear = new Map();
     jogos.forEach((jogo) => {
       const year = jogo.ano ? String(jogo.ano) : "Sem ano";
@@ -404,7 +411,7 @@
     const toggleYearFilter = (year) => {
       stopAutoScroll();
       selectedYear = selectedYear === year ? null : year;
-      renderTimeline();
+      renderTimeline(false);
     };
 
     // Botão [todos]
@@ -417,7 +424,7 @@
       if (selectedYear !== null) {
         stopAutoScroll();
         selectedYear = null;
-        renderTimeline();
+        renderTimeline(false);
       }
     });
     yearJumps.appendChild(allBtn);
@@ -620,9 +627,13 @@
       }, 0);
     });
 
+    scrollWrap.addEventListener("dblclick", skipEntranceAnimation);
+
     scrollWrap.appendChild(track);
     els.timelineChart.append(toolbar, scrollWrap);
-    playEntranceAnimation();
+    if (animate) {
+      playEntranceAnimation();
+    }
   }
 
   async function loadData() {
@@ -632,7 +643,7 @@
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const data = await response.json();
       jogos = Array.isArray(data.jogos) ? data.jogos : [];
-      renderTimeline();
+      renderTimeline(true);
     } catch (error) {
       els.errorMessage.textContent =
         "Não foi possível ler data/jogos.json. Rode um servidor local simples (ex.: python -m http.server 8000).";
