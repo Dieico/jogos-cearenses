@@ -445,6 +445,19 @@ class AdminHandler(BaseHTTPRequestHandler):
                     alvo[field] = value
                 elif field == "plataformas":
                     alvo["plataformas"] = [p.strip() for p in value.split(",") if p.strip()] or ["PC"]
+                elif field == "link":
+                    links = dict(alvo.get("links") or {})
+                    if not value:
+                        links.pop("site", None)
+                    elif "steampowered.com" in value.lower():
+                        links["steam"] = value
+                    elif "itch.io" in value.lower():
+                        links["itch"] = value
+                    elif "play.google.com" in value.lower():
+                        links["google_play"] = value
+                    else:
+                        links["site"] = value
+                    alvo["links"] = links
                 elif field == "data_lancamento":
                     mons = ["", "jan.", "fev.", "mar.", "abr.", "mai.", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."]
                     m_dmy = re.fullmatch(r"(\d{1,2})/(\d{1,2})/((?:19|20)\d{2})", value)
@@ -471,6 +484,23 @@ class AdminHandler(BaseHTTPRequestHandler):
 
                 salvar_catalogo(catalogo)
                 self._send_json({"ok": True, "jogo": alvo})
+            except Exception as exc:
+                self._send_json({"ok": False, "error": str(exc)}, status=400)
+            return
+
+        if self.path == "/api/inline-delete":
+            try:
+                body = json.loads(raw)
+                jid = str(body.get("id") or "").strip()
+                catalogo = carregar_catalogo()
+                jogos = catalogo.get("jogos", [])
+                novos = [j for j in jogos if j.get("id") != jid]
+                if len(novos) == len(jogos):
+                    self._send_json({"ok": False, "error": "Jogo não encontrado"}, status=404)
+                    return
+                catalogo["jogos"] = novos
+                salvar_catalogo(catalogo)
+                self._send_json({"ok": True, "id": jid})
             except Exception as exc:
                 self._send_json({"ok": False, "error": str(exc)}, status=400)
             return

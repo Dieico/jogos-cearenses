@@ -344,6 +344,39 @@ textarea:focus-visible {
   animation: cellSavedFlash 1s ease;
 }
 
+.inline-link-btn {
+  background: none;
+  border: none;
+  padding: 0 0.2rem;
+  margin-left: 0.4rem;
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 0.78rem;
+  font-weight: 600;
+  float: right;
+}
+
+.inline-link-btn:hover {
+  text-decoration: underline;
+}
+
+.inline-delete-btn {
+  background: none;
+  border: none;
+  padding: 0 0.2rem;
+  margin-left: 0.5rem;
+  color: #dc2626;
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 700;
+  float: right;
+}
+
+.inline-delete-btn:hover {
+  text-decoration: underline;
+  color: #b91c1c;
+}
+
 @keyframes cellSavedFlash {
   0% {
     background-color: rgba(34, 197, 94, 0.35);

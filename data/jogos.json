@@ -315,7 +315,7 @@
       "estudio": "Rastrolabs Game Studio",
       "cidade": "Fortaleza",
       "ano": 2025,
-      "status": "Game Jam",
+      "status": "Lançado",
       "generos": [
         "Casual",
         "Narrativo"
@@ -376,30 +376,6 @@
       "sinopse": "Jogo de puzzle e plataforma em pixel art minimalista criado durante capacitação no CVT Fortaleza (Rede Centec) e vencedor do 1º lugar na categoria Iniciante do Prêmio Ceará Jogos. Controle um rato que precisa coletar itens e resolver enigmas lógicos para avançar.",
       "capa": "",
       "cor_destaque": "#3D5A80",
-      "links": {
-        "steam": "",
-        "itch": "",
-        "site": ""
-      },
-      "financiamento": ""
-    },
-    {
-      "id": "yablue-e-nakared",
-      "titulo": "Yablue & Nakared",
-      "estudio": "Studio 85",
-      "cidade": "Fortaleza",
-      "ano": 2020,
-      "status": "Lançado",
-      "generos": [
-        "Plataforma",
-        "Puzzle"
-      ],
-      "plataformas": [
-        "PC"
-      ],
-      "sinopse": "Primeiro título de destaque do Studio 85, premiado como Melhor Jogo Estudantil e Escolha do Público na Feira do Conhecimento do Ceará. Plataforma 2D com elementos de quebra-cabeça ambientado em um templo de ninjas.",
-      "capa": "",
-      "cor_destaque": "#457B9D",
       "links": {
         "steam": "",
         "itch": "",
@@ -691,27 +667,6 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "google_play": "https://play.google.com/store/apps/details?id=com.AstrumGames.HighFive"
-      },
-      "financiamento": ""
-    },
-    {
-      "id": "love-rider",
-      "titulo": "Love Rider",
-      "estudio": "Supernova Games",
-      "cidade": "Fortaleza",
-      "ano": 2024,
-      "status": "Lançado",
-      "generos": [
-        "Indie"
-      ],
-      "plataformas": [
-        "Android"
-      ],
-      "sinopse": "",
-      "capa": "",
-      "cor_destaque": "#7AB8FF",
-      "links": {
-        "google_play": "https://play.google.com/store/apps/details?id=com.SupernovaGames.LoveRider"
       },
       "financiamento": ""
     },
@@ -1340,7 +1295,7 @@
       "titulo": "Shaman Heart",
       "estudio": "IGDA Fortaleza (Game Jam)",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Game Jam",
       "generos": [
         "Indie"
@@ -1355,7 +1310,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/shaman-heart"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Oct 28, 2023"
     },
     {
       "id": "sliding",
@@ -1471,28 +1427,6 @@
       },
       "financiamento": "",
       "data_lancamento": "Oct 23, 2023"
-    },
-    {
-      "id": "misso-ca",
-      "titulo": "Misso Ca",
-      "estudio": "Isaac36",
-      "cidade": "Fortaleza",
-      "ano": 2024,
-      "status": "Lançado",
-      "generos": [
-        "Indie"
-      ],
-      "plataformas": [
-        "PC",
-        "Web"
-      ],
-      "sinopse": "",
-      "capa": "",
-      "cor_destaque": "#7AB8FF",
-      "links": {
-        "itch": "https://isaac36.itch.io/misso-ca"
-      },
-      "financiamento": ""
     },
     {
       "id": "memorias",
@@ -2182,6 +2116,159 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://pedro-gustavo-pgzim.itch.io/fortalstep"
+      }
+    },
+    {
+      "id": "versos-e-feiticos",
+      "titulo": "Versos e Feitiços",
+      "estudio": "Supernova Games",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://supernovagames.itch.io/versos-e-feiticos"
+      },
+      "data_lancamento": "Aug 07, 2025"
+    },
+    {
+      "id": "templo-da-capivara",
+      "titulo": "Templo da Capivara",
+      "estudio": "Guildsight game studio, Daniel Portela, Jangerows",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "Dança das Cadeiras nunca foi tão mortal (nem tão nordestina)",
+      "capa": "https://img.itch.zone/aW1nLzI2MjE3MDk2LnBuZw==/original/rRDTnI.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://guildsight-game-studio.itch.io/capytemple"
+      },
+      "data_lancamento": "Apr 06, 2026"
+    },
+    {
+      "id": "resistencia",
+      "titulo": "Resistência",
+      "estudio": "André Theophilo, Otavio_5150, n1elz, ren",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://andretlf.itch.io/resistance"
+      },
+      "data_lancamento": "Oct 10, 2025"
+    },
+    {
+      "id": "paleo-araripe",
+      "titulo": "Paleo Araripe",
+      "estudio": "TewRocha",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://tewrocha.itch.io/paleo-araripe"
+      },
+      "data_lancamento": "Jun 28, 2025"
+    },
+    {
+      "id": "isa-e-o-coco-encantado",
+      "titulo": "Isa e o Cocó Encantado",
+      "estudio": "Flowerbotsgames",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://flowerbotsgames.itch.io/isa-e-o-coc-encantado"
+      },
+      "data_lancamento": "Mar 02, 2025"
+    },
+    {
+      "id": "cordeline",
+      "titulo": "CORDELINE",
+      "estudio": "JoycatGames",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "Um jogo de plataforma estilo \"runner\", feito em xilogravura e literatura de cordel!",
+      "capa": "https://img.itch.zone/aW1nLzIxNzczOTE3LnBuZw==/original/MgKAKk.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://joycatgames.itch.io/cordeline"
+      },
+      "data_lancamento": "Jun 20, 2025"
+    },
+    {
+      "id": "harmonia-dos-ventos",
+      "titulo": "Harmonia dos Ventos",
+      "estudio": "Bruno Carvalho, n1elz",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://negative-one.itch.io/harmonia-dos-ventos"
       }
     }
   ]

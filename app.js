@@ -1015,6 +1015,10 @@
     if (field === "plataformas") {
       return (jogo.plataformas || []).join(", ");
     }
+    if (field === "link") {
+      const l = jogo.links || {};
+      return l.site || l.steam || l.itch || l.google_play || l.instagram || "";
+    }
     return jogo[field] ? String(jogo[field]) : "";
   }
 
@@ -1028,6 +1032,9 @@
     input.type = "text";
     input.className = "inline-edit-input";
     input.value = initialValue;
+    if (field === "link") {
+      input.placeholder = "https://...";
+    }
 
     td.innerHTML = "";
     td.appendChild(input);
@@ -1249,6 +1256,57 @@
       });
     } else {
       tdLojas.textContent = "—";
+    }
+
+    if (state.editMode) {
+      if (
+        state.lastSavedCell &&
+        state.lastSavedCell.id === jogo.id &&
+        state.lastSavedCell.field === "link"
+      ) {
+        tdLojas.classList.add("cell-saved");
+      }
+
+      const delBtn = document.createElement("button");
+      delBtn.type = "button";
+      delBtn.className = "inline-delete-btn";
+      delBtn.textContent = "[×]";
+      delBtn.title = `Remover "${jogo.titulo || "jogo"}"`;
+      delBtn.setAttribute("aria-label", `Remover ${jogo.titulo || "jogo"}`);
+      delBtn.addEventListener("click", async (event) => {
+        event.stopPropagation();
+        if (!confirm(`Remover "${jogo.titulo || "este jogo"}"?`)) return;
+        delBtn.disabled = true;
+        try {
+          const res = await fetch("/api/inline-delete", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ id: jogo.id }),
+          });
+          const data = await res.json().catch(() => ({}));
+          if (!res.ok || data.ok === false) {
+            throw new Error(data.error || `HTTP ${res.status}`);
+          }
+          state.jogos = state.jogos.filter((j) => j.id !== jogo.id);
+          updateStats(state.jogos);
+          renderCatalog();
+        } catch (err) {
+          console.error("Erro ao remover jogo:", err);
+          delBtn.disabled = false;
+        }
+      });
+
+      const linkBtn = document.createElement("button");
+      linkBtn.type = "button";
+      linkBtn.className = "inline-link-btn";
+      linkBtn.textContent = "[link]";
+      linkBtn.title = `Editar link de "${jogo.titulo || "jogo"}"`;
+      linkBtn.addEventListener("click", (event) => {
+        event.stopPropagation();
+        startInlineEdit(tdLojas, jogo, "link");
+      });
+
+      tdLojas.append(delBtn, linkBtn);
     }
 
     tr.append(tdCapa, tdJogo, tdEstudio, tdCidade, tdAno, tdStatus, tdFinanciamento, tdPlat, tdLojas);
