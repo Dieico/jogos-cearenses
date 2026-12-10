@@ -311,7 +311,7 @@
     },
     {
       "id": "buxim-chei",
-      "titulo": "Buxim Chei",
+      "titulo": "Buxin Chei",
       "estudio": "Rastrolabs Game Studio",
       "cidade": "Fortaleza",
       "ano": 2025,
@@ -695,7 +695,7 @@
     {
       "id": "cats-solary",
       "titulo": "Cats Solary",
-      "estudio": "Action5",
+      "estudio": "Action 5 Studio",
       "cidade": "Fortaleza",
       "ano": 2023,
       "status": "Lançado",
@@ -741,7 +741,7 @@
     {
       "id": "quintaanoite",
       "titulo": "Quintaanoite",
-      "estudio": "Alexandersheep",
+      "estudio": "Alexander Sheep",
       "cidade": "Fortaleza",
       "ano": 2022,
       "status": "Lançado",
@@ -1751,29 +1751,6 @@
       "data_lancamento": "Dec 29, 2024"
     },
     {
-      "id": "brushens-1",
-      "titulo": "Brushens 1",
-      "estudio": "Elsenyh",
-      "cidade": "Fortaleza",
-      "ano": 2023,
-      "status": "Lançado",
-      "generos": [
-        "Indie"
-      ],
-      "plataformas": [
-        "PC",
-        "Web"
-      ],
-      "sinopse": "some brushes to use in aseprite",
-      "capa": "https://img.itch.zone/aW1nLzEyNjQ0MjQwLmdpZg==/original/gw4WmY.gif",
-      "cor_destaque": "#7AB8FF",
-      "links": {
-        "itch": "https://elsenyh.itch.io/brushens-1"
-      },
-      "financiamento": "",
-      "data_lancamento": "Jul 01, 2023"
-    },
-    {
       "id": "cucurucu",
       "titulo": "CUCURUCU",
       "estudio": "Elsenyh",
@@ -2029,12 +2006,12 @@
     {
       "id": "roads-of-yby",
       "titulo": "Roads of Yby",
-      "estudio": "redtwig",
+      "estudio": "Redtwig",
       "cidade": "Fortaleza",
       "ano": 2025,
       "data_lancamento": "22 jun. 2025",
       "status": "Lançado",
-      "financiamento": "",
+      "financiamento": "Lei Paulo Gustavo (Secult CE)",
       "generos": [
         "Indie"
       ],
@@ -2138,7 +2115,8 @@
       "links": {
         "itch": "https://supernovagames.itch.io/versos-e-feiticos"
       },
-      "data_lancamento": "Aug 07, 2025"
+      "data_lancamento": "Aug 07, 2025",
+      "financiamento": "Lei Paulo Gustavo (SECULTFOR)"
     },
     {
       "id": "templo-da-capivara",
@@ -2160,7 +2138,8 @@
       "links": {
         "itch": "https://guildsight-game-studio.itch.io/capytemple"
       },
-      "data_lancamento": "Apr 06, 2026"
+      "data_lancamento": "Apr 06, 2026",
+      "financiamento": "Lei Paulo Gustavo (Secult CE)"
     },
     {
       "id": "resistencia",
@@ -2182,7 +2161,8 @@
       "links": {
         "itch": "https://andretlf.itch.io/resistance"
       },
-      "data_lancamento": "Oct 10, 2025"
+      "data_lancamento": "Oct 10, 2025",
+      "financiamento": ""
     },
     {
       "id": "paleo-araripe",
@@ -2204,7 +2184,8 @@
       "links": {
         "itch": "https://tewrocha.itch.io/paleo-araripe"
       },
-      "data_lancamento": "Jun 28, 2025"
+      "data_lancamento": "Jun 28, 2025",
+      "financiamento": "Lei Paulo Gustavo (Secult CE)"
     },
     {
       "id": "isa-e-o-coco-encantado",
@@ -2226,7 +2207,8 @@
       "links": {
         "itch": "https://flowerbotsgames.itch.io/isa-e-o-coc-encantado"
       },
-      "data_lancamento": "Mar 02, 2025"
+      "data_lancamento": "Mar 02, 2025",
+      "financiamento": "Lei Paulo Gustavo (Secult CE)"
     },
     {
       "id": "cordeline",
@@ -2248,7 +2230,8 @@
       "links": {
         "itch": "https://joycatgames.itch.io/cordeline"
       },
-      "data_lancamento": "Jun 20, 2025"
+      "data_lancamento": "Jun 20, 2025",
+      "financiamento": "Lei Paulo Gustavo (Secult CE)"
     },
     {
       "id": "harmonia-dos-ventos",
@@ -2269,6 +2252,50 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://negative-one.itch.io/harmonia-dos-ventos"
+      },
+      "financiamento": "Lei Paulo Gustavo (Secult CE)"
+    },
+    {
+      "id": "arrudeio",
+      "titulo": "Arrudeio",
+      "estudio": "arrudeiojogo",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzIzMTk5NjU1LnBuZw==/original/ezu6Zd.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://arrudeiojogo.itch.io/arrudeio"
+      },
+      "financiamento": "Lei Paulo Gustavo (Secult CE)"
+    },
+    {
+      "id": "mar-adentro",
+      "titulo": "Mar Adentro",
+      "estudio": "Alexander Sheep",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "Adentre a mente de Gio e busque o caminho de casa.",
+      "capa": "https://img.itch.zone/aW1nLzIyNDI4OTUwLnBuZw==/original/f62gzP.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://alexandersheep.itch.io/maradentro"
       }
     }
   ]
