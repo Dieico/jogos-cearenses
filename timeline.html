@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Timeline — Jogos Cearenses</title>
+  <meta
+    name="description"
+    content="Linha do tempo visual e interativa dos jogos digitais desenvolvidos no Ceará."
+  />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' fill='%23121212'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%237AB8FF' font-family='monospace' font-size='18' font-weight='bold'%3ECE%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="page-wrap page-wrap-wide">
+    <header class="dir-header">
+      <div class="dir-title-row">
+        <h1>Índice de /jogos-cearenses/timeline/</h1>
+        <nav class="dir-actions" aria-label="Ações da timeline">
+          <a href="./index.html" class="link-btn link-btn-accent">[← voltar ao diretório]</a>
+          <button type="button" id="replay-btn" class="link-btn">[replay]</button>
+          <button type="button" id="theme-toggle" class="link-btn" aria-label="Alternar tema claro e escuro">[tema claro]</button>
+        </nav>
+      </div>
+
+      <p class="dir-subtitle">
+        Arraste para navegar · Roda do mouse para zoom · Clique em uma capa para ver detalhes.
+      </p>
+
+      <p class="dir-stats" id="tl-stats" aria-label="Resumo da timeline">
+        <span><strong id="tl-stat-jogos">0</strong> jogos</span>
+        <span aria-hidden="true">|</span>
+        <span><strong id="tl-stat-anos">0</strong> anos</span>
+      </p>
+    </header>
+
+    <hr class="dir-hr" />
+
+    <main>
+      <div id="timeline-chart" class="tl-chart tl-chart-full"></div>
+
+      <div id="error-state" class="state-box" hidden>
+        <p id="error-message">Erro ao carregar <code>data/jogos.json</code>.</p>
+      </div>
+    </main>
+
+    <hr class="dir-hr" />
+
+    <footer class="dir-footer">
+      <span>Jogos Cearenses — linha do tempo gerada de <code>data/jogos.json</code>.</span>
+      <a href="./index.html" class="link-btn link-btn-accent">[← voltar ao diretório]</a>
+    </footer>
+  </div>
+
+  <script src="./timeline.js" defer></script>
+</body>
+</html>

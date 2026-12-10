@@ -1,0 +1,465 @@
+(() => {
+  const DATA_URL = "./data/jogos.json";
+  const THEME_KEY = "jogos-cearenses-theme";
+
+  const STORE_LABELS = {
+    steam: "Steam",
+    itch: "Itch.io",
+    site: "Site",
+    instagram: "Instagram",
+  };
+
+  const PT_MONTHS = {
+    jan: 1,
+    fev: 2,
+    mar: 3,
+    abr: 4,
+    mai: 5,
+    jun: 6,
+    jul: 7,
+    ago: 8,
+    set: 9,
+    out: 10,
+    nov: 11,
+    dez: 12,
+  };
+
+  const els = {
+    themeToggle: document.getElementById("theme-toggle"),
+    replayBtn: document.getElementById("replay-btn"),
+    statJogos: document.getElementById("tl-stat-jogos"),
+    statAnos: document.getElementById("tl-stat-anos"),
+    timelineChart: document.getElementById("timeline-chart"),
+    errorState: document.getElementById("error-state"),
+    errorMessage: document.getElementById("error-message"),
+  };
+
+  let jogos = [];
+  let trackEl = null;
+
+  function normalizeText(value) {
+    return String(value || "")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .trim();
+  }
+
+  function getInitials(title) {
+    const words = String(title || "")
+      .trim()
+      .split(/\s+/)
+      .filter(Boolean);
+    if (words.length === 0) return "—";
+    if (words.length === 1) return words[0].slice(0, 2).toUpperCase();
+    return (words[0][0] + words[1][0]).toUpperCase();
+  }
+
+  function getStoresText(links) {
+    if (!links || typeof links !== "object") return "";
+    return Object.entries(links)
+      .filter(([, url]) => Boolean(url && String(url).trim()))
+      .map(([key]) => STORE_LABELS[key] || key)
+      .join(", ");
+  }
+
+  function getExactDayKey(dataLancamento) {
+    if (!dataLancamento) return null;
+    const text = normalizeText(dataLancamento);
+    const match = text.match(/\b(\d{1,2})\s*(?:de\s*)?(jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)[a-z.]*\b/);
+    if (!match) return null;
+    const day = String(Number(match[1])).padStart(2, "0");
+    const month = String(PT_MONTHS[match[2]] || 0).padStart(2, "0");
+    return `${month}-${day}`;
+  }
+
+  function getDateSortKey(dataLancamento) {
+    if (!dataLancamento) return Number.POSITIVE_INFINITY;
+    const text = normalizeText(dataLancamento);
+
+    const dayMonthMatch = text.match(/\b(\d{1,2})\s*(?:de\s*)?(jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)[a-z.]*\b/);
+    if (dayMonthMatch) {
+      const day = Number(dayMonthMatch[1]) || 1;
+      const month = PT_MONTHS[dayMonthMatch[2]] || 12;
+      return month * 100 + day;
+    }
+
+    const monthOnlyMatch = text.match(/\b(jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)[a-z.]*\b/);
+    if (monthOnlyMatch) {
+      return (PT_MONTHS[monthOnlyMatch[1]] || 12) * 100 + 32;
+    }
+
+    const quarterMatch = text.match(/\b([1-4])[oº.]*\s*trimestre\b/);
+    if (quarterMatch) {
+      return Number(quarterMatch[1]) * 3 * 100 + 50;
+    }
+
+    return Number.POSITIVE_INFINITY;
+  }
+
+  function getReleaseLabel(jogo, fallbackYear) {
+    if (jogo.data_lancamento && String(jogo.data_lancamento).trim()) {
+      return String(jogo.data_lancamento).trim();
+    }
+    return jogo.ano ? String(jogo.ano) : fallbackYear || "";
+  }
+
+  function updateThemeToggleLabel(theme) {
+    els.themeToggle.textContent = theme === "dark" ? "[tema claro]" : "[tema escuro]";
+  }
+
+  function initTheme() {
+    const saved = localStorage.getItem(THEME_KEY);
+    const theme = saved === "light" || saved === "dark" ? saved : "dark";
+    document.documentElement.setAttribute("data-theme", theme);
+    updateThemeToggleLabel(theme);
+  }
+
+  function toggleTheme() {
+    const current = document.documentElement.getAttribute("data-theme");
+    const next = current === "dark" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", next);
+    localStorage.setItem(THEME_KEY, next);
+    updateThemeToggleLabel(next);
+  }
+
+  function playEntranceAnimation() {
+    if (!trackEl) return;
+    trackEl.classList.remove("is-animating");
+    // Force reflow so the CSS animation restarts cleanly
+    void trackEl.offsetWidth;
+    trackEl.classList.add("is-animating");
+  }
+
+  function renderTimeline() {
+    const byYear = new Map();
+    jogos.forEach((jogo) => {
+      const year = jogo.ano ? String(jogo.ano) : "Sem ano";
+      if (!byYear.has(year)) byYear.set(year, []);
+      byYear.get(year).push(jogo);
+    });
+
+    const years = Array.from(byYear.keys()).sort((a, b) => {
+      const numA = Number(a);
+      const numB = Number(b);
+      if (Number.isFinite(numA) && Number.isFinite(numB)) return numA - numB;
+      return a.localeCompare(b, "pt-BR");
+    });
+
+    els.statJogos.textContent = String(jogos.length);
+    els.statAnos.textContent = String(years.length);
+
+    els.timelineChart.innerHTML = "";
+    if (years.length === 0) return;
+
+    let zoom = 1;
+    const MIN_ZOOM = 0.6;
+    const MAX_ZOOM = 2.5;
+
+    const toolbar = document.createElement("div");
+    toolbar.className = "tl-toolbar";
+
+    const yearJumps = document.createElement("div");
+    yearJumps.className = "tl-year-jumps";
+
+    const zoomControls = document.createElement("div");
+    zoomControls.className = "tl-zoom-controls";
+
+    const zoomOutBtn = document.createElement("button");
+    zoomOutBtn.type = "button";
+    zoomOutBtn.className = "tl-zoom-btn";
+    zoomOutBtn.textContent = "[-]";
+    zoomOutBtn.setAttribute("aria-label", "Diminuir zoom");
+
+    const zoomReadout = document.createElement("span");
+    zoomReadout.className = "tl-zoom-readout";
+    zoomReadout.textContent = "100%";
+
+    const zoomInBtn = document.createElement("button");
+    zoomInBtn.type = "button";
+    zoomInBtn.className = "tl-zoom-btn";
+    zoomInBtn.textContent = "[+]";
+    zoomInBtn.setAttribute("aria-label", "Aumentar zoom");
+
+    const zoomResetBtn = document.createElement("button");
+    zoomResetBtn.type = "button";
+    zoomResetBtn.className = "tl-zoom-btn";
+    zoomResetBtn.textContent = "[reset]";
+
+    zoomControls.append(zoomOutBtn, zoomReadout, zoomInBtn, zoomResetBtn);
+    toolbar.append(yearJumps, zoomControls);
+
+    const setZoom = (nextZoom) => {
+      zoom = Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, Math.round(nextZoom * 100) / 100));
+      els.timelineChart.style.setProperty("--tl-zoom", String(zoom));
+      zoomReadout.textContent = `${Math.round(zoom * 100)}%`;
+    };
+    setZoom(1);
+
+    zoomOutBtn.addEventListener("click", () => setZoom(zoom - 0.2));
+    zoomInBtn.addEventListener("click", () => setZoom(zoom + 0.2));
+    zoomResetBtn.addEventListener("click", () => setZoom(1));
+
+    const scrollWrap = document.createElement("div");
+    scrollWrap.className = "tl-axis-scroll tl-axis-scroll-full";
+
+    const track = document.createElement("div");
+    track.className = "tl-track";
+    trackEl = track;
+
+    const selectedStrip = document.createElement("div");
+    selectedStrip.className = "tl-selected-strip";
+    selectedStrip.hidden = true;
+
+    const allBubbles = [];
+    const yearGroupEls = new Map();
+    let didDrag = false;
+    let nodeIndex = 0;
+
+    const selectGame = (jogo, bubbleEl, nodeEl) => {
+      allBubbles.forEach(({ bubble, node }) => {
+        const active = bubble === bubbleEl;
+        bubble.classList.toggle("is-selected", active);
+        node.classList.toggle("is-selected", active);
+      });
+
+      selectedStrip.innerHTML = "";
+      selectedStrip.hidden = false;
+
+      const coverBox = document.createElement("div");
+      coverBox.className = "tl-selected-cover";
+      const renderCoverFallback = () => {
+        coverBox.innerHTML = "";
+        const span = document.createElement("span");
+        span.className = "cover-thumb-fallback";
+        span.textContent = getInitials(jogo.titulo);
+        coverBox.appendChild(span);
+      };
+      if (jogo.capa && String(jogo.capa).trim()) {
+        const img = document.createElement("img");
+        img.src = jogo.capa.trim();
+        img.alt = `Capa de ${jogo.titulo || "jogo"}`;
+        img.addEventListener("error", renderCoverFallback);
+        coverBox.appendChild(img);
+      } else {
+        renderCoverFallback();
+      }
+
+      const info = document.createElement("div");
+      info.className = "tl-selected-info";
+
+      const title = document.createElement("h3");
+      title.className = "tl-selected-title";
+      title.textContent = jogo.titulo || "Sem título";
+
+      const meta1 = document.createElement("p");
+      meta1.className = "tl-selected-meta";
+      meta1.textContent = [jogo.estudio, jogo.cidade, getReleaseLabel(jogo), jogo.status]
+        .filter(Boolean)
+        .join(" · ");
+
+      const lojas = getStoresText(jogo.links);
+      const plataformas = (jogo.plataformas || []).join(", ");
+      const meta2 = document.createElement("p");
+      meta2.className = "tl-selected-meta";
+      meta2.textContent = [
+        plataformas ? `Plataformas: ${plataformas}` : "",
+        lojas ? `Lojas: ${lojas}` : "",
+      ]
+        .filter(Boolean)
+        .join(" | ");
+
+      info.append(title, meta1);
+      if (meta2.textContent) info.appendChild(meta2);
+      selectedStrip.append(coverBox, info);
+    };
+
+    years.forEach((year, yearIdx) => {
+      const jumpBtn = document.createElement("button");
+      jumpBtn.type = "button";
+      jumpBtn.className = "tl-jump-btn";
+      jumpBtn.textContent = year;
+      jumpBtn.addEventListener("click", () => {
+        const target = yearGroupEls.get(year);
+        if (target) {
+          target.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+        }
+      });
+      yearJumps.appendChild(jumpBtn);
+
+      const jogosDoAno = byYear
+        .get(year)
+        .slice()
+        .sort((a, b) => {
+          const dateDiff = getDateSortKey(a.data_lancamento) - getDateSortKey(b.data_lancamento);
+          if (dateDiff !== 0) return dateDiff;
+          return String(a.titulo || "").localeCompare(String(b.titulo || ""), "pt-BR");
+        });
+
+      const group = document.createElement("div");
+      group.className = "tl-year-group";
+      group.style.setProperty("--year-delay", `${Math.min(yearIdx * 70, 900)}ms`);
+      yearGroupEls.set(year, group);
+
+      const bubbles = document.createElement("div");
+      bubbles.className = "tl-bubbles";
+
+      const slots = [];
+      const daySlotMap = new Map();
+      jogosDoAno.forEach((jogo) => {
+        const dayKey = getExactDayKey(jogo.data_lancamento);
+        if (dayKey) {
+          if (!daySlotMap.has(dayKey)) {
+            const list = [];
+            daySlotMap.set(dayKey, list);
+            slots.push(list);
+          }
+          daySlotMap.get(dayKey).push(jogo);
+        } else {
+          slots.push([jogo]);
+        }
+      });
+
+      slots.forEach((slotJogos) => {
+        const node = document.createElement("div");
+        node.className = "tl-bubble-node";
+        node.style.setProperty("--node-delay", `${Math.min(180 + nodeIndex * 32, 1600)}ms`);
+        nodeIndex += 1;
+
+        const stack = document.createElement("div");
+        stack.className = "tl-bubble-stack";
+
+        slotJogos.forEach((jogo) => {
+          const bubble = document.createElement("button");
+          bubble.type = "button";
+          bubble.className = "tl-bubble";
+          bubble.setAttribute("aria-label", `${jogo.titulo || "Sem título"} (${year})`);
+
+          const media = document.createElement("span");
+          media.className = "tl-bubble-media";
+
+          const renderInitials = () => {
+            media.innerHTML = "";
+            const span = document.createElement("span");
+            span.className = "tl-bubble-initials";
+            span.textContent = getInitials(jogo.titulo);
+            media.appendChild(span);
+          };
+
+          if (jogo.capa && String(jogo.capa).trim()) {
+            const img = document.createElement("img");
+            img.src = jogo.capa.trim();
+            img.alt = "";
+            img.loading = "lazy";
+            img.addEventListener("error", renderInitials);
+            media.appendChild(img);
+          } else {
+            renderInitials();
+          }
+
+          const tooltip = document.createElement("span");
+          tooltip.className = "tl-tooltip";
+          tooltip.setAttribute("role", "tooltip");
+
+          const ttTitle = document.createElement("strong");
+          ttTitle.textContent = jogo.titulo || "Sem título";
+          const ttMeta = document.createElement("span");
+          ttMeta.textContent = [jogo.estudio, getReleaseLabel(jogo, year)].filter(Boolean).join(" · ");
+
+          tooltip.append(ttTitle, ttMeta);
+          bubble.append(media, tooltip);
+
+          bubble.addEventListener("click", () => {
+            if (didDrag) return;
+            selectGame(jogo, bubble, node);
+          });
+
+          allBubbles.push({ bubble, node });
+          stack.appendChild(bubble);
+        });
+
+        const stem = document.createElement("span");
+        stem.className = "tl-stem";
+        stem.setAttribute("aria-hidden", "true");
+
+        const stemDot = document.createElement("span");
+        stemDot.className = "tl-stem-dot";
+        stemDot.setAttribute("aria-hidden", "true");
+
+        node.append(stack, stem, stemDot);
+        bubbles.appendChild(node);
+      });
+
+      const yearLabel = document.createElement("span");
+      yearLabel.className = "tl-year-label";
+      yearLabel.textContent = year;
+
+      group.append(bubbles, yearLabel);
+      track.appendChild(group);
+    });
+
+    scrollWrap.addEventListener(
+      "wheel",
+      (event) => {
+        event.preventDefault();
+        const delta = event.deltaY < 0 ? 0.15 : -0.15;
+        setZoom(zoom + delta);
+      },
+      { passive: false }
+    );
+
+    let isDragging = false;
+    let startX = 0;
+    let startScrollLeft = 0;
+
+    scrollWrap.addEventListener("mousedown", (event) => {
+      if (event.button !== 0) return;
+      isDragging = true;
+      didDrag = false;
+      startX = event.pageX;
+      startScrollLeft = scrollWrap.scrollLeft;
+      scrollWrap.classList.add("is-dragging");
+    });
+
+    window.addEventListener("mousemove", (event) => {
+      if (!isDragging) return;
+      const dx = event.pageX - startX;
+      if (Math.abs(dx) > 5) didDrag = true;
+      scrollWrap.scrollLeft = startScrollLeft - dx;
+    });
+
+    window.addEventListener("mouseup", () => {
+      if (!isDragging) return;
+      isDragging = false;
+      scrollWrap.classList.remove("is-dragging");
+      setTimeout(() => {
+        didDrag = false;
+      }, 0);
+    });
+
+    scrollWrap.appendChild(track);
+    els.timelineChart.append(toolbar, scrollWrap, selectedStrip);
+    playEntranceAnimation();
+  }
+
+  async function loadData() {
+    els.errorState.hidden = true;
+    try {
+      const response = await fetch(DATA_URL, { cache: "no-store" });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const data = await response.json();
+      jogos = Array.isArray(data.jogos) ? data.jogos : [];
+      renderTimeline();
+    } catch (error) {
+      els.errorMessage.textContent =
+        "Não foi possível ler data/jogos.json. Rode um servidor local simples (ex.: python -m http.server 8000).";
+      els.errorState.hidden = false;
+      console.error(error);
+    }
+  }
+
+  initTheme();
+  els.themeToggle.addEventListener("click", toggleTheme);
+  els.replayBtn.addEventListener("click", playEntranceAnimation);
+  loadData();
+})();

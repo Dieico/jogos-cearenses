@@ -95,6 +95,11 @@ code {
   padding: 1.75rem 1.25rem 2.5rem;
 }
 
+.page-wrap-wide {
+  max-width: 100%;
+  padding-inline: 1.5rem;
+}
+
 /* Header */
 .dir-header {
   display: flex;
@@ -952,6 +957,64 @@ textarea:focus-visible {
   margin: 0;
   font-size: 0.78rem;
   color: var(--text-muted);
+}
+
+.tl-chart-full {
+  padding: 0.25rem 0 1rem;
+}
+
+.tl-axis-scroll-full {
+  padding: 5rem 1.5rem 1.25rem;
+  min-height: 260px;
+}
+
+/* Timeline Entrance Animations */
+.tl-track.is-animating::before {
+  transform-origin: left center;
+  animation: tlLineGrow 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.tl-track.is-animating .tl-year-label {
+  opacity: 0;
+  animation: tlFadeUp 0.4s ease forwards;
+  animation-delay: var(--year-delay, 0ms);
+}
+
+.tl-track.is-animating .tl-bubble-node {
+  opacity: 0;
+  animation: tlPopIn 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation-delay: var(--node-delay, 180ms);
+}
+
+@keyframes tlLineGrow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes tlFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes tlPopIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.75);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 /* Visual Editor Side Panel (local only) */
