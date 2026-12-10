@@ -1576,6 +1576,69 @@
       "links": {
         "itch": "https://tim-p.itch.io/nostalgic-lane"
       }
+    },
+    {
+      "id": "gatos-de-rua",
+      "titulo": "Gatos de Rua",
+      "estudio": "Rebuild Studio",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://rebuild-studio.itch.io/gatos-de-rua"
+      }
+    },
+    {
+      "id": "qg-queer-the-game",
+      "titulo": "QG Queer The Game",
+      "estudio": "Rebuild Studio",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://rebuild-studio.itch.io/qgqueer"
+      }
+    },
+    {
+      "id": "sertania",
+      "titulo": "Sertania",
+      "estudio": "Rebuild Studio",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://rebuild-studio.itch.io/sertania"
+      }
     }
   ]
 }

@@ -27,6 +27,18 @@
     downloadCsvBtn: document.getElementById("download-csv-btn"),
     emailSubmitLink: document.getElementById("email-submit-link"),
     footerEmailLink: document.getElementById("footer-email-link"),
+
+    detailModal: document.getElementById("detail-modal"),
+    detailCover: document.getElementById("detail-cover"),
+    detailStatus: document.getElementById("detail-status"),
+    detailMetaInline: document.getElementById("detail-meta-inline"),
+    detailTitle: document.getElementById("detail-title"),
+    detailStudio: document.getElementById("detail-studio"),
+    detailSynopsis: document.getElementById("detail-synopsis"),
+    detailGenres: document.getElementById("detail-genres"),
+    detailPlatforms: document.getElementById("detail-platforms"),
+    detailLinksWrap: document.getElementById("detail-links-wrap"),
+    detailLinks: document.getElementById("detail-links"),
   };
 
   function normalizeText(value) {
@@ -482,6 +494,100 @@
     document.body.style.overflow = "";
   }
 
+  function sanitizeColor(hex) {
+    return /^#[0-9a-fA-F]{6}$/.test(hex || "") ? hex : "#2A4365";
+  }
+
+  function buildDetailCover(jogo) {
+    const wrapper = document.createElement("div");
+    wrapper.style.width = "100%";
+    wrapper.style.height = "100%";
+
+    const renderFallback = () => {
+      wrapper.innerHTML = "";
+      const fallback = document.createElement("div");
+      fallback.className = "detail-cover-fallback";
+      fallback.style.backgroundColor = sanitizeColor(jogo.cor_destaque);
+
+      const title = document.createElement("span");
+      title.className = "detail-cover-fallback-title";
+      title.textContent = jogo.titulo || "Sem título";
+
+      const studio = document.createElement("span");
+      studio.className = "detail-cover-fallback-studio";
+      studio.textContent = jogo.estudio || "Desenvolvedor independente";
+
+      fallback.append(title, studio);
+      wrapper.appendChild(fallback);
+    };
+
+    if (jogo.capa && String(jogo.capa).trim()) {
+      const img = document.createElement("img");
+      img.src = jogo.capa.trim();
+      img.alt = `Capa de ${jogo.titulo || "jogo"}`;
+      img.loading = "lazy";
+      img.addEventListener("error", renderFallback);
+      wrapper.appendChild(img);
+    } else {
+      renderFallback();
+    }
+
+    return wrapper;
+  }
+
+  function openDetailModal(jogo) {
+    els.detailCover.innerHTML = "";
+    els.detailCover.appendChild(buildDetailCover(jogo));
+
+    els.detailStatus.textContent = jogo.status || "Sem status";
+    const inlineParts = [jogo.cidade ? `${jogo.cidade}, CE` : "", jogo.ano].filter(Boolean);
+    els.detailMetaInline.textContent = inlineParts.join(" · ");
+
+    els.detailTitle.textContent = jogo.titulo || "Sem título";
+    els.detailStudio.textContent = jogo.estudio ? `Por ${jogo.estudio}` : "";
+
+    if (jogo.sinopse && String(jogo.sinopse).trim()) {
+      els.detailSynopsis.textContent = jogo.sinopse.trim();
+      els.detailSynopsis.hidden = false;
+    } else {
+      els.detailSynopsis.textContent = "";
+      els.detailSynopsis.hidden = true;
+    }
+
+    els.detailGenres.textContent = (jogo.generos || []).join(", ") || "—";
+    els.detailPlatforms.textContent = (jogo.plataformas || []).join(", ") || "—";
+
+    els.detailLinks.innerHTML = "";
+    const entries = Object.entries(jogo.links || {}).filter(
+      ([, url]) => Boolean(url && String(url).trim())
+    );
+    if (entries.length > 0) {
+      els.detailLinksWrap.hidden = false;
+      entries.forEach(([key, url]) => {
+        const a = document.createElement("a");
+        a.href = url.trim();
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.textContent = `${STORE_LABELS[key] || key} ↗`;
+        els.detailLinks.appendChild(a);
+      });
+    } else {
+      els.detailLinksWrap.hidden = true;
+    }
+
+    els.detailModal.hidden = false;
+    document.body.style.overflow = "hidden";
+    const closeBtn = els.detailModal.querySelector("[data-close-detail]");
+    if (closeBtn) closeBtn.focus();
+  }
+
+  function closeDetailModal() {
+    els.detailModal.hidden = true;
+    if (els.timelineModal.hidden) {
+      document.body.style.overflow = "";
+    }
+  }
+
   function createTableRow(jogo) {
     const tr = document.createElement("tr");
 
@@ -490,22 +596,23 @@
     tdCapa.className = "col-cover";
     tdCapa.appendChild(buildCoverThumb(jogo));
 
-    // Jogo (texto simples)
+    // Jogo (clicável para abrir modal de detalhes)
     const tdJogo = document.createElement("td");
-    const wrap = document.createElement("span");
-    wrap.className = "game-name-cell";
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "game-link-btn";
 
     const marker = document.createElement("span");
     marker.className = "row-marker";
     marker.setAttribute("aria-hidden", "true");
     marker.textContent = "▸";
-    wrap.appendChild(marker);
+    btn.appendChild(marker);
 
-    const span = document.createElement("span");
-    span.className = "game-name-plain";
-    span.textContent = jogo.titulo || "Sem título";
-    wrap.appendChild(span);
-    tdJogo.appendChild(wrap);
+    const nameSpan = document.createElement("span");
+    nameSpan.textContent = jogo.titulo || "Sem título";
+    btn.appendChild(nameSpan);
+    btn.addEventListener("click", () => openDetailModal(jogo));
+    tdJogo.appendChild(btn);
 
     // Estúdio
     const tdEstudio = document.createElement("td");
@@ -612,6 +719,12 @@
     els.downloadCsvBtn.addEventListener("click", downloadCsv);
     els.retryBtn.addEventListener("click", loadCatalog);
 
+    els.detailModal.addEventListener("click", (event) => {
+      if (event.target === els.detailModal || event.target.closest("[data-close-detail]")) {
+        closeDetailModal();
+      }
+    });
+
     els.timelineModal.addEventListener("click", (event) => {
       if (event.target === els.timelineModal || event.target.closest("[data-close-timeline]")) {
         closeTimelineModal();
@@ -619,8 +732,9 @@
     });
 
     document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape" && !els.timelineModal.hidden) {
-        closeTimelineModal();
+      if (event.key === "Escape") {
+        if (!els.detailModal.hidden) closeDetailModal();
+        if (!els.timelineModal.hidden) closeTimelineModal();
       }
     });
 

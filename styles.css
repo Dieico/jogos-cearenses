@@ -325,15 +325,21 @@ textarea:focus-visible {
   font-variant-numeric: tabular-nums;
 }
 
-.game-name-cell {
+.game-link-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--accent);
+  cursor: pointer;
+  text-align: left;
+  font-weight: 600;
   display: inline-flex;
   align-items: baseline;
   gap: 0.4rem;
-  font-weight: 600;
 }
 
-.game-name-plain {
-  color: var(--text);
+.game-link-btn:hover {
+  text-decoration: underline;
 }
 
 .row-marker {
@@ -404,12 +410,119 @@ textarea:focus-visible {
 }
 
 .modal-dialog {
+  position: relative;
   width: min(640px, 100%);
   max-height: calc(100vh - 2rem);
   overflow-y: auto;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
+}
+
+.modal-close {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.75rem;
+  z-index: 5;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 0.15rem 0.45rem;
+  cursor: pointer;
+  font-size: 0.82rem;
+}
+
+.modal-close:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.detail-cover {
+  aspect-ratio: 16 / 8;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.detail-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.detail-cover-fallback {
+  width: 100%;
+  height: 100%;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  color: #ffffff;
+}
+
+.detail-cover-fallback-title {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.detail-cover-fallback-studio {
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+
+.detail-body {
+  padding: 1.25rem;
+}
+
+.detail-meta-line {
+  margin: 0 0 0.4rem;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  display: flex;
+  gap: 0.45rem;
+}
+
+.detail-body h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+}
+
+.detail-studio {
+  margin: 0.2rem 0 0.9rem;
+  color: var(--accent);
+  font-size: 0.9rem;
+}
+
+.detail-synopsis {
+  margin: 0 0 1rem;
+  font-family: "Inter", system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+.detail-kv {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  margin-bottom: 0.9rem;
+  color: var(--text-muted);
+}
+
+.detail-kv strong,
+.detail-links-wrap strong {
+  color: var(--text);
+  margin-right: 0.35rem;
+}
+
+.detail-links-wrap {
+  font-size: 0.86rem;
+}
+
+.detail-links a + a {
+  margin-left: 0.75rem;
 }
 
 .modal-timeline {
