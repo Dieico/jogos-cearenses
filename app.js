@@ -63,6 +63,9 @@
     topLastUpdated: document.getElementById("top-last-updated"),
     topUpdatedSep: document.getElementById("top-updated-sep"),
     themeToggle: document.getElementById("theme-toggle"),
+    openAboutBtn: document.getElementById("open-about-btn"),
+    aboutModal: document.getElementById("about-modal"),
+    randomGameBtn: document.getElementById("random-game-btn"),
     downloadCsvBtn: document.getElementById("download-csv-btn"),
     emailSubmitLink: document.getElementById("email-submit-link"),
     footerEmailLink: document.getElementById("footer-email-link"),
@@ -825,9 +828,29 @@
 
   function closeDetailModal() {
     els.detailModal.hidden = true;
-    if (els.studioModal.hidden) {
+    if (els.studioModal.hidden && els.aboutModal.hidden) {
       document.body.style.overflow = "";
     }
+  }
+
+  function openAboutModal() {
+    els.aboutModal.hidden = false;
+    document.body.style.overflow = "hidden";
+    const closeBtn = els.aboutModal.querySelector("[data-close-about]");
+    if (closeBtn) closeBtn.focus();
+  }
+
+  function closeAboutModal() {
+    els.aboutModal.hidden = true;
+    if (els.detailModal.hidden && els.studioModal.hidden) {
+      document.body.style.overflow = "";
+    }
+  }
+
+  function openRandomGame() {
+    if (!state.jogos.length) return;
+    const randomIndex = Math.floor(Math.random() * state.jogos.length);
+    openDetailModal(state.jogos[randomIndex]);
   }
 
   function openCollectionModal(titleText, metaText, jogosList) {
@@ -929,7 +952,7 @@
 
   function closeStudioModal() {
     els.studioModal.hidden = true;
-    if (els.detailModal.hidden) {
+    if (els.detailModal.hidden && els.aboutModal.hidden) {
       document.body.style.overflow = "";
     }
   }
@@ -1234,6 +1257,8 @@
 
   function bindEvents() {
     els.themeToggle.addEventListener("click", toggleTheme);
+    els.openAboutBtn.addEventListener("click", openAboutModal);
+    els.randomGameBtn.addEventListener("click", openRandomGame);
     els.downloadCsvBtn.addEventListener("click", downloadCsv);
     els.retryBtn.addEventListener("click", loadCatalog);
 
@@ -1261,10 +1286,17 @@
       }
     });
 
+    els.aboutModal.addEventListener("click", (event) => {
+      if (event.target === els.aboutModal || event.target.closest("[data-close-about]")) {
+        closeAboutModal();
+      }
+    });
+
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape") {
         if (!els.detailModal.hidden) closeDetailModal();
         if (!els.studioModal.hidden) closeStudioModal();
+        if (!els.aboutModal.hidden) closeAboutModal();
       }
     });
 

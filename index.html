@@ -6,8 +6,23 @@
   <title>Jogos Cearenses — Diretório de Jogos Feitos no Ceará</title>
   <meta
     name="description"
-    content="Acervo independente e manual de jogos digitais desenvolvidos no Ceará."
+    content="Acervo independente e aberto com jogos feitos por desenvolvedores e estúdios do Ceará: comerciais, indies, game jams e marcos históricos."
   />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jogoscearenses.com.br/" />
+  <meta property="og:title" content="Jogos Cearenses — Diretório de Jogos Feitos no Ceará" />
+  <meta
+    property="og:description"
+    content="Acervo independente e aberto com jogos feitos por desenvolvedores e estúdios do Ceará: comerciais, indies, game jams e marcos históricos."
+  />
+  <meta property="og:image" content="https://jogoscearenses.com.br/assets/og-cover.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Jogos Cearenses — Diretório de Jogos Feitos no Ceará" />
+  <meta
+    name="twitter:description"
+    content="Acervo independente e aberto com jogos feitos por desenvolvedores e estúdios do Ceará: comerciais, indies, game jams e marcos históricos."
+  />
+  <meta name="twitter:image" content="https://jogoscearenses.com.br/assets/og-cover.png" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' fill='%23121212'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%237AB8FF' font-family='monospace' font-size='18' font-weight='bold'%3ECE%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -43,6 +58,16 @@
             aria-controls="visual-editor"
             hidden
           >[personalizar]</button>
+          <button
+            type="button"
+            id="open-about-btn"
+            class="link-btn"
+          >[sobre]</button>
+          <button
+            type="button"
+            id="random-game-btn"
+            class="link-btn"
+          >[jogo aleatório]</button>
           <a
             href="./timeline.html"
             class="link-btn"
@@ -190,6 +215,37 @@
           <strong>Links:</strong>
           <span id="detail-links" class="detail-links"></span>
         </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Sobre -->
+  <div id="about-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog modal-about" role="dialog" aria-modal="true" aria-labelledby="about-title">
+      <div class="tl-header">
+        <div>
+          <h2 id="about-title">Sobre /jogos-cearenses/</h2>
+          <p class="tl-subtitle">Critérios do acervo e como contribuir</p>
+        </div>
+        <button type="button" class="modal-close-inline" data-close-about aria-label="Fechar sobre">
+          [x]
+        </button>
+      </div>
+      <div class="about-body">
+        <p>
+          O <strong>Jogos Cearenses</strong> é um diretório independente e aberto dedicado a registrar
+          jogos feitos por desenvolvedores e estúdios do Ceará — incluindo jogos comerciais, projetos
+          de faculdade, game jams, demos e marcos históricos.
+        </p>
+        <p>
+          A ideia é manter um índice leve, consultável e vivo da produção cearense de jogos, sem
+          barreiras comerciais ou burocracia.
+        </p>
+        <p>
+          Faltou algum jogo, estúdio ou encontrou alguma informação errada? Mande um e-mail para
+          <a href="mailto:contato@jogoscearenses.com.br?subject=Jogos%20Cearenses">contato@jogoscearenses.com.br</a>
+          com o nome do jogo, estúdio/dev, cidade, ano, status, plataformas e links.
+        </p>
       </div>
     </div>
   </div>
