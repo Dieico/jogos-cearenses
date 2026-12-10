@@ -147,7 +147,7 @@ def main() -> int:
     parser.add_argument("--cor", default="#E05A47", help="Cor de destaque em hex (padrão: #E05A47)")
     parser.add_argument(
         "--status",
-        choices=["Lançado", "Em desenvolvimento", "Demo", "Game Jam"],
+        choices=["Lançado", "Em desenvolvimento", "Demo", "Game Jam", "Edital"],
         default=None,
         help="Força o status do jogo (opcional)",
     )

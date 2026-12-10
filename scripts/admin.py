@@ -68,7 +68,7 @@ def render_pagina(mensagem: str = "", erro: str = "", editando: dict | None = No
 
     status_atual = e.get("status", "Lançado")
     status_options = ""
-    for st in ("Lançado", "Em desenvolvimento", "Demo", "Game Jam"):
+    for st in ("Lançado", "Em desenvolvimento", "Demo", "Game Jam", "Edital"):
         sel = " selected" if st == status_atual else ""
         status_options += f"<option{sel}>{st}</option>"
 
