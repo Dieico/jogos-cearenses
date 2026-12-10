@@ -614,7 +614,8 @@ textarea:focus-visible {
 }
 
 .modal-timeline {
-  width: min(860px, 100%);
+  width: min(1200px, 96vw);
+  max-height: 92vh;
 }
 
 .tl-header {
@@ -709,7 +710,7 @@ textarea:focus-visible {
 
 .tl-axis-scroll {
   overflow-x: auto;
-  padding: 3.6rem 1.25rem 0.75rem;
+  padding: 4.5rem 1.5rem 1rem;
   cursor: grab;
   user-select: none;
 }
@@ -724,6 +725,7 @@ textarea:focus-visible {
   align-items: flex-end;
   gap: calc(2.2rem * var(--tl-zoom));
   min-width: max-content;
+  min-height: 180px;
   padding: 0 0.75rem;
 }
 
@@ -757,6 +759,13 @@ textarea:focus-visible {
   display: flex;
   flex-direction: column;
   align-items: center;
+}
+
+.tl-bubble-stack {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  gap: calc(0.35rem * var(--tl-zoom));
 }
 
 .tl-stem {

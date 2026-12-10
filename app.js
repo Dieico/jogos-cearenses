@@ -321,6 +321,16 @@
     dez: 12,
   };
 
+  function getExactDayKey(dataLancamento) {
+    if (!dataLancamento) return null;
+    const text = normalizeText(dataLancamento);
+    const match = text.match(/\b(\d{1,2})\s*(?:de\s*)?(jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)[a-z.]*\b/);
+    if (!match) return null;
+    const day = String(Number(match[1])).padStart(2, "0");
+    const month = String(PT_MONTHS[match[2]] || 0).padStart(2, "0");
+    return `${month}-${day}`;
+  }
+
   function getDateSortKey(dataLancamento) {
     if (!dataLancamento) return Number.POSITIVE_INFINITY;
     const text = normalizeText(dataLancamento);
@@ -522,48 +532,78 @@
       const bubbles = document.createElement("div");
       bubbles.className = "tl-bubbles";
 
+      // Agrupa jogos com a mesma data exata (dia/mês) para empilhar verticalmente
+      const slots = [];
+      const daySlotMap = new Map();
       jogosDoAno.forEach((jogo) => {
-        const bubble = document.createElement("button");
-        bubble.type = "button";
-        bubble.className = "tl-bubble";
-        bubble.setAttribute("aria-label", `${jogo.titulo || "Sem título"} (${year})`);
-
-        const media = document.createElement("span");
-        media.className = "tl-bubble-media";
-
-        const renderInitials = () => {
-          media.innerHTML = "";
-          const span = document.createElement("span");
-          span.className = "tl-bubble-initials";
-          span.textContent = getInitials(jogo.titulo);
-          media.appendChild(span);
-        };
-
-        if (jogo.capa && String(jogo.capa).trim()) {
-          const img = document.createElement("img");
-          img.src = jogo.capa.trim();
-          img.alt = "";
-          img.loading = "lazy";
-          img.addEventListener("error", renderInitials);
-          media.appendChild(img);
+        const dayKey = getExactDayKey(jogo.data_lancamento);
+        if (dayKey) {
+          if (!daySlotMap.has(dayKey)) {
+            const list = [];
+            daySlotMap.set(dayKey, list);
+            slots.push(list);
+          }
+          daySlotMap.get(dayKey).push(jogo);
         } else {
-          renderInitials();
+          slots.push([jogo]);
         }
+      });
 
-        const tooltip = document.createElement("span");
-        tooltip.className = "tl-tooltip";
-        tooltip.setAttribute("role", "tooltip");
-
-        const ttTitle = document.createElement("strong");
-        ttTitle.textContent = jogo.titulo || "Sem título";
-        const ttMeta = document.createElement("span");
-        ttMeta.textContent = [jogo.estudio, getReleaseLabel(jogo, year)].filter(Boolean).join(" · ");
-
-        tooltip.append(ttTitle, ttMeta);
-        bubble.append(media, tooltip);
-
+      slots.forEach((slotJogos) => {
         const node = document.createElement("div");
         node.className = "tl-bubble-node";
+
+        const stack = document.createElement("div");
+        stack.className = "tl-bubble-stack";
+
+        slotJogos.forEach((jogo) => {
+          const bubble = document.createElement("button");
+          bubble.type = "button";
+          bubble.className = "tl-bubble";
+          bubble.setAttribute("aria-label", `${jogo.titulo || "Sem título"} (${year})`);
+
+          const media = document.createElement("span");
+          media.className = "tl-bubble-media";
+
+          const renderInitials = () => {
+            media.innerHTML = "";
+            const span = document.createElement("span");
+            span.className = "tl-bubble-initials";
+            span.textContent = getInitials(jogo.titulo);
+            media.appendChild(span);
+          };
+
+          if (jogo.capa && String(jogo.capa).trim()) {
+            const img = document.createElement("img");
+            img.src = jogo.capa.trim();
+            img.alt = "";
+            img.loading = "lazy";
+            img.addEventListener("error", renderInitials);
+            media.appendChild(img);
+          } else {
+            renderInitials();
+          }
+
+          const tooltip = document.createElement("span");
+          tooltip.className = "tl-tooltip";
+          tooltip.setAttribute("role", "tooltip");
+
+          const ttTitle = document.createElement("strong");
+          ttTitle.textContent = jogo.titulo || "Sem título";
+          const ttMeta = document.createElement("span");
+          ttMeta.textContent = [jogo.estudio, getReleaseLabel(jogo, year)].filter(Boolean).join(" · ");
+
+          tooltip.append(ttTitle, ttMeta);
+          bubble.append(media, tooltip);
+
+          bubble.addEventListener("click", () => {
+            if (didDrag) return;
+            selectGame(jogo, bubble, node);
+          });
+
+          allBubbles.push({ bubble, node });
+          stack.appendChild(bubble);
+        });
 
         const stem = document.createElement("span");
         stem.className = "tl-stem";
@@ -573,13 +613,7 @@
         stemDot.className = "tl-stem-dot";
         stemDot.setAttribute("aria-hidden", "true");
 
-        bubble.addEventListener("click", () => {
-          if (didDrag) return;
-          selectGame(jogo, bubble, node);
-        });
-
-        node.append(bubble, stem, stemDot);
-        allBubbles.push({ bubble, node });
+        node.append(stack, stem, stemDot);
         bubbles.appendChild(node);
       });
 
