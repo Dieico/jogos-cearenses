@@ -1,21 +1,4 @@
 :root {
-  --bg: #121212;
-  --surface: #1a1a1a;
-  --text: #e6e6e6;
-  --text-muted: #9a9a9a;
-  --accent: #7ab8ff;
-  --border: #2e2e2e;
-  --row-hover: rgba(255, 255, 255, 0.05);
-  --cover-bg: #1a1a1a;
-
-  --radius: 0px;
-  --row-pad: 10px;
-
-  --font-display: "JetBrains Mono", Consolas, monospace;
-  --font-body: "JetBrains Mono", Consolas, monospace;
-}
-
-[data-theme="light"] {
   --bg: #f7f6f2;
   --surface: #ffffff;
   --text: #161616;
@@ -24,6 +7,12 @@
   --border: #d0cdc4;
   --row-hover: rgba(0, 0, 0, 0.04);
   --cover-bg: #ebe8e0;
+
+  --radius: 0px;
+  --row-pad: 10px;
+
+  --font-display: "JetBrains Mono", Consolas, monospace;
+  --font-body: "JetBrains Mono", Consolas, monospace;
 }
 
 *,
@@ -214,7 +203,7 @@ code {
 
 .btn-solid {
   background: var(--accent);
-  color: #121212;
+  color: #ffffff;
   border-color: var(--accent);
   font-weight: 600;
 }

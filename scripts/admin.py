@@ -12,12 +12,57 @@ import html
 import json
 import re
 import unicodedata
+import urllib.request
 from datetime import date
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
 from importar_steam import buscar_dados_steam, extrair_appid, montar_jogo
+
+HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) JogosCearenses/1.0"}
+
+
+def importar_do_itch(url: str, cidade: str) -> dict:
+    clean_u = url.strip().rstrip("/").split("?")[0]
+    m = re.match(r"https?://([^.]+)\.itch\.io/([^/]+)$", clean_u, re.I)
+    if not m:
+        raise ValueError("URL inválida do Itch.io. Use o formato https://autor.itch.io/nome-do-jogo")
+    author_slug, game_slug = m.group(1), m.group(2)
+    req = urllib.request.Request(clean_u, headers=HEADERS)
+    gh = urllib.request.urlopen(req, timeout=15).read().decode("utf-8", errors="ignore")
+
+    m_title = re.search(r'<meta[^>]+property="og:title"[^>]+content="([^"]+)"', gh, re.I)
+    if not m_title:
+        m_title = re.search(r"<title>([^<]+)</title>", gh, re.I)
+    raw_title = html.unescape(m_title.group(1)).strip() if m_title else game_slug
+    titulo = re.sub(r"\s+by\s+.*$", "", raw_title, flags=re.I).strip()
+
+    m_author = re.search(r"\s+by\s+(.+)$", raw_title, flags=re.I)
+    estudio = m_author.group(1).strip() if m_author else " ".join(w.capitalize() for w in re.split(r"[-_]+", author_slug) if w)
+
+    m_desc = re.search(r'<meta[^>]+property="og:description"[^>]+content="([^"]+)"', gh, re.I)
+    sinopse = html.unescape(m_desc.group(1)).strip() if m_desc else ""
+    if sinopse.lower().startswith("available for "):
+        sinopse = ""
+
+    m_img = re.search(r'<meta[^>]+property="og:image"[^>]+content="([^"]+)"', gh, re.I)
+    capa = m_img.group(1) if (m_img and "itch.zone" in m_img.group(1)) else ""
+
+    return {
+        "id": slugify(titulo),
+        "titulo": titulo,
+        "estudio": estudio,
+        "cidade": cidade or "Fortaleza",
+        "ano": date.today().year,
+        "status": "Lançado",
+        "generos": ["Indie"],
+        "plataformas": ["PC", "Web"],
+        "sinopse": sinopse,
+        "capa": capa,
+        "cor_destaque": "#7AB8FF",
+        "links": {"itch": clean_u},
+    }
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT_DIR / "data" / "jogos.json"
@@ -242,6 +287,21 @@ def render_pagina(mensagem: str = "", erro: str = "", editando: dict | None = No
       <p style="color:#888; font-size:0.82rem; margin-top:14px;">
         Puxa automaticamente nome, estúdio, ano, status, gêneros, capa e plataformas usando a API pública da Steam.
       </p>
+
+      <hr>
+      <h2>+ Importar direto do Itch.io</h2>
+      <form method="POST" action="/itch">
+        <label>URL do jogo no Itch.io *</label>
+        <input name="itch_url" required placeholder="Ex: https://studiobravika.itch.io/bicho-solto">
+
+        <label>Cidade do estúdio</label>
+        <input name="cidade" value="Fortaleza" required>
+
+        <button type="submit">Puxar do Itch.io e salvar</button>
+      </form>
+      <p style="color:#888; font-size:0.82rem; margin-top:10px;">
+        Puxa automaticamente título, autor, capa e descrição da página do Itch.io.
+      </p>
     </div>
   </div>
 
@@ -353,6 +413,15 @@ class AdminHandler(BaseHTTPRequestHandler):
                 catalogo["jogos"] = jogos
                 salvar_catalogo(catalogo)
                 self._send_html(render_pagina(mensagem=f"Jogo '{novo['titulo']}' importado da Steam e salvo!"))
+                return
+
+            if self.path == "/itch":
+                novo = importar_do_itch(form.get("itch_url", ""), form.get("cidade") or "Fortaleza")
+                jogos = [j for j in jogos if j.get("id") != novo["id"]]
+                jogos.append(novo)
+                catalogo["jogos"] = jogos
+                salvar_catalogo(catalogo)
+                self._send_html(render_pagina(mensagem=f"Jogo '{novo['titulo']}' importado do Itch.io e salvo!"))
                 return
 
             if self.path == "/remover":

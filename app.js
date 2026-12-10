@@ -1,7 +1,6 @@
 (() => {
   const CONTACT_EMAIL = "contato@jogoscearenses.com.br";
   const DATA_URL = "./data/jogos.json";
-  const THEME_KEY = "jogos-cearenses-theme";
   const VISUAL_CONFIG_KEY = "jogos-cearenses-visual-config";
   const IS_LOCAL =
     location.hostname === "127.0.0.1" || location.hostname === "localhost";
@@ -10,26 +9,11 @@
   const DEFAULT_HERO_SUBTITLE =
     "Acervo independente e manual de jogos feitos no Ceará.";
 
-  const THEME_DEFAULTS = {
-    dark: {
-      bg: "#121212",
-      accent: "#7ab8ff",
-      text: "#e6e6e6",
-      border: "#2e2e2e",
-    },
-    light: {
-      bg: "#f7f6f2",
-      accent: "#0b57d0",
-      text: "#161616",
-      border: "#d0cdc4",
-    },
-  };
-
   const DEFAULT_VISUAL_CONFIG = {
-    bg: THEME_DEFAULTS.dark.bg,
-    accent: THEME_DEFAULTS.dark.accent,
-    text: THEME_DEFAULTS.dark.text,
-    border: THEME_DEFAULTS.dark.border,
+    bg: "#f7f6f2",
+    accent: "#0b57d0",
+    text: "#161616",
+    border: "#d0cdc4",
     fontDisplay: '"JetBrains Mono", Consolas, monospace',
     fontBody: '"JetBrains Mono", Consolas, monospace',
     radius: 0,
@@ -62,7 +46,6 @@
     lastUpdated: document.getElementById("last-updated"),
     topLastUpdated: document.getElementById("top-last-updated"),
     topUpdatedSep: document.getElementById("top-updated-sep"),
-    themeToggle: document.getElementById("theme-toggle"),
     openAboutBtn: document.getElementById("open-about-btn"),
     aboutModal: document.getElementById("about-modal"),
     randomGameBtn: document.getElementById("random-game-btn"),
@@ -1147,9 +1130,7 @@
     if (!IS_LOCAL) return;
     if (els.openEditorBtn) els.openEditorBtn.hidden = false;
 
-    const currentTheme = document.documentElement.getAttribute("data-theme") || "dark";
-    const baseColors = THEME_DEFAULTS[currentTheme] || THEME_DEFAULTS.dark;
-    const defaults = { ...DEFAULT_VISUAL_CONFIG, ...baseColors };
+    const defaults = { ...DEFAULT_VISUAL_CONFIG };
 
     try {
       const raw = localStorage.getItem(VISUAL_CONFIG_KEY);
@@ -1181,9 +1162,7 @@
       "--row-pad",
     ].forEach((prop) => root.removeProperty(prop));
 
-    const currentTheme = document.documentElement.getAttribute("data-theme") || "dark";
-    const baseColors = THEME_DEFAULTS[currentTheme] || THEME_DEFAULTS.dark;
-    visualConfig = { ...DEFAULT_VISUAL_CONFIG, ...baseColors };
+    visualConfig = { ...DEFAULT_VISUAL_CONFIG };
 
     els.heroTitle.textContent = DEFAULT_HERO_TITLE;
     els.heroSubtitle.textContent = DEFAULT_HERO_SUBTITLE;
@@ -1195,30 +1174,6 @@
       typeof forceOpen === "boolean" ? forceOpen : els.visualEditor.hidden;
     els.visualEditor.hidden = !shouldOpen;
     els.openEditorBtn.setAttribute("aria-expanded", String(shouldOpen));
-  }
-
-  function updateThemeToggleLabel(theme) {
-    els.themeToggle.textContent = theme === "dark" ? "[tema claro]" : "[tema escuro]";
-  }
-
-  function initTheme() {
-    const saved = localStorage.getItem(THEME_KEY);
-    const theme = saved === "light" || saved === "dark" ? saved : "dark";
-    document.documentElement.setAttribute("data-theme", theme);
-    updateThemeToggleLabel(theme);
-  }
-
-  function toggleTheme() {
-    const current = document.documentElement.getAttribute("data-theme");
-    const next = current === "dark" ? "light" : "dark";
-    document.documentElement.setAttribute("data-theme", next);
-    localStorage.setItem(THEME_KEY, next);
-    updateThemeToggleLabel(next);
-
-    if (IS_LOCAL && !localStorage.getItem(VISUAL_CONFIG_KEY)) {
-      visualConfig = { ...visualConfig, ...THEME_DEFAULTS[next] };
-      syncVisualEditorInputs(visualConfig);
-    }
   }
 
   async function loadCatalog() {
@@ -1256,7 +1211,6 @@
   }
 
   function bindEvents() {
-    els.themeToggle.addEventListener("click", toggleTheme);
     els.openAboutBtn.addEventListener("click", openAboutModal);
     els.randomGameBtn.addEventListener("click", openRandomGame);
     els.downloadCsvBtn.addEventListener("click", downloadCsv);
@@ -1355,7 +1309,6 @@
     }
   }
 
-  initTheme();
   initEmailLinks();
   loadVisualConfig();
   bindEvents();

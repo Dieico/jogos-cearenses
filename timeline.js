@@ -1,6 +1,5 @@
 (() => {
   const DATA_URL = "./data/jogos.json";
-  const THEME_KEY = "jogos-cearenses-theme";
 
   const STORE_LABELS = {
     steam: "Steam",
@@ -25,7 +24,6 @@
   };
 
   const els = {
-    themeToggle: document.getElementById("theme-toggle"),
     replayBtn: document.getElementById("replay-btn"),
     statJogos: document.getElementById("tl-stat-jogos"),
     statAnos: document.getElementById("tl-stat-anos"),
@@ -117,25 +115,6 @@
       return String(jogo.data_lancamento).trim();
     }
     return jogo.ano ? String(jogo.ano) : fallbackYear || "";
-  }
-
-  function updateThemeToggleLabel(theme) {
-    els.themeToggle.textContent = theme === "dark" ? "[tema claro]" : "[tema escuro]";
-  }
-
-  function initTheme() {
-    const saved = localStorage.getItem(THEME_KEY);
-    const theme = saved === "light" || saved === "dark" ? saved : "dark";
-    document.documentElement.setAttribute("data-theme", theme);
-    updateThemeToggleLabel(theme);
-  }
-
-  function toggleTheme() {
-    const current = document.documentElement.getAttribute("data-theme");
-    const next = current === "dark" ? "light" : "dark";
-    document.documentElement.setAttribute("data-theme", next);
-    localStorage.setItem(THEME_KEY, next);
-    updateThemeToggleLabel(next);
   }
 
   function stopAutoScroll() {
@@ -652,8 +631,6 @@
     }
   }
 
-  initTheme();
-  els.themeToggle.addEventListener("click", toggleTheme);
   els.replayBtn.addEventListener("click", playEntranceAnimation);
 
   els.detailModal.addEventListener("click", (event) => {
