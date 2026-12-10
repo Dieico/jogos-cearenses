@@ -46,6 +46,7 @@
   };
 
   let jogos = [];
+  let selectedYear = null;
   let trackEl = null;
   let scrollWrapEl = null;
   let totalAnimDurationMs = 3000;
@@ -309,18 +310,26 @@
       byYear.get(year).push(jogo);
     });
 
-    const years = Array.from(byYear.keys()).sort((a, b) => {
+    const allYears = Array.from(byYear.keys()).sort((a, b) => {
       const numA = Number(a);
       const numB = Number(b);
       if (Number.isFinite(numA) && Number.isFinite(numB)) return numA - numB;
       return a.localeCompare(b, "pt-BR");
     });
 
-    els.statJogos.textContent = String(jogos.length);
-    els.statAnos.textContent = String(years.length);
+    const visibleYears =
+      selectedYear && byYear.has(selectedYear) ? [selectedYear] : allYears;
+
+    const visibleJogosCount = visibleYears.reduce(
+      (sum, y) => sum + byYear.get(y).length,
+      0
+    );
+
+    els.statJogos.textContent = String(visibleJogosCount);
+    els.statAnos.textContent = String(visibleYears.length);
 
     els.timelineChart.innerHTML = "";
-    if (years.length === 0) return;
+    if (allYears.length === 0) return;
 
     let zoom = 1;
     const MIN_ZOOM = 0.6;
@@ -392,20 +401,39 @@
       openDetailModal(jogo);
     };
 
-    years.forEach((year, yearIdx) => {
+    const toggleYearFilter = (year) => {
+      stopAutoScroll();
+      selectedYear = selectedYear === year ? null : year;
+      renderTimeline();
+    };
+
+    // Botão [todos]
+    const allBtn = document.createElement("button");
+    allBtn.type = "button";
+    allBtn.className = selectedYear === null ? "tl-jump-btn is-active" : "tl-jump-btn";
+    allBtn.textContent = "[todos]";
+    allBtn.setAttribute("aria-pressed", String(selectedYear === null));
+    allBtn.addEventListener("click", () => {
+      if (selectedYear !== null) {
+        stopAutoScroll();
+        selectedYear = null;
+        renderTimeline();
+      }
+    });
+    yearJumps.appendChild(allBtn);
+
+    allYears.forEach((year) => {
       const jumpBtn = document.createElement("button");
       jumpBtn.type = "button";
-      jumpBtn.className = "tl-jump-btn";
+      const isActive = selectedYear === year;
+      jumpBtn.className = isActive ? "tl-jump-btn is-active" : "tl-jump-btn";
       jumpBtn.textContent = year;
-      jumpBtn.addEventListener("click", () => {
-        stopAutoScroll();
-        const target = yearGroupEls.get(year);
-        if (target) {
-          target.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
-        }
-      });
+      jumpBtn.setAttribute("aria-pressed", String(isActive));
+      jumpBtn.addEventListener("click", () => toggleYearFilter(year));
       yearJumps.appendChild(jumpBtn);
+    });
 
+    visibleYears.forEach((year) => {
       const jogosDoAno = byYear
         .get(year)
         .slice()
@@ -531,9 +559,15 @@
 
       const yearAxisRow = document.createElement("div");
       yearAxisRow.className = "tl-year-axis-row";
-      const yearLabel = document.createElement("span");
+      const yearLabel = document.createElement("button");
+      yearLabel.type = "button";
       yearLabel.className = "tl-year-label";
       yearLabel.textContent = year;
+      yearLabel.title = selectedYear === year ? "Mostrar todos os anos" : `Filtrar por ${year}`;
+      yearLabel.addEventListener("click", () => {
+        if (didDrag) return;
+        toggleYearFilter(year);
+      });
       yearAxisRow.appendChild(yearLabel);
 
       group.append(laneAbove, yearAxisRow, laneBelow);
