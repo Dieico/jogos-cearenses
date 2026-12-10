@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jogos Cearenses — Diretório de Jogos Feitos no Ceará</title>
+  <meta
+    name="description"
+    content="Acervo independente e manual de jogos digitais desenvolvidos no Ceará."
+  />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' fill='%23121212'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%237AB8FF' font-family='monospace' font-size='18' font-weight='bold'%3ECE%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@400;600&family=Space+Grotesk:wght@600;700&family=Syne:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#catalogo">Ir para o índice</a>
+
+  <div class="page-wrap">
+    <header class="dir-header" id="topo">
+      <p class="wip-banner" role="status">
+        <strong>[AVISO]</strong> Site em construção — catálogo em andamento.
+      </p>
+
+      <div class="dir-title-row">
+        <h1 id="hero-title">Índice de /jogos-cearenses/</h1>
+        <nav class="dir-actions" aria-label="Ações da página">
+          <button
+            type="button"
+            id="theme-toggle"
+            class="link-btn"
+            aria-label="Alternar tema claro e escuro"
+          >[tema claro]</button>
+          <button
+            type="button"
+            id="open-editor-btn"
+            class="link-btn"
+            aria-expanded="false"
+            aria-controls="visual-editor"
+          >[personalizar]</button>
+          <button
+            type="button"
+            id="open-timeline-btn"
+            class="link-btn"
+          >[timeline]</button>
+          <button
+            type="button"
+            id="download-csv-btn"
+            class="link-btn"
+          >[baixar tabela (.csv)]</button>
+        </nav>
+      </div>
+
+      <p class="dir-subtitle">
+        <span id="hero-subtitle">Acervo independente e manual de jogos feitos no Ceará.</span>
+      </p>
+
+      <p class="dir-contact">
+        Faltou algum jogo ou encontrou algum erro? Nos mande uma mensagem:
+        <a
+          id="email-submit-link"
+          class="link-btn link-btn-accent"
+          href="mailto:contato@jogoscearenses.com.br?subject=Jogos%20Cearenses"
+        >[enviar e-mail]</a>
+      </p>
+
+      <p class="dir-stats" aria-label="Resumo do diretório">
+        <span><strong id="stat-jogos">0</strong> jogos</span>
+        <span aria-hidden="true">|</span>
+        <span><strong id="stat-estudios">0</strong> estúdios</span>
+        <span aria-hidden="true">|</span>
+        <span><strong id="stat-cidades">0</strong> cidades</span>
+      </p>
+    </header>
+
+    <hr class="dir-hr" />
+
+    <main id="catalogo">
+      <div class="table-wrap">
+        <table class="dir-table" aria-describedby="hero-title">
+          <thead>
+            <tr>
+              <th scope="col" class="col-cover">Capa</th>
+              <th scope="col" aria-sort="ascending">
+                <button type="button" class="sort-btn is-active" data-sort="titulo">
+                  Jogo <span class="sort-indicator" aria-hidden="true">▲</span>
+                </button>
+              </th>
+              <th scope="col" aria-sort="none">
+                <button type="button" class="sort-btn" data-sort="estudio">
+                  Estúdio <span class="sort-indicator" aria-hidden="true"></span>
+                </button>
+              </th>
+              <th scope="col" aria-sort="none">
+                <button type="button" class="sort-btn" data-sort="cidade">
+                  Cidade <span class="sort-indicator" aria-hidden="true"></span>
+                </button>
+              </th>
+              <th scope="col" class="col-num" aria-sort="none">
+                <button type="button" class="sort-btn sort-btn-num" data-sort="ano">
+                  Ano <span class="sort-indicator" aria-hidden="true"></span>
+                </button>
+              </th>
+              <th scope="col" aria-sort="none">
+                <button type="button" class="sort-btn" data-sort="status">
+                  Status <span class="sort-indicator" aria-hidden="true"></span>
+                </button>
+              </th>
+              <th scope="col">Plataformas</th>
+              <th scope="col" aria-sort="none">
+                <button type="button" class="sort-btn" data-sort="lojas">
+                  Lojas <span class="sort-indicator" aria-hidden="true"></span>
+                </button>
+              </th>
+              <th scope="col">Links</th>
+            </tr>
+          </thead>
+          <tbody id="catalog-tbody"></tbody>
+        </table>
+      </div>
+
+      <div id="error-state" class="state-box" hidden>
+        <p id="error-message">Erro ao carregar <code>data/jogos.json</code>.</p>
+        <button type="button" id="retry-btn" class="link-btn">[tentar novamente]</button>
+      </div>
+    </main>
+
+    <hr class="dir-hr" />
+
+    <footer class="dir-footer">
+      <span>Jogos Cearenses — diretório estático mantido em <code>data/jogos.json</code>. <span id="last-updated"></span></span>
+      <span>
+        Faltou algum jogo ou encontrou algum erro?
+        <a
+          id="footer-email-link"
+          class="link-btn link-btn-accent"
+          href="mailto:contato@jogoscearenses.com.br?subject=Jogos%20Cearenses"
+        >[enviar e-mail]</a>
+      </span>
+    </footer>
+  </div>
+
+  <!-- Modal: Timeline por Ano -->
+  <div id="timeline-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog modal-timeline" role="dialog" aria-modal="true" aria-labelledby="timeline-title">
+      <div class="tl-header">
+        <div>
+          <h2 id="timeline-title">Timeline /jogos-cearenses/</h2>
+          <p class="tl-subtitle">Arraste para navegar · Roda do mouse para zoom · Clique em uma capa para ver detalhes</p>
+        </div>
+        <button type="button" class="modal-close-inline" data-close-timeline aria-label="Fechar timeline">
+          [x]
+        </button>
+      </div>
+      <div id="timeline-chart" class="tl-chart"></div>
+    </div>
+  </div>
+
+  <!-- Painel Lateral Retrátil: Editor Visual -->
+  <aside id="visual-editor" class="visual-editor" aria-label="Personalizar Visual" hidden>
+    <div class="ve-header">
+      <div>
+        <h2>Personalizar Visual</h2>
+        <p>Edite em tempo real</p>
+      </div>
+      <button type="button" id="close-editor-btn" class="link-btn" aria-label="Fechar editor visual">
+        [x]
+      </button>
+    </div>
+
+    <div class="ve-body">
+      <section class="ve-section">
+        <h3>Cores</h3>
+        <div class="ve-color-grid">
+          <label class="ve-color-item">
+            <span>Fundo</span>
+            <div class="ve-color-control">
+              <input type="color" id="ve-bg" value="#121212" />
+              <code id="ve-bg-hex">#121212</code>
+            </div>
+          </label>
+          <label class="ve-color-item">
+            <span>Links / Destaque</span>
+            <div class="ve-color-control">
+              <input type="color" id="ve-accent" value="#7ab8ff" />
+              <code id="ve-accent-hex">#7AB8FF</code>
+            </div>
+          </label>
+          <label class="ve-color-item">
+            <span>Superfície</span>
+            <div class="ve-color-control">
+              <input type="color" id="ve-card" value="#1a1a1a" />
+              <code id="ve-card-hex">#1A1A1A</code>
+            </div>
+          </label>
+          <label class="ve-color-item">
+            <span>Texto</span>
+            <div class="ve-color-control">
+              <input type="color" id="ve-text" value="#e6e6e6" />
+              <code id="ve-text-hex">#E6E6E6</code>
+            </div>
+          </label>
+        </div>
+      </section>
+
+      <section class="ve-section">
+        <h3>Tipografia</h3>
+        <div class="ve-field">
+          <label for="ve-font-display">Fonte dos títulos</label>
+          <select id="ve-font-display">
+            <option value='"JetBrains Mono", Consolas, monospace'>JetBrains Mono</option>
+            <option value='"Space Grotesk", system-ui, sans-serif'>Space Grotesk</option>
+            <option value='"Inter", system-ui, sans-serif'>Inter</option>
+            <option value='"Outfit", system-ui, sans-serif'>Outfit</option>
+            <option value='"Syne", system-ui, sans-serif'>Syne</option>
+          </select>
+        </div>
+        <div class="ve-field">
+          <label for="ve-font-body">Fonte da tabela / corpo</label>
+          <select id="ve-font-body">
+            <option value='"JetBrains Mono", Consolas, monospace'>JetBrains Mono</option>
+            <option value='"Inter", system-ui, sans-serif'>Inter</option>
+            <option value='"Space Grotesk", system-ui, sans-serif'>Space Grotesk</option>
+            <option value='"Outfit", system-ui, sans-serif'>Outfit</option>
+            <option value='"Syne", system-ui, sans-serif'>Syne</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="ve-section">
+        <h3>Layout</h3>
+        <div class="ve-field">
+          <div class="ve-range-header">
+            <label for="ve-radius">Arredondamento</label>
+            <span id="ve-radius-val">0px</span>
+          </div>
+          <input type="range" id="ve-radius" min="0" max="16" step="2" value="0" />
+        </div>
+        <div class="ve-field">
+          <div class="ve-range-header">
+            <label for="ve-density">Espaçamento das linhas</label>
+            <span id="ve-density-val">10px</span>
+          </div>
+          <input type="range" id="ve-density" min="4" max="18" step="2" value="10" />
+        </div>
+      </section>
+
+      <section class="ve-section">
+        <h3>Textos do topo</h3>
+        <div class="ve-field">
+          <label for="ve-hero-title">Título do índice</label>
+          <input type="text" id="ve-hero-title" />
+        </div>
+        <div class="ve-field">
+          <label for="ve-hero-subtitle">Subtítulo</label>
+          <textarea id="ve-hero-subtitle" rows="2"></textarea>
+        </div>
+      </section>
+    </div>
+
+    <div class="ve-footer">
+      <button type="button" id="ve-copy-btn" class="btn-solid">Copiar configuração (JSON)</button>
+      <button type="button" id="ve-reset-btn" class="btn-outline">Resetar padrão</button>
+    </div>
+  </aside>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
