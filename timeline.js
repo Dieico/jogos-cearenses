@@ -300,10 +300,28 @@
     startAutoScroll();
   }
 
+  function hasRealReleaseDate(jogo) {
+    const raw = jogo && jogo.data_lancamento ? String(jogo.data_lancamento).trim() : "";
+    if (!raw) return false;
+    const norm = normalizeText(raw);
+    if (
+      norm === "em breve" ||
+      norm === "por anunciar" ||
+      norm === "a anunciar" ||
+      norm === "tba" ||
+      norm === "tbd"
+    ) {
+      return false;
+    }
+    return /\b(19|20)\d{2}\b/.test(raw);
+  }
+
   function renderTimeline(animate = false) {
+    const datedJogos = jogos.filter(hasRealReleaseDate);
     const byYear = new Map();
-    jogos.forEach((jogo) => {
-      const year = jogo.ano ? String(jogo.ano) : "Sem ano";
+    datedJogos.forEach((jogo) => {
+      const yearMatch = String(jogo.data_lancamento || "").match(/\b((?:19|20)\d{2})\b/);
+      const year = yearMatch ? yearMatch[1] : jogo.ano ? String(jogo.ano) : "Sem ano";
       if (!byYear.has(year)) byYear.set(year, []);
       byYear.get(year).push(jogo);
     });
@@ -555,8 +573,8 @@
       aboveSlots.forEach((slot) => laneAbove.appendChild(renderSlotNode(slot, false)));
       belowSlots.forEach((slot) => laneBelow.appendChild(renderSlotNode(slot, true)));
 
-      const yearAxisRow = document.createElement("div");
-      yearAxisRow.className = "tl-year-axis-row";
+      const yearDivider = document.createElement("div");
+      yearDivider.className = "tl-year-divider";
       const yearLabel = document.createElement("button");
       yearLabel.type = "button";
       yearLabel.className = "tl-year-label";
@@ -566,9 +584,13 @@
         if (didDrag) return;
         toggleYearFilter(year);
       });
-      yearAxisRow.appendChild(yearLabel);
+      yearDivider.appendChild(yearLabel);
 
-      group.append(laneAbove, yearAxisRow, laneBelow);
+      const yearLanes = document.createElement("div");
+      yearLanes.className = "tl-year-lanes";
+      yearLanes.append(laneAbove, laneBelow);
+
+      group.append(yearDivider, yearLanes);
       track.appendChild(group);
     });
 

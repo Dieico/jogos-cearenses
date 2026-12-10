@@ -161,7 +161,7 @@
       "titulo": "Pontos Culturais: Capítulo Fortaleza",
       "estudio": "Studio Bravika",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2026,
       "status": "Lançado",
       "generos": [
         "Puzzle",
@@ -179,14 +179,15 @@
         "itch": "https://studiobravika.itch.io/pontos-culturais-capitulo-fortaleza",
         "site": ""
       },
-      "financiamento": "Lei Paulo Gustavo (Secult CE)"
+      "financiamento": "Lei Paulo Gustavo (Secult CE)",
+      "data_lancamento": "Jan 15, 2026"
     },
     {
       "id": "herois-do-ceara",
       "titulo": "Heróis do Ceará",
       "estudio": "Studio Bravika",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2025,
       "status": "Lançado",
       "generos": [
         "Ação",
@@ -205,7 +206,8 @@
         "itch": "https://studiobravika.itch.io/heroisdoceara",
         "site": ""
       },
-      "financiamento": "Lei Paulo Gustavo (Secult CE)"
+      "financiamento": "Lei Paulo Gustavo (Secult CE)",
+      "data_lancamento": "Aug 29, 2025"
     },
     {
       "id": "bode-ioio-a-aventura",
@@ -410,7 +412,7 @@
       "titulo": "Patrulha Pet",
       "estudio": "Instituto Bojogá",
       "cidade": "Fortaleza",
-      "ano": 2022,
+      "ano": 2025,
       "status": "Lançado",
       "generos": [
         "Simulação",
@@ -426,7 +428,8 @@
       "links": {
         "site": "https://bojoga.com.br/solucoes/produtos/patrulha-pet/"
       },
-      "financiamento": "Lei Paulo Gustavo (Secult CE)"
+      "financiamento": "Lei Paulo Gustavo (Secult CE)",
+      "data_lancamento": "Jun 28, 2025"
     },
     {
       "id": "gametrunfo-quest",
@@ -717,7 +720,7 @@
       "titulo": "Meu Dinheiro, Meu Negócio",
       "estudio": "Game Plan Já",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2022,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -731,7 +734,8 @@
       "links": {
         "google_play": "https://play.google.com/store/apps/details?id=com.gameplanja.meudinheiromeunegocio"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "7 fev. 2022"
     },
     {
       "id": "cats-solary",
@@ -761,7 +765,7 @@
       "titulo": "Sale Away",
       "estudio": "Adonaidio",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -776,7 +780,8 @@
       "links": {
         "itch": "https://adonaidio.itch.io/sale-away"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "May 17, 2023"
     },
     {
       "id": "quintaanoite",
@@ -806,7 +811,7 @@
       "titulo": "Dungeon Unleashed",
       "estudio": "Amazing Block",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2021,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -821,7 +826,8 @@
       "links": {
         "itch": "https://amazing-block.itch.io/dungeon-unleashed"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Nov 12, 2021"
     },
     {
       "id": "cara-nova-ja",
@@ -874,7 +880,7 @@
       "titulo": "Tomatotal",
       "estudio": "Elsenyh",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -889,7 +895,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/tomatotal"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Oct 22, 2023"
     },
     {
       "id": "block-on-block",
@@ -919,7 +926,7 @@
       "titulo": "Spaceinspector",
       "estudio": "Erizon18",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -934,14 +941,15 @@
       "links": {
         "itch": "https://erizon18.itch.io/spaceinspector"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Oct 23, 2023"
     },
     {
       "id": "merge-clean",
       "titulo": "Merge Clean",
       "estudio": "Gabriel Pereira Dev",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -956,14 +964,15 @@
       "links": {
         "itch": "https://gabriel-pereira-dev.itch.io/merge-clean"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Oct 23, 2023"
     },
     {
       "id": "tower-shield",
       "titulo": "Tower Shield",
       "estudio": "Gustavorochadev",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -978,7 +987,8 @@
       "links": {
         "itch": "https://gustavorochadev.itch.io/tower-shield"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Oct 23, 2023"
     },
     {
       "id": "adon",
@@ -1192,7 +1202,7 @@
       "titulo": "Festa Em Grupo",
       "estudio": "IGDA Fortaleza (Game Jam)",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Game Jam",
       "generos": [
         "Indie"
@@ -1207,14 +1217,15 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/festa-em-grupo"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Mar 03, 2023"
     },
     {
       "id": "horror-in-whitechapel",
       "titulo": "Horror In Whitechapel",
       "estudio": "IGDA Fortaleza (Game Jam)",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Game Jam",
       "generos": [
         "Indie"
@@ -1229,14 +1240,15 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/horror-in-whitechapel"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Oct 27, 2023"
     },
     {
       "id": "manima",
       "titulo": "Manima",
       "estudio": "IGDA Fortaleza (Game Jam)",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Game Jam",
       "generos": [
         "Indie"
@@ -1251,7 +1263,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/manima"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Aug 12, 2023"
     },
     {
       "id": "medonho",
@@ -1273,14 +1286,15 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/medonho"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Apr 06, 2024"
     },
     {
       "id": "project-market",
       "titulo": "Project Market",
       "estudio": "IGDA Fortaleza (Game Jam)",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Game Jam",
       "generos": [
         "Indie"
@@ -1295,7 +1309,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/project-market"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Aug 09, 2023"
     },
     {
       "id": "sanctuary",
@@ -1317,7 +1332,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/sanctuary"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Aug 03, 2024"
     },
     {
       "id": "shaman-heart",
@@ -1346,7 +1362,7 @@
       "titulo": "Sliding",
       "estudio": "IGDA Fortaleza (Game Jam)",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Game Jam",
       "generos": [
         "Indie"
@@ -1361,14 +1377,15 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/sliding"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Oct 27, 2023"
     },
     {
       "id": "space-opera",
       "titulo": "Space Opera",
       "estudio": "IGDA Fortaleza (Game Jam)",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Game Jam",
       "generos": [
         "Indie"
@@ -1383,14 +1400,15 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/space-opera"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "May 08, 2023"
     },
     {
       "id": "square-wiser",
       "titulo": "Square Wiser",
       "estudio": "IGDA Fortaleza (Game Jam)",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Game Jam",
       "generos": [
         "Indie"
@@ -1405,7 +1423,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/square-wiser"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "May 02, 2023"
     },
     {
       "id": "sukeban-sisters",
@@ -1427,14 +1446,15 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/sukeban-sisters"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Mar 31, 2024"
     },
     {
       "id": "zipzaprun",
       "titulo": "Zipzaprun",
       "estudio": "Impietuoso",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -1449,7 +1469,8 @@
       "links": {
         "itch": "https://impietuoso.itch.io/zipzaprun"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Oct 23, 2023"
     },
     {
       "id": "misso-ca",
@@ -1478,7 +1499,7 @@
       "titulo": "Memorias",
       "estudio": "Jeffersonjales",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2020,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -1493,14 +1514,15 @@
       "links": {
         "itch": "https://jeffersonjales.itch.io/memorias"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Apr 03, 2020"
     },
     {
       "id": "fena-tactical-operations",
       "titulo": "Fena Tactical Operations",
       "estudio": "Loboguarah",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2026,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -1515,14 +1537,15 @@
       "links": {
         "itch": "https://loboguarah.itch.io/fena-tactical-operations"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Jan 04, 2026"
     },
     {
       "id": "nozama-cafe",
       "titulo": "Nozama Cafe",
       "estudio": "Loboguarah",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -1537,7 +1560,8 @@
       "links": {
         "itch": "https://loboguarah.itch.io/nozama-cafe"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Oct 23, 2023"
     },
     {
       "id": "queen-slayer",
@@ -1559,7 +1583,8 @@
       "links": {
         "itch": "https://loboguarah.itch.io/queen-slayer"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Mar 01, 2024"
     },
     {
       "id": "lilfella",
@@ -1581,7 +1606,8 @@
       "links": {
         "itch": "https://luruska.itch.io/lilfella"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Dec 27, 2024"
     },
     {
       "id": "haroldjam-2024",
@@ -1603,14 +1629,15 @@
       "links": {
         "itch": "https://nate-the-bard.itch.io/haroldjam-2024"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Jun 29, 2024"
     },
     {
       "id": "red-reality",
       "titulo": "Red Reality",
       "estudio": "Tharlless",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -1625,14 +1652,15 @@
       "links": {
         "itch": "https://tharlless.itch.io/red-reality"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Feb 07, 2023"
     },
     {
       "id": "nostalgic-lane",
       "titulo": "Nostalgic Lane",
       "estudio": "Tim P",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -1647,14 +1675,15 @@
       "links": {
         "itch": "https://tim-p.itch.io/nostalgic-lane"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Jul 04, 2023"
     },
     {
       "id": "gatos-de-rua",
       "titulo": "Gatos de Rua",
       "estudio": "Rebuild Studio",
-      "cidade": "Fortaleza",
-      "ano": 2024,
+      "cidade": "Itapipoca",
+      "ano": 2025,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -1669,14 +1698,15 @@
       "links": {
         "itch": "https://rebuild-studio.itch.io/gatos-de-rua"
       },
-      "financiamento": "Lei Paulo Gustavo (Secult CE)"
+      "financiamento": "Lei Paulo Gustavo (Secult CE)",
+      "data_lancamento": "Oct 27, 2025"
     },
     {
       "id": "qg-queer-the-game",
       "titulo": "QG Queer The Game",
       "estudio": "Rebuild Studio",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2026,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -1691,14 +1721,15 @@
       "links": {
         "itch": "https://rebuild-studio.itch.io/qgqueer"
       },
-      "financiamento": "Edital"
+      "financiamento": "Edital",
+      "data_lancamento": "Jul 01, 2026"
     },
     {
       "id": "sertania",
       "titulo": "Sertania",
       "estudio": "Rebuild Studio",
-      "cidade": "Fortaleza",
-      "ano": 2024,
+      "cidade": "Itapipoca",
+      "ano": 2025,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -1713,7 +1744,8 @@
       "links": {
         "itch": "https://rebuild-studio.itch.io/sertania"
       },
-      "financiamento": "Lei Paulo Gustavo (Secult CE)"
+      "financiamento": "Lei Paulo Gustavo (Secult CE)",
+      "data_lancamento": "Oct 27, 2025"
     },
     {
       "id": "astercys-holandajam-winner",
@@ -1858,7 +1890,7 @@
       "titulo": "Filmustus",
       "estudio": "Elsenyh",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -1873,7 +1905,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/filmustus"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Dec 02, 2023"
     },
     {
       "id": "histerya",
@@ -1895,7 +1928,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/histerya"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Apr 09, 2024"
     },
     {
       "id": "home-survivor-2000",
@@ -1917,14 +1951,15 @@
       "links": {
         "itch": "https://elsenyh.itch.io/home-survivor-2000"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Aug 30, 2024"
     },
     {
       "id": "lipsu-draw",
       "titulo": "LIPSU DRAW",
       "estudio": "Elsenyh",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -1939,14 +1974,15 @@
       "links": {
         "itch": "https://elsenyh.itch.io/lipsu"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Dec 23, 2023"
     },
     {
       "id": "onyongami",
       "titulo": "Onyongami",
       "estudio": "Elsenyh",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2022,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -1961,14 +1997,15 @@
       "links": {
         "itch": "https://elsenyh.itch.io/onyongami"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Mar 14, 2022"
     },
     {
       "id": "phorartia",
       "titulo": "Phorartia",
       "estudio": "Elsenyh",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2023,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -1983,7 +2020,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/phorartia"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Sep 01, 2023"
     },
     {
       "id": "sea-har",
@@ -2005,14 +2043,15 @@
       "links": {
         "itch": "https://elsenyh.itch.io/sea-har"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "May 28, 2024"
     },
     {
       "id": "the-encounter",
       "titulo": "The Encounter",
       "estudio": "Elsenyh",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2022,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -2027,14 +2066,15 @@
       "links": {
         "itch": "https://elsenyh.itch.io/the-encounter"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Jan 24, 2022"
     },
     {
       "id": "vavalos",
       "titulo": "Vavalos",
       "estudio": "Elsenyh",
       "cidade": "Fortaleza",
-      "ano": 2024,
+      "ano": 2025,
       "status": "Lançado",
       "generos": [
         "Indie"
@@ -2049,7 +2089,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/vavalos"
       },
-      "financiamento": ""
+      "financiamento": "",
+      "data_lancamento": "Jul 17, 2025"
     },
     {
       "id": "roads-of-yby",
@@ -2118,6 +2159,29 @@
       "links": {
         "steam": "https://store.steampowered.com/app/1829270/",
         "site": "https://roadout.dangenentertainment.com"
+      }
+    },
+    {
+      "id": "fortalstep-prototype",
+      "titulo": "FortalStep (Prototype)",
+      "estudio": "Rebuild Studio",
+      "cidade": "Itapipoca",
+      "ano": 2023,
+      "data_lancamento": "25 dez. 2023",
+      "status": "Lançado",
+      "financiamento": "Lei Paulo Gustavo (Secult CE)",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "FortalStep é um jogo de ritmo e temos o prazer de apresentar sua primeira versão jogável! 🎉 Esta é uma etapa importante do nosso desenvolvimento e sabemos que ainda há ajustes e melhorias a serem feitos. Agradecemos muito por jogar e contamos com o seu feedback para continuarmos aprimorando a experiência. ❤️",
+      "capa": "https://img.itch.zone/aW1nLzI3MzQ1MjA5LmpwZWc=/original/SCHdPh.jpeg",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://pedro-gustavo-pgzim.itch.io/fortalstep"
       }
     }
   ]
