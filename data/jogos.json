@@ -26,7 +26,8 @@
         "steam": "https://store.steampowered.com/app/1829270/RoadOut/",
         "itch": "",
         "site": ""
-      }
+      },
+      "data_lancamento": "14 mai. 2026"
     },
     {
       "id": "magical-blush",
@@ -50,7 +51,8 @@
         "steam": "https://store.steampowered.com/app/3488640/Magical_Blush/",
         "itch": "",
         "site": ""
-      }
+      },
+      "data_lancamento": "10 set. 2026"
     },
     {
       "id": "muse",
@@ -74,7 +76,8 @@
         "steam": "https://store.steampowered.com/app/3517180/Muse/",
         "itch": "",
         "site": ""
-      }
+      },
+      "data_lancamento": "Em breve"
     },
     {
       "id": "stellar-howl-galactic-repairs",
@@ -97,7 +100,8 @@
         "steam": "https://store.steampowered.com/app/3624640/Stellar_Howl__Galactic_Repairs/",
         "itch": "",
         "site": ""
-      }
+      },
+      "data_lancamento": "Em breve"
     },
     {
       "id": "85top-traffic-madness",
@@ -121,7 +125,8 @@
         "steam": "https://store.steampowered.com/app/3753090/85Top_Traffic_Madness/",
         "itch": "",
         "site": ""
-      }
+      },
+      "data_lancamento": "Por anunciar"
     },
     {
       "id": "empty-heaven-liminal-dream",
@@ -145,7 +150,8 @@
         "steam": "https://store.steampowered.com/app/4591130/Empty_Heaven_Liminal_Dream/",
         "itch": "",
         "site": ""
-      }
+      },
+      "data_lancamento": "Por anunciar"
     },
     {
       "id": "vem-exu",
@@ -169,7 +175,8 @@
         "steam": "https://store.steampowered.com/app/4605020/",
         "itch": "",
         "site": ""
-      }
+      },
+      "data_lancamento": "1.º trimestre de 2027"
     },
     {
       "id": "pontos-culturais-fortaleza",
@@ -266,7 +273,8 @@
         "steam": "https://store.steampowered.com/app/3543070/Cordels__Spells/",
         "itch": "",
         "site": ""
-      }
+      },
+      "data_lancamento": "9 set. 2026"
     },
     {
       "id": "farm-break",
@@ -290,7 +298,8 @@
         "steam": "https://store.steampowered.com/app/4775810/Farm_Break/",
         "itch": "",
         "site": ""
-      }
+      },
+      "data_lancamento": "2027"
     },
     {
       "id": "a-taca-magica",
@@ -428,7 +437,7 @@
       "links": {
         "steam": "",
         "itch": "",
-        "site": "https://bojoga.com.br"
+        "site": "https://bojoga.com.br/solucoes/produtos/patrulha-pet/"
       }
     },
     {
@@ -476,7 +485,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "steam": "https://store.steampowered.com/app/1415630/"
-      }
+      },
+      "data_lancamento": "23 out. 2020"
     },
     {
       "id": "dragon-mission",
@@ -497,7 +507,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "steam": "https://store.steampowered.com/app/1479540/"
-      }
+      },
+      "data_lancamento": "21 jan. 2021"
     },
     {
       "id": "teodoro",
@@ -518,7 +529,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "steam": "https://store.steampowered.com/app/1482130/"
-      }
+      },
+      "data_lancamento": "7 mar. 2021"
     },
     {
       "id": "hamster-on-rails",
@@ -542,7 +554,8 @@
       "links": {
         "steam": "https://store.steampowered.com/app/1722660/",
         "site": "https://dxgameworks.com/game/hamster-on-rails"
-      }
+      },
+      "data_lancamento": "26 out. 2023"
     },
     {
       "id": "the-alchemist-shop-an-apprentice-s-life",
@@ -564,7 +577,8 @@
       "links": {
         "steam": "https://store.steampowered.com/app/1746700/",
         "site": "https://www.lumoentertainment.com/game/the-alchemist-shop"
-      }
+      },
+      "data_lancamento": "22 ago. 2022"
     },
     {
       "id": "cupid-nonogram",
@@ -587,7 +601,8 @@
       "links": {
         "steam": "https://store.steampowered.com/app/1787160/",
         "site": "http://supernova.games/"
-      }
+      },
+      "data_lancamento": "19 nov. 2021"
     },
     {
       "id": "box-s-dream",
@@ -609,7 +624,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "steam": "https://store.steampowered.com/app/1837630/"
-      }
+      },
+      "data_lancamento": "14 jan. 2022"
     },
     {
       "id": "arsene-bomber-cosmic",
@@ -631,7 +647,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "steam": "https://store.steampowered.com/app/2792270/"
-      }
+      },
+      "data_lancamento": "8 abr. 2024"
     },
     {
       "id": "don-t-stop-looking",
@@ -654,7 +671,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "steam": "https://store.steampowered.com/app/3151880/"
-      }
+      },
+      "data_lancamento": "Em breve"
     },
     {
       "id": "high-five",
