@@ -2,41 +2,6 @@
   const CONTACT_EMAIL = "contato@jogoscearenses.com.br";
   const DATA_URL = "./data/jogos.json";
   const THEME_KEY = "jogos-cearenses-theme";
-  const VISUAL_CONFIG_KEY = "jogos-cearenses-visual-config";
-
-  const DEFAULT_HERO_TITLE = "Índice de /jogos-cearenses/";
-  const DEFAULT_HERO_SUBTITLE =
-    "Acervo independente e manual de jogos feitos no Ceará.";
-
-  const THEME_DEFAULTS = {
-    dark: {
-      bg: "#121212",
-      accent: "#7ab8ff",
-      card: "#1a1a1a",
-      text: "#e6e6e6",
-    },
-    light: {
-      bg: "#f7f6f2",
-      accent: "#0b57d0",
-      card: "#ffffff",
-      text: "#161616",
-    },
-  };
-
-  const DEFAULT_VISUAL_CONFIG = {
-    bg: THEME_DEFAULTS.dark.bg,
-    accent: THEME_DEFAULTS.dark.accent,
-    card: THEME_DEFAULTS.dark.card,
-    text: THEME_DEFAULTS.dark.text,
-    fontDisplay: '"JetBrains Mono", Consolas, monospace',
-    fontBody: '"JetBrains Mono", Consolas, monospace',
-    radius: 0,
-    rowPad: 10,
-    heroTitle: DEFAULT_HERO_TITLE,
-    heroSubtitle: DEFAULT_HERO_SUBTITLE,
-  };
-
-  let visualConfig = { ...DEFAULT_VISUAL_CONFIG };
 
   const state = {
     jogos: [],
@@ -62,30 +27,6 @@
     downloadCsvBtn: document.getElementById("download-csv-btn"),
     emailSubmitLink: document.getElementById("email-submit-link"),
     footerEmailLink: document.getElementById("footer-email-link"),
-
-    heroTitle: document.getElementById("hero-title"),
-    heroSubtitle: document.getElementById("hero-subtitle"),
-    openEditorBtn: document.getElementById("open-editor-btn"),
-    closeEditorBtn: document.getElementById("close-editor-btn"),
-    visualEditor: document.getElementById("visual-editor"),
-    veBg: document.getElementById("ve-bg"),
-    veBgHex: document.getElementById("ve-bg-hex"),
-    veAccent: document.getElementById("ve-accent"),
-    veAccentHex: document.getElementById("ve-accent-hex"),
-    veCard: document.getElementById("ve-card"),
-    veCardHex: document.getElementById("ve-card-hex"),
-    veText: document.getElementById("ve-text"),
-    veTextHex: document.getElementById("ve-text-hex"),
-    veFontDisplay: document.getElementById("ve-font-display"),
-    veFontBody: document.getElementById("ve-font-body"),
-    veRadius: document.getElementById("ve-radius"),
-    veRadiusVal: document.getElementById("ve-radius-val"),
-    veDensity: document.getElementById("ve-density"),
-    veDensityVal: document.getElementById("ve-density-val"),
-    veHeroTitle: document.getElementById("ve-hero-title"),
-    veHeroSubtitle: document.getElementById("ve-hero-subtitle"),
-    veCopyBtn: document.getElementById("ve-copy-btn"),
-    veResetBtn: document.getElementById("ve-reset-btn"),
   };
 
   function normalizeText(value) {
@@ -624,98 +565,6 @@
     els.catalogTbody.appendChild(fragment);
   }
 
-  function applyVisualConfig(config) {
-    const root = document.documentElement.style;
-    root.setProperty("--bg", config.bg);
-    root.setProperty("--accent", config.accent);
-    root.setProperty("--surface", config.card);
-    root.setProperty("--text", config.text);
-    root.setProperty("--font-display", config.fontDisplay);
-    root.setProperty("--font-body", config.fontBody);
-    root.setProperty("--radius", `${config.radius}px`);
-    root.setProperty("--row-pad", `${config.rowPad}px`);
-
-    els.heroTitle.textContent = config.heroTitle || DEFAULT_HERO_TITLE;
-    els.heroSubtitle.textContent = config.heroSubtitle || DEFAULT_HERO_SUBTITLE;
-  }
-
-  function syncVisualEditorInputs(config) {
-    els.veBg.value = config.bg;
-    els.veBgHex.textContent = config.bg.toUpperCase();
-    els.veAccent.value = config.accent;
-    els.veAccentHex.textContent = config.accent.toUpperCase();
-    els.veCard.value = config.card;
-    els.veCardHex.textContent = config.card.toUpperCase();
-    els.veText.value = config.text;
-    els.veTextHex.textContent = config.text.toUpperCase();
-
-    els.veFontDisplay.value = config.fontDisplay;
-    els.veFontBody.value = config.fontBody;
-
-    els.veRadius.value = String(config.radius);
-    els.veRadiusVal.textContent = `${config.radius}px`;
-    els.veDensity.value = String(config.rowPad);
-    els.veDensityVal.textContent = `${config.rowPad}px`;
-
-    els.veHeroTitle.value = config.heroTitle;
-    els.veHeroSubtitle.value = config.heroSubtitle;
-  }
-
-  function saveVisualConfig() {
-    localStorage.setItem(VISUAL_CONFIG_KEY, JSON.stringify(visualConfig));
-  }
-
-  function loadVisualConfig() {
-    const currentTheme = document.documentElement.getAttribute("data-theme") || "dark";
-    const baseColors = THEME_DEFAULTS[currentTheme] || THEME_DEFAULTS.dark;
-    const defaults = { ...DEFAULT_VISUAL_CONFIG, ...baseColors };
-
-    try {
-      const raw = localStorage.getItem(VISUAL_CONFIG_KEY);
-      if (raw) {
-        visualConfig = { ...defaults, ...JSON.parse(raw) };
-        applyVisualConfig(visualConfig);
-        syncVisualEditorInputs(visualConfig);
-        return;
-      }
-    } catch {
-      // Ignore invalid JSON
-    }
-
-    visualConfig = { ...defaults };
-    syncVisualEditorInputs(visualConfig);
-  }
-
-  function resetVisualConfig() {
-    localStorage.removeItem(VISUAL_CONFIG_KEY);
-    const root = document.documentElement.style;
-    [
-      "--bg",
-      "--accent",
-      "--surface",
-      "--text",
-      "--font-display",
-      "--font-body",
-      "--radius",
-      "--row-pad",
-    ].forEach((prop) => root.removeProperty(prop));
-
-    const currentTheme = document.documentElement.getAttribute("data-theme") || "dark";
-    const baseColors = THEME_DEFAULTS[currentTheme] || THEME_DEFAULTS.dark;
-    visualConfig = { ...DEFAULT_VISUAL_CONFIG, ...baseColors };
-
-    els.heroTitle.textContent = DEFAULT_HERO_TITLE;
-    els.heroSubtitle.textContent = DEFAULT_HERO_SUBTITLE;
-    syncVisualEditorInputs(visualConfig);
-  }
-
-  function toggleVisualEditor(forceOpen) {
-    const shouldOpen =
-      typeof forceOpen === "boolean" ? forceOpen : els.visualEditor.hidden;
-    els.visualEditor.hidden = !shouldOpen;
-    els.openEditorBtn.setAttribute("aria-expanded", String(shouldOpen));
-  }
-
   function updateThemeToggleLabel(theme) {
     els.themeToggle.textContent = theme === "dark" ? "[tema claro]" : "[tema escuro]";
   }
@@ -733,11 +582,6 @@
     document.documentElement.setAttribute("data-theme", next);
     localStorage.setItem(THEME_KEY, next);
     updateThemeToggleLabel(next);
-
-    if (!localStorage.getItem(VISUAL_CONFIG_KEY)) {
-      visualConfig = { ...visualConfig, ...THEME_DEFAULTS[next] };
-      syncVisualEditorInputs(visualConfig);
-    }
   }
 
   async function loadCatalog() {
@@ -792,50 +636,10 @@
         renderCatalog();
       });
     });
-
-    els.openEditorBtn.addEventListener("click", () => toggleVisualEditor());
-    els.closeEditorBtn.addEventListener("click", () => toggleVisualEditor(false));
-
-    const updateVisual = (patch) => {
-      visualConfig = { ...visualConfig, ...patch };
-      applyVisualConfig(visualConfig);
-      syncVisualEditorInputs(visualConfig);
-      saveVisualConfig();
-    };
-
-    els.veBg.addEventListener("input", (e) => updateVisual({ bg: e.target.value }));
-    els.veAccent.addEventListener("input", (e) => updateVisual({ accent: e.target.value }));
-    els.veCard.addEventListener("input", (e) => updateVisual({ card: e.target.value }));
-    els.veText.addEventListener("input", (e) => updateVisual({ text: e.target.value }));
-    els.veFontDisplay.addEventListener("change", (e) => updateVisual({ fontDisplay: e.target.value }));
-    els.veFontBody.addEventListener("change", (e) => updateVisual({ fontBody: e.target.value }));
-    els.veRadius.addEventListener("input", (e) => updateVisual({ radius: Number(e.target.value) }));
-    els.veDensity.addEventListener("input", (e) => updateVisual({ rowPad: Number(e.target.value) }));
-    els.veHeroTitle.addEventListener("input", (e) => updateVisual({ heroTitle: e.target.value }));
-    els.veHeroSubtitle.addEventListener("input", (e) => updateVisual({ heroSubtitle: e.target.value }));
-
-    els.veResetBtn.addEventListener("click", resetVisualConfig);
-
-    els.veCopyBtn.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(JSON.stringify(visualConfig, null, 2));
-        const original = els.veCopyBtn.textContent;
-        els.veCopyBtn.textContent = "Configuração copiada!";
-        setTimeout(() => {
-          els.veCopyBtn.textContent = original;
-        }, 1800);
-      } catch {
-        els.veCopyBtn.textContent = "Erro ao copiar";
-        setTimeout(() => {
-          els.veCopyBtn.textContent = "Copiar configuração (JSON)";
-        }, 1800);
-      }
-    });
   }
 
   initTheme();
   initEmailLinks();
-  loadVisualConfig();
   bindEvents();
   loadCatalog();
 })();

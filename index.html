@@ -37,13 +37,6 @@
           >[tema claro]</button>
           <button
             type="button"
-            id="open-editor-btn"
-            class="link-btn"
-            aria-expanded="false"
-            aria-controls="visual-editor"
-          >[personalizar]</button>
-          <button
-            type="button"
             id="open-timeline-btn"
             class="link-btn"
           >[timeline]</button>
@@ -159,114 +152,6 @@
       <div id="timeline-chart" class="tl-chart"></div>
     </div>
   </div>
-
-  <!-- Painel Lateral Retrátil: Editor Visual -->
-  <aside id="visual-editor" class="visual-editor" aria-label="Personalizar Visual" hidden>
-    <div class="ve-header">
-      <div>
-        <h2>Personalizar Visual</h2>
-        <p>Edite em tempo real</p>
-      </div>
-      <button type="button" id="close-editor-btn" class="link-btn" aria-label="Fechar editor visual">
-        [x]
-      </button>
-    </div>
-
-    <div class="ve-body">
-      <section class="ve-section">
-        <h3>Cores</h3>
-        <div class="ve-color-grid">
-          <label class="ve-color-item">
-            <span>Fundo</span>
-            <div class="ve-color-control">
-              <input type="color" id="ve-bg" value="#121212" />
-              <code id="ve-bg-hex">#121212</code>
-            </div>
-          </label>
-          <label class="ve-color-item">
-            <span>Links / Destaque</span>
-            <div class="ve-color-control">
-              <input type="color" id="ve-accent" value="#7ab8ff" />
-              <code id="ve-accent-hex">#7AB8FF</code>
-            </div>
-          </label>
-          <label class="ve-color-item">
-            <span>Superfície</span>
-            <div class="ve-color-control">
-              <input type="color" id="ve-card" value="#1a1a1a" />
-              <code id="ve-card-hex">#1A1A1A</code>
-            </div>
-          </label>
-          <label class="ve-color-item">
-            <span>Texto</span>
-            <div class="ve-color-control">
-              <input type="color" id="ve-text" value="#e6e6e6" />
-              <code id="ve-text-hex">#E6E6E6</code>
-            </div>
-          </label>
-        </div>
-      </section>
-
-      <section class="ve-section">
-        <h3>Tipografia</h3>
-        <div class="ve-field">
-          <label for="ve-font-display">Fonte dos títulos</label>
-          <select id="ve-font-display">
-            <option value='"JetBrains Mono", Consolas, monospace'>JetBrains Mono</option>
-            <option value='"Space Grotesk", system-ui, sans-serif'>Space Grotesk</option>
-            <option value='"Inter", system-ui, sans-serif'>Inter</option>
-            <option value='"Outfit", system-ui, sans-serif'>Outfit</option>
-            <option value='"Syne", system-ui, sans-serif'>Syne</option>
-          </select>
-        </div>
-        <div class="ve-field">
-          <label for="ve-font-body">Fonte da tabela / corpo</label>
-          <select id="ve-font-body">
-            <option value='"JetBrains Mono", Consolas, monospace'>JetBrains Mono</option>
-            <option value='"Inter", system-ui, sans-serif'>Inter</option>
-            <option value='"Space Grotesk", system-ui, sans-serif'>Space Grotesk</option>
-            <option value='"Outfit", system-ui, sans-serif'>Outfit</option>
-            <option value='"Syne", system-ui, sans-serif'>Syne</option>
-          </select>
-        </div>
-      </section>
-
-      <section class="ve-section">
-        <h3>Layout</h3>
-        <div class="ve-field">
-          <div class="ve-range-header">
-            <label for="ve-radius">Arredondamento</label>
-            <span id="ve-radius-val">0px</span>
-          </div>
-          <input type="range" id="ve-radius" min="0" max="16" step="2" value="0" />
-        </div>
-        <div class="ve-field">
-          <div class="ve-range-header">
-            <label for="ve-density">Espaçamento das linhas</label>
-            <span id="ve-density-val">10px</span>
-          </div>
-          <input type="range" id="ve-density" min="4" max="18" step="2" value="10" />
-        </div>
-      </section>
-
-      <section class="ve-section">
-        <h3>Textos do topo</h3>
-        <div class="ve-field">
-          <label for="ve-hero-title">Título do índice</label>
-          <input type="text" id="ve-hero-title" />
-        </div>
-        <div class="ve-field">
-          <label for="ve-hero-subtitle">Subtítulo</label>
-          <textarea id="ve-hero-subtitle" rows="2"></textarea>
-        </div>
-      </section>
-    </div>
-
-    <div class="ve-footer">
-      <button type="button" id="ve-copy-btn" class="btn-solid">Copiar configuração (JSON)</button>
-      <button type="button" id="ve-reset-btn" class="btn-outline">Resetar padrão</button>
-    </div>
-  </aside>
 
   <script src="./app.js" defer></script>
 </body>
