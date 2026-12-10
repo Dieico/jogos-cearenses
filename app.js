@@ -52,6 +52,12 @@
     downloadCsvBtn: document.getElementById("download-csv-btn"),
     emailSubmitLink: document.getElementById("email-submit-link"),
     footerEmailLink: document.getElementById("footer-email-link"),
+    contactModal: document.getElementById("contact-modal"),
+    contactEmailText: document.getElementById("contact-email-text"),
+    copyEmailBtn: document.getElementById("copy-email-btn"),
+    gameSubmitForm: document.getElementById("game-submit-form"),
+    gameSubmitBtn: document.getElementById("game-submit-btn"),
+    gameSubmitFeedback: document.getElementById("game-submit-feedback"),
 
     detailModal: document.getElementById("detail-modal"),
     detailCover: document.getElementById("detail-cover"),
@@ -110,21 +116,44 @@
   }
 
   function initEmailLinks() {
-    const subject = "Novo jogo - Jogos Cearenses";
+    const subject = "Novo jogo / Correção - Jogos Cearenses";
     const body = [
-      "Olá! Gostaria de sugerir um jogo para o diretório Jogos Cearenses:",
+      "Olá! Gostaria de enviar um jogo ou correção para o diretório Jogos Cearenses:",
       "",
       "Nome do jogo: ",
       "Estúdio / Dev: ",
       "Cidade (CE): ",
       "Ano: ",
-      "Status (Lançado / Em desenvolvimento / Demo / Game Jam): ",
+      "Status (Lançado / Em desenvolvimento / Demo / Game Jam / Nome do Edital): ",
       "Plataformas: ",
+      "Descrição / Sinopse: ",
+      "Links (Steam / Itch.io / Site): ",
     ].join("\n");
 
     const mailtoHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const gmailHref = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(CONTACT_EMAIL)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
     if (els.emailSubmitLink) els.emailSubmitLink.href = mailtoHref;
     if (els.footerEmailLink) els.footerEmailLink.href = mailtoHref;
+    if (els.contactEmailText) els.contactEmailText.textContent = CONTACT_EMAIL;
+    if (els.gmailComposeLink) els.gmailComposeLink.href = gmailHref;
+    if (els.mailtoFallbackLink) els.mailtoFallbackLink.href = mailtoHref;
+  }
+
+  function openContactModal() {
+    if (!els.contactModal) return;
+    els.contactModal.hidden = false;
+    document.body.style.overflow = "hidden";
+    const closeBtn = els.contactModal.querySelector("[data-close-contact]");
+    if (closeBtn) closeBtn.focus();
+  }
+
+  function closeContactModal() {
+    if (!els.contactModal) return;
+    els.contactModal.hidden = true;
+    if (els.detailModal.hidden && els.studioModal.hidden && els.aboutModal.hidden) {
+      document.body.style.overflow = "";
+    }
   }
 
   function updateStats(jogos) {
@@ -1041,22 +1070,7 @@
       tdLojas.textContent = "—";
     }
 
-    // Links (URLs em texto simples, não clicáveis)
-    const tdLinks = document.createElement("td");
-    tdLinks.className = "cell-links";
-    const urls = getLinksList(jogo.links);
-    if (urls.length > 0) {
-      urls.forEach((url) => {
-        const span = document.createElement("span");
-        span.className = "plain-url";
-        span.textContent = url;
-        tdLinks.appendChild(span);
-      });
-    } else {
-      tdLinks.textContent = "—";
-    }
-
-    tr.append(tdCapa, tdJogo, tdEstudio, tdCidade, tdAno, tdStatus, tdPlat, tdLojas, tdLinks);
+    tr.append(tdCapa, tdJogo, tdEstudio, tdCidade, tdAno, tdStatus, tdPlat, tdLojas);
     return tr;
   }
 
@@ -1070,7 +1084,7 @@
     if (sorted.length === 0) {
       const tr = document.createElement("tr");
       const td = document.createElement("td");
-      td.colSpan = 9;
+      td.colSpan = 8;
       td.className = "empty-row-cell";
       td.textContent = state.busca
         ? `Nenhum jogo encontrado para "${state.busca}".`
@@ -1246,11 +1260,74 @@
       }
     });
 
+    const handleOpenContact = (event) => {
+      event.preventDefault();
+      openContactModal();
+    };
+    if (els.emailSubmitLink) els.emailSubmitLink.addEventListener("click", handleOpenContact);
+    if (els.footerEmailLink) els.footerEmailLink.addEventListener("click", handleOpenContact);
+
+    if (els.contactModal) {
+      els.contactModal.addEventListener("click", (event) => {
+        if (event.target === els.contactModal || event.target.closest("[data-close-contact]")) {
+          closeContactModal();
+        }
+      });
+    }
+
+    if (els.copyEmailBtn) {
+      els.copyEmailBtn.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(CONTACT_EMAIL);
+          const original = els.copyEmailBtn.textContent;
+          els.copyEmailBtn.textContent = "Copiado!";
+          setTimeout(() => {
+            els.copyEmailBtn.textContent = original;
+          }, 1800);
+        } catch {
+          els.copyEmailBtn.textContent = "Selecione e copie";
+          setTimeout(() => {
+            els.copyEmailBtn.textContent = "[copiar e-mail]";
+          }, 2000);
+        }
+      });
+    }
+
+    if (els.gameSubmitForm) {
+      els.gameSubmitForm.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        if (!els.gameSubmitForm.reportValidity()) return;
+
+        els.gameSubmitBtn.disabled = true;
+        els.gameSubmitBtn.textContent = "Enviando...";
+        els.gameSubmitFeedback.textContent = "";
+
+        try {
+          const formData = new FormData(els.gameSubmitForm);
+          const response = await fetch(`https://formsubmit.co/ajax/${CONTACT_EMAIL}`, {
+            method: "POST",
+            headers: { Accept: "application/json" },
+            body: formData,
+          });
+          if (!response.ok) throw new Error(`HTTP ${response.status}`);
+          els.gameSubmitFeedback.textContent = "Enviado! Obrigado por contribuir.";
+          els.gameSubmitForm.reset();
+        } catch {
+          els.gameSubmitFeedback.textContent =
+            "Não foi possível enviar agora. Você pode mandar direto para contato@jogoscearenses.com.br.";
+        } finally {
+          els.gameSubmitBtn.disabled = false;
+          els.gameSubmitBtn.textContent = "Enviar jogo";
+        }
+      });
+    }
+
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape") {
         if (!els.detailModal.hidden) closeDetailModal();
         if (!els.studioModal.hidden) closeStudioModal();
         if (!els.aboutModal.hidden) closeAboutModal();
+        if (els.contactModal && !els.contactModal.hidden) closeContactModal();
       }
     });
 

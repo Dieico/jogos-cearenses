@@ -569,6 +569,89 @@ textarea:focus-visible {
   margin: 0;
 }
 
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.contact-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.65rem;
+}
+
+.cf-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.cf-full {
+  grid-column: 1 / -1;
+}
+
+.cf-field input,
+.cf-field textarea {
+  width: 100%;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.42rem 0.55rem;
+  font-size: 0.84rem;
+  color: var(--text);
+}
+
+.contact-form-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.cf-feedback {
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  color: var(--accent);
+}
+
+.contact-general {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.contact-general-label {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
+.contact-email-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.contact-email-box code {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+@media (max-width: 560px) {
+  .contact-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 .studio-games-list {
   padding: 0.9rem 1.1rem 1.2rem;
   display: flex;

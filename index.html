@@ -84,7 +84,7 @@
           id="email-submit-link"
           class="link-btn link-btn-accent"
           href="mailto:contato@jogoscearenses.com.br?subject=Jogos%20Cearenses"
-        >[enviar e-mail]</a>
+        >[enviar jogo / contato]</a>
       </p>
 
       <p class="dir-stats" aria-label="Resumo do diretório">
@@ -149,7 +149,6 @@
                   Lojas <span class="sort-indicator" aria-hidden="true"></span>
                 </button>
               </th>
-              <th scope="col">Links</th>
             </tr>
           </thead>
           <tbody id="catalog-tbody"></tbody>
@@ -172,7 +171,7 @@
           id="footer-email-link"
           class="link-btn link-btn-accent"
           href="mailto:contato@jogoscearenses.com.br?subject=Jogos%20Cearenses"
-        >[enviar e-mail]</a>
+        >[enviar jogo / contato]</a>
       </span>
     </footer>
   </div>
@@ -208,6 +207,87 @@
         <div id="detail-links-wrap" class="detail-links-wrap">
           <strong>Links:</strong>
           <span id="detail-links" class="detail-links"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Enviar Jogo / Contato -->
+  <div id="contact-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog modal-about" role="dialog" aria-modal="true" aria-labelledby="contact-title">
+      <div class="tl-header">
+        <div>
+          <h2 id="contact-title">Enviar jogo / Contato</h2>
+          <p class="tl-subtitle">Sugira um jogo cearense direto por aqui</p>
+        </div>
+        <button type="button" class="modal-close-inline" data-close-contact aria-label="Fechar contato">
+          [x]
+        </button>
+      </div>
+      <div class="about-body">
+        <form
+          id="game-submit-form"
+          class="contact-form"
+          action="https://formsubmit.co/contato@jogoscearenses.com.br"
+          method="POST"
+        >
+          <input type="hidden" name="_subject" value="Novo jogo enviado - Jogos Cearenses" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
+
+          <div class="contact-form-grid">
+            <label class="cf-field">
+              <span>Nome do jogo *</span>
+              <input type="text" name="Nome do jogo" required placeholder="Ex: Lendas do Sertão" />
+            </label>
+            <label class="cf-field">
+              <span>Estúdio / Dev *</span>
+              <input type="text" name="Estúdio / Dev" required placeholder="Ex: Sol & Pixel" />
+            </label>
+            <label class="cf-field">
+              <span>Cidade (CE)</span>
+              <input type="text" name="Cidade (CE)" value="Fortaleza" />
+            </label>
+            <label class="cf-field">
+              <span>Ano</span>
+              <input type="text" name="Ano" placeholder="Ex: 2026" />
+            </label>
+            <label class="cf-field">
+              <span>Status ou Nome do Edital</span>
+              <input type="text" name="Status ou Edital" placeholder="Ex: Lançado, Demo, Game Jam, Edital..." />
+            </label>
+            <label class="cf-field">
+              <span>Plataformas</span>
+              <input type="text" name="Plataformas" placeholder="Ex: PC, Web, Mobile" />
+            </label>
+            <label class="cf-field cf-full">
+              <span>Link da imagem da capa</span>
+              <input type="url" name="capa" placeholder="https://..." />
+            </label>
+            <label class="cf-field cf-full">
+              <span>Links do jogo (Steam, Itch.io, Site, Instagram — um por linha)</span>
+              <textarea name="links" rows="3" placeholder="https://store.steampowered.com/...&#10;https://estudio.itch.io/jogo"></textarea>
+            </label>
+            <label class="cf-field cf-full">
+              <span>Descrição / Sinopse</span>
+              <textarea name="Descrição / Sinopse" rows="3" placeholder="Conte um pouco sobre o jogo..."></textarea>
+            </label>
+          </div>
+
+          <div class="contact-form-footer">
+            <button type="submit" id="game-submit-btn" class="btn-solid">Enviar jogo</button>
+            <span id="game-submit-feedback" class="cf-feedback" aria-live="polite"></span>
+          </div>
+        </form>
+
+        <hr class="dir-hr" />
+
+        <div class="contact-general">
+          <p class="contact-general-label">Dúvidas, correções ou contatos gerais:</p>
+          <div class="contact-email-box">
+            <code id="contact-email-text">contato@jogoscearenses.com.br</code>
+            <button type="button" id="copy-email-btn" class="btn-outline">[copiar e-mail]</button>
+          </div>
         </div>
       </div>
     </div>
