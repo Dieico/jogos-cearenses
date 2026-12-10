@@ -184,7 +184,7 @@
       "estudio": "Studio Bravika",
       "cidade": "Fortaleza",
       "ano": 2024,
-      "status": "Lançado",
+      "status": "Lei Paulo Gustavo (Secult CE)",
       "generos": [
         "Puzzle",
         "Educativo"
@@ -208,7 +208,7 @@
       "estudio": "Studio Bravika",
       "cidade": "Fortaleza",
       "ano": 2024,
-      "status": "Lançado",
+      "status": "Lei Paulo Gustavo (Secult CE)",
       "generos": [
         "Ação",
         "Shoot 'em up",
@@ -233,7 +233,7 @@
       "estudio": "Studio Bravika",
       "cidade": "Fortaleza",
       "ano": 2024,
-      "status": "Demo",
+      "status": "Lei Paulo Gustavo (Secult CE)",
       "generos": [
         "Aventura",
         "Plataforma"
@@ -316,12 +316,10 @@
         "MSX"
       ],
       "sinopse": "Marco histórico da indústria cearense de jogos, desenvolvido em Fortaleza para computadores MSX em disquete de 5 1/4. Nessa aventura gráfica inspirada em Indiana Jones, o explorador Ed Ventura resolve enigmas e manipula objetos em busca da taça lendária.",
-      "capa": "https://bojoga.com.br/files/2012/03/home-site-1.jpg",
+      "capa": "https://bojoga.com.br/wp-content/uploads/sites/8/2021/01/taca-1.jpg",
       "cor_destaque": "#B5838D",
       "links": {
-        "steam": "",
-        "itch": "",
-        "site": "https://bojoga.com.br"
+        "site": "https://bojoga.com.br/artigos/retroplay/computadores/a-taca-magica-pisc-1990/"
       }
     },
     {
@@ -432,11 +430,9 @@
         "Android"
       ],
       "sinopse": "Jogo voltado ao público infantojuvenil inspirado em simuladores de pets virtuais, originado em projetos da Escola Porto Iracema das Artes e desenvolvido com o Instituto Bojogá para incentivar cuidados e cidadania.",
-      "capa": "https://bojoga.com.br/files/2012/03/home-site-1.jpg",
+      "capa": "https://bojoga.com.br/wp-content/uploads/sites/8/2025/05/Patrulha-Pet-H.jpg",
       "cor_destaque": "#52B788",
       "links": {
-        "steam": "",
-        "itch": "",
         "site": "https://bojoga.com.br/solucoes/produtos/patrulha-pet/"
       }
     },
@@ -459,9 +455,7 @@
       "capa": "https://bojoga.com.br/files/2012/03/home-site-1.jpg",
       "cor_destaque": "#4895EF",
       "links": {
-        "steam": "",
-        "itch": "",
-        "site": "https://bojoga.com.br"
+        "site": "https://bojoga.com.br/solucoes/produtos/gametrunfo-quest/"
       }
     },
     {
