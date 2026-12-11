@@ -25,7 +25,7 @@
         "site": ""
       },
       "data_lancamento": "10 set. 2026",
-      "financiamento": ""
+      "contexto": ""
     },
     {
       "id": "muse",
@@ -51,7 +51,7 @@
         "site": ""
       },
       "data_lancamento": "Em breve",
-      "financiamento": ""
+      "contexto": ""
     },
     {
       "id": "stellar-howl-galactic-repairs",
@@ -76,7 +76,7 @@
         "site": ""
       },
       "data_lancamento": "Em breve",
-      "financiamento": ""
+      "contexto": ""
     },
     {
       "id": "85top-traffic-madness",
@@ -102,7 +102,7 @@
         "site": ""
       },
       "data_lancamento": "Por anunciar",
-      "financiamento": ""
+      "contexto": ""
     },
     {
       "id": "empty-heaven-liminal-dream",
@@ -128,7 +128,7 @@
         "site": ""
       },
       "data_lancamento": "Por anunciar",
-      "financiamento": ""
+      "contexto": ""
     },
     {
       "id": "vem-exu",
@@ -154,7 +154,7 @@
         "site": ""
       },
       "data_lancamento": "1.º trimestre de 2027",
-      "financiamento": ""
+      "contexto": ""
     },
     {
       "id": "pontos-culturais-fortaleza",
@@ -179,8 +179,8 @@
         "itch": "https://studiobravika.itch.io/pontos-culturais-capitulo-fortaleza",
         "site": ""
       },
-      "financiamento": "Lei Paulo Gustavo (Secult CE, 2023)",
-      "data_lancamento": "Jan 15, 2026"
+      "data_lancamento": "Jan 15, 2026",
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
     },
     {
       "id": "herois-do-ceara",
@@ -206,8 +206,8 @@
         "itch": "https://studiobravika.itch.io/heroisdoceara",
         "site": ""
       },
-      "financiamento": "Lei Paulo Gustavo (Secult CE, 2023)",
-      "data_lancamento": "Aug 29, 2025"
+      "data_lancamento": "Aug 29, 2025",
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
     },
     {
       "id": "bode-ioio-a-aventura",
@@ -232,8 +232,8 @@
         "itch": "https://studiobravika.itch.io/bode-io-io-a-aventura",
         "site": ""
       },
-      "financiamento": "Lei Paulo Gustavo (Secult CE, 2023)",
-      "data_lancamento": "Jan 15, 2026"
+      "data_lancamento": "Jan 15, 2026",
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
     },
     {
       "id": "cordels-and-spells",
@@ -259,7 +259,7 @@
         "site": ""
       },
       "data_lancamento": "9 set. 2026",
-      "financiamento": ""
+      "contexto": ""
     },
     {
       "id": "farm-break",
@@ -285,7 +285,7 @@
         "site": ""
       },
       "data_lancamento": "2027",
-      "financiamento": ""
+      "contexto": ""
     },
     {
       "id": "a-taca-magica",
@@ -307,7 +307,7 @@
       "links": {
         "site": "https://bojoga.com.br/artigos/retroplay/computadores/a-taca-magica-pisc-1990/"
       },
-      "financiamento": ""
+      "contexto": ""
     },
     {
       "id": "buxim-chei",
@@ -331,8 +331,8 @@
         "itch": "https://rastrolabs.itch.io/buxin-chei",
         "site": ""
       },
-      "financiamento": "",
-      "data_lancamento": "Jan 27, 2025"
+      "data_lancamento": "Jan 27, 2025",
+      "contexto": ""
     },
     {
       "id": "cage-alone-with-you",
@@ -356,8 +356,8 @@
         "itch": "https://l-duck-studio.itch.io/cage-alone-with-you",
         "site": ""
       },
-      "financiamento": "",
-      "data_lancamento": "Aug 10, 2025"
+      "data_lancamento": "Aug 10, 2025",
+      "contexto": ""
     },
     {
       "id": "project-1bit",
@@ -381,7 +381,7 @@
         "itch": "",
         "site": ""
       },
-      "financiamento": ""
+      "contexto": ""
     },
     {
       "id": "patrulha-pet",
@@ -405,8 +405,8 @@
         "site": "https://bojoga.com.br/solucoes/produtos/patrulha-pet/",
         "itch": "https://bojoga.itch.io/patrulha-pet"
       },
-      "financiamento": "Lei Paulo Gustavo (Secult CE, 2023)",
-      "data_lancamento": "Jun 28, 2025"
+      "data_lancamento": "Jun 28, 2025",
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
     },
     {
       "id": "gametrunfo-quest",
@@ -429,7 +429,7 @@
       "links": {
         "site": "https://bojoga.com.br/solucoes/produtos/gametrunfo-quest/"
       },
-      "financiamento": ""
+      "contexto": ""
     },
     {
       "id": "river-attack",
@@ -454,7 +454,7 @@
         "steam": "https://store.steampowered.com/app/1415630/"
       },
       "data_lancamento": "23 out. 2020",
-      "financiamento": ""
+      "contexto": ""
     },
     {
       "id": "dragon-mission",
@@ -477,7 +477,7 @@
         "steam": "https://store.steampowered.com/app/1479540/"
       },
       "data_lancamento": "21 jan. 2021",
-      "financiamento": ""
+      "contexto": ""
     },
     {
       "id": "teodoro",
@@ -500,7 +500,7 @@
         "steam": "https://store.steampowered.com/app/1482130/"
       },
       "data_lancamento": "7 mar. 2021",
-      "financiamento": ""
+      "contexto": ""
     },
     {
       "id": "hamster-on-rails",
@@ -526,7 +526,7 @@
         "site": "https://dxgameworks.com/game/hamster-on-rails"
       },
       "data_lancamento": "26 out. 2023",
-      "financiamento": ""
+      "contexto": ""
     },
     {
       "id": "the-alchemist-shop-an-apprentice-s-life",
@@ -550,7 +550,7 @@
         "site": "https://www.lumoentertainment.com/game/the-alchemist-shop"
       },
       "data_lancamento": "22 ago. 2022",
-      "financiamento": ""
+      "contexto": ""
     },
     {
       "id": "cupid-nonogram",
@@ -575,7 +575,7 @@
         "site": "http://supernova.games/"
       },
       "data_lancamento": "19 nov. 2021",
-      "financiamento": ""
+      "contexto": ""
     },
     {
       "id": "box-s-dream",
@@ -599,7 +599,7 @@
         "steam": "https://store.steampowered.com/app/1837630/"
       },
       "data_lancamento": "14 jan. 2022",
-      "financiamento": ""
+      "contexto": ""
     },
     {
       "id": "arsene-bomber-cosmic",
@@ -623,7 +623,7 @@
         "steam": "https://store.steampowered.com/app/2792270/"
       },
       "data_lancamento": "8 abr. 2024",
-      "financiamento": ""
+      "contexto": ""
     },
     {
       "id": "don-t-stop-looking",
@@ -648,7 +648,7 @@
         "steam": "https://store.steampowered.com/app/3151880/"
       },
       "data_lancamento": "Em breve",
-      "financiamento": ""
+      "contexto": ""
     },
     {
       "id": "high-five",
@@ -669,7 +669,7 @@
       "links": {
         "google_play": "https://play.google.com/store/apps/details?id=com.AstrumGames.HighFive"
       },
-      "financiamento": ""
+      "contexto": ""
     },
     {
       "id": "meu-dinheiro-meu-negocio",
@@ -690,8 +690,8 @@
       "links": {
         "google_play": "https://play.google.com/store/apps/details?id=com.gameplanja.meudinheiromeunegocio"
       },
-      "financiamento": "",
-      "data_lancamento": "7 fev. 2022"
+      "data_lancamento": "7 fev. 2022",
+      "contexto": ""
     },
     {
       "id": "cats-solary",
@@ -713,8 +713,8 @@
       "links": {
         "itch": "https://action5.itch.io/cats-solary"
       },
-      "financiamento": "",
-      "data_lancamento": "Oct 22, 2023"
+      "data_lancamento": "Oct 22, 2023",
+      "contexto": ""
     },
     {
       "id": "sale-away",
@@ -736,8 +736,8 @@
       "links": {
         "itch": "https://adonaidio.itch.io/sale-away"
       },
-      "financiamento": "",
-      "data_lancamento": "May 17, 2023"
+      "data_lancamento": "May 17, 2023",
+      "contexto": ""
     },
     {
       "id": "quintaanoite",
@@ -759,8 +759,8 @@
       "links": {
         "itch": "https://alexandersheep.itch.io/quintaanoite"
       },
-      "financiamento": "",
-      "data_lancamento": "3 fev. 2022"
+      "data_lancamento": "3 fev. 2022",
+      "contexto": ""
     },
     {
       "id": "dungeon-unleashed",
@@ -782,8 +782,8 @@
       "links": {
         "itch": "https://amazing-block.itch.io/dungeon-unleashed"
       },
-      "financiamento": "",
-      "data_lancamento": "Nov 12, 2021"
+      "data_lancamento": "Nov 12, 2021",
+      "contexto": ""
     },
     {
       "id": "cara-nova-ja",
@@ -805,8 +805,8 @@
       "links": {
         "itch": "https://cururugames.itch.io/cara-nova-ja"
       },
-      "financiamento": "",
-      "data_lancamento": "Feb 01, 2026"
+      "data_lancamento": "Feb 01, 2026",
+      "contexto": ""
     },
     {
       "id": "astercys",
@@ -828,8 +828,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/astercys"
       },
-      "financiamento": "",
-      "data_lancamento": "Jan 28, 2024"
+      "data_lancamento": "Jan 28, 2024",
+      "contexto": ""
     },
     {
       "id": "tomatotal",
@@ -851,8 +851,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/tomatotal"
       },
-      "financiamento": "",
-      "data_lancamento": "Oct 22, 2023"
+      "data_lancamento": "Oct 22, 2023",
+      "contexto": ""
     },
     {
       "id": "block-on-block",
@@ -874,8 +874,8 @@
       "links": {
         "itch": "https://erizon18.itch.io/block-on-block"
       },
-      "financiamento": "",
-      "data_lancamento": "Aug 20, 2024"
+      "data_lancamento": "Aug 20, 2024",
+      "contexto": ""
     },
     {
       "id": "spaceinspector",
@@ -897,8 +897,8 @@
       "links": {
         "itch": "https://erizon18.itch.io/spaceinspector"
       },
-      "financiamento": "",
-      "data_lancamento": "Oct 23, 2023"
+      "data_lancamento": "Oct 23, 2023",
+      "contexto": ""
     },
     {
       "id": "merge-clean",
@@ -920,8 +920,8 @@
       "links": {
         "itch": "https://gabriel-pereira-dev.itch.io/merge-clean"
       },
-      "financiamento": "",
-      "data_lancamento": "Oct 23, 2023"
+      "data_lancamento": "Oct 23, 2023",
+      "contexto": ""
     },
     {
       "id": "tower-shield",
@@ -943,8 +943,8 @@
       "links": {
         "itch": "https://gustavorochadev.itch.io/tower-shield"
       },
-      "financiamento": "",
-      "data_lancamento": "Oct 23, 2023"
+      "data_lancamento": "Oct 23, 2023",
+      "contexto": ""
     },
     {
       "id": "adon",
@@ -952,7 +952,7 @@
       "estudio": "IGDA Fortaleza, Hangetsu Studio, Riibaisu, leogolas, LoboGuarah",
       "cidade": "Fortaleza",
       "ano": 2023,
-      "status": "Game Jam",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -966,8 +966,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/adon"
       },
-      "financiamento": "IGDA Fortaleza (Game Jam) 2023",
-      "data_lancamento": "Aug 09, 2023"
+      "data_lancamento": "Aug 09, 2023",
+      "contexto": "IGDA Fortaleza (Game Jam) 2023"
     },
     {
       "id": "aeternum-agonia",
@@ -975,7 +975,7 @@
       "estudio": "IGDA Fortaleza, GabrielRG, KaimPG, P5pixel, renanhonorato",
       "cidade": "Fortaleza",
       "ano": 2024,
-      "status": "Game Jam",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -989,8 +989,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/aeternum-agonia"
       },
-      "financiamento": "IGDA Fortaleza (Game Jam) 2024",
-      "data_lancamento": "Aug 03, 2024"
+      "data_lancamento": "Aug 03, 2024",
+      "contexto": "IGDA Fortaleza (Game Jam) 2024"
     },
     {
       "id": "all-hail-the-lich",
@@ -998,7 +998,7 @@
       "estudio": "IGDA Fortaleza, Daniel \"Savu\", Ednar Pinho, mangetsuZ, Deep One Games",
       "cidade": "Fortaleza",
       "ano": 2024,
-      "status": "Game Jam",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -1012,8 +1012,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/all-hail-the-lich"
       },
-      "financiamento": "IGDA Fortaleza (Game Jam) 2024",
-      "data_lancamento": "Aug 03, 2024"
+      "data_lancamento": "Aug 03, 2024",
+      "contexto": "IGDA Fortaleza (Game Jam) 2024"
     },
     {
       "id": "analog-tale",
@@ -1021,7 +1021,7 @@
       "estudio": "IGDA Fortaleza, Bisdante, MichelMiron, LoboGuarah",
       "cidade": "Fortaleza",
       "ano": 2023,
-      "status": "Game Jam",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -1035,8 +1035,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/analog-tale"
       },
-      "financiamento": "IGDA Fortaleza (Game Jam) 2023",
-      "data_lancamento": "Apr 08, 2023"
+      "data_lancamento": "Apr 08, 2023",
+      "contexto": "IGDA Fortaleza (Game Jam) 2023"
     },
     {
       "id": "battle-beetle",
@@ -1044,7 +1044,7 @@
       "estudio": "IGDA Fortaleza, ingryd;), Luska, Raptorey, LoboGuarah",
       "cidade": "Fortaleza",
       "ano": 2024,
-      "status": "Game Jam",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -1058,8 +1058,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/battle-beetle"
       },
-      "financiamento": "IGDA Fortaleza (Game Jam) 2024",
-      "data_lancamento": "Apr 06, 2024"
+      "data_lancamento": "Apr 06, 2024",
+      "contexto": "IGDA Fortaleza (Game Jam) 2024"
     },
     {
       "id": "bus-experience",
@@ -1067,7 +1067,7 @@
       "estudio": "IGDA Fortaleza, LucasTursi, Felithius, AdonaiDiogenes",
       "cidade": "Fortaleza",
       "ano": 2023,
-      "status": "Game Jam",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -1081,8 +1081,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/bus-experience"
       },
-      "financiamento": "IGDA Fortaleza (Game Jam) 2023",
-      "data_lancamento": "Aug 12, 2023"
+      "data_lancamento": "Aug 12, 2023",
+      "contexto": "IGDA Fortaleza (Game Jam) 2023"
     },
     {
       "id": "cell-swarm",
@@ -1090,7 +1090,7 @@
       "estudio": "IGDA Fortaleza, Wlad, Erick Gomes, LoboGuarah, Ednar Pinho, GabrielRG, AdonaiDiogenes",
       "cidade": "Fortaleza",
       "ano": 2024,
-      "status": "Game Jam",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -1104,8 +1104,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/cell-swarm"
       },
-      "financiamento": "IGDA Fortaleza (Game Jam) 2024",
-      "data_lancamento": "Apr 05, 2024"
+      "data_lancamento": "Apr 05, 2024",
+      "contexto": "IGDA Fortaleza (Game Jam) 2024"
     },
     {
       "id": "cyberluz",
@@ -1113,7 +1113,7 @@
       "estudio": "IGDA Fortaleza, Chris Mendes",
       "cidade": "Fortaleza",
       "ano": 2023,
-      "status": "Game Jam",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -1127,8 +1127,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/cyberluz"
       },
-      "financiamento": "IGDA Fortaleza (Game Jam) 2023",
-      "data_lancamento": "Mar 05, 2023"
+      "data_lancamento": "Mar 05, 2023",
+      "contexto": "IGDA Fortaleza (Game Jam) 2023"
     },
     {
       "id": "cybertoothy-adventures",
@@ -1136,7 +1136,7 @@
       "estudio": "IGDA Fortaleza, Wesley Costa | Game Artist, LoboGuarah",
       "cidade": "Fortaleza",
       "ano": 2023,
-      "status": "Game Jam",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -1150,8 +1150,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/cybertoothy-adventures"
       },
-      "financiamento": "IGDA Fortaleza (Game Jam) 2023",
-      "data_lancamento": "Aug 12, 2023"
+      "data_lancamento": "Aug 12, 2023",
+      "contexto": "IGDA Fortaleza (Game Jam) 2023"
     },
     {
       "id": "festa-em-grupo",
@@ -1159,7 +1159,7 @@
       "estudio": "IGDA Fortaleza, mangetsuZ, LoboGuarah, jneto_94, pepe2709",
       "cidade": "Fortaleza",
       "ano": 2023,
-      "status": "Game Jam",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -1173,8 +1173,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/festa-em-grupo"
       },
-      "financiamento": "IGDA Fortaleza (Game Jam) 2023",
-      "data_lancamento": "Mar 03, 2023"
+      "data_lancamento": "Mar 03, 2023",
+      "contexto": "IGDA Fortaleza (Game Jam) 2023"
     },
     {
       "id": "horror-in-whitechapel",
@@ -1182,7 +1182,7 @@
       "estudio": "IGDA Fortaleza, Douglas Silva, Pedro Gustavo (pgzim), leogolas",
       "cidade": "Fortaleza",
       "ano": 2023,
-      "status": "Game Jam",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -1196,8 +1196,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/horror-in-whitechapel"
       },
-      "financiamento": "IGDA Fortaleza (Game Jam) 2023",
-      "data_lancamento": "Oct 27, 2023"
+      "data_lancamento": "Oct 27, 2023",
+      "contexto": "IGDA Fortaleza (Game Jam) 2023"
     },
     {
       "id": "manima",
@@ -1205,7 +1205,7 @@
       "estudio": "IGDA Fortaleza, DarkThorn94, Joaomelov",
       "cidade": "Fortaleza",
       "ano": 2023,
-      "status": "Game Jam",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -1219,8 +1219,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/manima"
       },
-      "financiamento": "IGDA Fortaleza (Game Jam) 2023",
-      "data_lancamento": "Aug 12, 2023"
+      "data_lancamento": "Aug 12, 2023",
+      "contexto": "IGDA Fortaleza (Game Jam) 2023"
     },
     {
       "id": "medonho",
@@ -1228,7 +1228,7 @@
       "estudio": "IGDA Fortaleza, phae, renanhonorato",
       "cidade": "Fortaleza",
       "ano": 2024,
-      "status": "Game Jam",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -1242,8 +1242,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/medonho"
       },
-      "financiamento": "IGDA Fortaleza (Game Jam) 2024",
-      "data_lancamento": "Apr 06, 2024"
+      "data_lancamento": "Apr 06, 2024",
+      "contexto": "IGDA Fortaleza (Game Jam) 2024"
     },
     {
       "id": "project-market",
@@ -1251,7 +1251,7 @@
       "estudio": "IGDA Fortaleza, Erick Gomes, mangetsuZ, Dlira, LoboGuarah",
       "cidade": "Fortaleza",
       "ano": 2023,
-      "status": "Game Jam",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -1265,8 +1265,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/project-market"
       },
-      "financiamento": "IGDA Fortaleza (Game Jam) 2023",
-      "data_lancamento": "Aug 09, 2023"
+      "data_lancamento": "Aug 09, 2023",
+      "contexto": "IGDA Fortaleza (Game Jam) 2023"
     },
     {
       "id": "sanctuary",
@@ -1274,7 +1274,7 @@
       "estudio": "IGDA Fortaleza, Ednar Pinho, Raptorey, phae, Luska, André Theophilo",
       "cidade": "Fortaleza",
       "ano": 2024,
-      "status": "Game Jam",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -1288,8 +1288,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/sanctuary"
       },
-      "financiamento": "IGDA Fortaleza (Game Jam) 2024",
-      "data_lancamento": "Aug 03, 2024"
+      "data_lancamento": "Aug 03, 2024",
+      "contexto": "IGDA Fortaleza (Game Jam) 2024"
     },
     {
       "id": "shaman-heart",
@@ -1297,7 +1297,7 @@
       "estudio": "IGDA Fortaleza, De.ni.lo",
       "cidade": "Fortaleza",
       "ano": 2023,
-      "status": "Game Jam",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -1311,8 +1311,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/shaman-heart"
       },
-      "financiamento": "IGDA Fortaleza (Game Jam) 2023",
-      "data_lancamento": "Oct 28, 2023"
+      "data_lancamento": "Oct 28, 2023",
+      "contexto": "IGDA Fortaleza (Game Jam) 2023"
     },
     {
       "id": "sliding",
@@ -1320,7 +1320,7 @@
       "estudio": "IGDA Fortaleza, mangetsuZ, Wesley Costa | Game Artist, Erick Gomes, LoboGuarah",
       "cidade": "Fortaleza",
       "ano": 2023,
-      "status": "Game Jam",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -1334,8 +1334,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/sliding"
       },
-      "financiamento": "IGDA Fortaleza (Game Jam) 2023",
-      "data_lancamento": "Oct 27, 2023"
+      "data_lancamento": "Oct 27, 2023",
+      "contexto": "IGDA Fortaleza (Game Jam) 2023"
     },
     {
       "id": "space-opera",
@@ -1343,7 +1343,7 @@
       "estudio": "IGDA Fortaleza, Hangetsu Studio, MichelMiron, novoverso",
       "cidade": "Fortaleza",
       "ano": 2023,
-      "status": "Game Jam",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -1357,8 +1357,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/space-opera"
       },
-      "financiamento": "IGDA Fortaleza (Game Jam) 2023",
-      "data_lancamento": "May 08, 2023"
+      "data_lancamento": "May 08, 2023",
+      "contexto": "IGDA Fortaleza (Game Jam) 2023"
     },
     {
       "id": "square-wiser",
@@ -1366,7 +1366,7 @@
       "estudio": "IGDA Fortaleza, jneto_94, Riibaisu, LoboGuarah",
       "cidade": "Fortaleza",
       "ano": 2023,
-      "status": "Game Jam",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -1380,8 +1380,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/square-wiser"
       },
-      "financiamento": "IGDA Fortaleza (Game Jam) 2023",
-      "data_lancamento": "May 02, 2023"
+      "data_lancamento": "May 02, 2023",
+      "contexto": "IGDA Fortaleza (Game Jam) 2023"
     },
     {
       "id": "sukeban-sisters",
@@ -1389,7 +1389,7 @@
       "estudio": "IGDA Fortaleza, Daniel \"Savu\", LoboGuarah, sof_tales, Felithius, Joaomelov, Tassi",
       "cidade": "Fortaleza",
       "ano": 2024,
-      "status": "Game Jam",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -1403,8 +1403,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/sukeban-sisters"
       },
-      "financiamento": "IGDA Fortaleza (Game Jam) 2024",
-      "data_lancamento": "Mar 31, 2024"
+      "data_lancamento": "Mar 31, 2024",
+      "contexto": "IGDA Fortaleza (Game Jam) 2024"
     },
     {
       "id": "zipzaprun",
@@ -1426,8 +1426,8 @@
       "links": {
         "itch": "https://impietuoso.itch.io/zipzaprun"
       },
-      "financiamento": "",
-      "data_lancamento": "Oct 23, 2023"
+      "data_lancamento": "Oct 23, 2023",
+      "contexto": ""
     },
     {
       "id": "memorias",
@@ -1449,8 +1449,8 @@
       "links": {
         "itch": "https://jeffersonjales.itch.io/memorias"
       },
-      "financiamento": "",
-      "data_lancamento": "Apr 03, 2020"
+      "data_lancamento": "Apr 03, 2020",
+      "contexto": ""
     },
     {
       "id": "fena-tactical-operations",
@@ -1472,8 +1472,8 @@
       "links": {
         "itch": "https://loboguarah.itch.io/fena-tactical-operations"
       },
-      "financiamento": "",
-      "data_lancamento": "Jan 04, 2026"
+      "data_lancamento": "Jan 04, 2026",
+      "contexto": ""
     },
     {
       "id": "nozama-cafe",
@@ -1495,8 +1495,8 @@
       "links": {
         "itch": "https://loboguarah.itch.io/nozama-cafe"
       },
-      "financiamento": "",
-      "data_lancamento": "Oct 23, 2023"
+      "data_lancamento": "Oct 23, 2023",
+      "contexto": ""
     },
     {
       "id": "queen-slayer",
@@ -1518,8 +1518,8 @@
       "links": {
         "itch": "https://loboguarah.itch.io/queen-slayer"
       },
-      "financiamento": "",
-      "data_lancamento": "Mar 01, 2024"
+      "data_lancamento": "Mar 01, 2024",
+      "contexto": ""
     },
     {
       "id": "lilfella",
@@ -1541,8 +1541,8 @@
       "links": {
         "itch": "https://luruska.itch.io/lilfella"
       },
-      "financiamento": "",
-      "data_lancamento": "Dec 27, 2024"
+      "data_lancamento": "Dec 27, 2024",
+      "contexto": ""
     },
     {
       "id": "haroldjam-2024",
@@ -1550,7 +1550,7 @@
       "estudio": "Nate The Bard",
       "cidade": "Fortaleza",
       "ano": 2024,
-      "status": "Game Jam",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -1564,8 +1564,8 @@
       "links": {
         "itch": "https://nate-the-bard.itch.io/haroldjam-2024"
       },
-      "financiamento": "",
-      "data_lancamento": "Jun 29, 2024"
+      "data_lancamento": "Jun 29, 2024",
+      "contexto": ""
     },
     {
       "id": "red-reality",
@@ -1587,8 +1587,8 @@
       "links": {
         "itch": "https://tharlless.itch.io/red-reality"
       },
-      "financiamento": "",
-      "data_lancamento": "Feb 07, 2023"
+      "data_lancamento": "Feb 07, 2023",
+      "contexto": ""
     },
     {
       "id": "nostalgic-lane",
@@ -1610,8 +1610,8 @@
       "links": {
         "itch": "https://tim-p.itch.io/nostalgic-lane"
       },
-      "financiamento": "",
-      "data_lancamento": "Jul 04, 2023"
+      "data_lancamento": "Jul 04, 2023",
+      "contexto": ""
     },
     {
       "id": "gatos-de-rua",
@@ -1633,8 +1633,8 @@
       "links": {
         "itch": "https://rebuild-studio.itch.io/gatos-de-rua"
       },
-      "financiamento": "Lei Paulo Gustavo (Secult CE, 2023)",
-      "data_lancamento": "Oct 27, 2025"
+      "data_lancamento": "Oct 27, 2025",
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
     },
     {
       "id": "qg-queer-the-game",
@@ -1656,8 +1656,8 @@
       "links": {
         "itch": "https://rebuild-studio.itch.io/qgqueer"
       },
-      "financiamento": "Política Nacional Aldir Blanc de Fomento à Cultura 2024",
-      "data_lancamento": "Jul 01, 2026"
+      "data_lancamento": "Jul 01, 2026",
+      "contexto": "Política Nacional Aldir Blanc de Fomento à Cultura 2024"
     },
     {
       "id": "sertania",
@@ -1678,8 +1678,8 @@
       "links": {
         "itch": "https://rebuild-studio.itch.io/sertania"
       },
-      "financiamento": "Lei Paulo Gustavo (Secult CE, 2023)",
-      "data_lancamento": "Oct 27, 2025"
+      "data_lancamento": "Oct 27, 2025",
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
     },
     {
       "id": "astercys-holandajam-winner",
@@ -1701,8 +1701,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/astercysprototype"
       },
-      "financiamento": "",
-      "data_lancamento": "May 21, 2023"
+      "data_lancamento": "May 21, 2023",
+      "contexto": ""
     },
     {
       "id": "augustin-pistol-lowpoly",
@@ -1724,8 +1724,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/augustin-pistol-lowpoly"
       },
-      "financiamento": "",
-      "data_lancamento": "Feb 22, 2026"
+      "data_lancamento": "Feb 22, 2026",
+      "contexto": ""
     },
     {
       "id": "avoren",
@@ -1747,8 +1747,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/avoren"
       },
-      "financiamento": "",
-      "data_lancamento": "Dec 29, 2024"
+      "data_lancamento": "Dec 29, 2024",
+      "contexto": ""
     },
     {
       "id": "cucurucu",
@@ -1770,8 +1770,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/cucurucu"
       },
-      "financiamento": "",
-      "data_lancamento": "Mar 21, 2025"
+      "data_lancamento": "Mar 21, 2025",
+      "contexto": ""
     },
     {
       "id": "cyles",
@@ -1793,8 +1793,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/cyles"
       },
-      "financiamento": "",
-      "data_lancamento": "Feb 14, 2024"
+      "data_lancamento": "Feb 14, 2024",
+      "contexto": ""
     },
     {
       "id": "filmustus",
@@ -1816,8 +1816,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/filmustus"
       },
-      "financiamento": "",
-      "data_lancamento": "Dec 02, 2023"
+      "data_lancamento": "Dec 02, 2023",
+      "contexto": ""
     },
     {
       "id": "histerya",
@@ -1839,8 +1839,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/histerya"
       },
-      "financiamento": "",
-      "data_lancamento": "Apr 09, 2024"
+      "data_lancamento": "Apr 09, 2024",
+      "contexto": ""
     },
     {
       "id": "home-survivor-2000",
@@ -1862,8 +1862,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/home-survivor-2000"
       },
-      "financiamento": "",
-      "data_lancamento": "Aug 30, 2024"
+      "data_lancamento": "Aug 30, 2024",
+      "contexto": ""
     },
     {
       "id": "lipsu-draw",
@@ -1885,8 +1885,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/lipsu"
       },
-      "financiamento": "",
-      "data_lancamento": "Dec 23, 2023"
+      "data_lancamento": "Dec 23, 2023",
+      "contexto": ""
     },
     {
       "id": "onyongami",
@@ -1908,8 +1908,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/onyongami"
       },
-      "financiamento": "",
-      "data_lancamento": "Mar 14, 2022"
+      "data_lancamento": "Mar 14, 2022",
+      "contexto": ""
     },
     {
       "id": "phorartia",
@@ -1931,8 +1931,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/phorartia"
       },
-      "financiamento": "",
-      "data_lancamento": "Sep 01, 2023"
+      "data_lancamento": "Sep 01, 2023",
+      "contexto": ""
     },
     {
       "id": "sea-har",
@@ -1954,8 +1954,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/sea-har"
       },
-      "financiamento": "",
-      "data_lancamento": "May 28, 2024"
+      "data_lancamento": "May 28, 2024",
+      "contexto": ""
     },
     {
       "id": "the-encounter",
@@ -1977,8 +1977,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/the-encounter"
       },
-      "financiamento": "",
-      "data_lancamento": "Jan 24, 2022"
+      "data_lancamento": "Jan 24, 2022",
+      "contexto": ""
     },
     {
       "id": "vavalos",
@@ -2000,8 +2000,8 @@
       "links": {
         "itch": "https://elsenyh.itch.io/vavalos"
       },
-      "financiamento": "",
-      "data_lancamento": "Jul 17, 2025"
+      "data_lancamento": "Jul 17, 2025",
+      "contexto": ""
     },
     {
       "id": "roads-of-yby",
@@ -2011,7 +2011,6 @@
       "ano": 2025,
       "data_lancamento": "22 jun. 2025",
       "status": "Lançado",
-      "financiamento": "Lei Paulo Gustavo (Secult CE, 2023)",
       "generos": [
         "Indie"
       ],
@@ -2024,15 +2023,18 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://redtwig.itch.io/roads-of-yby"
-      }
+      },
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
     },
     {
       "id": "the-deep-horde",
       "titulo": "The Deep Horde",
-      "estudio": "Frozen Brain",
+      "estudio": "Frozen Brain Games",
       "cidade": "Fortaleza",
       "ano": 2027,
+      "data_lancamento": "jan. 2027",
       "status": "Em desenvolvimento",
+      "contexto": "Independente",
       "generos": [
         "Ação",
         "Indie"
@@ -2044,9 +2046,9 @@
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636090/265606eb9e283f57a6c803a2b9a338cb9ac59ce8/header.jpg?t=1796904287",
       "cor_destaque": "#7AB8FF",
       "links": {
-        "steam": "https://store.steampowered.com/app/5636090/"
-      },
-      "data_lancamento": "Janeiro de 2027"
+        "steam": "https://store.steampowered.com/app/5636090/ https://frozenbraingames.itch.io/the-deep-horde",
+        "itch": "https://frozenbraingames.itch.io/the-deep-horde"
+      }
     },
     {
       "id": "roadout",
@@ -2056,7 +2058,6 @@
       "ano": 2026,
       "data_lancamento": "14 mai. 2026",
       "status": "Lançado",
-      "financiamento": "",
       "generos": [
         "Ação",
         "RPG"
@@ -2070,7 +2071,8 @@
       "links": {
         "steam": "https://store.steampowered.com/app/1829270/",
         "site": "https://roadout.dangenentertainment.com"
-      }
+      },
+      "contexto": ""
     },
     {
       "id": "fortalstep-prototype",
@@ -2080,7 +2082,6 @@
       "ano": 2023,
       "data_lancamento": "25 dez. 2023",
       "status": "Lançado",
-      "financiamento": "Lei Paulo Gustavo (Secult CE, 2023)",
       "generos": [
         "Indie"
       ],
@@ -2093,7 +2094,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://pedro-gustavo-pgzim.itch.io/fortalstep"
-      }
+      },
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
     },
     {
       "id": "versos-e-feiticos",
@@ -2110,13 +2112,13 @@
         "Web"
       ],
       "sinopse": "",
-      "capa": "",
+      "capa": "https://img.itch.zone/aW1hZ2UvMjgyNjQ0Ny8yMTYyNjk5NC5wbmc=/original/pN6%2FjI.png",
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://supernovagames.itch.io/versos-e-feiticos"
       },
       "data_lancamento": "Aug 07, 2025",
-      "financiamento": "Lei Paulo Gustavo (SECULTFOR)"
+      "contexto": "Lei Paulo Gustavo (SECULTFOR)"
     },
     {
       "id": "templo-da-capivara",
@@ -2139,7 +2141,7 @@
         "itch": "https://guildsight-game-studio.itch.io/capytemple"
       },
       "data_lancamento": "Apr 06, 2026",
-      "financiamento": "Lei Paulo Gustavo (Secult CE, 2023)"
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
     },
     {
       "id": "resistencia",
@@ -2162,7 +2164,7 @@
         "itch": "https://andretlf.itch.io/resistance"
       },
       "data_lancamento": "Oct 10, 2025",
-      "financiamento": ""
+      "contexto": ""
     },
     {
       "id": "paleo-araripe",
@@ -2185,7 +2187,7 @@
         "itch": "https://tewrocha.itch.io/paleo-araripe"
       },
       "data_lancamento": "Jun 28, 2025",
-      "financiamento": "Lei Paulo Gustavo (Secult CE, 2023)"
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
     },
     {
       "id": "isa-e-o-coco-encantado",
@@ -2208,7 +2210,7 @@
         "itch": "https://flowerbotsgames.itch.io/isa-e-o-coc-encantado"
       },
       "data_lancamento": "Mar 02, 2025",
-      "financiamento": "Lei Paulo Gustavo (Secult CE, 2023)"
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
     },
     {
       "id": "cordeline",
@@ -2231,7 +2233,7 @@
         "itch": "https://joycatgames.itch.io/cordeline"
       },
       "data_lancamento": "Jun 20, 2025",
-      "financiamento": "Lei Paulo Gustavo (Secult CE, 2023)"
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
     },
     {
       "id": "harmonia-dos-ventos",
@@ -2253,7 +2255,7 @@
       "links": {
         "itch": "https://negative-one.itch.io/harmonia-dos-ventos"
       },
-      "financiamento": "Lei Paulo Gustavo (Secult CE, 2023)"
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
     },
     {
       "id": "arrudeio",
@@ -2275,7 +2277,7 @@
       "links": {
         "itch": "https://arrudeiojogo.itch.io/arrudeio"
       },
-      "financiamento": "Lei Paulo Gustavo (Secult CE, 2023)"
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
     },
     {
       "id": "mar-adentro",
@@ -2296,7 +2298,8 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://alexandersheep.itch.io/maradentro"
-      }
+      },
+      "contexto": ""
     },
     {
       "id": "olho-d-agua",
@@ -2305,8 +2308,7 @@
       "cidade": "Fortaleza",
       "ano": 2026,
       "data_lancamento": "29 nov. 2026",
-      "status": "Game Jam",
-      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -2319,7 +2321,8 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://comunapixel26.itch.io/olho-dgua"
-      }
+      },
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
     },
     {
       "id": "speed-renda",
@@ -2328,8 +2331,7 @@
       "cidade": "Fortaleza",
       "ano": 2026,
       "data_lancamento": "29 nov. 2026",
-      "status": "Game Jam",
-      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -2342,7 +2344,8 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://cururugames.itch.io/speed-renda"
-      }
+      },
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
     },
     {
       "id": "oji-ecos-do-tempo",
@@ -2351,8 +2354,7 @@
       "cidade": "Fortaleza",
       "ano": 2026,
       "data_lancamento": "29 nov. 2026",
-      "status": "Game Jam",
-      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -2365,7 +2367,8 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://daniel-portela.itch.io/oji-ecos"
-      }
+      },
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
     },
     {
       "id": "efeito-sankofa-a-heranca-inventiva",
@@ -2374,8 +2377,7 @@
       "cidade": "Fortaleza",
       "ano": 2026,
       "data_lancamento": "29 nov. 2026",
-      "status": "Game Jam",
-      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -2388,7 +2390,8 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://dayv117.itch.io/efeito-sankofa"
-      }
+      },
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
     },
     {
       "id": "boteco-3000",
@@ -2397,8 +2400,7 @@
       "cidade": "Fortaleza",
       "ano": 2026,
       "data_lancamento": "29 nov. 2026",
-      "status": "Game Jam",
-      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -2411,7 +2413,8 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://edubom.itch.io/boteco-3000"
-      }
+      },
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
     },
     {
       "id": "nymori",
@@ -2420,8 +2423,7 @@
       "cidade": "Fortaleza",
       "ano": 2026,
       "data_lancamento": "29 nov. 2026",
-      "status": "Game Jam",
-      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -2434,7 +2436,8 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://estudiosemnome.itch.io/nymori"
-      }
+      },
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
     },
     {
       "id": "baoba",
@@ -2443,8 +2446,7 @@
       "cidade": "Fortaleza",
       "ano": 2026,
       "data_lancamento": "29 nov. 2026",
-      "status": "Game Jam",
-      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -2457,7 +2459,8 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://finisu.itch.io/baoba"
-      }
+      },
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
     },
     {
       "id": "inicio-de-reika",
@@ -2466,8 +2469,7 @@
       "cidade": "Fortaleza",
       "ano": 2026,
       "data_lancamento": "29 nov. 2026",
-      "status": "Game Jam",
-      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -2480,7 +2482,8 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://guilu.itch.io/incio-de-raika"
-      }
+      },
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
     },
     {
       "id": "aerials",
@@ -2489,8 +2492,7 @@
       "cidade": "Fortaleza",
       "ano": 2026,
       "data_lancamento": "29 nov. 2026",
-      "status": "Game Jam",
-      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -2503,7 +2505,8 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://ismael-maciel.itch.io/aerials"
-      }
+      },
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
     },
     {
       "id": "metro-fortal-2040",
@@ -2512,8 +2515,7 @@
       "cidade": "Fortaleza",
       "ano": 2026,
       "data_lancamento": "29 nov. 2026",
-      "status": "Game Jam",
-      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -2526,7 +2528,8 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://negative-one.itch.io/metro-fortal-2040"
-      }
+      },
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
     },
     {
       "id": "subida",
@@ -2535,8 +2538,7 @@
       "cidade": "Fortaleza",
       "ano": 2026,
       "data_lancamento": "29 nov. 2026",
-      "status": "Game Jam",
-      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -2549,7 +2551,8 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://rennsam.itch.io/subida"
-      }
+      },
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
     },
     {
       "id": "calice",
@@ -2558,8 +2561,7 @@
       "cidade": "Fortaleza",
       "ano": 2026,
       "data_lancamento": "29 nov. 2026",
-      "status": "Game Jam",
-      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "status": "Lançado",
       "generos": [
         "Indie"
       ],
@@ -2572,7 +2574,8 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://victorfranklin.itch.io/calice"
-      }
+      },
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
     },
     {
       "id": "arua-guardia-das-terras-cearenses",
@@ -2582,7 +2585,6 @@
       "ano": 2026,
       "data_lancamento": "21 out. 2026",
       "status": "Lançado",
-      "financiamento": "",
       "generos": [
         "Aventura",
         "Educativo"
@@ -2595,7 +2597,8 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://henriqueneto.itch.io/arua-guardia-terras"
-      }
+      },
+      "contexto": ""
     },
     {
       "id": "amana-the-acai-legend",
@@ -2605,7 +2608,6 @@
       "ano": 2023,
       "data_lancamento": "",
       "status": "Lançado",
-      "financiamento": "",
       "generos": [
         "Aventura",
         "Indie"
@@ -2616,7 +2618,8 @@
       "sinopse": "Jogo desenvolvido pelo estúdio cearense Action 5 Studio inspirado em lendas da floresta e cultura brasileira.",
       "capa": "",
       "cor_destaque": "#0b57d0",
-      "links": {}
+      "links": {},
+      "contexto": ""
     }
   ]
 }

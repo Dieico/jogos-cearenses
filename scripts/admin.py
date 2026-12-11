@@ -261,18 +261,19 @@ def render_pagina(mensagem: str = "", erro: str = "", editando: dict | None = No
               <option value="Lançado">
               <option value="Em desenvolvimento">
               <option value="Demo">
-              <option value="Game Jam">
             </datalist>
           </div>
           <div>
-            <label>Financiamento / Edital (opcional)</label>
-            <input name="financiamento" list="financiamento-sugestoes" value="{esc(e.get('financiamento', ''))}" placeholder="Ex: Lei Paulo Gustavo (Secult CE)">
-            <datalist id="financiamento-sugestoes">
-              <option value="Lei Paulo Gustavo (Secult CE)">
-              <option value="Lei Paulo Gustavo (Secultfor)">
-              <option value="Lei Aldir Blanc">
-              <option value="Edital Secult CE">
-              <option value="Edital">
+            <label>Contexto / Origem / Edital (opcional)</label>
+            <input name="contexto" list="contexto-sugestoes" value="{esc(e.get('contexto', ''))}" placeholder="Ex: Lei Paulo Gustavo (Secult CE, 2023) ou Game Jam">
+            <datalist id="contexto-sugestoes">
+              <option value="Estúdio Comercial">
+              <option value="Game Jam">
+              <option value="Acadêmico / TCC">
+              <option value="Independente / Hobby">
+              <option value="Lei Paulo Gustavo (Secult CE, 2023)">
+              <option value="Lei Paulo Gustavo (Secultfor, 2023)">
+              <option value="Game Jam Horizonte Digital (Rede CUCA)">
             </datalist>
           </div>
         </div>
@@ -438,7 +439,7 @@ class AdminHandler(BaseHTTPRequestHandler):
                     self._send_json({"ok": False, "error": "Jogo não encontrado"}, status=404)
                     return
 
-                if field in ("titulo", "estudio", "cidade", "status", "financiamento", "capa"):
+                if field in ("titulo", "estudio", "cidade", "status", "contexto", "capa", "engine", "distribuicao", "tematica", "idiomas"):
                     if field in ("titulo", "estudio") and not value:
                         self._send_json({"ok": False, "error": "Campo obrigatório"}, status=400)
                         return
@@ -568,7 +569,7 @@ class AdminHandler(BaseHTTPRequestHandler):
                     "ano": ano_val,
                     "data_lancamento": data_lanc,
                     "status": form.get("status") or "Lançado",
-                    "financiamento": form.get("financiamento", ""),
+                    "contexto": form.get("contexto", ""),
                     "generos": [g.strip() for g in form.get("generos", "Indie").split(",") if g.strip()] or ["Indie"],
                     "plataformas": [p.strip() for p in form.get("plataformas", "PC").split(",") if p.strip()] or ["PC"],
                     "sinopse": form.get("sinopse", ""),

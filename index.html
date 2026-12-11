@@ -136,9 +136,9 @@
           <option value="">Todos os status</option>
         </select>
 
-        <label for="filter-financiamento" class="sr-only">Financiamento</label>
-        <select id="filter-financiamento" class="filter-select">
-          <option value="">Todos os financiamentos</option>
+        <label for="filter-contexto" class="sr-only">Contexto</label>
+        <select id="filter-contexto" class="filter-select">
+          <option value="">Todos os contextos</option>
         </select>
 
         <label for="filter-plataforma" class="sr-only">Plataforma</label>
@@ -190,8 +190,8 @@
                 </button>
               </th>
               <th scope="col" aria-sort="none">
-                <button type="button" class="sort-btn" data-sort="financiamento">
-                  Financiamento <span class="sort-indicator" aria-hidden="true"></span>
+                <button type="button" class="sort-btn" data-sort="contexto">
+                  Contexto <span class="sort-indicator" aria-hidden="true"></span>
                 </button>
               </th>
               <th scope="col">Plataformas</th>
@@ -253,9 +253,25 @@
             <strong>Plataformas:</strong>
             <span id="detail-platforms"></span>
           </div>
-          <div id="detail-funding-wrap" hidden>
-            <strong>Financiamento:</strong>
-            <span id="detail-funding"></span>
+          <div id="detail-context-wrap" hidden>
+            <strong>Contexto:</strong>
+            <span id="detail-context"></span>
+          </div>
+          <div id="detail-engine-wrap" hidden>
+            <strong>Engine:</strong>
+            <span id="detail-engine"></span>
+          </div>
+          <div id="detail-dist-wrap" hidden>
+            <strong>Distribuição:</strong>
+            <span id="detail-dist"></span>
+          </div>
+          <div id="detail-theme-wrap" hidden>
+            <strong>Temática:</strong>
+            <span id="detail-theme"></span>
+          </div>
+          <div id="detail-langs-wrap" hidden>
+            <strong>Idiomas:</strong>
+            <span id="detail-langs"></span>
           </div>
         </div>
 
@@ -322,7 +338,6 @@
                 <option value="Lançado">Lançado</option>
                 <option value="Em desenvolvimento">Em desenvolvimento</option>
                 <option value="Demo">Demo</option>
-                <option value="Game Jam">Game Jam</option>
               </select>
             </label>
             <label class="cf-field">
@@ -330,8 +345,8 @@
               <input type="text" id="corr-plataformas" name="Plataformas" />
             </label>
             <label class="cf-field cf-full">
-              <span>Financiamento / Edital</span>
-              <input type="text" id="corr-financiamento" name="Financiamento / Edital" />
+              <span>Contexto / Origem / Edital</span>
+              <input type="text" id="corr-contexto" name="Contexto / Origem / Edital" />
             </label>
             <label class="cf-field cf-full">
               <span>Link da imagem da capa</span>
@@ -412,7 +427,6 @@
                 <option value="Lançado">Lançado</option>
                 <option value="Em desenvolvimento">Em desenvolvimento</option>
                 <option value="Demo">Demo</option>
-                <option value="Game Jam">Game Jam</option>
               </select>
             </label>
             <label class="cf-field">
@@ -420,20 +434,69 @@
               <input type="text" name="Plataformas" placeholder="Ex: PC, Web, Mobile" />
             </label>
             <label class="cf-field cf-full">
-              <span>Tipo de Financiamento</span>
+              <span>Contexto / Origem / Edital</span>
               <input
                 type="text"
-                name="financiamento"
-                list="form-financiamento-opcoes"
-                placeholder="Ex: Independente ou Lei Paulo Gustavo (Secult CE)"
+                name="contexto"
+                list="form-contexto-opcoes"
+                placeholder="Ex: Estúdio Comercial, Game Jam, Acadêmico / TCC ou Lei Paulo Gustavo (Secult CE, 2023)"
               />
-              <datalist id="form-financiamento-opcoes">
-                <option value="Independente"></option>
-                <option value="Lei Paulo Gustavo (Secult CE)"></option>
-                <option value="Lei Paulo Gustavo (Secultfor)"></option>
+              <datalist id="form-contexto-opcoes">
+                <option value="Estúdio Comercial"></option>
+                <option value="Game Jam"></option>
+                <option value="Acadêmico / TCC"></option>
+                <option value="Lei Paulo Gustavo (Secult CE, 2023)"></option>
+                <option value="Lei Paulo Gustavo (Secultfor, 2023)"></option>
                 <option value="Lei Aldir Blanc"></option>
                 <option value="Edital Secult CE"></option>
               </datalist>
+            </label>
+            <label class="cf-field">
+              <span>Engine / Tecnologia (opcional)</span>
+              <input type="text" name="Engine / Tecnologia" list="form-engine-opcoes" placeholder="Ex: Unity, Godot, Unreal..." />
+              <datalist id="form-engine-opcoes">
+                <option value="Unity"></option>
+                <option value="Godot"></option>
+                <option value="Unreal Engine"></option>
+                <option value="GameMaker"></option>
+                <option value="Construct"></option>
+                <option value="RPG Maker"></option>
+                <option value="Própria / Web"></option>
+              </datalist>
+            </label>
+            <label class="cf-field">
+              <span>Contexto / Origem (opcional)</span>
+              <select name="Contexto / Origem">
+                <option value="">Não informado</option>
+                <option value="Estúdio Comercial">Estúdio Comercial</option>
+                <option value="Game Jam">Game Jam</option>
+                <option value="Acadêmico / TCC">Acadêmico / TCC</option>
+                <option value="Independente / Hobby">Independente / Hobby</option>
+              </select>
+            </label>
+            <label class="cf-field">
+              <span>Modelo de distribuição (opcional)</span>
+              <select name="Modelo de distribuição">
+                <option value="">Não informado</option>
+                <option value="Gratuito">Gratuito</option>
+                <option value="Pago">Pago</option>
+                <option value="Freemium">Freemium</option>
+                <option value="Open Source">Open Source</option>
+              </select>
+            </label>
+            <label class="cf-field">
+              <span>Temática / Recorte Cultural (opcional)</span>
+              <input type="text" name="Temática / Recorte Cultural" list="form-tematica-opcoes" placeholder="Ex: Cultura Cearense, Educativo..." />
+              <datalist id="form-tematica-opcoes">
+                <option value="Cultura Cearense / Nordestina"></option>
+                <option value="Povos Indígenas / Folclore"></option>
+                <option value="Educativo"></option>
+                <option value="Universal / Ficção"></option>
+              </datalist>
+            </label>
+            <label class="cf-field cf-full">
+              <span>Idiomas disponíveis (opcional)</span>
+              <input type="text" name="Idiomas" placeholder="Ex: PT-BR, Inglês, Espanhol" />
             </label>
             <label class="cf-field cf-full">
               <span>Link da imagem da capa</span>

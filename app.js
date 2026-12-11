@@ -30,7 +30,7 @@
     atualizadoEm: "",
     busca: "",
     status: "",
-    financiamento: "",
+    contexto: "",
     plataforma: "",
     loja: "",
     cidade: "",
@@ -46,7 +46,7 @@
     statCidades: document.getElementById("stat-cidades"),
     searchInput: document.getElementById("search-input"),
     filterStatus: document.getElementById("filter-status"),
-    filterFinanciamento: document.getElementById("filter-financiamento"),
+    filterContexto: document.getElementById("filter-contexto"),
     filterPlataforma: document.getElementById("filter-plataforma"),
     filterLoja: document.getElementById("filter-loja"),
     filterCidade: document.getElementById("filter-cidade"),
@@ -85,8 +85,16 @@
     detailSynopsis: document.getElementById("detail-synopsis"),
     detailGenres: document.getElementById("detail-genres"),
     detailPlatforms: document.getElementById("detail-platforms"),
-    detailFundingWrap: document.getElementById("detail-funding-wrap"),
-    detailFunding: document.getElementById("detail-funding"),
+    detailContextWrap: document.getElementById("detail-context-wrap"),
+    detailContext: document.getElementById("detail-context"),
+    detailEngineWrap: document.getElementById("detail-engine-wrap"),
+    detailEngine: document.getElementById("detail-engine"),
+    detailDistWrap: document.getElementById("detail-dist-wrap"),
+    detailDist: document.getElementById("detail-dist"),
+    detailThemeWrap: document.getElementById("detail-theme-wrap"),
+    detailTheme: document.getElementById("detail-theme"),
+    detailLangsWrap: document.getElementById("detail-langs-wrap"),
+    detailLangs: document.getElementById("detail-langs"),
     detailLinksWrap: document.getElementById("detail-links-wrap"),
     detailLinks: document.getElementById("detail-links"),
     shareDetailBtn: document.getElementById("share-detail-btn"),
@@ -102,7 +110,7 @@
     corrData: document.getElementById("corr-data"),
     corrStatus: document.getElementById("corr-status"),
     corrPlataformas: document.getElementById("corr-plataformas"),
-    corrFinanciamento: document.getElementById("corr-financiamento"),
+    corrContexto: document.getElementById("corr-contexto"),
     corrCapa: document.getElementById("corr-capa"),
     corrLinks: document.getElementById("corr-links"),
     corrSinopse: document.getElementById("corr-sinopse"),
@@ -297,8 +305,8 @@
       new Set(jogos.map((j) => (j.status ? String(j.status).trim() : "")).filter(Boolean))
     ).sort((a, b) => a.localeCompare(b, "pt-BR"));
 
-    const financiamentos = Array.from(
-      new Set(jogos.map((j) => (j.financiamento ? String(j.financiamento).trim() : "")).filter(Boolean))
+    const contextos = Array.from(
+      new Set(jogos.map((j) => (j.contexto ? String(j.contexto).trim() : "")).filter(Boolean))
     ).sort((a, b) => a.localeCompare(b, "pt-BR"));
 
     const plataformas = Array.from(
@@ -320,8 +328,8 @@
     ).sort((a, b) => a.localeCompare(b, "pt-BR"));
 
     populateSelect(els.filterStatus, statuses, "Todos os status");
-    populateSelect(els.filterFinanciamento, financiamentos, "Todos os financiamentos", [
-      { value: "__none__", label: "Sem financiamento" },
+    populateSelect(els.filterContexto, contextos, "Todos os contextos", [
+      { value: "__none__", label: "Sem contexto" },
     ]);
     populateSelect(els.filterPlataforma, plataformas, "Todas as plataformas");
     populateSelect(els.filterLoja, lojas, "Todas as lojas");
@@ -334,11 +342,11 @@
       if (state.status && normalizeText(jogo.status) !== normalizeText(state.status)) {
         return false;
       }
-      if (state.financiamento === "__none__") {
-        if (jogo.financiamento && String(jogo.financiamento).trim()) return false;
+      if (state.contexto === "__none__") {
+        if (jogo.contexto && String(jogo.contexto).trim()) return false;
       } else if (
-        state.financiamento &&
-        normalizeText(jogo.financiamento) !== normalizeText(state.financiamento)
+        state.contexto &&
+        normalizeText(jogo.contexto) !== normalizeText(state.contexto)
       ) {
         return false;
       }
@@ -365,7 +373,11 @@
             jogo.cidade,
             jogo.ano,
             jogo.status,
-            jogo.financiamento,
+            jogo.contexto,
+            jogo.engine,
+            jogo.distribuicao,
+            jogo.tematica,
+            Array.isArray(jogo.idiomas) ? jogo.idiomas.join(" ") : jogo.idiomas,
             ...(jogo.generos || []),
             ...(jogo.plataformas || []),
             getStoresText(jogo.links),
@@ -990,23 +1002,43 @@
       els.detailPlatforms.textContent = "—";
     }
 
-    if (els.detailFundingWrap && els.detailFunding) {
-      els.detailFunding.innerHTML = "";
-      if (jogo.financiamento && String(jogo.financiamento).trim()) {
-        const fundBtn = document.createElement("button");
-        fundBtn.type = "button";
-        fundBtn.className = "cell-filter-btn";
-        fundBtn.textContent = jogo.financiamento.trim();
-        fundBtn.addEventListener("click", () => {
-          closeDetailModal();
-          openFundingModal(jogo.financiamento.trim());
-        });
-        els.detailFunding.appendChild(fundBtn);
-        els.detailFundingWrap.hidden = false;
+    const setOptionalField = (wrapEl, textEl, value) => {
+      if (!wrapEl || !textEl) return;
+      const formatted = Array.isArray(value)
+        ? value.filter(Boolean).join(", ")
+        : String(value || "").trim();
+      if (formatted) {
+        textEl.textContent = formatted;
+        wrapEl.hidden = false;
       } else {
-        els.detailFundingWrap.hidden = true;
+        textEl.textContent = "";
+        wrapEl.hidden = true;
+      }
+    };
+
+    if (els.detailContextWrap && els.detailContext) {
+      els.detailContext.innerHTML = "";
+      if (jogo.contexto && String(jogo.contexto).trim()) {
+        const ctxText = String(jogo.contexto).trim();
+        const ctxBtn = document.createElement("button");
+        ctxBtn.type = "button";
+        ctxBtn.className = "cell-filter-btn";
+        ctxBtn.textContent = ctxText;
+        ctxBtn.addEventListener("click", () => {
+          closeDetailModal(true);
+          openContextModal(ctxText);
+        });
+        els.detailContext.appendChild(ctxBtn);
+        els.detailContextWrap.hidden = false;
+      } else {
+        els.detailContextWrap.hidden = true;
       }
     }
+
+    setOptionalField(els.detailEngineWrap, els.detailEngine, jogo.engine);
+    setOptionalField(els.detailDistWrap, els.detailDist, jogo.distribuicao);
+    setOptionalField(els.detailThemeWrap, els.detailTheme, jogo.tematica);
+    setOptionalField(els.detailLangsWrap, els.detailLangs, jogo.idiomas);
 
     els.detailLinks.innerHTML = "";
     const entries = Object.entries(jogo.links || {}).filter(
@@ -1078,8 +1110,8 @@
     if (els.corrPlataformas) {
       els.corrPlataformas.value = (jogo.plataformas || []).join(", ");
     }
-    if (els.corrFinanciamento) {
-      els.corrFinanciamento.value = jogo.financiamento || "";
+    if (els.corrContexto) {
+      els.corrContexto.value = jogo.contexto || "";
     }
     if (els.corrCapa) els.corrCapa.value = jogo.capa || "";
     if (els.corrLinks) {
@@ -1195,14 +1227,14 @@
     );
   }
 
-  function openFundingModal(fundingName) {
-    setUrlParam("financiamento", fundingName);
-    const targetNorm = normalizeText(fundingName);
+  function openContextModal(contextName) {
+    setUrlParam("contexto", contextName);
+    const targetNorm = normalizeText(contextName);
     const matches = state.jogos.filter(
-      (j) => normalizeText(j.financiamento) === targetNorm
+      (j) => normalizeText(j.contexto) === targetNorm
     );
     const countLabel = `${matches.length} ${matches.length === 1 ? "jogo" : "jogos"}`;
-    openCollectionModal(`Financiamento: ${fundingName}`, countLabel, matches);
+    openCollectionModal(`Contexto: ${contextName}`, countLabel, matches);
   }
 
   function openStatusModal(statusName) {
@@ -1273,9 +1305,9 @@
       openPlatformModal(plataforma);
       return;
     }
-    const financiamento = params.get("financiamento");
-    if (financiamento) {
-      openFundingModal(financiamento);
+    const contexto = params.get("contexto");
+    if (contexto) {
+      openContextModal(contexto);
       return;
     }
     const cidade = params.get("cidade");
@@ -1480,25 +1512,25 @@
       tdStatus.textContent = "—";
     }
 
-    // Financiamento (clicável quando preenchido, ou edição inline)
-    const tdFinanciamento = document.createElement("td");
-    tdFinanciamento.className = "cell-muted";
+    // Contexto (clicável quando preenchido, ou edição inline)
+    const tdContexto = document.createElement("td");
+    tdContexto.className = "cell-muted";
     if (state.editMode) {
-      tdFinanciamento.textContent =
-        jogo.financiamento && String(jogo.financiamento).trim()
-          ? String(jogo.financiamento).trim()
+      tdContexto.textContent =
+        jogo.contexto && String(jogo.contexto).trim()
+          ? String(jogo.contexto).trim()
           : "—";
-      makeCellEditable(tdFinanciamento, jogo, "financiamento");
-    } else if (jogo.financiamento && String(jogo.financiamento).trim()) {
-      const fundText = String(jogo.financiamento).trim();
-      const fundBtn = document.createElement("button");
-      fundBtn.type = "button";
-      fundBtn.className = "cell-filter-btn";
-      fundBtn.textContent = fundText;
-      fundBtn.addEventListener("click", () => openFundingModal(fundText));
-      tdFinanciamento.appendChild(fundBtn);
+      makeCellEditable(tdContexto, jogo, "contexto");
+    } else if (jogo.contexto && String(jogo.contexto).trim()) {
+      const ctxText = String(jogo.contexto).trim();
+      const ctxBtn = document.createElement("button");
+      ctxBtn.type = "button";
+      ctxBtn.className = "cell-filter-btn";
+      ctxBtn.textContent = ctxText;
+      ctxBtn.addEventListener("click", () => openContextModal(ctxText));
+      tdContexto.appendChild(ctxBtn);
     } else {
-      tdFinanciamento.textContent = "—";
+      tdContexto.textContent = "—";
     }
 
     // Plataformas (cada plataforma clicável separadamente, ou edição inline)
@@ -1594,7 +1626,7 @@
       tdLojas.append(delBtn, linkBtn);
     }
 
-    tr.append(tdCapa, tdJogo, tdEstudio, tdCidade, tdAno, tdStatus, tdFinanciamento, tdPlat, tdLojas);
+    tr.append(tdCapa, tdJogo, tdEstudio, tdCidade, tdAno, tdStatus, tdContexto, tdPlat, tdLojas);
     return tr;
   }
 
@@ -1603,7 +1635,7 @@
     const hasAnyFilter = Boolean(
       state.busca ||
         state.status ||
-        state.financiamento ||
+        state.contexto ||
         state.plataforma ||
         state.loja ||
         state.cidade
@@ -1782,9 +1814,9 @@
         renderCatalog();
       });
     }
-    if (els.filterFinanciamento) {
-      els.filterFinanciamento.addEventListener("change", (e) => {
-        state.financiamento = e.target.value;
+    if (els.filterContexto) {
+      els.filterContexto.addEventListener("change", (e) => {
+        state.contexto = e.target.value;
         renderCatalog();
       });
     }
@@ -1810,13 +1842,13 @@
     els.clearSearchBtn.addEventListener("click", () => {
       state.busca = "";
       state.status = "";
-      state.financiamento = "";
+      state.contexto = "";
       state.plataforma = "";
       state.loja = "";
       state.cidade = "";
       els.searchInput.value = "";
       if (els.filterStatus) els.filterStatus.value = "";
-      if (els.filterFinanciamento) els.filterFinanciamento.value = "";
+      if (els.filterContexto) els.filterContexto.value = "";
       if (els.filterPlataforma) els.filterPlataforma.value = "";
       if (els.filterLoja) els.filterLoja.value = "";
       if (els.filterCidade) els.filterCidade.value = "";

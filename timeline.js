@@ -39,8 +39,16 @@
     detailSynopsis: document.getElementById("detail-synopsis"),
     detailGenres: document.getElementById("detail-genres"),
     detailPlatforms: document.getElementById("detail-platforms"),
-    detailFundingWrap: document.getElementById("detail-funding-wrap"),
-    detailFunding: document.getElementById("detail-funding"),
+    detailContextWrap: document.getElementById("detail-context-wrap"),
+    detailContext: document.getElementById("detail-context"),
+    detailEngineWrap: document.getElementById("detail-engine-wrap"),
+    detailEngine: document.getElementById("detail-engine"),
+    detailDistWrap: document.getElementById("detail-dist-wrap"),
+    detailDist: document.getElementById("detail-dist"),
+    detailThemeWrap: document.getElementById("detail-theme-wrap"),
+    detailTheme: document.getElementById("detail-theme"),
+    detailLangsWrap: document.getElementById("detail-langs-wrap"),
+    detailLangs: document.getElementById("detail-langs"),
     detailLinksWrap: document.getElementById("detail-links-wrap"),
     detailLinks: document.getElementById("detail-links"),
   };
@@ -233,15 +241,25 @@
     els.detailGenres.textContent = (jogo.generos || []).join(", ") || "—";
     els.detailPlatforms.textContent = (jogo.plataformas || []).join(", ") || "—";
 
-    if (els.detailFundingWrap && els.detailFunding) {
-      if (jogo.financiamento && String(jogo.financiamento).trim()) {
-        els.detailFunding.textContent = String(jogo.financiamento).trim();
-        els.detailFundingWrap.hidden = false;
+    const setOptionalField = (wrapEl, textEl, value) => {
+      if (!wrapEl || !textEl) return;
+      const formatted = Array.isArray(value)
+        ? value.filter(Boolean).join(", ")
+        : String(value || "").trim();
+      if (formatted) {
+        textEl.textContent = formatted;
+        wrapEl.hidden = false;
       } else {
-        els.detailFunding.textContent = "";
-        els.detailFundingWrap.hidden = true;
+        textEl.textContent = "";
+        wrapEl.hidden = true;
       }
-    }
+    };
+
+    setOptionalField(els.detailContextWrap, els.detailContext, jogo.contexto);
+    setOptionalField(els.detailEngineWrap, els.detailEngine, jogo.engine);
+    setOptionalField(els.detailDistWrap, els.detailDist, jogo.distribuicao);
+    setOptionalField(els.detailThemeWrap, els.detailTheme, jogo.tematica);
+    setOptionalField(els.detailLangsWrap, els.detailLangs, jogo.idiomas);
 
     els.detailLinks.innerHTML = "";
     const entries = Object.entries(jogo.links || {}).filter(
