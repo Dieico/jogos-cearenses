@@ -110,7 +110,7 @@
       <p class="dir-stats" aria-label="Resumo do diretório">
         <span><strong id="stat-jogos">0</strong> jogos</span>
         <span aria-hidden="true">|</span>
-        <span><strong id="stat-estudios">0</strong> estúdios</span>
+        <span><strong id="stat-estudios">0</strong> desenvolvedores</span>
         <span aria-hidden="true">|</span>
         <span><strong id="stat-cidades">0</strong> cidades</span>
         <span id="top-updated-sep" aria-hidden="true" hidden>|</span>
@@ -130,6 +130,32 @@
           placeholder="título, estúdio, cidade, ano, loja..."
           autocomplete="off"
         />
+
+        <label for="filter-status" class="sr-only">Status</label>
+        <select id="filter-status" class="filter-select">
+          <option value="">Todos os status</option>
+        </select>
+
+        <label for="filter-financiamento" class="sr-only">Financiamento</label>
+        <select id="filter-financiamento" class="filter-select">
+          <option value="">Todos os financiamentos</option>
+        </select>
+
+        <label for="filter-plataforma" class="sr-only">Plataforma</label>
+        <select id="filter-plataforma" class="filter-select">
+          <option value="">Todas as plataformas</option>
+        </select>
+
+        <label for="filter-loja" class="sr-only">Loja</label>
+        <select id="filter-loja" class="filter-select">
+          <option value="">Todas as lojas</option>
+        </select>
+
+        <label for="filter-cidade" class="sr-only">Cidade</label>
+        <select id="filter-cidade" class="filter-select">
+          <option value="">Todas as cidades</option>
+        </select>
+
         <button type="button" id="clear-search-btn" class="link-btn" hidden>[limpar]</button>
       </div>
 

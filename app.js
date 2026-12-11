@@ -29,6 +29,11 @@
     jogos: [],
     atualizadoEm: "",
     busca: "",
+    status: "",
+    financiamento: "",
+    plataforma: "",
+    loja: "",
+    cidade: "",
     sortKey: "titulo",
     sortDir: "asc",
     editMode: false,
@@ -40,6 +45,11 @@
     statEstudios: document.getElementById("stat-estudios"),
     statCidades: document.getElementById("stat-cidades"),
     searchInput: document.getElementById("search-input"),
+    filterStatus: document.getElementById("filter-status"),
+    filterFinanciamento: document.getElementById("filter-financiamento"),
+    filterPlataforma: document.getElementById("filter-plataforma"),
+    filterLoja: document.getElementById("filter-loja"),
+    filterCidade: document.getElementById("filter-cidade"),
     clearSearchBtn: document.getElementById("clear-search-btn"),
     catalogTable: document.querySelector(".dir-table"),
     catalogTbody: document.getElementById("catalog-tbody"),
@@ -186,12 +196,21 @@
     }
   }
 
+  function parseDevelopers(estudioStr) {
+    return String(estudioStr || "")
+      .split(",")
+      .map((name) => name.trim())
+      .filter(Boolean);
+  }
+
   function updateStats(jogos) {
-    const estudios = new Set(jogos.map((j) => normalizeText(j.estudio)).filter(Boolean));
+    const devs = new Set(
+      jogos.flatMap((j) => parseDevelopers(j.estudio).map((d) => normalizeText(d))).filter(Boolean)
+    );
     const cidades = new Set(jogos.map((j) => normalizeText(j.cidade)).filter(Boolean));
 
     els.statJogos.textContent = String(jogos.length);
-    els.statEstudios.textContent = String(estudios.size);
+    els.statEstudios.textContent = String(devs.size);
     els.statCidades.textContent = String(cidades.size);
   }
 
@@ -246,26 +265,116 @@
     URL.revokeObjectURL(url);
   }
 
+  function populateSelect(selectEl, items, defaultLabel, extraOptions = []) {
+    if (!selectEl) return;
+    const prevValue = selectEl.value;
+    selectEl.innerHTML = "";
+
+    const defaultOpt = document.createElement("option");
+    defaultOpt.value = "";
+    defaultOpt.textContent = defaultLabel;
+    selectEl.appendChild(defaultOpt);
+
+    items.forEach((item) => {
+      const opt = document.createElement("option");
+      opt.value = item;
+      opt.textContent = item;
+      selectEl.appendChild(opt);
+    });
+
+    extraOptions.forEach(({ value, label }) => {
+      const opt = document.createElement("option");
+      opt.value = value;
+      opt.textContent = label;
+      selectEl.appendChild(opt);
+    });
+
+    if (prevValue) selectEl.value = prevValue;
+  }
+
+  function populateFilters(jogos) {
+    const statuses = Array.from(
+      new Set(jogos.map((j) => (j.status ? String(j.status).trim() : "")).filter(Boolean))
+    ).sort((a, b) => a.localeCompare(b, "pt-BR"));
+
+    const financiamentos = Array.from(
+      new Set(jogos.map((j) => (j.financiamento ? String(j.financiamento).trim() : "")).filter(Boolean))
+    ).sort((a, b) => a.localeCompare(b, "pt-BR"));
+
+    const plataformas = Array.from(
+      new Set(jogos.flatMap((j) => (Array.isArray(j.plataformas) ? j.plataformas : [])))
+    ).sort((a, b) => a.localeCompare(b, "pt-BR"));
+
+    const lojas = Array.from(
+      new Set(
+        jogos.flatMap((j) =>
+          Object.entries(j.links || {})
+            .filter(([, url]) => Boolean(url && String(url).trim()))
+            .map(([key]) => STORE_LABELS[key] || key)
+        )
+      )
+    ).sort((a, b) => a.localeCompare(b, "pt-BR"));
+
+    const cidades = Array.from(
+      new Set(jogos.map((j) => (j.cidade ? String(j.cidade).trim() : "")).filter(Boolean))
+    ).sort((a, b) => a.localeCompare(b, "pt-BR"));
+
+    populateSelect(els.filterStatus, statuses, "Todos os status");
+    populateSelect(els.filterFinanciamento, financiamentos, "Todos os financiamentos", [
+      { value: "__none__", label: "Sem financiamento" },
+    ]);
+    populateSelect(els.filterPlataforma, plataformas, "Todas as plataformas");
+    populateSelect(els.filterLoja, lojas, "Todas as lojas");
+    populateSelect(els.filterCidade, cidades, "Todas as cidades");
+  }
+
   function getFilteredAndSortedGames() {
     const query = normalizeText(state.busca);
-    const filtered = query
-      ? state.jogos.filter((jogo) => {
-          const haystack = normalizeText(
-            [
-              jogo.titulo,
-              jogo.estudio,
-              jogo.cidade,
-              jogo.ano,
-              jogo.status,
-              jogo.financiamento,
-              ...(jogo.generos || []),
-              ...(jogo.plataformas || []),
-              getStoresText(jogo.links),
-            ].join(" ")
-          );
-          return haystack.includes(query);
-        })
-      : [...state.jogos];
+    const filtered = state.jogos.filter((jogo) => {
+      if (state.status && normalizeText(jogo.status) !== normalizeText(state.status)) {
+        return false;
+      }
+      if (state.financiamento === "__none__") {
+        if (jogo.financiamento && String(jogo.financiamento).trim()) return false;
+      } else if (
+        state.financiamento &&
+        normalizeText(jogo.financiamento) !== normalizeText(state.financiamento)
+      ) {
+        return false;
+      }
+      if (
+        state.plataforma &&
+        !(jogo.plataformas || []).some((p) => normalizeText(p) === normalizeText(state.plataforma))
+      ) {
+        return false;
+      }
+      if (state.loja) {
+        const gameStores = Object.entries(jogo.links || {})
+          .filter(([, url]) => Boolean(url && String(url).trim()))
+          .map(([key]) => normalizeText(STORE_LABELS[key] || key));
+        if (!gameStores.includes(normalizeText(state.loja))) return false;
+      }
+      if (state.cidade && normalizeText(jogo.cidade) !== normalizeText(state.cidade)) {
+        return false;
+      }
+      if (query) {
+        const haystack = normalizeText(
+          [
+            jogo.titulo,
+            jogo.estudio,
+            jogo.cidade,
+            jogo.ano,
+            jogo.status,
+            jogo.financiamento,
+            ...(jogo.generos || []),
+            ...(jogo.plataformas || []),
+            getStoresText(jogo.links),
+          ].join(" ")
+        );
+        if (!haystack.includes(query)) return false;
+      }
+      return true;
+    });
 
     const { sortKey, sortDir } = state;
     const multiplier = sortDir === "asc" ? 1 : -1;
@@ -836,17 +945,21 @@
 
     els.detailTitle.textContent = jogo.titulo || "Sem título";
     els.detailStudio.innerHTML = "";
-    if (jogo.estudio) {
+    const detailDevs = parseDevelopers(jogo.estudio);
+    if (detailDevs.length > 0) {
       els.detailStudio.appendChild(document.createTextNode("Por "));
-      const studioBtn = document.createElement("button");
-      studioBtn.type = "button";
-      studioBtn.className = "detail-studio-btn";
-      studioBtn.textContent = jogo.estudio;
-      studioBtn.addEventListener("click", () => {
-        closeDetailModal();
-        openStudioModal(jogo.estudio);
+      detailDevs.forEach((devName, idx) => {
+        if (idx > 0) els.detailStudio.appendChild(document.createTextNode(", "));
+        const studioBtn = document.createElement("button");
+        studioBtn.type = "button";
+        studioBtn.className = "detail-studio-btn";
+        studioBtn.textContent = devName;
+        studioBtn.addEventListener("click", () => {
+          closeDetailModal(true);
+          openStudioModal(devName);
+        });
+        els.detailStudio.appendChild(studioBtn);
       });
-      els.detailStudio.appendChild(studioBtn);
     }
 
     if (jogo.sinopse && String(jogo.sinopse).trim()) {
@@ -1070,11 +1183,13 @@
   function openStudioModal(estudioName) {
     setUrlParam("estudio", estudioName);
     const targetNorm = normalizeText(estudioName);
-    const matches = state.jogos.filter((j) => normalizeText(j.estudio) === targetNorm);
+    const matches = state.jogos.filter((j) =>
+      parseDevelopers(j.estudio).some((d) => normalizeText(d) === targetNorm)
+    );
     const cidades = Array.from(new Set(matches.map((j) => j.cidade).filter(Boolean)));
     const countLabel = `${matches.length} ${matches.length === 1 ? "jogo" : "jogos"}`;
     openCollectionModal(
-      `Estúdio: ${estudioName}`,
+      `Desenvolvedor: ${estudioName}`,
       [cidades.join(", "), countLabel].filter(Boolean).join(" · "),
       matches
     );
@@ -1238,6 +1353,7 @@
         }
         state.lastSavedCell = { id: jogo.id, field };
         updateStats(state.jogos);
+      populateFilters(state.jogos);
         renderCatalog();
       } catch (err) {
         console.error("Erro ao salvar edição inline:", err);
@@ -1311,18 +1427,22 @@
       tdJogo.appendChild(btn);
     }
 
-    // Estúdio (clicável para abrir modal do estúdio, ou edição inline)
+    // Desenvolvedor(es) (cada nome separado por vírgula clicável, ou edição inline)
     const tdEstudio = document.createElement("td");
+    const rowDevs = parseDevelopers(jogo.estudio);
     if (state.editMode) {
       tdEstudio.textContent = jogo.estudio || "—";
       makeCellEditable(tdEstudio, jogo, "estudio");
-    } else if (jogo.estudio && String(jogo.estudio).trim()) {
-      const studioBtn = document.createElement("button");
-      studioBtn.type = "button";
-      studioBtn.className = "studio-link-btn";
-      studioBtn.textContent = jogo.estudio;
-      studioBtn.addEventListener("click", () => openStudioModal(jogo.estudio));
-      tdEstudio.appendChild(studioBtn);
+    } else if (rowDevs.length > 0) {
+      rowDevs.forEach((devName, idx) => {
+        if (idx > 0) tdEstudio.appendChild(document.createTextNode(", "));
+        const studioBtn = document.createElement("button");
+        studioBtn.type = "button";
+        studioBtn.className = "studio-link-btn";
+        studioBtn.textContent = devName;
+        studioBtn.addEventListener("click", () => openStudioModal(devName));
+        tdEstudio.appendChild(studioBtn);
+      });
     } else {
       tdEstudio.textContent = "—";
     }
@@ -1453,6 +1573,7 @@
           }
           state.jogos = state.jogos.filter((j) => j.id !== jogo.id);
           updateStats(state.jogos);
+      populateFilters(state.jogos);
           renderCatalog();
         } catch (err) {
           console.error("Erro ao remover jogo:", err);
@@ -1479,7 +1600,15 @@
 
   function renderCatalog() {
     updateSortHeaders();
-    els.clearSearchBtn.hidden = !state.busca;
+    const hasAnyFilter = Boolean(
+      state.busca ||
+        state.status ||
+        state.financiamento ||
+        state.plataforma ||
+        state.loja ||
+        state.cidade
+    );
+    els.clearSearchBtn.hidden = !hasAnyFilter;
     if (els.catalogTable) {
       els.catalogTable.classList.toggle("is-edit-mode", state.editMode);
     }
@@ -1494,6 +1623,8 @@
       td.className = "empty-row-cell";
       td.textContent = state.busca
         ? `Nenhum jogo encontrado para "${state.busca}".`
+        : hasAnyFilter
+        ? "Nenhum jogo encontrado para os filtros selecionados."
         : "Nenhum jogo catalogado.";
       tr.appendChild(td);
       els.catalogTbody.appendChild(tr);
@@ -1609,6 +1740,7 @@
       state.atualizadoEm = data.atualizado_em || "";
 
       updateStats(state.jogos);
+      populateFilters(state.jogos);
       const formattedDate = formatDateBR(state.atualizadoEm);
       if (formattedDate) {
         els.lastUpdated.textContent = `Última atualização: ${formattedDate}.`;
@@ -1644,9 +1776,50 @@
       renderCatalog();
     });
 
+    if (els.filterStatus) {
+      els.filterStatus.addEventListener("change", (e) => {
+        state.status = e.target.value;
+        renderCatalog();
+      });
+    }
+    if (els.filterFinanciamento) {
+      els.filterFinanciamento.addEventListener("change", (e) => {
+        state.financiamento = e.target.value;
+        renderCatalog();
+      });
+    }
+    if (els.filterPlataforma) {
+      els.filterPlataforma.addEventListener("change", (e) => {
+        state.plataforma = e.target.value;
+        renderCatalog();
+      });
+    }
+    if (els.filterLoja) {
+      els.filterLoja.addEventListener("change", (e) => {
+        state.loja = e.target.value;
+        renderCatalog();
+      });
+    }
+    if (els.filterCidade) {
+      els.filterCidade.addEventListener("change", (e) => {
+        state.cidade = e.target.value;
+        renderCatalog();
+      });
+    }
+
     els.clearSearchBtn.addEventListener("click", () => {
       state.busca = "";
+      state.status = "";
+      state.financiamento = "";
+      state.plataforma = "";
+      state.loja = "";
+      state.cidade = "";
       els.searchInput.value = "";
+      if (els.filterStatus) els.filterStatus.value = "";
+      if (els.filterFinanciamento) els.filterFinanciamento.value = "";
+      if (els.filterPlataforma) els.filterPlataforma.value = "";
+      if (els.filterLoja) els.filterLoja.value = "";
+      if (els.filterCidade) els.filterCidade.value = "";
       els.searchInput.focus();
       renderCatalog();
     });
