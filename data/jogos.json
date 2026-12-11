@@ -1705,29 +1705,6 @@
       "contexto": ""
     },
     {
-      "id": "augustin-pistol-lowpoly",
-      "titulo": "Augustin Pistol - LowPoly",
-      "estudio": "Elsenyh",
-      "cidade": "Fortaleza",
-      "ano": 2026,
-      "status": "Lançado",
-      "generos": [
-        "Indie"
-      ],
-      "plataformas": [
-        "PC",
-        "Web"
-      ],
-      "sinopse": "",
-      "capa": "https://img.itch.zone/aW1nLzIzODY2ODUzLmdpZg==/315x250%23c/Y2yWrb.gif",
-      "cor_destaque": "#7AB8FF",
-      "links": {
-        "itch": "https://elsenyh.itch.io/augustin-pistol-lowpoly"
-      },
-      "data_lancamento": "Feb 22, 2026",
-      "contexto": ""
-    },
-    {
       "id": "avoren",
       "titulo": "Avoren",
       "estudio": "Elsenyh",
