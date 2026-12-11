@@ -237,6 +237,102 @@
           <strong>Links:</strong>
           <span id="detail-links" class="detail-links"></span>
         </div>
+
+        <div class="detail-footer">
+          <button type="button" id="suggest-correction-btn" class="link-btn">
+            [sugerir correção]
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Sugerir Correção -->
+  <div id="correction-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog modal-about" role="dialog" aria-modal="true" aria-labelledby="correction-title">
+      <div class="tl-header">
+        <div>
+          <h2 id="correction-title">Sugerir correção</h2>
+          <p id="correction-subtitle" class="tl-subtitle">Ajuste os campos abaixo e explique a correção</p>
+        </div>
+        <button type="button" class="modal-close-inline" data-close-correction aria-label="Fechar correção">
+          [x]
+        </button>
+      </div>
+      <div class="about-body">
+        <form
+          id="correction-form"
+          class="contact-form"
+          action="https://formsubmit.co/contato@jogoscearenses.com.br"
+          method="POST"
+        >
+          <input type="hidden" id="corr-subject" name="_subject" value="Correção sugerida - Jogos Cearenses" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
+
+          <div class="contact-form-grid">
+            <label class="cf-field">
+              <span>Nome do jogo</span>
+              <input type="text" id="corr-titulo" name="Nome do jogo" />
+            </label>
+            <label class="cf-field">
+              <span>Estúdio / Dev</span>
+              <input type="text" id="corr-estudio" name="Estúdio / Dev" />
+            </label>
+            <label class="cf-field">
+              <span>Cidade</span>
+              <input type="text" id="corr-cidade" name="Cidade" />
+            </label>
+            <label class="cf-field">
+              <span>Data de lançamento</span>
+              <input type="text" id="corr-data" name="Data de lançamento" />
+            </label>
+            <label class="cf-field">
+              <span>Status</span>
+              <select id="corr-status" name="Status">
+                <option value="Lançado">Lançado</option>
+                <option value="Em desenvolvimento">Em desenvolvimento</option>
+                <option value="Demo">Demo</option>
+                <option value="Game Jam">Game Jam</option>
+              </select>
+            </label>
+            <label class="cf-field">
+              <span>Plataformas</span>
+              <input type="text" id="corr-plataformas" name="Plataformas" />
+            </label>
+            <label class="cf-field cf-full">
+              <span>Financiamento / Edital</span>
+              <input type="text" id="corr-financiamento" name="Financiamento / Edital" />
+            </label>
+            <label class="cf-field cf-full">
+              <span>Link da imagem da capa</span>
+              <input type="url" id="corr-capa" name="Link da imagem da capa" placeholder="https://..." />
+            </label>
+            <label class="cf-field cf-full">
+              <span>Links (um por linha)</span>
+              <textarea id="corr-links" name="Links" rows="3"></textarea>
+            </label>
+            <label class="cf-field cf-full">
+              <span>Descrição / Sinopse</span>
+              <textarea id="corr-sinopse" name="Descrição / Sinopse" rows="3"></textarea>
+            </label>
+            <label class="cf-field cf-full">
+              <span>Comentário / Prova da correção *</span>
+              <textarea
+                id="corr-prova"
+                name="Comentário / Prova da correção"
+                rows="3"
+                required
+                placeholder="Explique o que mudou ou cole um link de prova (Steam, Itch.io, Instagram do estúdio, edital...)"
+              ></textarea>
+            </label>
+          </div>
+
+          <div class="contact-form-footer">
+            <button type="submit" id="correction-submit-btn" class="btn-solid">Enviar correção</button>
+            <span id="correction-feedback" class="cf-feedback" aria-live="polite"></span>
+          </div>
+        </form>
       </div>
     </div>
   </div>

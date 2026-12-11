@@ -782,6 +782,14 @@ textarea:focus-visible {
   margin-left: 0.75rem;
 }
 
+.detail-footer {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: flex-end;
+}
+
 .modal-timeline {
   width: min(1200px, 96vw);
   max-height: 92vh;

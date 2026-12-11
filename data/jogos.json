@@ -402,7 +402,8 @@
       "capa": "https://bojoga.com.br/wp-content/uploads/sites/8/2025/05/Patrulha-Pet-H.jpg",
       "cor_destaque": "#52B788",
       "links": {
-        "site": "https://bojoga.com.br/solucoes/produtos/patrulha-pet/"
+        "site": "https://bojoga.com.br/solucoes/produtos/patrulha-pet/",
+        "itch": "https://bojoga.itch.io/patrulha-pet"
       },
       "financiamento": "Lei Paulo Gustavo (Secult CE)",
       "data_lancamento": "Jun 28, 2025"
@@ -1669,8 +1670,7 @@
         "Indie"
       ],
       "plataformas": [
-        "PC",
-        "Web"
+        "PC"
       ],
       "sinopse": "",
       "capa": "https://img.itch.zone/aW1nLzI2ODQzNDA5LmpwZw==/original/eMU2GA.jpg",

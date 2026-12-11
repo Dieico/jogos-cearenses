@@ -79,6 +79,25 @@
     detailFunding: document.getElementById("detail-funding"),
     detailLinksWrap: document.getElementById("detail-links-wrap"),
     detailLinks: document.getElementById("detail-links"),
+    suggestCorrectionBtn: document.getElementById("suggest-correction-btn"),
+
+    correctionModal: document.getElementById("correction-modal"),
+    correctionForm: document.getElementById("correction-form"),
+    correctionSubtitle: document.getElementById("correction-subtitle"),
+    corrSubject: document.getElementById("corr-subject"),
+    corrTitulo: document.getElementById("corr-titulo"),
+    corrEstudio: document.getElementById("corr-estudio"),
+    corrCidade: document.getElementById("corr-cidade"),
+    corrData: document.getElementById("corr-data"),
+    corrStatus: document.getElementById("corr-status"),
+    corrPlataformas: document.getElementById("corr-plataformas"),
+    corrFinanciamento: document.getElementById("corr-financiamento"),
+    corrCapa: document.getElementById("corr-capa"),
+    corrLinks: document.getElementById("corr-links"),
+    corrSinopse: document.getElementById("corr-sinopse"),
+    corrProva: document.getElementById("corr-prova"),
+    correctionSubmitBtn: document.getElementById("correction-submit-btn"),
+    correctionFeedback: document.getElementById("correction-feedback"),
 
     studioModal: document.getElementById("studio-modal"),
     studioModalTitle: document.getElementById("studio-modal-title"),
@@ -748,7 +767,10 @@
     return wrapper;
   }
 
+  let currentDetailGame = null;
+
   function openDetailModal(jogo) {
+    currentDetailGame = jogo;
     els.detailCover.innerHTML = "";
     els.detailCover.appendChild(buildDetailCover(jogo));
 
@@ -870,7 +892,58 @@
 
   function closeDetailModal() {
     els.detailModal.hidden = true;
-    if (els.studioModal.hidden && els.aboutModal.hidden) {
+    if (
+      els.studioModal.hidden &&
+      els.aboutModal.hidden &&
+      (!els.correctionModal || els.correctionModal.hidden)
+    ) {
+      document.body.style.overflow = "";
+    }
+  }
+
+  function openCorrectionModal(jogo) {
+    if (!jogo || !els.correctionModal) return;
+    const titulo = jogo.titulo || "Sem título";
+
+    if (els.correctionSubtitle) {
+      els.correctionSubtitle.textContent = `Editando dados de: ${titulo}`;
+    }
+    if (els.corrSubject) {
+      els.corrSubject.value = `Correção sugerida: ${titulo} - Jogos Cearenses`;
+    }
+    if (els.corrTitulo) els.corrTitulo.value = jogo.titulo || "";
+    if (els.corrEstudio) els.corrEstudio.value = jogo.estudio || "";
+    if (els.corrCidade) els.corrCidade.value = jogo.cidade || "";
+    if (els.corrData) {
+      els.corrData.value = jogo.data_lancamento || (jogo.ano ? String(jogo.ano) : "");
+    }
+    if (els.corrStatus) {
+      const validStatuses = ["Lançado", "Em desenvolvimento", "Demo", "Game Jam"];
+      els.corrStatus.value = validStatuses.includes(jogo.status) ? jogo.status : "Lançado";
+    }
+    if (els.corrPlataformas) {
+      els.corrPlataformas.value = (jogo.plataformas || []).join(", ");
+    }
+    if (els.corrFinanciamento) {
+      els.corrFinanciamento.value = jogo.financiamento || "";
+    }
+    if (els.corrCapa) els.corrCapa.value = jogo.capa || "";
+    if (els.corrLinks) {
+      els.corrLinks.value = getLinksList(jogo.links).join("\n");
+    }
+    if (els.corrSinopse) els.corrSinopse.value = jogo.sinopse || "";
+    if (els.corrProva) els.corrProva.value = "";
+    if (els.correctionFeedback) els.correctionFeedback.textContent = "";
+
+    els.correctionModal.hidden = false;
+    document.body.style.overflow = "hidden";
+    if (els.corrProva) els.corrProva.focus();
+  }
+
+  function closeCorrectionModal() {
+    if (!els.correctionModal) return;
+    els.correctionModal.hidden = true;
+    if (els.detailModal.hidden && els.studioModal.hidden && els.aboutModal.hidden) {
       document.body.style.overflow = "";
     }
   }
@@ -1566,12 +1639,59 @@
       });
     }
 
+    if (els.suggestCorrectionBtn) {
+      els.suggestCorrectionBtn.addEventListener("click", () => {
+        if (!currentDetailGame) return;
+        const gameToEdit = currentDetailGame;
+        closeDetailModal();
+        openCorrectionModal(gameToEdit);
+      });
+    }
+
+    if (els.correctionModal) {
+      els.correctionModal.addEventListener("click", (event) => {
+        if (event.target === els.correctionModal || event.target.closest("[data-close-correction]")) {
+          closeCorrectionModal();
+        }
+      });
+    }
+
+    if (els.correctionForm) {
+      els.correctionForm.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        if (!els.correctionForm.reportValidity()) return;
+
+        els.correctionSubmitBtn.disabled = true;
+        els.correctionSubmitBtn.textContent = "Enviando...";
+        els.correctionFeedback.textContent = "";
+
+        try {
+          const formData = new FormData(els.correctionForm);
+          const response = await fetch(`https://formsubmit.co/ajax/${CONTACT_EMAIL}`, {
+            method: "POST",
+            headers: { Accept: "application/json" },
+            body: formData,
+          });
+          if (!response.ok) throw new Error(`HTTP ${response.status}`);
+          els.correctionFeedback.textContent =
+            "Correção enviada! Obrigado por ajudar a manter o acervo atualizado.";
+        } catch {
+          els.correctionFeedback.textContent =
+            "Não foi possível enviar agora. Você pode mandar direto para contato@jogoscearenses.com.br.";
+        } finally {
+          els.correctionSubmitBtn.disabled = false;
+          els.correctionSubmitBtn.textContent = "Enviar correção";
+        }
+      });
+    }
+
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape") {
         if (!els.detailModal.hidden) closeDetailModal();
         if (!els.studioModal.hidden) closeStudioModal();
         if (!els.aboutModal.hidden) closeAboutModal();
         if (els.contactModal && !els.contactModal.hidden) closeContactModal();
+        if (els.correctionModal && !els.correctionModal.hidden) closeCorrectionModal();
       }
     });
 
