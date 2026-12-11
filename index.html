@@ -88,9 +88,9 @@
           >[timeline]</a>
           <button
             type="button"
-            id="download-csv-btn"
+            id="download-json-btn"
             class="link-btn"
-          >[baixar tabela (.csv)]</button>
+          >[baixar dados (.json)]</button>
         </nav>
       </div>
 
@@ -145,7 +145,7 @@
               </th>
               <th scope="col" aria-sort="none">
                 <button type="button" class="sort-btn" data-sort="estudio">
-                  Estúdio <span class="sort-indicator" aria-hidden="true"></span>
+                  Desenvolvedor <span class="sort-indicator" aria-hidden="true"></span>
                 </button>
               </th>
               <th scope="col" aria-sort="none">
@@ -239,6 +239,9 @@
         </div>
 
         <div class="detail-footer">
+          <button type="button" id="share-detail-btn" class="link-btn">
+            [compartilhar]
+          </button>
           <button type="button" id="suggest-correction-btn" class="link-btn">
             [sugerir correção]
           </button>
@@ -478,9 +481,14 @@
           <h2 id="studio-modal-title"></h2>
           <p id="studio-modal-meta" class="tl-subtitle"></p>
         </div>
-        <button type="button" class="modal-close-inline" data-close-studio aria-label="Fechar estúdio">
-          [x]
-        </button>
+        <div class="tl-header-actions">
+          <button type="button" id="share-studio-btn" class="link-btn">
+            [compartilhar]
+          </button>
+          <button type="button" class="modal-close-inline" data-close-studio aria-label="Fechar estúdio">
+            [x]
+          </button>
+        </div>
       </div>
       <div id="studio-games-list" class="studio-games-list"></div>
     </div>

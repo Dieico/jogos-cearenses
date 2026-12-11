@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-10",
+  "atualizado_em": "2026-12-11",
   "jogos": [
     {
       "id": "magical-blush",
@@ -2297,6 +2297,326 @@
       "links": {
         "itch": "https://alexandersheep.itch.io/maradentro"
       }
+    },
+    {
+      "id": "olho-d-agua",
+      "titulo": "Olho d'água",
+      "estudio": "comuna.pixel26",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "29 nov. 2026",
+      "status": "Game Jam",
+      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzMzMDA4ODU5LnBuZw==/315x250%23c/o4Ltqw.png",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://comunapixel26.itch.io/olho-dgua"
+      }
+    },
+    {
+      "id": "speed-renda",
+      "titulo": "Speed Renda",
+      "estudio": "Cururu Games, Action 5 Studio",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "29 nov. 2026",
+      "status": "Game Jam",
+      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzMzMDA1Mjc2LnBuZw==/315x250%23c/kwnC%2BV.png",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://cururugames.itch.io/speed-renda"
+      }
+    },
+    {
+      "id": "oji-ecos-do-tempo",
+      "titulo": "OJI - Ecos do Tempo",
+      "estudio": "Daniel Portela",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "29 nov. 2026",
+      "status": "Game Jam",
+      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzMzMDA3Nzc2LnBuZw==/original/7G5WIg.png",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://daniel-portela.itch.io/oji-ecos"
+      }
+    },
+    {
+      "id": "efeito-sankofa-a-heranca-inventiva",
+      "titulo": "Efeito Sankofa - A Herança Inventiva",
+      "estudio": "Dayv117, lupito3d",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "29 nov. 2026",
+      "status": "Game Jam",
+      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzMzMDg0MTU3LnBuZw==/315x250%23c/9OyUAt.png",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://dayv117.itch.io/efeito-sankofa"
+      }
+    },
+    {
+      "id": "boteco-3000",
+      "titulo": "Boteco 3000",
+      "estudio": "Edubom",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "29 nov. 2026",
+      "status": "Game Jam",
+      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1hZ2UvNTQ3NDQ5MS8zMzAxNjI3NC5wbmc=/original/gOiOJk.png",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://edubom.itch.io/boteco-3000"
+      }
+    },
+    {
+      "id": "nymori",
+      "titulo": "Nymori",
+      "estudio": "EstudioSemNome",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "29 nov. 2026",
+      "status": "Game Jam",
+      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzMyOTk1Mjc4LnBuZw==/347x500/9cUlAj.png",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://estudiosemnome.itch.io/nymori"
+      }
+    },
+    {
+      "id": "baoba",
+      "titulo": "Baobá",
+      "estudio": "Finisu",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "29 nov. 2026",
+      "status": "Game Jam",
+      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1hZ2UvNTQ3NDM4NC8zMzAwNjc5MS5wbmc=/original/OhGNSY.png",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://finisu.itch.io/baoba"
+      }
+    },
+    {
+      "id": "inicio-de-reika",
+      "titulo": "Início de Reika",
+      "estudio": "Guilu",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "29 nov. 2026",
+      "status": "Game Jam",
+      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzMzMDA1OTkwLnBuZw==/315x250%23c/krLtAu.png",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://guilu.itch.io/incio-de-raika"
+      }
+    },
+    {
+      "id": "aerials",
+      "titulo": "Aerials",
+      "estudio": "Ismael Maciel",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "29 nov. 2026",
+      "status": "Game Jam",
+      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1hZ2UvNTQ3MzcxMS8zMzAwMzk4Ny5wbmc=/original/3fF511.png",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://ismael-maciel.itch.io/aerials"
+      }
+    },
+    {
+      "id": "metro-fortal-2040",
+      "titulo": "Metrô Fortal 2040",
+      "estudio": "Bruno Carvalho",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "29 nov. 2026",
+      "status": "Game Jam",
+      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzMzMDA0MDA0LnBuZw==/315x250%23c/PB4awV.png",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://negative-one.itch.io/metro-fortal-2040"
+      }
+    },
+    {
+      "id": "subida",
+      "titulo": "Subida",
+      "estudio": "ren",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "29 nov. 2026",
+      "status": "Game Jam",
+      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzMzMDA1ODEwLnBuZw==/315x250%23c/bEdZM%2B.png",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://rennsam.itch.io/subida"
+      }
+    },
+    {
+      "id": "calice",
+      "titulo": "Calice",
+      "estudio": "Victor Franklin, JoJonatasCoelho, Jowoyxy, Israelcomsono, ImHoshii",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "29 nov. 2026",
+      "status": "Game Jam",
+      "financiamento": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzMzMDMwMDQ0LnBuZw==/315x250%23c/xh1VA2.png",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://victorfranklin.itch.io/calice"
+      }
+    },
+    {
+      "id": "arua-guardia-das-terras-cearenses",
+      "titulo": "Aruã: Guardiã das Terras Cearenses",
+      "estudio": "(IDEIA Game Lab  e Neabi-Jga",
+      "cidade": "Jaguaruana",
+      "ano": 2026,
+      "data_lancamento": "21 out. 2026",
+      "status": "Lançado",
+      "financiamento": "",
+      "generos": [
+        "Aventura",
+        "Educativo"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Jogo educativo desenvolvido no IFCE Jaguaruana que une a cultura dos povos indígenas do Ceará (Tapeba, Jenipapo-Kanindé e Pitaguary), geografia local e preservação ambiental.",
+      "capa": "https://img.itch.zone/aW1nLzMzMzgwNDUxLnBuZw==/original/kT%2FlPZ.png",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://henriqueneto.itch.io/arua-guardia-terras"
+      }
+    },
+    {
+      "id": "amana-the-acai-legend",
+      "titulo": "Amana: The Açaí Legend",
+      "estudio": "Action 5 Studio",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "financiamento": "",
+      "generos": [
+        "Aventura",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Jogo desenvolvido pelo estúdio cearense Action 5 Studio inspirado em lendas da floresta e cultura brasileira.",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {}
     }
   ]
 }

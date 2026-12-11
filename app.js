@@ -56,7 +56,7 @@
     openAboutBtn: document.getElementById("open-about-btn"),
     aboutModal: document.getElementById("about-modal"),
     randomGameBtn: document.getElementById("random-game-btn"),
-    downloadCsvBtn: document.getElementById("download-csv-btn"),
+    downloadJsonBtn: document.getElementById("download-json-btn"),
     emailSubmitLink: document.getElementById("email-submit-link"),
     footerEmailLink: document.getElementById("footer-email-link"),
     contactModal: document.getElementById("contact-modal"),
@@ -79,6 +79,7 @@
     detailFunding: document.getElementById("detail-funding"),
     detailLinksWrap: document.getElementById("detail-links-wrap"),
     detailLinks: document.getElementById("detail-links"),
+    shareDetailBtn: document.getElementById("share-detail-btn"),
     suggestCorrectionBtn: document.getElementById("suggest-correction-btn"),
 
     correctionModal: document.getElementById("correction-modal"),
@@ -103,6 +104,7 @@
     studioModalTitle: document.getElementById("studio-modal-title"),
     studioModalMeta: document.getElementById("studio-modal-meta"),
     studioGamesList: document.getElementById("studio-games-list"),
+    shareStudioBtn: document.getElementById("share-studio-btn"),
 
     heroTitle: document.getElementById("hero-title"),
     heroSubtitle: document.getElementById("hero-subtitle"),
@@ -224,28 +226,20 @@
       .filter(Boolean);
   }
 
-  function downloadCsv() {
-    const headers = ["Jogo", "Estúdio", "Cidade", "Ano", "Status", "Financiamento", "Plataformas", "Lojas", "Links"];
-    const rows = getSortedGames().map((jogo) => [
-      jogo.titulo || "",
-      jogo.estudio || "",
-      jogo.cidade || "",
-      jogo.ano ? String(jogo.ano) : "",
-      jogo.status || "",
-      jogo.financiamento || "",
-      (jogo.plataformas || []).join(", "),
-      getStoresText(jogo.links),
-      getLinksList(jogo.links).join(" | "),
-    ]);
+  function downloadJson() {
+    const list = getSortedGames();
+    const payload = {
+      atualizado_em: state.atualizadoEm,
+      total: list.length,
+      jogos: list,
+    };
+    const jsonContent = JSON.stringify(payload, null, 2);
 
-    const csvLines = [headers, ...rows].map((row) => row.map(escapeCsvCell).join(","));
-    const csvContent = "\uFEFF" + csvLines.join("\r\n");
-
-    const blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
+    const blob = new Blob([jsonContent], { type: "application/json;charset=utf-8;" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "jogos-cearenses.csv";
+    a.download = "jogos-cearenses.json";
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
@@ -769,8 +763,54 @@
 
   let currentDetailGame = null;
 
+  function setUrlParam(key, value) {
+    if (!key || !value) return;
+    const params = new URLSearchParams();
+    params.set(key, value);
+    const nextUrl = `${window.location.pathname}?${params.toString()}`;
+    window.history.replaceState(null, "", nextUrl);
+  }
+
+  function clearUrlParams() {
+    if (window.location.search) {
+      window.history.replaceState(null, "", window.location.pathname);
+    }
+  }
+
+  async function copyCurrentUrl(btn) {
+    if (!btn) return;
+    const url = window.location.href;
+    const original = btn.textContent;
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(url);
+      } else {
+        const tmp = document.createElement("textarea");
+        tmp.value = url;
+        tmp.style.position = "fixed";
+        tmp.style.opacity = "0";
+        document.body.appendChild(tmp);
+        tmp.select();
+        document.execCommand("copy");
+        document.body.removeChild(tmp);
+      }
+      btn.textContent = "[link copiado!]";
+      setTimeout(() => {
+        btn.textContent = original;
+      }, 2000);
+    } catch {
+      btn.textContent = "[erro ao copiar]";
+      setTimeout(() => {
+        btn.textContent = original;
+      }, 2000);
+    }
+  }
+
   function openDetailModal(jogo) {
     currentDetailGame = jogo;
+    if (jogo && jogo.id) {
+      setUrlParam("jogo", jogo.id);
+    }
     els.detailCover.innerHTML = "";
     els.detailCover.appendChild(buildDetailCover(jogo));
 
@@ -890,7 +930,7 @@
     if (closeBtn) closeBtn.focus();
   }
 
-  function closeDetailModal() {
+  function closeDetailModal(keepUrl = false) {
     els.detailModal.hidden = true;
     if (
       els.studioModal.hidden &&
@@ -898,6 +938,7 @@
       (!els.correctionModal || els.correctionModal.hidden)
     ) {
       document.body.style.overflow = "";
+      if (!keepUrl) clearUrlParams();
     }
   }
 
@@ -1027,6 +1068,7 @@
   }
 
   function openStudioModal(estudioName) {
+    setUrlParam("estudio", estudioName);
     const targetNorm = normalizeText(estudioName);
     const matches = state.jogos.filter((j) => normalizeText(j.estudio) === targetNorm);
     const cidades = Array.from(new Set(matches.map((j) => j.cidade).filter(Boolean)));
@@ -1039,6 +1081,7 @@
   }
 
   function openFundingModal(fundingName) {
+    setUrlParam("financiamento", fundingName);
     const targetNorm = normalizeText(fundingName);
     const matches = state.jogos.filter(
       (j) => normalizeText(j.financiamento) === targetNorm
@@ -1048,6 +1091,7 @@
   }
 
   function openStatusModal(statusName) {
+    setUrlParam("status", statusName);
     const targetNorm = normalizeText(statusName);
     const matches = state.jogos.filter((j) => normalizeText(j.status) === targetNorm);
     const countLabel = `${matches.length} ${matches.length === 1 ? "jogo" : "jogos"}`;
@@ -1055,12 +1099,21 @@
   }
 
   function openPlatformModal(platformName) {
+    setUrlParam("plataforma", platformName);
     const targetNorm = normalizeText(platformName);
     const matches = state.jogos.filter((j) =>
       (j.plataformas || []).some((p) => normalizeText(p) === targetNorm)
     );
     const countLabel = `${matches.length} ${matches.length === 1 ? "jogo" : "jogos"}`;
     openCollectionModal(`Plataforma: ${platformName}`, countLabel, matches);
+  }
+
+  function openCityModal(cityName) {
+    setUrlParam("cidade", cityName);
+    const targetNorm = normalizeText(cityName);
+    const matches = state.jogos.filter((j) => normalizeText(j.cidade) === targetNorm);
+    const countLabel = `${matches.length} ${matches.length === 1 ? "jogo" : "jogos"}`;
+    openCollectionModal(`Cidade: ${cityName}`, countLabel, matches);
   }
 
   function openStoreModal(storeLabel) {
@@ -1074,10 +1127,45 @@
     openCollectionModal(`Loja: ${storeLabel}`, countLabel, matches);
   }
 
-  function closeStudioModal() {
+  function closeStudioModal(keepUrl = false) {
     els.studioModal.hidden = true;
     if (els.detailModal.hidden && els.aboutModal.hidden) {
       document.body.style.overflow = "";
+      if (!keepUrl) clearUrlParams();
+    }
+  }
+
+  function handleInitialDeepLink() {
+    const params = new URLSearchParams(window.location.search);
+    const jogoId = params.get("jogo");
+    if (jogoId) {
+      const found = state.jogos.find((j) => j.id === jogoId);
+      if (found) openDetailModal(found);
+      return;
+    }
+    const estudio = params.get("estudio");
+    if (estudio) {
+      openStudioModal(estudio);
+      return;
+    }
+    const status = params.get("status");
+    if (status) {
+      openStatusModal(status);
+      return;
+    }
+    const plataforma = params.get("plataforma");
+    if (plataforma) {
+      openPlatformModal(plataforma);
+      return;
+    }
+    const financiamento = params.get("financiamento");
+    if (financiamento) {
+      openFundingModal(financiamento);
+      return;
+    }
+    const cidade = params.get("cidade");
+    if (cidade) {
+      openCityModal(cidade);
     }
   }
 
@@ -1107,6 +1195,8 @@
     input.value = initialValue;
     if (field === "link") {
       input.placeholder = "https://...";
+    } else if (field === "capa") {
+      input.placeholder = "https://... (URL da capa)";
     }
 
     td.innerHTML = "";
@@ -1192,10 +1282,11 @@
   function createTableRow(jogo) {
     const tr = document.createElement("tr");
 
-    // Capa
+    // Capa (clicável para editar URL no modo edição)
     const tdCapa = document.createElement("td");
     tdCapa.className = "col-cover";
     tdCapa.appendChild(buildCoverThumb(jogo));
+    makeCellEditable(tdCapa, jogo, "capa");
 
     // Jogo (clicável para abrir modal de detalhes, ou edição inline)
     const tdJogo = document.createElement("td");
@@ -1532,6 +1623,7 @@
         if (els.topUpdatedSep) els.topUpdatedSep.hidden = true;
       }
       renderCatalog();
+      handleInitialDeepLink();
     } catch (error) {
       els.catalogTbody.innerHTML = "";
       els.errorMessage.textContent =
@@ -1544,7 +1636,7 @@
   function bindEvents() {
     els.openAboutBtn.addEventListener("click", openAboutModal);
     els.randomGameBtn.addEventListener("click", openRandomGame);
-    els.downloadCsvBtn.addEventListener("click", downloadCsv);
+    if (els.downloadJsonBtn) els.downloadJsonBtn.addEventListener("click", downloadJson);
     els.retryBtn.addEventListener("click", loadCatalog);
 
     els.searchInput.addEventListener("input", (event) => {
@@ -1637,6 +1729,14 @@
           els.gameSubmitBtn.textContent = "Enviar jogo";
         }
       });
+    }
+
+    if (els.shareDetailBtn) {
+      els.shareDetailBtn.addEventListener("click", () => copyCurrentUrl(els.shareDetailBtn));
+    }
+
+    if (els.shareStudioBtn) {
+      els.shareStudioBtn.addEventListener("click", () => copyCurrentUrl(els.shareStudioBtn));
     }
 
     if (els.suggestCorrectionBtn) {

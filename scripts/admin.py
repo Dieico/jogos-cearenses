@@ -438,7 +438,7 @@ class AdminHandler(BaseHTTPRequestHandler):
                     self._send_json({"ok": False, "error": "Jogo não encontrado"}, status=404)
                     return
 
-                if field in ("titulo", "estudio", "cidade", "status", "financiamento"):
+                if field in ("titulo", "estudio", "cidade", "status", "financiamento", "capa"):
                     if field in ("titulo", "estudio") and not value:
                         self._send_json({"ok": False, "error": "Campo obrigatório"}, status=400)
                         return

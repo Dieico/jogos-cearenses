@@ -788,6 +788,14 @@ textarea:focus-visible {
   border-top: 1px solid var(--border);
   display: flex;
   justify-content: flex-end;
+  gap: 0.85rem;
+}
+
+.tl-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-shrink: 0;
 }
 
 .modal-timeline {
@@ -895,6 +903,12 @@ textarea:focus-visible {
   padding: 3.5rem 1.5rem 3.5rem;
   cursor: grab;
   user-select: none;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.tl-axis-scroll::-webkit-scrollbar {
+  display: none;
 }
 
 .tl-axis-scroll.is-dragging {
@@ -907,8 +921,8 @@ textarea:focus-visible {
   align-items: stretch;
   gap: calc(2.4rem * var(--tl-zoom));
   min-width: max-content;
-  min-height: 360px;
-  padding: 0 1rem;
+  min-height: 440px;
+  padding: 3.5rem 1rem;
 }
 
 .tl-track::before {
@@ -1015,6 +1029,15 @@ textarea:focus-visible {
 
 .tl-node-below .tl-bubble-stack {
   flex-direction: column;
+}
+
+.tl-bubble-stack.is-grid {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(3, auto);
+  align-items: center;
+  justify-items: center;
+  gap: calc(0.35rem * var(--tl-zoom));
 }
 
 .tl-stem {

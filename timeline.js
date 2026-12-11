@@ -500,7 +500,8 @@
         nodeIndex += 1;
 
         const stack = document.createElement("div");
-        stack.className = "tl-bubble-stack";
+        stack.className =
+          slotJogos.length > 3 ? "tl-bubble-stack is-grid" : "tl-bubble-stack";
 
         slotJogos.forEach((jogo) => {
           const bubble = document.createElement("button");
