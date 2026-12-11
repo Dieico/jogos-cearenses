@@ -2597,6 +2597,57 @@
       "cor_destaque": "#0b57d0",
       "links": {},
       "contexto": ""
+    },
+    {
+      "id": "oakpie-bakery",
+      "titulo": "Oakpie Bakery",
+      "estudio": "Cururu Games",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "17 out. 2026",
+      "status": "Lançado",
+      "contexto": "Comfy Jam: Autumn 2026",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "You'll receive pie requests from different forest critters.\r\nMatch each fruit to the correct pie piece,\r\nMake sure to copy the exact order!\r\nWhile you look away...\r\nCutie elfs wil mix up your ingredients out of jealousy!\r\nHmpf!",
+      "capa": "https://img.itch.zone/aW1hZ2UvNTE3NjM2My8zMTAwNTE2NC5wbmc=/original/W%2FFxR4.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://cururugames.itch.io/oakpiebakery"
+      }
+    },
+    {
+      "id": "stridehold-the-walking-fortress",
+      "titulo": "Stridehold: The Walking Fortress",
+      "estudio": "gabasart",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "24 nov. 2026",
+      "status": "Lançado",
+      "contexto": "Estúdio Comercial",
+      "engine": "Godot",
+      "distribuicao": "Gratuito",
+      "tematica": "",
+      "idiomas": "['EN', 'BR']",
+      "uso_ia": "Usa IA",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "Your city doesn't stand still. It walks across the map on treads, legs or a blimp, and every night the horde comes for it.\nStridehold is a survivors-style action game where your base is the one moving. Steer the city, stop on resources to mine them, build towers on its grid and keep it alive for 4 nights.\nHeads up: this is an early prototype. I'm putting it out to test whether the core idea works. All the art, music and sound you see here are placeholders and will be replaced later on.",
+      "capa": "https://img.itch.zone/aW1hZ2UvNTQzNzI3My8zMjc2Nzg2OS5wbmc=/original/KIUTWc.png",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://gabasart.itch.io/stridehold"
+      }
     }
   ]
 }

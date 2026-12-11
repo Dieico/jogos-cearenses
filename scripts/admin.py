@@ -439,7 +439,7 @@ class AdminHandler(BaseHTTPRequestHandler):
                     self._send_json({"ok": False, "error": "Jogo não encontrado"}, status=404)
                     return
 
-                if field in ("titulo", "estudio", "cidade", "status", "contexto", "capa", "engine", "distribuicao", "tematica", "idiomas"):
+                if field in ("titulo", "estudio", "cidade", "status", "contexto", "capa", "engine", "distribuicao", "tematica", "idiomas", "uso_ia"):
                     if field in ("titulo", "estudio") and not value:
                         self._send_json({"ok": False, "error": "Campo obrigatório"}, status=400)
                         return
@@ -485,6 +485,115 @@ class AdminHandler(BaseHTTPRequestHandler):
 
                 salvar_catalogo(catalogo)
                 self._send_json({"ok": True, "jogo": alvo})
+            except Exception as exc:
+                self._send_json({"ok": False, "error": str(exc)}, status=400)
+            return
+
+        if self.path == "/api/save-game":
+            try:
+                body = json.loads(raw)
+                titulo = str(body.get("titulo") or "").strip()
+                estudio = str(body.get("estudio") or "").strip()
+                if not titulo or not estudio:
+                    self._send_json({"ok": False, "error": "Preencha Nome do jogo e Desenvolvedor."}, status=400)
+                    return
+
+                catalogo = carregar_catalogo()
+                jogos = catalogo.get("jogos", [])
+                original_id = str(body.get("original_id") or "").strip()
+                existing = next((j for j in jogos if j.get("id") == original_id), None) if original_id else None
+
+                # Parse data_lancamento / ano
+                raw_date = str(body.get("data_lancamento") or "").strip()
+                mons = ["", "jan.", "fev.", "mar.", "abr.", "mai.", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."]
+                m_dmy = re.fullmatch(r"(\d{1,2})/(\d{1,2})/((?:19|20)\d{2})", raw_date)
+                m_my = re.fullmatch(r"(\d{1,2})/((?:19|20)\d{2})", raw_date)
+                if m_dmy and 1 <= int(m_dmy.group(2)) <= 12:
+                    ano_val = int(m_dmy.group(3))
+                    data_lanc = f"{int(m_dmy.group(1))} {mons[int(m_dmy.group(2))]} {ano_val}"
+                elif m_my and 1 <= int(m_my.group(1)) <= 12:
+                    ano_val = int(m_my.group(2))
+                    data_lanc = f"{mons[int(m_my.group(1))]} {ano_val}"
+                else:
+                    m_ano = re.search(r"(19|20)\d{2}", raw_date)
+                    ano_val = int(m_ano.group(0)) if m_ano else int(body.get("ano") or (existing or {}).get("ano") or date.today().year)
+                    data_lanc = "" if re.fullmatch(r"(19|20)\d{2}", raw_date) else raw_date
+
+                links = {}
+                for k in ("steam", "itch", "google_play", "site", "instagram"):
+                    val = str((body.get("links") or {}).get(k) or "").strip()
+                    if val:
+                        links[k] = val
+
+                def to_list(val, default):
+                    if isinstance(val, list):
+                        res = [str(x).strip() for x in val if str(x).strip()]
+                    else:
+                        res = [x.strip() for x in str(val or "").split(",") if x.strip()]
+                    return res or default
+
+                novo = {
+                    "id": original_id or slugify(titulo),
+                    "titulo": titulo,
+                    "estudio": estudio,
+                    "cidade": str(body.get("cidade") or "Fortaleza").strip() or "Fortaleza",
+                    "ano": ano_val,
+                    "data_lancamento": data_lanc,
+                    "status": str(body.get("status") or "Lançado").strip() or "Lançado",
+                    "contexto": str(body.get("contexto") or "").strip(),
+                    "engine": str(body.get("engine") or "").strip(),
+                    "distribuicao": str(body.get("distribuicao") or "").strip(),
+                    "tematica": str(body.get("tematica") or "").strip(),
+                    "idiomas": str(body.get("idiomas") or "").strip(),
+                    "uso_ia": str(body.get("uso_ia") or "").strip(),
+                    "generos": to_list(body.get("generos"), ["Indie"]),
+                    "plataformas": to_list(body.get("plataformas"), ["PC"]),
+                    "sinopse": str(body.get("sinopse") or "").strip(),
+                    "capa": str(body.get("capa") or "").strip(),
+                    "cor_destaque": (existing or {}).get("cor_destaque", "#0b57d0"),
+                    "links": links,
+                }
+
+                if existing:
+                    jogos[jogos.index(existing)] = novo
+                else:
+                    jogos = [j for j in jogos if j.get("id") != novo["id"]]
+                    jogos.append(novo)
+                catalogo["jogos"] = jogos
+                salvar_catalogo(catalogo)
+                self._send_json({"ok": True, "jogo": novo})
+            except Exception as exc:
+                self._send_json({"ok": False, "error": str(exc)}, status=400)
+            return
+
+        if self.path == "/api/import-steam":
+            try:
+                body = json.loads(raw)
+                appid = extrair_appid(str(body.get("steam_input") or ""))
+                dados = buscar_dados_steam(appid)
+                novo = montar_jogo(appid, dados, str(body.get("cidade") or "Fortaleza").strip() or "Fortaleza", "#0b57d0", None)
+                novo["contexto"] = novo.pop("financiamento", "")
+                catalogo = carregar_catalogo()
+                jogos = [j for j in catalogo.get("jogos", []) if j.get("id") != novo["id"]]
+                jogos.append(novo)
+                catalogo["jogos"] = jogos
+                salvar_catalogo(catalogo)
+                self._send_json({"ok": True, "jogo": novo})
+            except Exception as exc:
+                self._send_json({"ok": False, "error": str(exc)}, status=400)
+            return
+
+        if self.path == "/api/import-itch":
+            try:
+                body = json.loads(raw)
+                novo = importar_do_itch(str(body.get("itch_url") or ""), str(body.get("cidade") or "Fortaleza").strip() or "Fortaleza")
+                novo["contexto"] = ""
+                catalogo = carregar_catalogo()
+                jogos = [j for j in catalogo.get("jogos", []) if j.get("id") != novo["id"]]
+                jogos.append(novo)
+                catalogo["jogos"] = jogos
+                salvar_catalogo(catalogo)
+                self._send_json({"ok": True, "jogo": novo})
             except Exception as exc:
                 self._send_json({"ok": False, "error": str(exc)}, status=400)
             return

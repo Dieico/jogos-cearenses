@@ -58,6 +58,12 @@
             class="link-btn"
             hidden
           >[modo edição: OFF]</button>
+          <button
+            type="button"
+            id="admin-add-btn"
+            class="link-btn link-btn-accent"
+            hidden
+          >[+ adicionar jogo]</button>
           <a
             id="admin-panel-link"
             href="/admin"
@@ -273,6 +279,10 @@
             <strong>Idiomas:</strong>
             <span id="detail-langs"></span>
           </div>
+          <div id="detail-ia-wrap" hidden>
+            <strong>IA:</strong>
+            <span id="detail-ia"></span>
+          </div>
         </div>
 
         <div id="detail-links-wrap" class="detail-links-wrap">
@@ -347,6 +357,14 @@
             <label class="cf-field cf-full">
               <span>Contexto / Origem / Edital</span>
               <input type="text" id="corr-contexto" name="Contexto / Origem / Edital" />
+            </label>
+            <label class="cf-field cf-full">
+              <span>Uso de IA generativa (opcional)</span>
+              <select id="corr-ia" name="Uso de IA generativa">
+                <option value="">Não informado</option>
+                <option value="NoIA">NoIA (sem uso de IA generativa)</option>
+                <option value="Usa IA">Usa IA generativa</option>
+              </select>
             </label>
             <label class="cf-field cf-full">
               <span>Link da imagem da capa</span>
@@ -503,6 +521,14 @@
               <input type="url" name="capa" placeholder="https://..." />
             </label>
             <label class="cf-field cf-full">
+              <span>Uso de IA generativa (opcional)</span>
+              <select name="uso_ia">
+                <option value="">Não informado</option>
+                <option value="NoIA">NoIA (sem uso de IA generativa)</option>
+                <option value="Usa IA">Usa IA generativa</option>
+              </select>
+            </label>
+            <label class="cf-field cf-full">
               <span>Links para acessar a página do jogo *</span>
               <textarea name="links" rows="3" required placeholder="https://store.steampowered.com/...&#10;https://estudio.itch.io/jogo"></textarea>
             </label>
@@ -580,6 +606,135 @@
         </div>
       </div>
       <div id="studio-games-list" class="studio-games-list"></div>
+    </div>
+  </div>
+
+  <!-- Modal: Admin Adicionar / Editar Jogo (apenas IS_ADMIN_LOCAL) -->
+  <div id="admin-game-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog modal-about" role="dialog" aria-modal="true" aria-labelledby="admin-modal-title">
+      <div class="tl-header">
+        <div>
+          <h2 id="admin-modal-title">Adicionar jogo</h2>
+          <p id="admin-modal-subtitle" class="tl-subtitle">Cadastro e edição local direto no catálogo</p>
+        </div>
+        <button type="button" class="modal-close-inline" data-close-admin aria-label="Fechar editor de jogo">
+          [x]
+        </button>
+      </div>
+      <div class="about-body">
+        <div id="admin-import-section" class="admin-import-box">
+          <div class="admin-import-row">
+            <input type="text" id="admin-steam-input" placeholder="URL ou AppID da Steam" />
+            <button type="button" id="admin-steam-btn" class="btn-outline">Puxar da Steam</button>
+          </div>
+          <div class="admin-import-row">
+            <input type="url" id="admin-itch-input" placeholder="URL do Itch.io (https://...itch.io/...)" />
+            <button type="button" id="admin-itch-btn" class="btn-outline">Puxar do Itch.io</button>
+          </div>
+          <p id="admin-import-feedback" class="cf-feedback" aria-live="polite"></p>
+        </div>
+
+        <form id="admin-game-form" class="contact-form">
+          <input type="hidden" id="adm-id" />
+          <div class="contact-form-grid">
+            <label class="cf-field">
+              <span>Nome do jogo *</span>
+              <input type="text" id="adm-titulo" required />
+            </label>
+            <label class="cf-field">
+              <span>Desenvolvedor *</span>
+              <input type="text" id="adm-estudio" required placeholder="Separe múltiplos por vírgula" />
+            </label>
+            <label class="cf-field">
+              <span>Cidade</span>
+              <input type="text" id="adm-cidade" value="Fortaleza" />
+            </label>
+            <label class="cf-field">
+              <span>Data de lançamento</span>
+              <input type="text" id="adm-data" placeholder="DD/MM/AAAA, 15 mai. 2023 ou 2024" />
+            </label>
+            <label class="cf-field">
+              <span>Status</span>
+              <select id="adm-status">
+                <option value="Lançado">Lançado</option>
+                <option value="Em desenvolvimento">Em desenvolvimento</option>
+                <option value="Demo">Demo</option>
+              </select>
+            </label>
+            <label class="cf-field">
+              <span>Contexto</span>
+              <input type="text" id="adm-contexto" list="form-contexto-opcoes" placeholder="Ex: Estúdio Comercial, Game Jam, Edital..." />
+            </label>
+            <label class="cf-field">
+              <span>Plataformas</span>
+              <input type="text" id="adm-plataformas" placeholder="PC, Web, Android..." />
+            </label>
+            <label class="cf-field">
+              <span>Gêneros</span>
+              <input type="text" id="adm-generos" placeholder="Ação, Aventura..." />
+            </label>
+            <label class="cf-field">
+              <span>Engine</span>
+              <input type="text" id="adm-engine" list="form-engine-opcoes" placeholder="Unity, Godot, Unreal..." />
+            </label>
+            <label class="cf-field">
+              <span>Distribuição</span>
+              <select id="adm-distribuicao">
+                <option value="">—</option>
+                <option value="Gratuito">Gratuito</option>
+                <option value="Pago">Pago</option>
+                <option value="Freemium">Freemium</option>
+                <option value="Open Source">Open Source</option>
+              </select>
+            </label>
+            <label class="cf-field">
+              <span>Temática</span>
+              <input type="text" id="adm-tematica" placeholder="Ex: Cultura cearense, Folclore..." />
+            </label>
+            <label class="cf-field">
+              <span>Idiomas</span>
+              <input type="text" id="adm-idiomas" placeholder="PT-BR, EN..." />
+            </label>
+            <label class="cf-field cf-full">
+              <span>Uso de IA generativa (opcional)</span>
+              <select id="adm-ia">
+                <option value="">Não informado</option>
+                <option value="NoIA">NoIA (sem uso de IA generativa)</option>
+                <option value="Usa IA">Usa IA generativa</option>
+              </select>
+            </label>
+            <label class="cf-field cf-full">
+              <span>URL da Capa</span>
+              <input type="url" id="adm-capa" placeholder="https://..." />
+            </label>
+            <label class="cf-field">
+              <span>Link Steam</span>
+              <input type="url" id="adm-link-steam" placeholder="https://store.steampowered.com/app/..." />
+            </label>
+            <label class="cf-field">
+              <span>Link Itch.io</span>
+              <input type="url" id="adm-link-itch" placeholder="https://...itch.io/..." />
+            </label>
+            <label class="cf-field">
+              <span>Link Google Play</span>
+              <input type="url" id="adm-link-gplay" placeholder="https://play.google.com/..." />
+            </label>
+            <label class="cf-field">
+              <span>Link Site</span>
+              <input type="url" id="adm-link-site" placeholder="https://..." />
+            </label>
+            <label class="cf-field cf-full">
+              <span>Descrição / Sinopse</span>
+              <textarea id="adm-sinopse" rows="3"></textarea>
+            </label>
+          </div>
+
+          <div class="contact-form-footer">
+            <button type="submit" id="admin-save-btn" class="btn-solid">Salvar</button>
+            <span id="admin-save-feedback" class="cf-feedback" aria-live="polite"></span>
+          </div>
+        </form>
+      </div>
     </div>
   </div>
 

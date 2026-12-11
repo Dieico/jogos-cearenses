@@ -61,8 +61,40 @@
     topLastUpdated: document.getElementById("top-last-updated"),
     topUpdatedSep: document.getElementById("top-updated-sep"),
     editModeBtn: document.getElementById("edit-mode-btn"),
+    adminAddBtn: document.getElementById("admin-add-btn"),
     adminPanelLink: document.getElementById("admin-panel-link"),
     publishGitBtn: document.getElementById("publish-git-btn"),
+    adminGameModal: document.getElementById("admin-game-modal"),
+    adminModalTitle: document.getElementById("admin-modal-title"),
+    adminImportSection: document.getElementById("admin-import-section"),
+    adminSteamInput: document.getElementById("admin-steam-input"),
+    adminSteamBtn: document.getElementById("admin-steam-btn"),
+    adminItchInput: document.getElementById("admin-itch-input"),
+    adminItchBtn: document.getElementById("admin-itch-btn"),
+    adminImportFeedback: document.getElementById("admin-import-feedback"),
+    adminGameForm: document.getElementById("admin-game-form"),
+    adminSaveBtn: document.getElementById("admin-save-btn"),
+    adminSaveFeedback: document.getElementById("admin-save-feedback"),
+    admId: document.getElementById("adm-id"),
+    admTitulo: document.getElementById("adm-titulo"),
+    admEstudio: document.getElementById("adm-estudio"),
+    admCidade: document.getElementById("adm-cidade"),
+    admData: document.getElementById("adm-data"),
+    admStatus: document.getElementById("adm-status"),
+    admContexto: document.getElementById("adm-contexto"),
+    admPlataformas: document.getElementById("adm-plataformas"),
+    admGeneros: document.getElementById("adm-generos"),
+    admEngine: document.getElementById("adm-engine"),
+    admDistribuicao: document.getElementById("adm-distribuicao"),
+    admTematica: document.getElementById("adm-tematica"),
+    admIdiomas: document.getElementById("adm-idiomas"),
+    admIa: document.getElementById("adm-ia"),
+    admCapa: document.getElementById("adm-capa"),
+    admLinkSteam: document.getElementById("adm-link-steam"),
+    admLinkItch: document.getElementById("adm-link-itch"),
+    admLinkGplay: document.getElementById("adm-link-gplay"),
+    admLinkSite: document.getElementById("adm-link-site"),
+    admSinopse: document.getElementById("adm-sinopse"),
     openAboutBtn: document.getElementById("open-about-btn"),
     aboutModal: document.getElementById("about-modal"),
     randomGameBtn: document.getElementById("random-game-btn"),
@@ -95,6 +127,8 @@
     detailTheme: document.getElementById("detail-theme"),
     detailLangsWrap: document.getElementById("detail-langs-wrap"),
     detailLangs: document.getElementById("detail-langs"),
+    detailIaWrap: document.getElementById("detail-ia-wrap"),
+    detailIa: document.getElementById("detail-ia"),
     detailLinksWrap: document.getElementById("detail-links-wrap"),
     detailLinks: document.getElementById("detail-links"),
     shareDetailBtn: document.getElementById("share-detail-btn"),
@@ -111,6 +145,7 @@
     corrStatus: document.getElementById("corr-status"),
     corrPlataformas: document.getElementById("corr-plataformas"),
     corrContexto: document.getElementById("corr-contexto"),
+    corrIa: document.getElementById("corr-ia"),
     corrCapa: document.getElementById("corr-capa"),
     corrLinks: document.getElementById("corr-links"),
     corrSinopse: document.getElementById("corr-sinopse"),
@@ -377,6 +412,7 @@
             jogo.engine,
             jogo.distribuicao,
             jogo.tematica,
+            jogo.uso_ia,
             Array.isArray(jogo.idiomas) ? jogo.idiomas.join(" ") : jogo.idiomas,
             ...(jogo.generos || []),
             ...(jogo.plataformas || []),
@@ -1039,6 +1075,7 @@
     setOptionalField(els.detailDistWrap, els.detailDist, jogo.distribuicao);
     setOptionalField(els.detailThemeWrap, els.detailTheme, jogo.tematica);
     setOptionalField(els.detailLangsWrap, els.detailLangs, jogo.idiomas);
+    setOptionalField(els.detailIaWrap, els.detailIa, jogo.uso_ia);
 
     els.detailLinks.innerHTML = "";
     const entries = Object.entries(jogo.links || {}).filter(
@@ -1112,6 +1149,9 @@
     }
     if (els.corrContexto) {
       els.corrContexto.value = jogo.contexto || "";
+    }
+    if (els.corrIa) {
+      els.corrIa.value = jogo.uso_ia || "";
     }
     if (els.corrCapa) els.corrCapa.value = jogo.capa || "";
     if (els.corrLinks) {
@@ -1427,6 +1467,69 @@
     });
   }
 
+  function openAdminGameModal(jogo = null) {
+    if (!IS_ADMIN_LOCAL || !els.adminGameModal) return;
+    const isEdit = Boolean(jogo);
+
+    els.adminModalTitle.textContent = isEdit ? `Editar: ${jogo.titulo || "jogo"}` : "Adicionar jogo";
+    els.adminImportSection.hidden = isEdit;
+    els.adminImportFeedback.textContent = "";
+    els.adminSaveFeedback.textContent = "";
+    if (els.adminSteamInput) els.adminSteamInput.value = "";
+    if (els.adminItchInput) els.adminItchInput.value = "";
+
+    const links = (jogo && jogo.links) || {};
+    els.admId.value = isEdit ? jogo.id || "" : "";
+    els.admTitulo.value = isEdit ? jogo.titulo || "" : "";
+    els.admEstudio.value = isEdit ? jogo.estudio || "" : "";
+    els.admCidade.value = isEdit ? jogo.cidade || "" : "Fortaleza";
+    els.admData.value = isEdit ? jogo.data_lancamento || (jogo.ano ? String(jogo.ano) : "") : "";
+    els.admStatus.value = isEdit && ["Lançado", "Em desenvolvimento", "Demo"].includes(jogo.status) ? jogo.status : "Lançado";
+    els.admContexto.value = isEdit ? jogo.contexto || "" : "";
+    els.admPlataformas.value = isEdit ? (jogo.plataformas || []).join(", ") : "PC";
+    els.admGeneros.value = isEdit ? (jogo.generos || []).join(", ") : "";
+    els.admEngine.value = isEdit ? jogo.engine || "" : "";
+    els.admDistribuicao.value = isEdit ? jogo.distribuicao || "" : "";
+    els.admTematica.value = isEdit ? jogo.tematica || "" : "";
+    els.admIdiomas.value = isEdit
+      ? Array.isArray(jogo.idiomas)
+        ? jogo.idiomas.join(", ")
+        : jogo.idiomas || ""
+      : "";
+    if (els.admIa) els.admIa.value = isEdit ? jogo.uso_ia || "" : "";
+    els.admCapa.value = isEdit ? jogo.capa || "" : "";
+    els.admLinkSteam.value = links.steam || "";
+    els.admLinkItch.value = links.itch || "";
+    els.admLinkGplay.value = links.google_play || "";
+    els.admLinkSite.value = links.site || "";
+    els.admSinopse.value = isEdit ? jogo.sinopse || "" : "";
+
+    els.adminGameModal.hidden = false;
+    document.body.style.overflow = "hidden";
+    els.admTitulo.focus();
+  }
+
+  function closeAdminGameModal() {
+    if (!els.adminGameModal) return;
+    els.adminGameModal.hidden = true;
+    if (els.detailModal.hidden && els.studioModal.hidden && els.aboutModal.hidden) {
+      document.body.style.overflow = "";
+    }
+  }
+
+  function upsertGameInState(savedJogo) {
+    if (!savedJogo || !savedJogo.id) return;
+    const idx = state.jogos.findIndex((j) => j.id === savedJogo.id);
+    if (idx !== -1) {
+      state.jogos[idx] = savedJogo;
+    } else {
+      state.jogos.push(savedJogo);
+    }
+    updateStats(state.jogos);
+    populateFilters(state.jogos);
+    renderCatalog();
+  }
+
   function createTableRow(jogo) {
     const tr = document.createElement("tr");
 
@@ -1436,10 +1539,24 @@
     tdCapa.appendChild(buildCoverThumb(jogo));
     makeCellEditable(tdCapa, jogo, "capa");
 
-    // Jogo (clicável para abrir modal de detalhes, ou edição inline)
+    // Jogo (clicável para abrir modal de detalhes, ou edição inline + [edit])
     const tdJogo = document.createElement("td");
     if (state.editMode) {
-      tdJogo.textContent = jogo.titulo || "Sem título";
+      if (IS_ADMIN_LOCAL) {
+        const editBtn = document.createElement("button");
+        editBtn.type = "button";
+        editBtn.className = "row-edit-btn";
+        editBtn.textContent = "[edit]";
+        editBtn.title = `Editar "${jogo.titulo || "jogo"}"`;
+        editBtn.addEventListener("click", (event) => {
+          event.stopPropagation();
+          openAdminGameModal(jogo);
+        });
+        tdJogo.appendChild(editBtn);
+      }
+      const titleSpan = document.createElement("span");
+      titleSpan.textContent = jogo.titulo || "Sem título";
+      tdJogo.appendChild(titleSpan);
       makeCellEditable(tdJogo, jogo, "titulo");
     } else {
       const btn = document.createElement("button");
@@ -1997,6 +2114,7 @@
         if (!els.aboutModal.hidden) closeAboutModal();
         if (els.contactModal && !els.contactModal.hidden) closeContactModal();
         if (els.correctionModal && !els.correctionModal.hidden) closeCorrectionModal();
+        if (els.adminGameModal && !els.adminGameModal.hidden) closeAdminGameModal();
       }
     });
 
@@ -2023,6 +2141,144 @@
             : "[modo edição: OFF]";
           els.editModeBtn.classList.toggle("edit-mode-active", state.editMode);
           renderCatalog();
+        });
+      }
+
+      if (els.adminAddBtn) {
+        els.adminAddBtn.hidden = false;
+        els.adminAddBtn.addEventListener("click", () => openAdminGameModal(null));
+      }
+
+      if (els.adminGameModal) {
+        els.adminGameModal.addEventListener("click", (event) => {
+          if (event.target === els.adminGameModal || event.target.closest("[data-close-admin]")) {
+            closeAdminGameModal();
+          }
+        });
+      }
+
+      if (els.adminSteamBtn) {
+        els.adminSteamBtn.addEventListener("click", async () => {
+          const steamInput = els.adminSteamInput.value.trim();
+          if (!steamInput) return;
+          els.adminSteamBtn.disabled = true;
+          els.adminImportFeedback.textContent = "Importando da Steam...";
+          try {
+            const res = await fetch("/api/import-steam", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                steam_input: steamInput,
+                cidade: els.admCidade.value.trim() || "Fortaleza",
+              }),
+            });
+            const data = await res.json().catch(() => ({}));
+            if (!res.ok || !data.ok) throw new Error(data.error || `HTTP ${res.status}`);
+            if (data.jogo) {
+              upsertGameInState(data.jogo);
+              openAdminGameModal(data.jogo);
+              els.adminSaveFeedback.textContent = "Importado da Steam! Revise e clique em Salvar se quiser ajustar.";
+            } else {
+              closeAdminGameModal();
+            }
+          } catch (err) {
+            els.adminImportFeedback.textContent = `Erro: ${err.message}`;
+          } finally {
+            els.adminSteamBtn.disabled = false;
+          }
+        });
+      }
+
+      if (els.adminItchBtn) {
+        els.adminItchBtn.addEventListener("click", async () => {
+          const itchUrl = els.adminItchInput.value.trim();
+          if (!itchUrl) return;
+          els.adminItchBtn.disabled = true;
+          els.adminImportFeedback.textContent = "Importando do Itch.io...";
+          try {
+            const res = await fetch("/api/import-itch", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                itch_url: itchUrl,
+                cidade: els.admCidade.value.trim() || "Fortaleza",
+              }),
+            });
+            const data = await res.json().catch(() => ({}));
+            if (!res.ok || !data.ok) throw new Error(data.error || `HTTP ${res.status}`);
+            if (data.jogo) {
+              upsertGameInState(data.jogo);
+              openAdminGameModal(data.jogo);
+              els.adminSaveFeedback.textContent = "Importado do Itch.io! Revise e clique em Salvar se quiser ajustar.";
+            } else {
+              closeAdminGameModal();
+            }
+          } catch (err) {
+            els.adminImportFeedback.textContent = `Erro: ${err.message}`;
+          } finally {
+            els.adminItchBtn.disabled = false;
+          }
+        });
+      }
+
+      if (els.adminGameForm) {
+        els.adminGameForm.addEventListener("submit", async (event) => {
+          event.preventDefault();
+          if (!els.adminGameForm.reportValidity()) return;
+
+          const splitCsv = (val) =>
+            String(val || "")
+              .split(",")
+              .map((s) => s.trim())
+              .filter(Boolean);
+
+          const payload = {
+            id: els.admId.value.trim() || undefined,
+            titulo: els.admTitulo.value.trim(),
+            estudio: els.admEstudio.value.trim(),
+            cidade: els.admCidade.value.trim() || "Fortaleza",
+            data_lancamento: els.admData.value.trim(),
+            status: els.admStatus.value,
+            contexto: els.admContexto.value.trim(),
+            plataformas: splitCsv(els.admPlataformas.value),
+            generos: splitCsv(els.admGeneros.value),
+            engine: els.admEngine.value.trim(),
+            distribuicao: els.admDistribuicao.value,
+            tematica: els.admTematica.value.trim(),
+            idiomas: splitCsv(els.admIdiomas.value),
+            uso_ia: els.admIa ? els.admIa.value : "",
+            capa: els.admCapa.value.trim(),
+            sinopse: els.admSinopse.value.trim(),
+            links: {
+              steam: els.admLinkSteam.value.trim(),
+              itch: els.admLinkItch.value.trim(),
+              google_play: els.admLinkGplay.value.trim(),
+              site: els.admLinkSite.value.trim(),
+            },
+          };
+
+          els.adminSaveBtn.disabled = true;
+          els.adminSaveBtn.textContent = "Salvando...";
+          els.adminSaveFeedback.textContent = "";
+
+          try {
+            const res = await fetch("/api/save-game", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(payload),
+            });
+            const data = await res.json().catch(() => ({}));
+            if (!res.ok || !data.ok) throw new Error(data.error || `HTTP ${res.status}`);
+            if (data.jogo) {
+              upsertGameInState(data.jogo);
+            }
+            closeAdminGameModal();
+          } catch (err) {
+            els.adminSaveFeedback.textContent = `Erro ao salvar: ${err.message}`;
+          } finally {
+            els.adminSaveBtn.disabled = false;
+            els.adminSaveBtn.textContent = "Salvar";
+          }
         });
       }
 

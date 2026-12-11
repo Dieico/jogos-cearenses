@@ -49,6 +49,8 @@
     detailTheme: document.getElementById("detail-theme"),
     detailLangsWrap: document.getElementById("detail-langs-wrap"),
     detailLangs: document.getElementById("detail-langs"),
+    detailIaWrap: document.getElementById("detail-ia-wrap"),
+    detailIa: document.getElementById("detail-ia"),
     detailLinksWrap: document.getElementById("detail-links-wrap"),
     detailLinks: document.getElementById("detail-links"),
   };
@@ -260,6 +262,7 @@
     setOptionalField(els.detailDistWrap, els.detailDist, jogo.distribuicao);
     setOptionalField(els.detailThemeWrap, els.detailTheme, jogo.tematica);
     setOptionalField(els.detailLangsWrap, els.detailLangs, jogo.idiomas);
+    setOptionalField(els.detailIaWrap, els.detailIa, jogo.uso_ia);
 
     els.detailLinks.innerHTML = "";
     const entries = Object.entries(jogo.links || {}).filter(
