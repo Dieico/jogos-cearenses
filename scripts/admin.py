@@ -8,6 +8,7 @@ Uso:
 Depois abra: http://127.0.0.1:8001
 """
 
+import hashlib
 import html
 import json
 import mimetypes
@@ -15,7 +16,7 @@ import re
 import subprocess
 import unicodedata
 import urllib.request
-from datetime import date
+from datetime import date, datetime
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlparse
@@ -617,6 +618,39 @@ class AdminHandler(BaseHTTPRequestHandler):
 
         if self.path == "/api/publish":
             try:
+                hist_dir = ROOT_DIR / "data" / "historico"
+                hist_dir.mkdir(parents=True, exist_ok=True)
+                index_file = hist_dir / "index.json"
+                raw_jogos = DATA_FILE.read_text(encoding="utf-8")
+                parsed_jogos = json.loads(raw_jogos)
+                digest = hashlib.sha256(raw_jogos.encode("utf-8")).hexdigest()
+
+                try:
+                    hist_entries = json.loads(index_file.read_text(encoding="utf-8")) if index_file.exists() else []
+                    if not isinstance(hist_entries, list):
+                        hist_entries = []
+                except Exception:
+                    hist_entries = []
+
+                latest_digest = None
+                if hist_entries:
+                    latest_path = hist_dir / hist_entries[0].get("file", "")
+                    if latest_path.exists():
+                        latest_digest = hashlib.sha256(latest_path.read_text(encoding="utf-8").encode("utf-8")).hexdigest()
+
+                if digest != latest_digest:
+                    now_dt = datetime.now()
+                    snap_name = f"jogos-{now_dt.strftime('%Y-%m-%d-%H%M%S')}.json"
+                    (hist_dir / snap_name).write_text(raw_jogos, encoding="utf-8")
+                    hist_entries.insert(0, {
+                        "file": snap_name,
+                        "date": now_dt.strftime("%Y-%m-%d %H:%M"),
+                        "jogos": len(parsed_jogos.get("jogos", [])),
+                        "label": f"Publicação de {now_dt.strftime('%d/%m/%Y %H:%M')}",
+                    })
+                    hist_entries = hist_entries[:30]
+                    index_file.write_text(json.dumps(hist_entries, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
                 subprocess.run(["git", "add", "."], cwd=str(ROOT_DIR), check=True, capture_output=True, text=True)
                 status_out = subprocess.run(["git", "status", "--porcelain"], cwd=str(ROOT_DIR), check=True, capture_output=True, text=True).stdout.strip()
                 if status_out:

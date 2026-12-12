@@ -11,17 +11,43 @@
   const PT_MONTHS = {
     jan: 1,
     fev: 2,
+    feb: 2,
     mar: 3,
     abr: 4,
+    apr: 4,
     mai: 5,
+    may: 5,
     jun: 6,
     jul: 7,
     ago: 8,
+    aug: 8,
     set: 9,
+    sep: 9,
     out: 10,
+    oct: 10,
     nov: 11,
     dez: 12,
+    dec: 12,
   };
+
+  async function fetchJsonWithRetry(url, retries = 3) {
+    const delays = [400, 900, 1500];
+    let lastErr;
+    for (let attempt = 0; attempt < retries; attempt++) {
+      try {
+        const sep = url.includes("?") ? "&" : "?";
+        const response = await fetch(`${url}${sep}v=${Date.now()}`, { cache: "no-store" });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return await response.json();
+      } catch (err) {
+        lastErr = err;
+        if (attempt < retries - 1) {
+          await new Promise((resolve) => setTimeout(resolve, delays[attempt] || 1000));
+        }
+      }
+    }
+    throw lastErr;
+  }
 
   const els = {
     replayBtn: document.getElementById("replay-btn"),
@@ -88,28 +114,62 @@
       .join(", ");
   }
 
-  function getExactDayKey(dataLancamento) {
+  function parseMonthDay(dataLancamento) {
     if (!dataLancamento) return null;
     const text = normalizeText(dataLancamento);
-    const match = text.match(/\b(\d{1,2})\s*(?:de\s*)?(jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)[a-z.]*\b/);
-    if (!match) return null;
-    const day = String(Number(match[1])).padStart(2, "0");
-    const month = String(PT_MONTHS[match[2]] || 0).padStart(2, "0");
+
+    // 1) "29 nov. 2026" or "15 de janeiro de 2026"
+    const ptMatch = text.match(/\b(\d{1,2})\s*(?:de\s*)?(jan|fev|feb|mar|abr|apr|mai|may|jun|jul|ago|aug|set|sep|out|oct|nov|dez|dec)[a-z.]*\b/);
+    if (ptMatch) {
+      return { day: Number(ptMatch[1]) || 1, month: PT_MONTHS[ptMatch[2]] || 12 };
+    }
+
+    // 2) "Feb 01, 2026" or "Apr 06, 2026"
+    const enMatch = text.match(/\b(jan|fev|feb|mar|abr|apr|mai|may|jun|jul|ago|aug|set|sep|out|oct|nov|dez|dec)[a-z.]*\s+(\d{1,2})(?:,\s*\d{4})?\b/);
+    if (enMatch) {
+      return { day: Number(enMatch[2]) || 1, month: PT_MONTHS[enMatch[1]] || 12 };
+    }
+
+    // 3) "09/01/1991" (DD/MM/YYYY)
+    const brMatch = text.match(/\b(\d{1,2})\/(\d{1,2})\/\d{4}\b/);
+    if (brMatch) {
+      const day = Number(brMatch[1]);
+      const month = Number(brMatch[2]);
+      if (month >= 1 && month <= 12 && day >= 1 && day <= 31) {
+        return { day, month };
+      }
+    }
+
+    // 4) "2026-02-01" (YYYY-MM-DD)
+    const isoMatch = text.match(/\b\d{4}-(\d{2})-(\d{2})\b/);
+    if (isoMatch) {
+      const month = Number(isoMatch[1]);
+      const day = Number(isoMatch[2]);
+      if (month >= 1 && month <= 12 && day >= 1 && day <= 31) {
+        return { day, month };
+      }
+    }
+
+    return null;
+  }
+
+  function getExactDayKey(dataLancamento) {
+    const parsed = parseMonthDay(dataLancamento);
+    if (!parsed) return null;
+    const day = String(parsed.day).padStart(2, "0");
+    const month = String(parsed.month).padStart(2, "0");
     return `${month}-${day}`;
   }
 
   function getDateSortKey(dataLancamento) {
     if (!dataLancamento) return Number.POSITIVE_INFINITY;
-    const text = normalizeText(dataLancamento);
-
-    const dayMonthMatch = text.match(/\b(\d{1,2})\s*(?:de\s*)?(jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)[a-z.]*\b/);
-    if (dayMonthMatch) {
-      const day = Number(dayMonthMatch[1]) || 1;
-      const month = PT_MONTHS[dayMonthMatch[2]] || 12;
-      return month * 100 + day;
+    const parsed = parseMonthDay(dataLancamento);
+    if (parsed) {
+      return parsed.month * 100 + parsed.day;
     }
 
-    const monthOnlyMatch = text.match(/\b(jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)[a-z.]*\b/);
+    const text = normalizeText(dataLancamento);
+    const monthOnlyMatch = text.match(/\b(jan|fev|feb|mar|abr|apr|mai|may|jun|jul|ago|aug|set|sep|out|oct|nov|dez|dec)[a-z.]*\b/);
     if (monthOnlyMatch) {
       return (PT_MONTHS[monthOnlyMatch[1]] || 12) * 100 + 32;
     }
@@ -674,9 +734,7 @@
   async function loadData() {
     els.errorState.hidden = true;
     try {
-      const response = await fetch(DATA_URL, { cache: "no-store" });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const data = await response.json();
+      const data = await fetchJsonWithRetry(DATA_URL, 3);
       jogos = Array.isArray(data.jogos) ? data.jogos : [];
       renderTimeline(true);
     } catch (error) {

@@ -3,26 +3,71 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jogos Cearenses — Diretório de Jogos Feitos no Ceará</title>
+  <title>Jogos Cearenses — Diretório de Jogos Digitais Feitos no Ceará</title>
   <meta
     name="description"
-    content="Acervo independente e aberto com jogos feitos por desenvolvedores e estúdios do Ceará: comerciais, indies, game jams e marcos históricos."
+    content="Catálogo de jogos digitais feitos no Ceará: desenvolvimento de jogos em Fortaleza e no interior, estúdios de games cearenses, lançamentos indie, comerciais, game jams e dados abertos."
   />
+  <meta
+    name="keywords"
+    content="Jogos Digitais, Jogos Cearenses, Desenvolvimento de Jogos no Ceará, Estúdios de Games Cearenses, Fortaleza, Catálogo de Jogos Digitais, Indie Games Brasil, Game Jam Ceará, Lei Paulo Gustavo Jogos"
+  />
+  <link rel="canonical" href="https://jogoscearenses.com.br/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://jogoscearenses.com.br/" />
-  <meta property="og:title" content="Jogos Cearenses — Diretório de Jogos Feitos no Ceará" />
+  <meta property="og:title" content="Jogos Cearenses — Diretório de Jogos Digitais Feitos no Ceará" />
   <meta
     property="og:description"
-    content="Acervo independente e aberto com jogos feitos por desenvolvedores e estúdios do Ceará: comerciais, indies, game jams e marcos históricos."
+    content="Catálogo de jogos digitais feitos por desenvolvedores e estúdios de games cearenses (Fortaleza e interior): lançamentos, demos, game jams e marcos históricos."
   />
   <meta property="og:image" content="https://jogoscearenses.com.br/assets/og-cover.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Jogos Cearenses — Diretório de Jogos Feitos no Ceará" />
+  <meta name="twitter:title" content="Jogos Cearenses — Diretório de Jogos Digitais Feitos no Ceará" />
   <meta
     name="twitter:description"
-    content="Acervo independente e aberto com jogos feitos por desenvolvedores e estúdios do Ceará: comerciais, indies, game jams e marcos históricos."
+    content="Catálogo de jogos digitais feitos por desenvolvedores e estúdios de games cearenses em Fortaleza e no Ceará."
   />
   <meta name="twitter:image" content="https://jogoscearenses.com.br/assets/og-cover.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://jogoscearenses.com.br/#website",
+        "url": "https://jogoscearenses.com.br/",
+        "name": "Jogos Cearenses",
+        "inLanguage": "pt-BR",
+        "description": "Diretório aberto de jogos digitais feitos no Ceará, cobrindo desenvolvimento de jogos em Fortaleza e no interior."
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://jogoscearenses.com.br/#collection",
+        "url": "https://jogoscearenses.com.br/",
+        "name": "Catálogo de Jogos Digitais do Ceará",
+        "isPartOf": { "@id": "https://jogoscearenses.com.br/#website" },
+        "about": ["Jogos Digitais", "Desenvolvimento de Jogos no Ceará", "Estúdios de Games Cearenses"],
+        "inLanguage": "pt-BR"
+      },
+      {
+        "@type": "Dataset",
+        "name": "Acervo de Jogos Digitais do Ceará (jogos.json)",
+        "description": "Base de dados aberta e comunitária com títulos, desenvolvedores, cidades, datas de publicação, gêneros, plataformas, engines e editais de jogos digitais criados no Ceará.",
+        "url": "https://jogoscearenses.com.br/",
+        "inLanguage": "pt-BR",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "keywords": ["Jogos Digitais", "Ceará", "Fortaleza", "Desenvolvimento de Jogos", "Estúdios Cearenses", "Game Jam"],
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "encodingFormat": "application/json",
+            "contentUrl": "https://jogoscearenses.com.br/data/jogos.json"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' fill='%23121212'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%237AB8FF' font-family='monospace' font-size='18' font-weight='bold'%3ECE%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -30,7 +75,7 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@400;600&family=Space+Grotesk:wght@600;700&family=Syne:wght@600;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="./styles.css?v=2" />
+  <link rel="stylesheet" href="./styles.css?v=3" />
 </head>
 <body>
   <a class="skip-link" href="#catalogo">Ir para o índice</a>
@@ -92,6 +137,7 @@
             href="./timeline.html"
             class="link-btn"
           >[timeline]</a>
+          <a href="./estatisticas.html" class="link-btn">[estatísticas]</a>
           <button
             type="button"
             id="download-json-btn"
@@ -133,7 +179,7 @@
           type="search"
           id="search-input"
           class="search-input"
-          placeholder="título, estúdio, cidade, ano, loja..."
+          placeholder="título, desenvolvedor, cidade, publicação, loja..."
           autocomplete="off"
         />
 
@@ -187,7 +233,7 @@
               </th>
               <th scope="col" class="col-num" aria-sort="none">
                 <button type="button" class="sort-btn sort-btn-num" data-sort="ano">
-                  Ano <span class="sort-indicator" aria-hidden="true"></span>
+                  Publicação <span class="sort-indicator" aria-hidden="true"></span>
                 </button>
               </th>
               <th scope="col" aria-sort="none">
@@ -216,6 +262,19 @@
         <p id="error-message">Erro ao carregar <code>data/jogos.json</code>.</p>
         <button type="button" id="retry-btn" class="link-btn">[tentar novamente]</button>
       </div>
+
+      <noscript>
+        <section class="state-box">
+          <h2>Catálogo de Jogos Digitais do Ceará</h2>
+          <p>
+            Este diretório reúne jogos digitais desenvolvidos em Fortaleza e no interior do Ceará por estúdios independentes, pesquisadores e participantes de game jams e editais culturais.
+            Ative o JavaScript para filtrar a tabela ou acesse os arquivos diretamente:
+            <a href="./data/jogos.json">dados em JSON (jogos.json)</a> ·
+            <a href="./timeline.html">linha do tempo</a> ·
+            <a href="./estatisticas.html">estatísticas da cena</a>.
+          </p>
+        </section>
+      </noscript>
     </main>
 
     <hr class="dir-hr" />
@@ -356,7 +415,29 @@
             </label>
             <label class="cf-field cf-full">
               <span>Contexto / Origem / Edital</span>
-              <input type="text" id="corr-contexto" name="Contexto / Origem / Edital" />
+              <input type="text" id="corr-contexto" name="Contexto / Origem / Edital" list="form-financiamento-opcoes" />
+            </label>
+            <label class="cf-field">
+              <span>Engine / Tecnologia</span>
+              <input type="text" id="corr-engine" name="Engine / Tecnologia" list="form-engine-opcoes" placeholder="Ex: Unity, Godot..." />
+            </label>
+            <label class="cf-field">
+              <span>Modelo de distribuição</span>
+              <select id="corr-distribuicao" name="Modelo de distribuição">
+                <option value="">Não informado</option>
+                <option value="Gratuito">Gratuito</option>
+                <option value="Pago">Pago</option>
+                <option value="Freemium">Freemium</option>
+                <option value="Open Source">Open Source</option>
+              </select>
+            </label>
+            <label class="cf-field">
+              <span>Temática / Recorte Cultural</span>
+              <input type="text" id="corr-tematica" name="Temática / Recorte Cultural" list="form-tematica-opcoes" placeholder="Ex: Cultura Cearense..." />
+            </label>
+            <label class="cf-field">
+              <span>Idiomas</span>
+              <input type="text" id="corr-idiomas" name="Idiomas" placeholder="Ex: PT-BR, Inglês" />
             </label>
             <label class="cf-field cf-full">
               <span>Uso de IA generativa (opcional)</span>
@@ -574,6 +655,36 @@
           <a href="mailto:contato@jogoscearenses.com.br?subject=Jogos%20Cearenses">contato@jogoscearenses.com.br</a>
           com o nome do jogo, estúdio/dev, cidade, ano, status, plataformas e links.
         </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Baixar Dados & Histórico -->
+  <div id="download-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog modal-about" role="dialog" aria-modal="true" aria-labelledby="download-modal-title">
+      <div class="tl-header">
+        <div>
+          <h2 id="download-modal-title">Baixar dados (.json) e histórico</h2>
+          <p class="tl-subtitle">Versão atual do catálogo e versões anteriores publicadas</p>
+        </div>
+        <button type="button" class="modal-close-inline" data-close-download aria-label="Fechar histórico">
+          [x]
+        </button>
+      </div>
+      <div class="about-body">
+        <section class="download-section">
+          <h3 class="download-section-title">Versão mais recente</h3>
+          <div class="download-current-card">
+            <div id="download-current-meta" class="download-current-meta">Carregando...</div>
+            <button type="button" id="download-current-btn" class="btn-solid">[baixar versão atual (.json)]</button>
+          </div>
+        </section>
+        <section class="download-section">
+          <h3 class="download-section-title">Versões passadas</h3>
+          <div id="download-history-list" class="download-history-list">
+            <p class="download-empty">Carregando histórico...</p>
+          </div>
+        </section>
       </div>
     </div>
   </div>
@@ -836,6 +947,6 @@
     </div>
   </aside>
 
-  <script src="./app.js?v=2" defer></script>
+  <script src="./app.js?v=3" defer></script>
 </body>
 </html>

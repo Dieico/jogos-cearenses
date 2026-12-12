@@ -99,6 +99,10 @@
     aboutModal: document.getElementById("about-modal"),
     randomGameBtn: document.getElementById("random-game-btn"),
     downloadJsonBtn: document.getElementById("download-json-btn"),
+    downloadModal: document.getElementById("download-modal"),
+    downloadCurrentMeta: document.getElementById("download-current-meta"),
+    downloadCurrentBtn: document.getElementById("download-current-btn"),
+    downloadHistoryList: document.getElementById("download-history-list"),
     emailSubmitLink: document.getElementById("email-submit-link"),
     footerEmailLink: document.getElementById("footer-email-link"),
     contactModal: document.getElementById("contact-modal"),
@@ -145,6 +149,10 @@
     corrStatus: document.getElementById("corr-status"),
     corrPlataformas: document.getElementById("corr-plataformas"),
     corrContexto: document.getElementById("corr-contexto"),
+    corrEngine: document.getElementById("corr-engine"),
+    corrDistribuicao: document.getElementById("corr-distribuicao"),
+    corrTematica: document.getElementById("corr-tematica"),
+    corrIdiomas: document.getElementById("corr-idiomas"),
     corrIa: document.getElementById("corr-ia"),
     corrCapa: document.getElementById("corr-capa"),
     corrLinks: document.getElementById("corr-links"),
@@ -183,6 +191,39 @@
     veCopyBtn: document.getElementById("ve-copy-btn"),
     veResetBtn: document.getElementById("ve-reset-btn"),
   };
+
+  if (!IS_ADMIN_LOCAL) {
+    [
+      els.openEditorBtn,
+      els.editModeBtn,
+      els.adminAddBtn,
+      els.adminPanelLink,
+      els.publishGitBtn,
+      els.visualEditor,
+      els.adminGameModal,
+    ].forEach((el) => {
+      if (el && el.parentNode) el.remove();
+    });
+  }
+
+  async function fetchJsonWithRetry(url, retries = 3) {
+    const delays = [400, 900, 1500];
+    let lastErr;
+    for (let attempt = 0; attempt < retries; attempt++) {
+      try {
+        const sep = url.includes("?") ? "&" : "?";
+        const response = await fetch(`${url}${sep}v=${Date.now()}`, { cache: "no-store" });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return await response.json();
+      } catch (err) {
+        lastErr = err;
+        if (attempt < retries - 1) {
+          await new Promise((resolve) => setTimeout(resolve, delays[attempt] || 1000));
+        }
+      }
+    }
+    throw lastErr;
+  }
 
   function normalizeText(value) {
     return String(value || "")
@@ -241,7 +282,7 @@
 
   function parseDevelopers(estudioStr) {
     return String(estudioStr || "")
-      .split(",")
+      .split(/[,;]/)
       .map((name) => name.trim())
       .filter(Boolean);
   }
@@ -306,6 +347,63 @@
     a.click();
     document.body.removeChild(a);
     URL.revokeObjectURL(url);
+  }
+
+  function closeDownloadModal() {
+    if (!els.downloadModal) return;
+    els.downloadModal.hidden = true;
+    document.body.style.overflow = "";
+  }
+
+  async function openDownloadModal() {
+    if (!els.downloadModal) {
+      downloadJson();
+      return;
+    }
+    const formatted = formatDateBR(state.atualizadoEm) || state.atualizadoEm || "data não informada";
+    els.downloadCurrentMeta.innerHTML = `<strong>Atual (${formatted})</strong> — ${state.jogos.length} jogo(s) no catálogo`;
+    els.downloadHistoryList.innerHTML = `<p class="download-empty">Carregando histórico...</p>`;
+    els.downloadModal.hidden = false;
+    document.body.style.overflow = "hidden";
+
+    const closeBtn = els.downloadModal.querySelector("[data-close-download]");
+    if (closeBtn) closeBtn.focus();
+
+    try {
+      const history = await fetchJsonWithRetry("./data/historico/index.json", 2);
+      if (!Array.isArray(history) || history.length === 0) {
+        els.downloadHistoryList.innerHTML = `<p class="download-empty">Nenhuma versão anterior arquivada ainda.</p>`;
+        return;
+      }
+      els.downloadHistoryList.innerHTML = "";
+      history.forEach((entry) => {
+        const item = document.createElement("div");
+        item.className = "download-history-item";
+
+        const info = document.createElement("div");
+        info.className = "download-history-info";
+
+        const title = document.createElement("strong");
+        title.textContent = `${entry.date || entry.file} (${entry.jogos ?? "?"} jogos)`;
+
+        const sub = document.createElement("span");
+        sub.textContent = entry.label || entry.file;
+        sub.title = entry.label || entry.file;
+
+        info.append(title, sub);
+
+        const dlLink = document.createElement("a");
+        dlLink.className = "link-btn";
+        dlLink.href = `./data/historico/${encodeURIComponent(entry.file)}`;
+        dlLink.download = entry.file;
+        dlLink.textContent = "[baixar]";
+
+        item.append(info, dlLink);
+        els.downloadHistoryList.appendChild(item);
+      });
+    } catch {
+      els.downloadHistoryList.innerHTML = `<p class="download-empty">Não foi possível carregar o histórico de versões.</p>`;
+    }
   }
 
   function populateSelect(selectEl, items, defaultLabel, extraOptions = []) {
@@ -1150,6 +1248,10 @@
     if (els.corrContexto) {
       els.corrContexto.value = jogo.contexto || "";
     }
+    if (els.corrEngine) els.corrEngine.value = jogo.engine || "";
+    if (els.corrDistribuicao) els.corrDistribuicao.value = jogo.distribuicao || "";
+    if (els.corrTematica) els.corrTematica.value = jogo.tematica || "";
+    if (els.corrIdiomas) els.corrIdiomas.value = jogo.idiomas || "";
     if (els.corrIa) {
       els.corrIa.value = jogo.uso_ia || "";
     }
@@ -1829,7 +1931,7 @@
   }
 
   function loadVisualConfig() {
-    if (!IS_LOCAL) return;
+    if (!IS_ADMIN_LOCAL) return;
     if (els.openEditorBtn) els.openEditorBtn.hidden = false;
 
     const defaults = { ...DEFAULT_VISUAL_CONFIG };
@@ -1882,9 +1984,7 @@
     els.errorState.hidden = true;
 
     try {
-      const response = await fetch(DATA_URL, { cache: "no-store" });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const data = await response.json();
+      const data = await fetchJsonWithRetry(DATA_URL, 3);
       state.jogos = Array.isArray(data.jogos) ? data.jogos : [];
       state.atualizadoEm = data.atualizado_em || "";
 
@@ -1917,7 +2017,8 @@
   function bindEvents() {
     els.openAboutBtn.addEventListener("click", openAboutModal);
     els.randomGameBtn.addEventListener("click", openRandomGame);
-    if (els.downloadJsonBtn) els.downloadJsonBtn.addEventListener("click", downloadJson);
+    if (els.downloadJsonBtn) els.downloadJsonBtn.addEventListener("click", openDownloadModal);
+    if (els.downloadCurrentBtn) els.downloadCurrentBtn.addEventListener("click", downloadJson);
     els.retryBtn.addEventListener("click", loadCatalog);
 
     els.searchInput.addEventListener("input", (event) => {
@@ -1990,6 +2091,14 @@
         closeAboutModal();
       }
     });
+
+    if (els.downloadModal) {
+      els.downloadModal.addEventListener("click", (event) => {
+        if (event.target === els.downloadModal || event.target.closest("[data-close-download]")) {
+          closeDownloadModal();
+        }
+      });
+    }
 
     const handleOpenContact = (event) => {
       event.preventDefault();
@@ -2112,6 +2221,7 @@
         if (!els.detailModal.hidden) closeDetailModal();
         if (!els.studioModal.hidden) closeStudioModal();
         if (!els.aboutModal.hidden) closeAboutModal();
+        if (els.downloadModal && !els.downloadModal.hidden) closeDownloadModal();
         if (els.contactModal && !els.contactModal.hidden) closeContactModal();
         if (els.correctionModal && !els.correctionModal.hidden) closeCorrectionModal();
         if (els.adminGameModal && !els.adminGameModal.hidden) closeAdminGameModal();
@@ -2312,7 +2422,7 @@
       }
     }
 
-    if (IS_LOCAL && els.openEditorBtn) {
+    if (IS_ADMIN_LOCAL && els.openEditorBtn) {
       els.openEditorBtn.addEventListener("click", () => toggleVisualEditor());
       els.closeEditorBtn.addEventListener("click", () => toggleVisualEditor(false));
 

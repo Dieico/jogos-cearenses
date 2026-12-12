@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estatísticas — Jogos Digitais do Ceará | Jogos Cearenses</title>
+  <meta name="description" content="Estatísticas abertas sobre os jogos digitais feitos no Ceará: produção por ano, gêneros, contextos, editais, plataformas, lojas, cidades e estúdios de games cearenses." />
+  <meta name="keywords" content="Estatísticas Jogos Digitais Ceará, Desenvolvimento de Jogos no Ceará, Estúdios de Games Cearenses, Fortaleza, Gêneros de Jogos" />
+  <link rel="canonical" href="https://jogoscearenses.com.br/estatisticas.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jogoscearenses.com.br/estatisticas.html" />
+  <meta property="og:title" content="Estatísticas — Jogos Digitais do Ceará | Jogos Cearenses" />
+  <meta property="og:description" content="Números abertos da cena de desenvolvimento de jogos digitais do Ceará." />
+  <meta property="og:image" content="https://jogoscearenses.com.br/assets/og-cover.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Estatísticas — Jogos Digitais do Ceará | Jogos Cearenses" />
+  <meta name="twitter:description" content="Números abertos da cena de desenvolvimento de jogos digitais do Ceará." />
+  <meta name="twitter:image" content="https://jogoscearenses.com.br/assets/og-cover.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://jogoscearenses.com.br/estatisticas.html",
+    "name": "Estatísticas da Cena de Jogos Digitais do Ceará",
+    "inLanguage": "pt-BR",
+    "isPartOf": { "@id": "https://jogoscearenses.com.br/#website" }
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' fill='%23121212'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%237AB8FF' font-family='monospace' font-size='18' font-weight='bold'%3ECE%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=3" />
+  <style>
+    .st-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; margin-top: 16px; }
+    .st-card { background: var(--surface, #fff); border: 1px solid var(--border); border-radius: var(--radius, 10px); padding: 14px 16px; }
+    .st-card h2 { font-family: var(--font-display, inherit); font-size: 1rem; margin: 0 0 4px; }
+    .st-card p.st-note { margin: 0 0 12px; font-size: 0.8rem; opacity: 0.7; }
+    .st-card.st-wide { grid-column: 1 / -1; }
+    .st-bars { display: flex; flex-direction: column; gap: 6px; }
+    .st-row { display: grid; grid-template-columns: minmax(90px, 38%) 1fr 36px; align-items: center; gap: 8px; font-size: 0.82rem; }
+    .st-row .st-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; background: none; border: 0; padding: 0; text-align: left; font: inherit; color: inherit; cursor: pointer; }
+    .st-row .st-label:hover { color: var(--accent); text-decoration: underline; }
+    .st-track { background: color-mix(in srgb, var(--border) 45%, transparent); border-radius: 4px; height: 14px; overflow: hidden; }
+    .st-fill { height: 100%; background: var(--accent); border-radius: 4px; width: 0; transition: width 0.7s ease; }
+    .st-row .st-val { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+    .st-cols { display: flex; align-items: flex-end; gap: 6px; height: 200px; padding-top: 18px; overflow-x: auto; }
+    .st-col { flex: 1 0 34px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; cursor: pointer; }
+    .st-col .st-colbar { width: 70%; background: var(--accent); border-radius: 4px 4px 0 0; height: 0; transition: height 0.7s ease; }
+    .st-col .st-colval { font-size: 0.75rem; font-weight: 600; margin-bottom: 3px; }
+    .st-col .st-collabel { font-size: 0.72rem; margin-top: 4px; opacity: 0.75; }
+    .st-col:hover .st-colbar { filter: brightness(1.15); }
+    .st-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-top: 16px; }
+    .st-kpi { border: 1px solid var(--border); border-radius: var(--radius, 10px); padding: 12px; background: var(--surface, #fff); }
+    .st-kpi strong { display: block; font-family: var(--font-display, inherit); font-size: 1.6rem; color: var(--accent); }
+    .st-kpi span { font-size: 0.78rem; opacity: 0.75; }
+    .st-empty { font-size: 0.8rem; opacity: 0.6; }
+  </style>
+</head>
+<body>
+  <div class="page-wrap page-wrap-wide">
+    <header class="dir-header">
+      <div class="dir-title-row">
+        <h1>Índice de /jogos-cearenses/estatisticas/</h1>
+        <nav class="dir-actions" aria-label="Ações">
+          <a href="./index.html" class="link-btn link-btn-accent">[← voltar ao diretório]</a>
+          <a href="./timeline.html" class="link-btn">[timeline]</a>
+        </nav>
+      </div>
+      <p class="dir-subtitle">Números abertos da cena de jogos do Ceará, gerados automaticamente a partir do acervo. Clique em qualquer barra para ver os jogos.</p>
+      <p class="dir-stats" id="st-updated"></p>
+    </header>
+
+    <hr class="dir-hr" />
+
+    <section class="st-kpis" id="st-kpis"></section>
+
+    <section class="st-grid">
+      <div class="st-card st-wide">
+        <h2>Produção por ano</h2>
+        <p class="st-note">Quantidade de jogos por ano de lançamento.</p>
+        <div class="st-cols" id="ch-anos"></div>
+      </div>
+      <div class="st-card">
+        <h2>Contexto / Editais</h2>
+        <p class="st-note">De onde os jogos nasceram (editais, jams, estúdios...).</p>
+        <div class="st-bars" id="ch-contexto"></div>
+      </div>
+      <div class="st-card">
+        <h2>Onde estão publicados</h2>
+        <p class="st-note">Lojas e páginas cadastradas.</p>
+        <div class="st-bars" id="ch-lojas"></div>
+      </div>
+      <div class="st-card">
+        <h2>Plataformas</h2>
+        <p class="st-note">Um jogo pode estar em várias.</p>
+        <div class="st-bars" id="ch-plataformas"></div>
+      </div>
+      <div class="st-card">
+        <h2>Cidades</h2>
+        <p class="st-note">Capital e interior.</p>
+        <div class="st-bars" id="ch-cidades"></div>
+      </div>
+      <div class="st-card">
+        <h2>Status</h2>
+        <p class="st-note">Situação atual dos jogos.</p>
+        <div class="st-bars" id="ch-status"></div>
+      </div>
+      <div class="st-card">
+        <h2>Top 10 desenvolvedores</h2>
+        <p class="st-note">Quem mais tem jogos no acervo.</p>
+        <div class="st-bars" id="ch-devs"></div>
+      </div>
+      <div class="st-card">
+        <h2>Top 10 gêneros</h2>
+        <p class="st-note">Gêneros mais desenvolvidos (jogos podem ter vários).</p>
+        <div class="st-bars" id="ch-generos"></div>
+      </div>
+      <div class="st-card">
+        <h2>Engines</h2>
+        <p class="st-note">Preenchido aos poucos pela comunidade.</p>
+        <div class="st-bars" id="ch-engine"></div>
+      </div>
+      <div class="st-card">
+        <h2>Uso de IA generativa</h2>
+        <p class="st-note">NoIA vs. Usa IA (quando informado).</p>
+        <div class="st-bars" id="ch-ia"></div>
+      </div>
+    </section>
+
+    <footer class="dir-footer" style="margin-top:24px;">
+      <p>Dados abertos: <a href="./data/jogos.json">data/jogos.json</a></p>
+    </footer>
+  </div>
+  <script src="./estatisticas.js?v=2"></script>
+</body>
+</html>

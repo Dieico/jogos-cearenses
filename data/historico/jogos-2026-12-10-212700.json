@@ -1,0 +1,2302 @@
+{
+  "atualizado_em": "2026-12-10",
+  "jogos": [
+    {
+      "id": "magical-blush",
+      "titulo": "Magical Blush",
+      "estudio": "Alkacer Game Studio",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "status": "Lançado",
+      "generos": [
+        "Ação",
+        "Aventura",
+        "Metroidvania"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Aventura de ação com visão top-down e elementos de Metroidvania desenvolvida em Fortaleza e publicada pela DANGEN Entertainment. Explore mundos vibrantes, desbloqueie habilidades mágicas e enfrente desafios dinâmicos em uma jornada cheia de personalidade.",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3488640/7250243280a0c39486c77e846d69d0e7598c56b9/header.jpg?t=1789571061",
+      "cor_destaque": "#D94B8C",
+      "links": {
+        "steam": "https://store.steampowered.com/app/3488640/Magical_Blush/",
+        "itch": "",
+        "site": ""
+      },
+      "data_lancamento": "10 set. 2026",
+      "financiamento": ""
+    },
+    {
+      "id": "muse",
+      "titulo": "Muse",
+      "estudio": "Ruma Games",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "status": "Demo",
+      "generos": [
+        "Visual Novel",
+        "Puzzle",
+        "Narrativo"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Visual novel psicológica nascida na Fábrica de Desenvolvimento Centec (Fabdec) em Fortaleza. Acompanhe Clara, uma artista em meio a um severo bloqueio criativo, que mergulha em sonhos surreais com minijogos de pintura e escolhas que definem múltiplos finais.",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3517180/header.jpg?t=1796046496",
+      "cor_destaque": "#7B5EA7",
+      "links": {
+        "steam": "https://store.steampowered.com/app/3517180/Muse/",
+        "itch": "",
+        "site": ""
+      },
+      "data_lancamento": "Em breve",
+      "financiamento": ""
+    },
+    {
+      "id": "stellar-howl-galactic-repairs",
+      "titulo": "Stellar Howl - Galactic Repairs",
+      "estudio": "Ruma Games",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "status": "Em desenvolvimento",
+      "generos": [
+        "Puzzle",
+        "Aventura"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Aventura de quebra-cabeças inspirada em Sokoban ambientada em uma galáxia em ruínas. No papel de uma raposa engenheira mecânica, use gancho, propulsor e teletransporte para consertar estações espaciais e planetas alienígenas em mais de 50 fases.",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3624640/c30edf8a9185e64c0357576598bcab673f7f2bd1/header.jpg?t=1762785576",
+      "cor_destaque": "#2A9D8F",
+      "links": {
+        "steam": "https://store.steampowered.com/app/3624640/Stellar_Howl__Galactic_Repairs/",
+        "itch": "",
+        "site": ""
+      },
+      "data_lancamento": "Em breve",
+      "financiamento": ""
+    },
+    {
+      "id": "85top-traffic-madness",
+      "titulo": "85Top: Traffic Madness!",
+      "estudio": "Action 5 Studio",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "status": "Em desenvolvimento",
+      "generos": [
+        "Corrida",
+        "Arcade",
+        "Ação"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Inspirado em clássicos como Crazy Taxi, coloca você no volante de um motorista de aplicativo no trânsito caótico do centro de Fortaleza. Passe por pontos icônicos como a Praça do Ferreira ao som de forró e baião para manter a nota 5 estrelas.",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3753090/28f16c9765c5460b7050678b71de30b8f696b721/header.jpg?t=1795390418",
+      "cor_destaque": "#F4A261",
+      "links": {
+        "steam": "https://store.steampowered.com/app/3753090/85Top_Traffic_Madness/",
+        "itch": "",
+        "site": ""
+      },
+      "data_lancamento": "Por anunciar",
+      "financiamento": ""
+    },
+    {
+      "id": "empty-heaven-liminal-dream",
+      "titulo": "Empty Heaven: Liminal Dream",
+      "estudio": "Deep One Games",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "status": "Demo",
+      "generos": [
+        "Terror Psicológico",
+        "Exploração",
+        "Narrativo"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Experiência narrativa de terror psicológico inspirada em Dreamcore e espaços liminares, sem jumpscares ou perseguições. Controle Marlene através de uma casa mutável que se abre para mundos surreais em busca das pessoas que ela perdeu.",
+      "capa": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4591130/b8460c7f4ed3798212c8bf55ea6a8d5c74c87d94/capsule_616x353.jpg?t=1790557660",
+      "cor_destaque": "#4A6FA5",
+      "links": {
+        "steam": "https://store.steampowered.com/app/4591130/Empty_Heaven_Liminal_Dream/",
+        "itch": "",
+        "site": ""
+      },
+      "data_lancamento": "Por anunciar",
+      "financiamento": ""
+    },
+    {
+      "id": "vem-exu",
+      "titulo": "Vem, Exu",
+      "estudio": "Tejo Estúdio",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Demo",
+      "generos": [
+        "Narrativo",
+        "Casual"
+      ],
+      "plataformas": [
+        "PC",
+        "Android"
+      ],
+      "sinopse": "Conto interativo quase sem textos baseado no livro Contos de Exu, com direção de arte inspirada em xilogravura e literatura de cordel. Em uma jornada contemplativa acompanhada de percussão afro-brasileira, acompanhe um menino que transforma sua raiva em tempestade noturna.",
+      "capa": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4605020/18aa361847730ab8f0338d85d42af27436e90403/capsule_616x353.jpg?t=1796037701",
+      "cor_destaque": "#C1292E",
+      "links": {
+        "steam": "https://store.steampowered.com/app/4605020/",
+        "itch": "",
+        "site": ""
+      },
+      "data_lancamento": "1.º trimestre de 2027",
+      "financiamento": ""
+    },
+    {
+      "id": "pontos-culturais-fortaleza",
+      "titulo": "Pontos Culturais: Capítulo Fortaleza",
+      "estudio": "Studio Bravika",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "status": "Lançado",
+      "generos": [
+        "Puzzle",
+        "Educativo"
+      ],
+      "plataformas": [
+        "Web",
+        "PC"
+      ],
+      "sinopse": "Jogo educativo de quebra-cabeças dedicado à preservação cultural e ao turismo na capital cearense. Navegue por um mapa interativo de Fortaleza, resolva desafios rápidos e descubra curiosidades históricas sobre os principais pontos turísticos da cidade.",
+      "capa": "https://img.itch.zone/aW1nLzI1MDg5NzEwLnBuZw==/original/UUFUIc.png",
+      "cor_destaque": "#E76F51",
+      "links": {
+        "steam": "",
+        "itch": "https://studiobravika.itch.io/pontos-culturais-capitulo-fortaleza",
+        "site": ""
+      },
+      "financiamento": "Lei Paulo Gustavo (Secult CE)",
+      "data_lancamento": "Jan 15, 2026"
+    },
+    {
+      "id": "herois-do-ceara",
+      "titulo": "Heróis do Ceará",
+      "estudio": "Studio Bravika",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "status": "Lançado",
+      "generos": [
+        "Ação",
+        "Shoot 'em up",
+        "Arcade"
+      ],
+      "plataformas": [
+        "Web",
+        "PC"
+      ],
+      "sinopse": "Jogo de ação frenética no estilo shoot 'em up com identidade regional cearense. Enfrente uma invasão alienígena controlando personagens inspirados na cultura local, coletando power-ups e escolhendo melhorias estratégicas antes de cada partida.",
+      "capa": "https://img.itch.zone/aW1nLzIyOTM4Njc3LnBuZw==/original/qqbpoU.png",
+      "cor_destaque": "#E9C46A",
+      "links": {
+        "steam": "",
+        "itch": "https://studiobravika.itch.io/heroisdoceara",
+        "site": ""
+      },
+      "financiamento": "Lei Paulo Gustavo (Secult CE)",
+      "data_lancamento": "Aug 29, 2025"
+    },
+    {
+      "id": "bode-ioio-a-aventura",
+      "titulo": "Bode Ioiô: A Aventura",
+      "estudio": "Studio Bravika",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "status": "Lançado",
+      "generos": [
+        "Aventura",
+        "Plataforma"
+      ],
+      "plataformas": [
+        "Web",
+        "PC"
+      ],
+      "sinopse": "Jogo de aventura inspirado no icônico Bode Ioiô, mascote histórico e figura folclórica que circulava pelas ruas de Fortaleza no início do século XX. Percorra cenários da capital superando obstáculos em uma homenagem lúdica à memória cearense.",
+      "capa": "https://img.itch.zone/aW1nLzI1MDMwMjMxLnBuZw==/original/U%2FiOkV.png",
+      "cor_destaque": "#264653",
+      "links": {
+        "steam": "",
+        "itch": "https://studiobravika.itch.io/bode-io-io-a-aventura",
+        "site": ""
+      },
+      "financiamento": "Lei Paulo Gustavo (Secult CE)",
+      "data_lancamento": "Jan 15, 2026"
+    },
+    {
+      "id": "cordels-and-spells",
+      "titulo": "Cordels & Spells",
+      "estudio": "Supernova Games",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "status": "Lançado",
+      "generos": [
+        "Ação",
+        "Roguelike",
+        "Shoot 'em up"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Roguelike de ação e twin-stick shooter cooperativo ambientado em um sertão mágico do século XIX, inspirado em literatura de cordel, xilogravura e cangaço. Explore mapas procedurais em Cangasvale e combine Cordéis Enfeitiçados para derrotar os Comandantes do Sertão.",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3543070/408cac2b2ffc8fb2ed1dc24b22b4ac787825672c/header.jpg?t=1789046321",
+      "cor_destaque": "#D65A31",
+      "links": {
+        "steam": "https://store.steampowered.com/app/3543070/Cordels__Spells/",
+        "itch": "",
+        "site": ""
+      },
+      "data_lancamento": "9 set. 2026",
+      "financiamento": ""
+    },
+    {
+      "id": "farm-break",
+      "titulo": "Farm Break",
+      "estudio": "Studio 85 / Studio Bravika",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "status": "Em desenvolvimento",
+      "generos": [
+        "Arcade",
+        "Puzzle"
+      ],
+      "plataformas": [
+        "PC",
+        "Android"
+      ],
+      "sinopse": "Jogo 3D de arcade e quebra-cabeças inspirado em A Revolução dos Bichos e A Fuga das Galinhas. Controle o porquinho Piggo em sua tentativa de escapar de uma fazenda cheia de armadilhas, desafios rápidos e humor.",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4775810/af0fb28ef78a3f3f04e01c94393f52a597829ec0/header.jpg?t=1793368746",
+      "cor_destaque": "#E07A5F",
+      "links": {
+        "steam": "https://store.steampowered.com/app/4775810/Farm_Break/",
+        "itch": "",
+        "site": ""
+      },
+      "data_lancamento": "2027",
+      "financiamento": ""
+    },
+    {
+      "id": "a-taca-magica",
+      "titulo": "A Taça Mágica",
+      "estudio": "PISC / GENES Informática",
+      "cidade": "Fortaleza",
+      "ano": 1990,
+      "status": "Lançado",
+      "generos": [
+        "Aventura",
+        "Retrô"
+      ],
+      "plataformas": [
+        "MSX"
+      ],
+      "sinopse": "Marco histórico da indústria cearense de jogos, desenvolvido em Fortaleza para computadores MSX em disquete de 5 1/4. Nessa aventura gráfica inspirada em Indiana Jones, o explorador Ed Ventura resolve enigmas e manipula objetos em busca da taça lendária.",
+      "capa": "https://bojoga.com.br/wp-content/uploads/sites/8/2021/01/taca-1.jpg",
+      "cor_destaque": "#B5838D",
+      "links": {
+        "site": "https://bojoga.com.br/artigos/retroplay/computadores/a-taca-magica-pisc-1990/"
+      },
+      "financiamento": ""
+    },
+    {
+      "id": "buxim-chei",
+      "titulo": "Buxin Chei",
+      "estudio": "Rastrolabs Game Studio",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "status": "Lançado",
+      "generos": [
+        "Casual",
+        "Narrativo"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Jogo casual single-player criado na Global Game Jam que celebra a culinária e as tradições do Ceará. Viaje pelo interior cearense a bordo de uma Kombi, descobrindo receitas de pratos típicos e histórias locais.",
+      "capa": "https://img.itch.zone/aW1nLzE5NTQ3MjAzLnBuZw==/original/hsd%2F%2FL.png",
+      "cor_destaque": "#F2CC8F",
+      "links": {
+        "steam": "",
+        "itch": "https://rastrolabs.itch.io/buxin-chei",
+        "site": ""
+      },
+      "financiamento": "",
+      "data_lancamento": "Jan 27, 2025"
+    },
+    {
+      "id": "cage-alone-with-you",
+      "titulo": "Cage: Alone With You",
+      "estudio": "L. Duck Studio",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "status": "Demo",
+      "generos": [
+        "Terror Psicológico",
+        "Exploração"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Terror psicológico isométrico em pixel art retrô premiado no Prêmio Ceará Jogos. Na pele de um funcionário preso em um museu onde artefatos e criaturas pré-históricas ganham vida, explore o local sob tensão constante para sobreviver.",
+      "capa": "https://img.itch.zone/aW1nLzIyNjQyMjY1LnBuZw==/original/IiYH6L.png",
+      "cor_destaque": "#6D597A",
+      "links": {
+        "steam": "",
+        "itch": "https://l-duck-studio.itch.io/cage-alone-with-you",
+        "site": ""
+      },
+      "financiamento": "",
+      "data_lancamento": "Aug 10, 2025"
+    },
+    {
+      "id": "project-1bit",
+      "titulo": "Project 1Bit",
+      "estudio": "Eduardo Cristian (CVT Fortaleza)",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Demo",
+      "generos": [
+        "Puzzle",
+        "Plataforma"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Jogo de puzzle e plataforma em pixel art minimalista criado durante capacitação no CVT Fortaleza (Rede Centec) e vencedor do 1º lugar na categoria Iniciante do Prêmio Ceará Jogos. Controle um rato que precisa coletar itens e resolver enigmas lógicos para avançar.",
+      "capa": "",
+      "cor_destaque": "#3D5A80",
+      "links": {
+        "steam": "",
+        "itch": "",
+        "site": ""
+      },
+      "financiamento": ""
+    },
+    {
+      "id": "patrulha-pet",
+      "titulo": "Patrulha Pet",
+      "estudio": "Instituto Bojogá",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "status": "Lançado",
+      "generos": [
+        "Simulação",
+        "Educativo"
+      ],
+      "plataformas": [
+        "PC",
+        "Android"
+      ],
+      "sinopse": "Jogo voltado ao público infantojuvenil inspirado em simuladores de pets virtuais, originado em projetos da Escola Porto Iracema das Artes e desenvolvido com o Instituto Bojogá para incentivar cuidados e cidadania.",
+      "capa": "https://bojoga.com.br/wp-content/uploads/sites/8/2025/05/Patrulha-Pet-H.jpg",
+      "cor_destaque": "#52B788",
+      "links": {
+        "site": "https://bojoga.com.br/solucoes/produtos/patrulha-pet/",
+        "itch": "https://bojoga.itch.io/patrulha-pet"
+      },
+      "financiamento": "Lei Paulo Gustavo (Secult CE)",
+      "data_lancamento": "Jun 28, 2025"
+    },
+    {
+      "id": "gametrunfo-quest",
+      "titulo": "Gametrunfo Quest",
+      "estudio": "Instituto Bojogá",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Lançado",
+      "generos": [
+        "Cartas",
+        "Educativo"
+      ],
+      "plataformas": [
+        "Web",
+        "PC"
+      ],
+      "sinopse": "Versão digital do clássico jogo de cartas educativas criado pelo Instituto Bojogá para ensinar e preservar a história dos videogames no Brasil e no Ceará de forma interativa.",
+      "capa": "https://bojoga.com.br/files/2012/03/home-site-1.jpg",
+      "cor_destaque": "#4895EF",
+      "links": {
+        "site": "https://bojoga.com.br/solucoes/produtos/gametrunfo-quest/"
+      },
+      "financiamento": ""
+    },
+    {
+      "id": "river-attack",
+      "titulo": "River Attack",
+      "estudio": "Phoenix Steel Games",
+      "cidade": "Fortaleza",
+      "ano": 2020,
+      "status": "Lançado",
+      "generos": [
+        "Ação",
+        "Aventura",
+        "Indie",
+        "Acesso Antecipado"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "River Attack is a shootting up style game 2D, which combines harmoniously colored scenes with aerial shooting battle! Evolve your ship to defeat an alien invasion that has the technology to control human combat vehicles. Will you be able to defeat an army of ships to save your girl and the planet?!",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1415630/header.jpg?t=1603975182",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "steam": "https://store.steampowered.com/app/1415630/"
+      },
+      "data_lancamento": "23 out. 2020",
+      "financiamento": ""
+    },
+    {
+      "id": "dragon-mission",
+      "titulo": "Dragon Mission",
+      "estudio": "Ideal Games, Action 5 Studio",
+      "cidade": "Fortaleza",
+      "ano": 2021,
+      "status": "Lançado",
+      "generos": [
+        "Ação",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Order in Chaos is kidnapping all the leaders of Dragonia, only Calanguito can stop them. Your chance to become a hero you've always dreamed of, in this action-packed game.",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1479540/header.jpg?t=1794910797",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "steam": "https://store.steampowered.com/app/1479540/"
+      },
+      "data_lancamento": "21 jan. 2021",
+      "financiamento": ""
+    },
+    {
+      "id": "teodoro",
+      "titulo": "Teodoro",
+      "estudio": "CosMonkeys",
+      "cidade": "Fortaleza",
+      "ano": 2021,
+      "status": "Lançado",
+      "generos": [
+        "Casual",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Adorable sokoban classic puzzle game with some simple plus and beautiful hand-drawn art. Help Teodoro to restore all flowers Altars in the Peaceful Forest.",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1482130/header.jpg?t=1778851710",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "steam": "https://store.steampowered.com/app/1482130/"
+      },
+      "data_lancamento": "7 mar. 2021",
+      "financiamento": ""
+    },
+    {
+      "id": "hamster-on-rails",
+      "titulo": "Hamster on Rails",
+      "estudio": "Virtual Arts Studio",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Lançado",
+      "generos": [
+        "Aventura",
+        "Casual",
+        "Indie",
+        "Estratégia"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Embarque nesta aventura por diferentes mundos com o seu amigo Hamster construtor de ferrovias! Ajude a vila dos Hamsters a coletar minerais , construindo ferrovias malucas para solucionar divertidos desafios.",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1722660/header.jpg?t=1765237223",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "steam": "https://store.steampowered.com/app/1722660/",
+        "site": "https://dxgameworks.com/game/hamster-on-rails"
+      },
+      "data_lancamento": "26 out. 2023",
+      "financiamento": ""
+    },
+    {
+      "id": "the-alchemist-shop-an-apprentice-s-life",
+      "titulo": "The Alchemist Shop: An Apprentice's Life",
+      "estudio": "Lumo Entertainment",
+      "cidade": "Fortaleza",
+      "ano": 2022,
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Estratégia"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Help Faih to deliver well brewed potions to your customers in the best of the alchemist shops! Dive into an innovative experience that mixes Visual Novel and Solitaire. Make your choices, manage your cards and try to impress your master. Are you up to the task?",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746700/header.jpg?t=1662477888",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "steam": "https://store.steampowered.com/app/1746700/",
+        "site": "https://www.lumoentertainment.com/game/the-alchemist-shop"
+      },
+      "data_lancamento": "22 ago. 2022",
+      "financiamento": ""
+    },
+    {
+      "id": "cupid-nonogram",
+      "titulo": "Cupid Nonogram",
+      "estudio": "Supernova Games",
+      "cidade": "Fortaleza",
+      "ano": 2021,
+      "status": "Lançado",
+      "generos": [
+        "Casual",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "macOS"
+      ],
+      "sinopse": "Use your logic to paint beautiful images in this relaxing puzzle. The gorgeous visuals and relaxing soundtrack will help you forget all your problems and have a great time!",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1787160/header.jpg?t=1762888649",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "steam": "https://store.steampowered.com/app/1787160/",
+        "site": "http://supernova.games/"
+      },
+      "data_lancamento": "19 nov. 2021",
+      "financiamento": ""
+    },
+    {
+      "id": "box-s-dream",
+      "titulo": "Box's Dream",
+      "estudio": "EspirArt Games",
+      "cidade": "Fortaleza",
+      "ano": 2022,
+      "status": "Lançado",
+      "generos": [
+        "Casual",
+        "Indie",
+        "Estratégia"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Box's Dream is an elegant puzzle game where you'll have to push boxes into the correct positions, but it won't be easy, as various challenges such as ice floors, holes, pistons and many others await you in this exciting and unforgettable experience.",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1837630/header.jpg?t=1642177111",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "steam": "https://store.steampowered.com/app/1837630/"
+      },
+      "data_lancamento": "14 jan. 2022",
+      "financiamento": ""
+    },
+    {
+      "id": "arsene-bomber-cosmic",
+      "titulo": "Arsene Bomber: Cosmic",
+      "estudio": "Jamlab",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Ação",
+        "Casual",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Adentre o Coração de Paris em 1905 e Prepare-se para um extravagante e bombástico jogo! Arsène Bomber convida você para uma experiência dinâmica e cheia de ação, onde até 4 jogadores se envolvem em batalhas intensas, testando suas inteligências e estratégias na busca pela vitória.",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2792270/header.jpg?t=1712580258",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "steam": "https://store.steampowered.com/app/2792270/"
+      },
+      "data_lancamento": "8 abr. 2024",
+      "financiamento": ""
+    },
+    {
+      "id": "don-t-stop-looking",
+      "titulo": "Don't Stop Looking",
+      "estudio": "CroWn Studios",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "status": "Em desenvolvimento",
+      "generos": [
+        "Aventura",
+        "Casual",
+        "Indie",
+        "Simulação"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Alex e Jade, um jovem casal que acabou de chegar à Mason Ridge, decidem acolher temporariamente um amigo. Um dia, recebem um pacote destinado a esse amigo e, ao abri-lo, encontram algo inesperado que transforma a sua noite de maneiras inimagináveis.",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3151880/4f79cb104eacc4359b152e21681a8f7b08fb018c/header.jpg?t=1762129065",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "steam": "https://store.steampowered.com/app/3151880/"
+      },
+      "data_lancamento": "Em breve",
+      "financiamento": ""
+    },
+    {
+      "id": "high-five",
+      "titulo": "High Five",
+      "estudio": "Astrum Games",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "Android"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "google_play": "https://play.google.com/store/apps/details?id=com.AstrumGames.HighFive"
+      },
+      "financiamento": ""
+    },
+    {
+      "id": "meu-dinheiro-meu-negocio",
+      "titulo": "Meu Dinheiro, Meu Negócio",
+      "estudio": "Game Plan Já",
+      "cidade": "Fortaleza",
+      "ano": 2022,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "Android"
+      ],
+      "sinopse": "",
+      "capa": "https://play-lh.googleusercontent.com/QAC5K_P4X_WzvjQdzaCHzX5Xh8cr-PA1xLLd5L3wYzub5nAZl6eao279m_PfTqCd9OLgR2jo8S2BbgVwEEqB=s0-br30",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "google_play": "https://play.google.com/store/apps/details?id=com.gameplanja.meudinheiromeunegocio"
+      },
+      "financiamento": "",
+      "data_lancamento": "7 fev. 2022"
+    },
+    {
+      "id": "cats-solary",
+      "titulo": "Cats Solary",
+      "estudio": "Action 5 Studio",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzE1OTk5MDMwLnBuZw==/original/4nnhKV.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://action5.itch.io/cats-solary"
+      },
+      "financiamento": "",
+      "data_lancamento": "Oct 22, 2023"
+    },
+    {
+      "id": "sale-away",
+      "titulo": "Sale Away",
+      "estudio": "Adonaidio",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzEyMTk3MjQxLnBuZw==/original/s4YHSk.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://adonaidio.itch.io/sale-away"
+      },
+      "financiamento": "",
+      "data_lancamento": "May 17, 2023"
+    },
+    {
+      "id": "quintaanoite",
+      "titulo": "Quintaanoite",
+      "estudio": "Alexander Sheep",
+      "cidade": "Fortaleza",
+      "ano": 2022,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzgwNDM0ODIucG5n/original/4ysd3D.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://alexandersheep.itch.io/quintaanoite"
+      },
+      "financiamento": "",
+      "data_lancamento": "3 fev. 2022"
+    },
+    {
+      "id": "dungeon-unleashed",
+      "titulo": "Dungeon Unleashed",
+      "estudio": "Amazing Block",
+      "cidade": "Fortaleza",
+      "ano": 2021,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzc0MTMyMzEucG5n/original/lxLg9J.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://amazing-block.itch.io/dungeon-unleashed"
+      },
+      "financiamento": "",
+      "data_lancamento": "Nov 12, 2021"
+    },
+    {
+      "id": "cara-nova-ja",
+      "titulo": "Cara Nova Ja",
+      "estudio": "Cururugames",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "Memory Game TV Show",
+      "capa": "https://img.itch.zone/aW1nLzI4MTA0MzQxLnBuZw==/original/DnNB3y.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://cururugames.itch.io/cara-nova-ja"
+      },
+      "financiamento": "",
+      "data_lancamento": "Feb 01, 2026"
+    },
+    {
+      "id": "astercys",
+      "titulo": "Astercys",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzIzODY2ODUzLmdpZg==/original/8b2pfS.gif",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/astercys"
+      },
+      "financiamento": "",
+      "data_lancamento": "Jan 28, 2024"
+    },
+    {
+      "id": "tomatotal",
+      "titulo": "Tomatotal",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "Um roguelike frutoso!",
+      "capa": "https://img.itch.zone/aW1nLzEzNzkyMjA3LmdpZg==/original/F8ooNu.gif",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/tomatotal"
+      },
+      "financiamento": "",
+      "data_lancamento": "Oct 22, 2023"
+    },
+    {
+      "id": "block-on-block",
+      "titulo": "Block On Block",
+      "estudio": "Erizon18",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "A puzzle platformer on blocks",
+      "capa": "https://img.itch.zone/aW1nLzE3NDIzMTUyLnBuZw==/original/9eJL%2BJ.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://erizon18.itch.io/block-on-block"
+      },
+      "financiamento": "",
+      "data_lancamento": "Aug 20, 2024"
+    },
+    {
+      "id": "spaceinspector",
+      "titulo": "Spaceinspector",
+      "estudio": "Erizon18",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzE0MTkwODY3LmpwZw==/original/5I%2FPu2.jpg",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://erizon18.itch.io/spaceinspector"
+      },
+      "financiamento": "",
+      "data_lancamento": "Oct 23, 2023"
+    },
+    {
+      "id": "merge-clean",
+      "titulo": "Merge Clean",
+      "estudio": "Gabriel Pereira Dev",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzEzNzkxNTk0LnBuZw==/original/PErwi8.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://gabriel-pereira-dev.itch.io/merge-clean"
+      },
+      "financiamento": "",
+      "data_lancamento": "Oct 23, 2023"
+    },
+    {
+      "id": "tower-shield",
+      "titulo": "Tower Shield",
+      "estudio": "Gustavorochadev",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzEzNzg5Nzg5LnBuZw==/original/y718a%2F.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://gustavorochadev.itch.io/tower-shield"
+      },
+      "financiamento": "",
+      "data_lancamento": "Oct 23, 2023"
+    },
+    {
+      "id": "adon",
+      "titulo": "Adon",
+      "estudio": "IGDA Fortaleza (Game Jam)",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Game Jam",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzEzMDc0MzA0LnBuZw==/original/YFTUOD.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://igda-fortaleza.itch.io/adon"
+      },
+      "financiamento": "",
+      "data_lancamento": "Aug 09, 2023"
+    },
+    {
+      "id": "aeternum-agonia",
+      "titulo": "Aeternum Agonia",
+      "estudio": "IGDA Fortaleza (Game Jam)",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Game Jam",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzE3MTg4ODA2LnBuZw==/original/DPt%2FCP.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://igda-fortaleza.itch.io/aeternum-agonia"
+      },
+      "financiamento": "",
+      "data_lancamento": "Aug 03, 2024"
+    },
+    {
+      "id": "all-hail-the-lich",
+      "titulo": "All Hail The Lich",
+      "estudio": "IGDA Fortaleza (Game Jam)",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Game Jam",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzE3MTk0MTYyLmpwZw==/original/9HGh7W.jpg",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://igda-fortaleza.itch.io/all-hail-the-lich"
+      },
+      "financiamento": "",
+      "data_lancamento": "Aug 03, 2024"
+    },
+    {
+      "id": "analog-tale",
+      "titulo": "Analog Tale",
+      "estudio": "IGDA Fortaleza (Game Jam)",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Game Jam",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzExODA5Njc2LmpwZw==/original/cAhzlY.jpg",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://igda-fortaleza.itch.io/analog-tale"
+      },
+      "financiamento": "",
+      "data_lancamento": "Apr 08, 2023"
+    },
+    {
+      "id": "battle-beetle",
+      "titulo": "Battle Beetle",
+      "estudio": "IGDA Fortaleza (Game Jam)",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Game Jam",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzE2MDQzNzY1LnBuZw==/original/vfwmeq.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://igda-fortaleza.itch.io/battle-beetle"
+      },
+      "financiamento": "",
+      "data_lancamento": "Apr 06, 2024"
+    },
+    {
+      "id": "bus-experience",
+      "titulo": "Bus Experience",
+      "estudio": "IGDA Fortaleza (Game Jam)",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Game Jam",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzEzMTAwNjI3LnBuZw==/original/HY7D3b.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://igda-fortaleza.itch.io/bus-experience"
+      },
+      "financiamento": "",
+      "data_lancamento": "Aug 12, 2023"
+    },
+    {
+      "id": "cell-swarm",
+      "titulo": "Cell Swarm",
+      "estudio": "IGDA Fortaleza (Game Jam)",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Game Jam",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "A vampire survivors about cells killing virus",
+      "capa": "https://img.itch.zone/aW1nLzE1NzEwMjY2LnBuZw==/original/B%2BVAlW.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://igda-fortaleza.itch.io/cell-swarm"
+      },
+      "financiamento": "",
+      "data_lancamento": "Apr 05, 2024"
+    },
+    {
+      "id": "cyberluz",
+      "titulo": "Cyberluz",
+      "estudio": "IGDA Fortaleza (Game Jam)",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Game Jam",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzExNDk5NDM2LnBuZw==/original/IdGR%2BG.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://igda-fortaleza.itch.io/cyberluz"
+      },
+      "financiamento": "",
+      "data_lancamento": "Mar 05, 2023"
+    },
+    {
+      "id": "cybertoothy-adventures",
+      "titulo": "Cybertoothy Adventures",
+      "estudio": "IGDA Fortaleza (Game Jam)",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Game Jam",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzE0MTkwOTM3LmpwZw==/original/RmJvz3.jpg",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://igda-fortaleza.itch.io/cybertoothy-adventures"
+      },
+      "financiamento": "",
+      "data_lancamento": "Aug 12, 2023"
+    },
+    {
+      "id": "festa-em-grupo",
+      "titulo": "Festa Em Grupo",
+      "estudio": "IGDA Fortaleza (Game Jam)",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Game Jam",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://igda-fortaleza.itch.io/festa-em-grupo"
+      },
+      "financiamento": "",
+      "data_lancamento": "Mar 03, 2023"
+    },
+    {
+      "id": "horror-in-whitechapel",
+      "titulo": "Horror In Whitechapel",
+      "estudio": "IGDA Fortaleza (Game Jam)",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Game Jam",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "3D, Black and White, Dark, Horror, Indie, Psychological Horror, Singleplayer, Survival Horror, Unity",
+      "capa": "https://img.itch.zone/aW1nLzEzODQzNzQ3LnBuZw==/original/2W62zw.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://igda-fortaleza.itch.io/horror-in-whitechapel"
+      },
+      "financiamento": "",
+      "data_lancamento": "Oct 27, 2023"
+    },
+    {
+      "id": "manima",
+      "titulo": "Manima",
+      "estudio": "IGDA Fortaleza (Game Jam)",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Game Jam",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://igda-fortaleza.itch.io/manima"
+      },
+      "financiamento": "",
+      "data_lancamento": "Aug 12, 2023"
+    },
+    {
+      "id": "medonho",
+      "titulo": "Medonho",
+      "estudio": "IGDA Fortaleza (Game Jam)",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Game Jam",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzE1NjYxNzI1LnBuZw==/original/O3riOS.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://igda-fortaleza.itch.io/medonho"
+      },
+      "financiamento": "",
+      "data_lancamento": "Apr 06, 2024"
+    },
+    {
+      "id": "project-market",
+      "titulo": "Project Market",
+      "estudio": "IGDA Fortaleza (Game Jam)",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Game Jam",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzEzMDc3ODA1LnBuZw==/original/rAwNmg.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://igda-fortaleza.itch.io/project-market"
+      },
+      "financiamento": "",
+      "data_lancamento": "Aug 09, 2023"
+    },
+    {
+      "id": "sanctuary",
+      "titulo": "Sanctuary",
+      "estudio": "IGDA Fortaleza (Game Jam)",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Game Jam",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "Defend the priestess from the Shogun's soldiers",
+      "capa": "https://img.itch.zone/aW1nLzE3MTkzNzUzLnBuZw==/original/CwowGg.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://igda-fortaleza.itch.io/sanctuary"
+      },
+      "financiamento": "",
+      "data_lancamento": "Aug 03, 2024"
+    },
+    {
+      "id": "shaman-heart",
+      "titulo": "Shaman Heart",
+      "estudio": "IGDA Fortaleza (Game Jam)",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Game Jam",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://igda-fortaleza.itch.io/shaman-heart"
+      },
+      "financiamento": "",
+      "data_lancamento": "Oct 28, 2023"
+    },
+    {
+      "id": "sliding",
+      "titulo": "Sliding",
+      "estudio": "IGDA Fortaleza (Game Jam)",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Game Jam",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzE0MTkwNTIyLmpwZw==/original/AFPKWN.jpg",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://igda-fortaleza.itch.io/sliding"
+      },
+      "financiamento": "",
+      "data_lancamento": "Oct 27, 2023"
+    },
+    {
+      "id": "space-opera",
+      "titulo": "Space Opera",
+      "estudio": "IGDA Fortaleza (Game Jam)",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Game Jam",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://igda-fortaleza.itch.io/space-opera"
+      },
+      "financiamento": "",
+      "data_lancamento": "May 08, 2023"
+    },
+    {
+      "id": "square-wiser",
+      "titulo": "Square Wiser",
+      "estudio": "IGDA Fortaleza (Game Jam)",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Game Jam",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzEyMDUxNDM4LnBuZw==/original/SB1fxb.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://igda-fortaleza.itch.io/square-wiser"
+      },
+      "financiamento": "",
+      "data_lancamento": "May 02, 2023"
+    },
+    {
+      "id": "sukeban-sisters",
+      "titulo": "Sukeban Sisters",
+      "estudio": "IGDA Fortaleza (Game Jam)",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Game Jam",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzE1NTk3NDgwLnBuZw==/original/07NFGq.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://igda-fortaleza.itch.io/sukeban-sisters"
+      },
+      "financiamento": "",
+      "data_lancamento": "Mar 31, 2024"
+    },
+    {
+      "id": "zipzaprun",
+      "titulo": "Zipzaprun",
+      "estudio": "Impietuoso",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzEzNzkxMjcxLnBuZw==/original/UmTqG7.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://impietuoso.itch.io/zipzaprun"
+      },
+      "financiamento": "",
+      "data_lancamento": "Oct 23, 2023"
+    },
+    {
+      "id": "memorias",
+      "titulo": "Memorias",
+      "estudio": "Jeffersonjales",
+      "cidade": "Fortaleza",
+      "ano": 2020,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzMxOTI3MzUucG5n/original/btl5Gp.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://jeffersonjales.itch.io/memorias"
+      },
+      "financiamento": "",
+      "data_lancamento": "Apr 03, 2020"
+    },
+    {
+      "id": "fena-tactical-operations",
+      "titulo": "Fena Tactical Operations",
+      "estudio": "Loboguarah",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzI0NzExMzgxLnBuZw==/original/Dj7C6U.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://loboguarah.itch.io/fena-tactical-operations"
+      },
+      "financiamento": "",
+      "data_lancamento": "Jan 04, 2026"
+    },
+    {
+      "id": "nozama-cafe",
+      "titulo": "Nozama Cafe",
+      "estudio": "Loboguarah",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzE1NDgwMDA4LnBuZw==/original/ajDVRA.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://loboguarah.itch.io/nozama-cafe"
+      },
+      "financiamento": "",
+      "data_lancamento": "Oct 23, 2023"
+    },
+    {
+      "id": "queen-slayer",
+      "titulo": "Queen Slayer",
+      "estudio": "Loboguarah",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzE1MjE2NTMzLnBuZw==/original/7%2FMMUS.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://loboguarah.itch.io/queen-slayer"
+      },
+      "financiamento": "",
+      "data_lancamento": "Mar 01, 2024"
+    },
+    {
+      "id": "lilfella",
+      "titulo": "Lilfella",
+      "estudio": "Luruska",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "Just a little guy walking in your pc",
+      "capa": "https://img.itch.zone/aW1nLzE5MTQ2MDY4LnBuZw==/original/txQlOZ.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://luruska.itch.io/lilfella"
+      },
+      "financiamento": "",
+      "data_lancamento": "Dec 27, 2024"
+    },
+    {
+      "id": "haroldjam-2024",
+      "titulo": "Haroldjam 2024",
+      "estudio": "Nate The Bard",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Game Jam",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzE2NzU3NjA1LnBuZw==/original/GwSpeV.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://nate-the-bard.itch.io/haroldjam-2024"
+      },
+      "financiamento": "",
+      "data_lancamento": "Jun 29, 2024"
+    },
+    {
+      "id": "red-reality",
+      "titulo": "Red Reality",
+      "estudio": "Tharlless",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzExMjYxOTU5LnBuZw==/original/pQ6Byp.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://tharlless.itch.io/red-reality"
+      },
+      "financiamento": "",
+      "data_lancamento": "Feb 07, 2023"
+    },
+    {
+      "id": "nostalgic-lane",
+      "titulo": "Nostalgic Lane",
+      "estudio": "Tim P",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzEyNjY0NjgwLnBuZw==/original/T24B2H.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://tim-p.itch.io/nostalgic-lane"
+      },
+      "financiamento": "",
+      "data_lancamento": "Jul 04, 2023"
+    },
+    {
+      "id": "gatos-de-rua",
+      "titulo": "Gatos de Rua",
+      "estudio": "Rebuild Studio",
+      "cidade": "Itapipoca",
+      "ano": 2025,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzI2ODQyOTE4LnBuZw==/original/BBhjRl.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://rebuild-studio.itch.io/gatos-de-rua"
+      },
+      "financiamento": "Lei Paulo Gustavo (Secult CE)",
+      "data_lancamento": "Oct 27, 2025"
+    },
+    {
+      "id": "qg-queer-the-game",
+      "titulo": "QG Queer The Game",
+      "estudio": "Rebuild Studio",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzMxMDMyNjUyLnBuZw==/original/5NCyq2.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://rebuild-studio.itch.io/qgqueer"
+      },
+      "financiamento": "Edital",
+      "data_lancamento": "Jul 01, 2026"
+    },
+    {
+      "id": "sertania",
+      "titulo": "Sertania",
+      "estudio": "Rebuild Studio",
+      "cidade": "Itapipoca",
+      "ano": 2025,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzI2ODQzNDA5LmpwZw==/original/eMU2GA.jpg",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://rebuild-studio.itch.io/sertania"
+      },
+      "financiamento": "Lei Paulo Gustavo (Secult CE)",
+      "data_lancamento": "Oct 27, 2025"
+    },
+    {
+      "id": "astercys-holandajam-winner",
+      "titulo": "Astercys [HOLANDAJAM WINNER]",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzE0MDUyMTA4LmdpZg==/315x250%23c/S71QuV.gif",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/astercysprototype"
+      },
+      "financiamento": "",
+      "data_lancamento": "May 21, 2023"
+    },
+    {
+      "id": "augustin-pistol-lowpoly",
+      "titulo": "Augustin Pistol - LowPoly",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzIzODY2ODUzLmdpZg==/315x250%23c/Y2yWrb.gif",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/augustin-pistol-lowpoly"
+      },
+      "financiamento": "",
+      "data_lancamento": "Feb 22, 2026"
+    },
+    {
+      "id": "avoren",
+      "titulo": "Avoren",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "Tudo pela Companhia!",
+      "capa": "https://img.itch.zone/aW1nLzE5MzE0NjU5LmdpZg==/original/YkpzEr.gif",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/avoren"
+      },
+      "financiamento": "",
+      "data_lancamento": "Dec 29, 2024"
+    },
+    {
+      "id": "cucurucu",
+      "titulo": "CUCURUCU",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "hi mom",
+      "capa": "https://img.itch.zone/aW1nLzIwMzY4NTc5LmdpZg==/original/jCKqIj.gif",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/cucurucu"
+      },
+      "financiamento": "",
+      "data_lancamento": "Mar 21, 2025"
+    },
+    {
+      "id": "cyles",
+      "titulo": "Cyles",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzExODAwOTg4LmdpZg==/315x250%23c/%2F6c5ro.gif",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/cyles"
+      },
+      "financiamento": "",
+      "data_lancamento": "Feb 14, 2024"
+    },
+    {
+      "id": "filmustus",
+      "titulo": "Filmustus",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "POV of the POV",
+      "capa": "https://img.itch.zone/aW1nLzE0MjQwOTE2LmdpZg==/original/tbvQTc.gif",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/filmustus"
+      },
+      "financiamento": "",
+      "data_lancamento": "Dec 02, 2023"
+    },
+    {
+      "id": "histerya",
+      "titulo": "Histerya",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzE0MDUxNzIzLmdpZg==/315x250%23c/iQlocm.gif",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/histerya"
+      },
+      "financiamento": "",
+      "data_lancamento": "Apr 09, 2024"
+    },
+    {
+      "id": "home-survivor-2000",
+      "titulo": "Home Survivor 2000",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "you game",
+      "capa": "https://img.itch.zone/aW1nLzE3NTkzMzAyLnBuZw==/original/WxssIU.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/home-survivor-2000"
+      },
+      "financiamento": "",
+      "data_lancamento": "Aug 30, 2024"
+    },
+    {
+      "id": "lipsu-draw",
+      "titulo": "LIPSU DRAW",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "Alternative experimental painter",
+      "capa": "https://img.itch.zone/aW1nLzE1OTk3ODM1LmdpZg==/original/aFjZgV.gif",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/lipsu"
+      },
+      "financiamento": "",
+      "data_lancamento": "Dec 23, 2023"
+    },
+    {
+      "id": "onyongami",
+      "titulo": "Onyongami",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2022,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzE0MDUxNzc0LnBuZw==/315x250%23c/hIz4Rs.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/onyongami"
+      },
+      "financiamento": "",
+      "data_lancamento": "Mar 14, 2022"
+    },
+    {
+      "id": "phorartia",
+      "titulo": "Phorartia",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "confuse card game",
+      "capa": "https://img.itch.zone/aW1nLzE0MDUyMTA4LmdpZg==/original/XGXvQw.gif",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/phorartia"
+      },
+      "financiamento": "",
+      "data_lancamento": "Sep 01, 2023"
+    },
+    {
+      "id": "sea-har",
+      "titulo": "Sea-Har",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzIwMzY4NTc5LmdpZg==/315x250%23c/DbO5sE.gif",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/sea-har"
+      },
+      "financiamento": "",
+      "data_lancamento": "May 28, 2024"
+    },
+    {
+      "id": "the-encounter",
+      "titulo": "The Encounter",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2022,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzMyMjAwMzg2LmpwZWc=/315x250%23c/VAbwf5.jpeg",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/the-encounter"
+      },
+      "financiamento": "",
+      "data_lancamento": "Jan 24, 2022"
+    },
+    {
+      "id": "vavalos",
+      "titulo": "Vavalos",
+      "estudio": "Elsenyh",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzE1OTk3ODM1LmdpZg==/315x250%23c/Bd3D4X.gif",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://elsenyh.itch.io/vavalos"
+      },
+      "financiamento": "",
+      "data_lancamento": "Jul 17, 2025"
+    },
+    {
+      "id": "roads-of-yby",
+      "titulo": "Roads of Yby",
+      "estudio": "Redtwig",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "data_lancamento": "22 jun. 2025",
+      "status": "Lançado",
+      "financiamento": "Lei Paulo Gustavo (Secult CE)",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzIxOTY0MzQ3LnBuZw==/original/DooqAw.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://redtwig.itch.io/roads-of-yby"
+      }
+    },
+    {
+      "id": "the-deep-horde",
+      "titulo": "The Deep Horde",
+      "estudio": "Frozen Brain",
+      "cidade": "Fortaleza",
+      "ano": 2027,
+      "status": "Em desenvolvimento",
+      "generos": [
+        "Ação",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Blast through endless swarms of Lovecraftian horrors and grow absurdly powerful! Level up, unlock new investigators, wake the Old Gods and fight your way down to what dreams beneath the sea!",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636090/265606eb9e283f57a6c803a2b9a338cb9ac59ce8/header.jpg?t=1796904287",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "steam": "https://store.steampowered.com/app/5636090/"
+      },
+      "data_lancamento": "Janeiro de 2027"
+    },
+    {
+      "id": "roadout",
+      "titulo": "RoadOut",
+      "estudio": "Rastrolabs Game Studio",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "14 mai. 2026",
+      "status": "Lançado",
+      "financiamento": "",
+      "generos": [
+        "Ação",
+        "RPG"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Raise hell in this post-apocalyptic action RPG that mixes rotatable dungeon exploration and top-down racing mechanics. You’re Claire, a mercenary who survives by executing sabotage, delivery and murder contracts in The Dead Zone. Work for hire, thrash rival gangs and race for glory!",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1829270/4f5fc13866347b72f67401c3b7401f44d80bd5db/header.jpg?t=1783398726",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "steam": "https://store.steampowered.com/app/1829270/",
+        "site": "https://roadout.dangenentertainment.com"
+      }
+    },
+    {
+      "id": "fortalstep-prototype",
+      "titulo": "FortalStep (Prototype)",
+      "estudio": "Rebuild Studio",
+      "cidade": "Itapipoca",
+      "ano": 2023,
+      "data_lancamento": "25 dez. 2023",
+      "status": "Lançado",
+      "financiamento": "Lei Paulo Gustavo (Secult CE)",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "FortalStep é um jogo de ritmo e temos o prazer de apresentar sua primeira versão jogável! 🎉 Esta é uma etapa importante do nosso desenvolvimento e sabemos que ainda há ajustes e melhorias a serem feitos. Agradecemos muito por jogar e contamos com o seu feedback para continuarmos aprimorando a experiência. ❤️",
+      "capa": "https://img.itch.zone/aW1nLzI3MzQ1MjA5LmpwZWc=/original/SCHdPh.jpeg",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://pedro-gustavo-pgzim.itch.io/fortalstep"
+      }
+    },
+    {
+      "id": "versos-e-feiticos",
+      "titulo": "Versos e Feitiços",
+      "estudio": "Supernova Games",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://supernovagames.itch.io/versos-e-feiticos"
+      },
+      "data_lancamento": "Aug 07, 2025",
+      "financiamento": "Lei Paulo Gustavo (SECULTFOR)"
+    },
+    {
+      "id": "templo-da-capivara",
+      "titulo": "Templo da Capivara",
+      "estudio": "Guildsight game studio, Daniel Portela, Jangerows",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "Dança das Cadeiras nunca foi tão mortal (nem tão nordestina)",
+      "capa": "https://img.itch.zone/aW1nLzI2MjE3MDk2LnBuZw==/original/rRDTnI.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://guildsight-game-studio.itch.io/capytemple"
+      },
+      "data_lancamento": "Apr 06, 2026",
+      "financiamento": "Lei Paulo Gustavo (Secult CE)"
+    },
+    {
+      "id": "resistencia",
+      "titulo": "Resistência",
+      "estudio": "André Theophilo, Otavio_5150, n1elz, ren",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://andretlf.itch.io/resistance"
+      },
+      "data_lancamento": "Oct 10, 2025",
+      "financiamento": ""
+    },
+    {
+      "id": "paleo-araripe",
+      "titulo": "Paleo Araripe",
+      "estudio": "TewRocha",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://tewrocha.itch.io/paleo-araripe"
+      },
+      "data_lancamento": "Jun 28, 2025",
+      "financiamento": "Lei Paulo Gustavo (Secult CE)"
+    },
+    {
+      "id": "isa-e-o-coco-encantado",
+      "titulo": "Isa e o Cocó Encantado",
+      "estudio": "Flowerbotsgames",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://flowerbotsgames.itch.io/isa-e-o-coc-encantado"
+      },
+      "data_lancamento": "Mar 02, 2025",
+      "financiamento": "Lei Paulo Gustavo (Secult CE)"
+    },
+    {
+      "id": "cordeline",
+      "titulo": "CORDELINE",
+      "estudio": "JoycatGames",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "Um jogo de plataforma estilo \"runner\", feito em xilogravura e literatura de cordel!",
+      "capa": "https://img.itch.zone/aW1nLzIxNzczOTE3LnBuZw==/original/MgKAKk.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://joycatgames.itch.io/cordeline"
+      },
+      "data_lancamento": "Jun 20, 2025",
+      "financiamento": "Lei Paulo Gustavo (Secult CE)"
+    },
+    {
+      "id": "harmonia-dos-ventos",
+      "titulo": "Harmonia dos Ventos",
+      "estudio": "Bruno Carvalho, n1elz",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://negative-one.itch.io/harmonia-dos-ventos"
+      },
+      "financiamento": "Lei Paulo Gustavo (Secult CE)"
+    },
+    {
+      "id": "arrudeio",
+      "titulo": "Arrudeio",
+      "estudio": "arrudeiojogo",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzIzMTk5NjU1LnBuZw==/original/ezu6Zd.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://arrudeiojogo.itch.io/arrudeio"
+      },
+      "financiamento": "Lei Paulo Gustavo (Secult CE)"
+    },
+    {
+      "id": "mar-adentro",
+      "titulo": "Mar Adentro",
+      "estudio": "Alexander Sheep",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "Adentre a mente de Gio e busque o caminho de casa.",
+      "capa": "https://img.itch.zone/aW1nLzIyNDI4OTUwLnBuZw==/original/f62gzP.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://alexandersheep.itch.io/maradentro"
+      }
+    }
+  ]
+}
