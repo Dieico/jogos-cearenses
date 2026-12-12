@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-12",
   "jogos": [
     {
       "id": "magical-blush",
@@ -378,7 +378,7 @@
       "cor_destaque": "#3D5A80",
       "links": {
         "steam": "",
-        "itch": "",
+        "itch": "https://rgbzen.itch.io/project-1bit",
         "site": ""
       },
       "contexto": ""
@@ -503,81 +503,6 @@
       "contexto": ""
     },
     {
-      "id": "hamster-on-rails",
-      "titulo": "Hamster on Rails",
-      "estudio": "Virtual Arts Studio",
-      "cidade": "Fortaleza",
-      "ano": 2023,
-      "status": "Lançado",
-      "generos": [
-        "Aventura",
-        "Casual",
-        "Indie",
-        "Estratégia"
-      ],
-      "plataformas": [
-        "PC"
-      ],
-      "sinopse": "Embarque nesta aventura por diferentes mundos com o seu amigo Hamster construtor de ferrovias! Ajude a vila dos Hamsters a coletar minerais , construindo ferrovias malucas para solucionar divertidos desafios.",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1722660/header.jpg?t=1765237223",
-      "cor_destaque": "#7AB8FF",
-      "links": {
-        "steam": "https://store.steampowered.com/app/1722660/",
-        "site": "https://dxgameworks.com/game/hamster-on-rails"
-      },
-      "data_lancamento": "26 out. 2023",
-      "contexto": ""
-    },
-    {
-      "id": "the-alchemist-shop-an-apprentice-s-life",
-      "titulo": "The Alchemist Shop: An Apprentice's Life",
-      "estudio": "Lumo Entertainment",
-      "cidade": "Fortaleza",
-      "ano": 2022,
-      "status": "Lançado",
-      "generos": [
-        "Indie",
-        "Estratégia"
-      ],
-      "plataformas": [
-        "PC"
-      ],
-      "sinopse": "Help Faih to deliver well brewed potions to your customers in the best of the alchemist shops! Dive into an innovative experience that mixes Visual Novel and Solitaire. Make your choices, manage your cards and try to impress your master. Are you up to the task?",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746700/header.jpg?t=1662477888",
-      "cor_destaque": "#7AB8FF",
-      "links": {
-        "steam": "https://store.steampowered.com/app/1746700/",
-        "site": "https://www.lumoentertainment.com/game/the-alchemist-shop"
-      },
-      "data_lancamento": "22 ago. 2022",
-      "contexto": ""
-    },
-    {
-      "id": "cupid-nonogram",
-      "titulo": "Cupid Nonogram",
-      "estudio": "Supernova Games",
-      "cidade": "Fortaleza",
-      "ano": 2021,
-      "status": "Lançado",
-      "generos": [
-        "Casual",
-        "Indie"
-      ],
-      "plataformas": [
-        "PC",
-        "macOS"
-      ],
-      "sinopse": "Use your logic to paint beautiful images in this relaxing puzzle. The gorgeous visuals and relaxing soundtrack will help you forget all your problems and have a great time!",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1787160/header.jpg?t=1762888649",
-      "cor_destaque": "#7AB8FF",
-      "links": {
-        "steam": "https://store.steampowered.com/app/1787160/",
-        "site": "http://supernova.games/"
-      },
-      "data_lancamento": "19 nov. 2021",
-      "contexto": ""
-    },
-    {
       "id": "box-s-dream",
       "titulo": "Box's Dream",
       "estudio": "EspirArt Games",
@@ -648,27 +573,6 @@
         "steam": "https://store.steampowered.com/app/3151880/"
       },
       "data_lancamento": "Em breve",
-      "contexto": ""
-    },
-    {
-      "id": "high-five",
-      "titulo": "High Five",
-      "estudio": "Astrum Games",
-      "cidade": "Fortaleza",
-      "ano": 2024,
-      "status": "Lançado",
-      "generos": [
-        "Indie"
-      ],
-      "plataformas": [
-        "Android"
-      ],
-      "sinopse": "",
-      "capa": "",
-      "cor_destaque": "#7AB8FF",
-      "links": {
-        "google_play": "https://play.google.com/store/apps/details?id=com.AstrumGames.HighFive"
-      },
       "contexto": ""
     },
     {
@@ -2001,7 +1905,7 @@
       "links": {
         "itch": "https://redtwig.itch.io/roads-of-yby"
       },
-      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
+      "contexto": "Lei Paulo Gustavo (SECULTFOR)"
     },
     {
       "id": "the-deep-horde",
@@ -2578,27 +2482,6 @@
       "contexto": ""
     },
     {
-      "id": "amana-the-acai-legend",
-      "titulo": "Amana: The Açaí Legend",
-      "estudio": "Action 5 Studio",
-      "cidade": "Fortaleza",
-      "ano": 2023,
-      "data_lancamento": "",
-      "status": "Lançado",
-      "generos": [
-        "Aventura",
-        "Indie"
-      ],
-      "plataformas": [
-        "PC"
-      ],
-      "sinopse": "Jogo desenvolvido pelo estúdio cearense Action 5 Studio inspirado em lendas da floresta e cultura brasileira.",
-      "capa": "",
-      "cor_destaque": "#0b57d0",
-      "links": {},
-      "contexto": ""
-    },
-    {
       "id": "oakpie-bakery",
       "titulo": "Oakpie Bakery",
       "estudio": "Cururu Games",
@@ -2683,6 +2566,148 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://cururugames.itch.io/springwings"
+      }
+    },
+    {
+      "id": "high-five",
+      "titulo": "High Five",
+      "estudio": "Astrum Games",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "",
+      "engine": "",
+      "distribuicao": "",
+      "tematica": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "Android"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://rgbzen.itch.io/project-1bit"
+      }
+    },
+    {
+      "id": "amana-the-acai-legend",
+      "titulo": "Amana: The Açaí Legend",
+      "estudio": "Action 5 Studio",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "",
+      "engine": "",
+      "distribuicao": "",
+      "tematica": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "generos": [
+        "Aventura",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Jogo desenvolvido pelo estúdio cearense Action 5 Studio inspirado em lendas da floresta e cultura brasileira.",
+      "capa": "https://www.worldofus.info/_next/image?url=https%3A%2F%2Fworld-of-us-media.s3.us-east-1.amazonaws.com%2FAmana_Title_Screen_1_4c9aaf4634.png&w=640&q=75",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "site": "https://www.worldofus.info/pt/game/amana"
+      }
+    },
+    {
+      "id": "cupid-nonogram",
+      "titulo": "Cupid Nonogram",
+      "estudio": "Supernova Games",
+      "cidade": "Fortaleza",
+      "ano": 2021,
+      "data_lancamento": "19 nov. 2021",
+      "status": "Lançado",
+      "contexto": "",
+      "engine": "",
+      "distribuicao": "",
+      "tematica": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "generos": [
+        "Casual",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "macOS"
+      ],
+      "sinopse": "Use your logic to paint beautiful images in this relaxing puzzle. The gorgeous visuals and relaxing soundtrack will help you forget all your problems and have a great time!",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1787160/header.jpg?t=1762888649",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "steam": "https://store.steampowered.com/app/1787160/"
+      }
+    },
+    {
+      "id": "hamster-on-rails",
+      "titulo": "Hamster on Rails",
+      "estudio": "Virtual Arts Studio",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "data_lancamento": "26 out. 2023",
+      "status": "Lançado",
+      "contexto": "",
+      "engine": "",
+      "distribuicao": "",
+      "tematica": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "generos": [
+        "Aventura",
+        "Casual",
+        "Indie",
+        "Estratégia"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Embarque nesta aventura por diferentes mundos com o seu amigo Hamster construtor de ferrovias! Ajude a vila dos Hamsters a coletar minerais , construindo ferrovias malucas para solucionar divertidos desafios.",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1722660/header.jpg?t=1765237223",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "steam": "https://store.steampowered.com/app/1722660/"
+      }
+    },
+    {
+      "id": "the-alchemist-shop-an-apprentice-s-life",
+      "titulo": "The Alchemist Shop: An Apprentice's Life",
+      "estudio": "Lumo Entertainment",
+      "cidade": "Fortaleza",
+      "ano": 2022,
+      "data_lancamento": "22 ago. 2022",
+      "status": "Lançado",
+      "contexto": "",
+      "engine": "",
+      "distribuicao": "",
+      "tematica": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "generos": [
+        "Indie",
+        "Estratégia"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Help Faih to deliver well brewed potions to your customers in the best of the alchemist shops! Dive into an innovative experience that mixes Visual Novel and Solitaire. Make your choices, manage your cards and try to impress your master. Are you up to the task?",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1746700/header.jpg?t=1662477888",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "steam": "https://store.steampowered.com/app/1746700/"
       }
     }
   ]
