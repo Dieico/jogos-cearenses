@@ -303,6 +303,11 @@
       els.detailLinksWrap.hidden = true;
     }
 
+    const editLink = document.getElementById("detail-edit-link");
+    if (editLink) {
+      editLink.href = `./index.html?corrigir=${encodeURIComponent(jogo.id || "")}`;
+    }
+
     els.detailModal.hidden = false;
     document.body.style.overflow = "hidden";
     const closeBtn = els.detailModal.querySelector("[data-close-detail]");

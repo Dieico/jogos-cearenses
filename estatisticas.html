@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=8" />
+  <link rel="stylesheet" href="./styles.css?v=9" />
   <style>
     body.theme-estatisticas {
       --bg: #f3f5fa;
@@ -118,7 +118,7 @@
           <a href="./index.html" class="link-btn">Diretório</a>
           <a href="./estatisticas.html" class="link-btn is-current" aria-current="page">Estatísticas</a>
           <a href="./arrecadacao.html" class="link-btn">Arrecadação</a>
-          <a href="./index.html#sobre" class="link-btn">Sobre</a>
+          <button type="button" id="open-about-btn" class="link-btn">Sobre</button>
           <a href="./index.html#enviar" class="btn-header-cta">+ Enviar jogo</a>
         </nav>
       </div>
@@ -292,12 +292,16 @@
           <strong>Links:</strong>
           <span id="detail-links" class="detail-links"></span>
         </div>
+
+        <div class="detail-footer">
+          <a id="detail-edit-link" class="link-btn" href="./index.html">[sugerir correção]</a>
+        </div>
       </div>
     </div>
   </div>
 
-  <script src="./chart-utils.js?v=3" defer></script>
+  <script src="./chart-utils.js?v=4" defer></script>
   <script src="./estatisticas.js?v=6" defer></script>
-  <script src="./timeline.js?v=4" defer></script>
+  <script src="./timeline.js?v=5" defer></script>
 </body>
 </html>

@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=8" />
+  <link rel="stylesheet" href="./styles.css?v=9" />
   <style>
     body.theme-arrecadacao {
       --bg: #eef4f9;
@@ -58,7 +58,7 @@
     .ar-kpi { border: 1px solid var(--border); border-radius: var(--radius, 10px); padding: 12px 14px; background: var(--surface); }
     .ar-kpi strong { display: block; font-family: var(--font-display, inherit); font-size: 1.45rem; color: var(--accent); }
     .ar-kpi span { display: block; font-size: 0.78rem; color: var(--text-muted); margin-top: 2px; }
-    .ar-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 16px; margin-top: 18px; }
+    .ar-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 18px; }
     .ar-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius, 10px); padding: 14px 16px; min-width: 0; }
     .ar-card.ar-wide { grid-column: 1 / -1; }
     .ar-card h2 { font-family: var(--font-display, inherit); font-size: 1rem; margin: 0 0 4px; }
@@ -93,7 +93,7 @@
     .ar-curr-btn.is-active { background: var(--accent); border-color: var(--accent); color: #ffffff; font-weight: 600; }
     .ar-rate-info { font-size: 0.78rem; color: var(--text-muted); margin-left: 4px; }
     .ar-bar-sep { color: var(--border); margin: 0 4px; }
-    @media (max-width: 640px) {
+    @media (max-width: 900px) {
       .ar-grid { grid-template-columns: 1fr; }
       .ar-row { grid-template-columns: minmax(90px, 40%) 1fr 72px; }
     }
@@ -108,7 +108,7 @@
           <a href="./index.html" class="link-btn">Diretório</a>
           <a href="./estatisticas.html" class="link-btn">Estatísticas</a>
           <a href="./arrecadacao.html" class="link-btn is-current" aria-current="page">Arrecadação</a>
-          <a href="./index.html#sobre" class="link-btn">Sobre</a>
+          <button type="button" id="open-about-btn" class="link-btn">Sobre</button>
           <a href="./index.html#enviar" class="btn-header-cta">+ Enviar jogo</a>
         </nav>
       </div>
@@ -156,16 +156,16 @@
         <div class="ar-bars" id="ar-ch-copias"></div>
       </div>
 
+      <div class="ar-card" data-help="Agrupa os jogos Steam lançados por faixa de preço base em dólar (até US$ 4,99 vs. US$ 5,00 a US$ 9,99 vs. US$ 10,00+) e soma o faturamento estimado de cada faixa.">
+        <h2 id="ar-h2-preco">Faturamento por faixa de preço (USD)</h2>
+        <p class="ar-sub">Comparativo entre ticket baixo (até $4.99), médio ($5–$9.99) e premium ($10+).</p>
+        <div class="ar-bars" id="ar-ch-preco"></div>
+      </div>
+
       <div class="ar-card ar-wide" data-help="Soma das estimativas de faturamento bruto (USD) de todos os jogos lançados na Steam atribuídos ao mesmo estúdio/desenvolvedor.">
         <h2 id="ar-h2-devs">Faturamento estimado por estúdio / desenvolvedor (USD)</h2>
         <p class="ar-sub">Soma das estimativas dos jogos comerciais lançados na Steam (clique para ver os jogos do estúdio no diretório).</p>
         <div class="ar-bars" id="ar-ch-devs"></div>
-      </div>
-
-      <div class="ar-card" data-help="Agrupa os jogos Steam lançados por faixa de preço base em dólar (até US$ 4,99 vs. US$ 5,00 a US$ 9,99 vs. US$ 10,00+) e soma o faturamento estimado de cada faixa.">
-        <h2 id="ar-h2-preco">Faturamento por faixa de preço (USD)</h2>
-        <p class="ar-sub">Comparativo entre jogos de ticket baixo, médio e premium na Steam.</p>
-        <div class="ar-bars" id="ar-ch-preco"></div>
       </div>
 
       <div class="ar-card ar-wide">
@@ -258,11 +258,15 @@
           <strong>Links:</strong>
           <span id="detail-links" class="detail-links"></span>
         </div>
+
+        <div class="detail-footer">
+          <a id="detail-edit-link" class="link-btn" href="./index.html">[sugerir correção]</a>
+        </div>
       </div>
     </div>
   </div>
 
-  <script src="./chart-utils.js?v=3" defer></script>
-  <script src="./arrecadacao.js?v=6" defer></script>
+  <script src="./chart-utils.js?v=4" defer></script>
+  <script src="./arrecadacao.js?v=7" defer></script>
 </body>
 </html>

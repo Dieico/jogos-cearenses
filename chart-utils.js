@@ -414,6 +414,93 @@
     });
   }
 
+  function initAboutModal() {
+    const btn = document.getElementById("open-about-btn");
+    if (!btn || document.getElementById("about-modal")) return;
+
+    const months = ["jan.", "fev.", "mar.", "abr.", "mai.", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."];
+    const now = new Date();
+    const abntDate = `${now.getDate()} ${months[now.getMonth()]} ${now.getFullYear()}`;
+    const citation = `JOGOS CEARENSES. Diretório aberto de jogos digitais feitos no Ceará. Disponível em: <https://jogoscearenses.com.br>. Acesso em: ${abntDate}.`;
+
+    const modal = document.createElement("div");
+    modal.id = "about-modal";
+    modal.className = "modal-backdrop";
+    modal.hidden = true;
+    modal.innerHTML = `
+      <div class="modal-dialog modal-about" role="dialog" aria-modal="true" aria-labelledby="about-title">
+        <div class="tl-header">
+          <div>
+            <h2 id="about-title">Sobre /jogos-cearenses/</h2>
+            <p class="tl-subtitle">Critérios do acervo e como contribuir</p>
+          </div>
+          <button type="button" class="modal-close-inline" data-close-about aria-label="Fechar sobre">[x]</button>
+        </div>
+        <div class="about-body">
+          <p>
+            O <strong>Jogos Cearenses</strong> é um diretório independente e aberto dedicado a registrar
+            jogos digitais feitos por desenvolvedores e estúdios do Ceará — incluindo jogos comerciais, projetos
+            de faculdade, game jams, demos e marcos históricos.
+          </p>
+          <hr class="dir-hr" />
+          <section class="download-section">
+            <h3 class="download-section-title">O que entra no acervo (definição de jogo cearense)</h3>
+            <ul>
+              <li>Desenvolvido por estúdio ou coletivo sediado no Ceará;</li>
+              <li>Criado ou dirigido por pessoa(s) nascida(s) ou residente(s) no Ceará durante a produção;</li>
+              <li>Produzido em iniciativas, instituições de ensino, Game Jams ou editais do Ceará.</li>
+            </ul>
+          </section>
+          <hr class="dir-hr" />
+          <section class="download-section">
+            <h3 class="download-section-title">Como citar este acervo (ABNT)</h3>
+            <div class="contact-email-box">
+              <code id="abnt-citation-text"></code>
+              <button type="button" id="copy-citation-btn" class="btn-outline">[copiar citação]</button>
+            </div>
+          </section>
+          <hr class="dir-hr" />
+          <p>
+            Faltou algum jogo ou encontrou algum erro? Escreva para
+            <a href="mailto:contato@jogoscearenses.com.br?subject=Jogos%20Cearenses">contato@jogoscearenses.com.br</a>.
+          </p>
+        </div>
+      </div>
+    `;
+    document.body.appendChild(modal);
+    modal.querySelector("#abnt-citation-text").textContent = citation;
+
+    const close = () => {
+      modal.hidden = true;
+      document.body.style.overflow = "";
+    };
+    btn.addEventListener("click", () => {
+      modal.hidden = false;
+      document.body.style.overflow = "hidden";
+      const closeBtn = modal.querySelector("[data-close-about]");
+      if (closeBtn) closeBtn.focus();
+    });
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal || e.target.closest("[data-close-about]")) close();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !modal.hidden) close();
+    });
+    const copyBtn = modal.querySelector("#copy-citation-btn");
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(citation);
+        copyBtn.textContent = "Copiado!";
+        setTimeout(() => (copyBtn.textContent = "[copiar citação]"), 1800);
+      } catch {
+        copyBtn.textContent = "Selecione e copie";
+      }
+    });
+  }
+
   window.enhanceChartCards = enhanceChartCards;
-  document.addEventListener("DOMContentLoaded", enhanceChartCards);
+  document.addEventListener("DOMContentLoaded", () => {
+    enhanceChartCards();
+    initAboutModal();
+  });
 })();

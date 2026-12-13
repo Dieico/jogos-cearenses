@@ -140,6 +140,11 @@
       detailEls.linksWrap.hidden = true;
     }
 
+    const editLink = document.getElementById("detail-edit-link");
+    if (editLink) {
+      editLink.href = `./index.html?corrigir=${encodeURIComponent(jogo.id || "")}`;
+    }
+
     detailEls.modal.hidden = false;
     document.body.style.overflow = "hidden";
     const closeBtn = detailEls.modal.querySelector("[data-close-detail]");
@@ -479,9 +484,9 @@
 
     // Price tier breakdown (USD base tier)
     const tiers = [
-      { key: "low", label: "Até US$ 4,99", count: 0, rev: 0 },
-      { key: "mid", label: "US$ 5,00 – US$ 9,99", count: 0, rev: 0 },
-      { key: "high", label: "US$ 10,00 ou mais", count: 0, rev: 0 },
+      { key: "low", label: "Até $4.99", count: 0, rev: 0 },
+      { key: "mid", label: "$5 – $9.99", count: 0, rev: 0 },
+      { key: "high", label: "$10+ (premium)", count: 0, rev: 0 },
     ];
     for (const j of jogos) {
       const p = Number(j.price_usd) || 0;
@@ -497,16 +502,20 @@
         tiers[2].rev += r;
       }
     }
+    const totalTierRev = tiers.reduce((s, t) => s + t.rev, 0) || 1;
     renderBars(
       document.getElementById("ar-ch-preco"),
       tiers
         .slice()
         .sort((a, b) => b.rev - a.rev)
-        .map((t) => ({
-          label: `${t.label} (${t.count} jogos)`,
-          value: convertMoney(t.rev),
-          title: `${t.label} (${t.count} jogos) — ${fmtMoney(t.rev)}`,
-        })),
+        .map((t) => {
+          const share = Math.round((t.rev / totalTierRev) * 100);
+          return {
+            label: `${t.label} · ${t.count} jogos (${share}%)`,
+            value: convertMoney(t.rev),
+            title: `${t.label} — ${t.count} jogo(s) · ${fmtMoney(t.rev)} (${share}% do total)`,
+          };
+        }),
       fmtConverted
     );
 

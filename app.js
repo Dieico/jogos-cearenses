@@ -1456,6 +1456,15 @@
 
   function handleInitialDeepLink() {
     const params = new URLSearchParams(window.location.search);
+    const corrigirId = params.get("corrigir");
+    if (corrigirId) {
+      const found = state.jogos.find((j) => j.id === corrigirId);
+      if (found) {
+        openDetailModal(found);
+        openCorrectionModal(found);
+      }
+      return;
+    }
     const jogoId = params.get("jogo");
     if (jogoId) {
       const found = state.jogos.find((j) => j.id === jogoId);

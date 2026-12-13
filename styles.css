@@ -91,8 +91,8 @@ code {
 }
 
 .page-wrap-wide {
-  max-width: 1200px;
-  padding-inline: 1.5rem;
+  max-width: 1120px;
+  padding-inline: 1.25rem;
 }
 
 /* Header */
@@ -328,6 +328,10 @@ textarea:focus-visible {
 .table-wrap {
   width: 100%;
   overflow-x: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.25rem 0.75rem;
 }
 
 .dir-table {
