@@ -863,10 +863,20 @@
     {
       "id": "a-taca-magica",
       "titulo": "A Taça Mágica",
+      "autor_tipo": "Estúdio",
       "estudio": "PISC / GENES Informática",
       "cidade": "Fortaleza",
       "ano": 1990,
+      "data_lancamento": "",
       "status": "Lançado",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "engine": "",
+      "distribuicao": "",
+      "estetica": "",
+      "tematica": "",
+      "idiomas": "",
+      "uso_ia": "",
       "generos": [
         "Aventura",
         "Retrô"
@@ -880,7 +890,6 @@
       "links": {
         "site": "https://bojoga.com.br/artigos/retroplay/computadores/a-taca-magica-pisc-1990/"
       },
-      "contexto": "",
       "taxonomia": {
         "generos": [
           "Aventura",
