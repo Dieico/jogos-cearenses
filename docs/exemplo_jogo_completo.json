@@ -1,0 +1,109 @@
+{
+  "id": "exemplo-aventura-sertaneja",
+  "titulo": "Aventura Sertaneja (Exemplo Ilustrativo)",
+  "estudio": "Estúdio Exemplo CE",
+  "cidade": "Fortaleza",
+  "ano": 2025,
+  "data_lancamento": "15 ago. 2025",
+  "status": "Lançado",
+  "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
+  "engine": "Godot",
+  "distribuicao": "Gratuito",
+  "tematica": "Cultura nordestina, Pixel Art",
+  "idiomas": "Português (BR), Inglês",
+  "uso_ia": "NoIA",
+  "generos": [
+    "Aventura",
+    "Plataforma",
+    "Indie"
+  ],
+  "plataformas": [
+    "PC",
+    "Web"
+  ],
+  "sinopse": "Registro fictício e ilustrativo demonstrando o schema completo do catálogo Jogos do Ceará, incluindo taxonomia padronizada e metadados de auditoria.",
+  "capa": "https://exemplo.jogosdoceara.com.br/capa-ilustrativa.jpg",
+  "cor_destaque": "#0b57d0",
+  "links": {
+    "steam": "https://store.steampowered.com/app/0000000/Exemplo_Ilustrativo/",
+    "itch": "https://estudio-exemplo.itch.io/aventura-sertaneja",
+    "site": "https://estudio-exemplo.com.br/aventura-sertaneja"
+  },
+  "taxonomia": {
+    "generos": [
+      "Aventura",
+      "Plataforma",
+      "Indie"
+    ],
+    "subgeneros": [
+      "Metroidvania"
+    ],
+    "mecanicas": [
+      "Pulo duplo",
+      "Coleta de itens"
+    ],
+    "estetica": [
+      "Pixel Art",
+      "2D"
+    ],
+    "engines": [
+      "Godot"
+    ],
+    "plataformas": [
+      "PC",
+      "Web"
+    ],
+    "distribuicao": [
+      "Gratuito"
+    ],
+    "origem": [
+      "Edital Público"
+    ]
+  },
+  "metadados": {
+    "validacao_geral": "verificado",
+    "fontes": [
+      {
+        "url": "https://store.steampowered.com/app/0000000/Exemplo_Ilustrativo/",
+        "tipo": "primaria",
+        "comprova": [
+          "existencia",
+          "pagina_oficial",
+          "data_lancamento"
+        ],
+        "data_consulta": "2026-12-13",
+        "responsavel": "data-auditor",
+        "validacao": "verificado"
+      },
+      {
+        "url": "https://estudio-exemplo.itch.io/aventura-sertaneja",
+        "tipo": "primaria",
+        "comprova": [
+          "existencia",
+          "pagina_oficial"
+        ],
+        "data_consulta": "2026-12-13",
+        "responsavel": "data-auditor",
+        "validacao": "verificado"
+      }
+    ],
+    "vinculo_territorial": {
+      "categorias": [
+        "producao_no_ceara",
+        "projeto_institucional",
+        "estudio_cearense"
+      ],
+      "evidencia": "cidade=\"Fortaleza\"; contexto=\"Lei Paulo Gustavo (Secult CE, 2023)\"; estudio=\"Estúdio Exemplo CE\""
+    },
+    "cronologia": {
+      "inicio_desenvolvimento": "2024",
+      "primeira_apresentacao": "nov. 2024",
+      "lancamento_prototipo": "jan. 2025",
+      "lancamento_demo": "mai. 2025",
+      "acesso_antecipado": null,
+      "lancamento_comercial": "15 ago. 2025",
+      "encerramento": null,
+      "estimativa": false
+    }
+  }
+}

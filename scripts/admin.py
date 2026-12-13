@@ -757,6 +757,20 @@ class AdminHandler(BaseHTTPRequestHandler):
                     "cor_destaque": (existing or {}).get("cor_destaque", "#0b57d0"),
                     "links": links,
                 }
+                if existing and "taxonomia" in existing:
+                    novo["taxonomia"] = existing["taxonomia"]
+
+                meta = dict((existing or {}).get("metadados") or {})
+                meta_upd = body.get("metadados_update") or {}
+                if isinstance(meta_upd, dict):
+                    if meta_upd.get("validacao_geral"):
+                        meta["validacao_geral"] = str(meta_upd["validacao_geral"]).strip()
+                    if "vinculo_evidencia" in meta_upd:
+                        vt = dict(meta.get("vinculo_territorial") or {"categorias": [], "evidencia": ""})
+                        vt["evidencia"] = str(meta_upd.get("vinculo_evidencia") or "").strip()
+                        meta["vinculo_territorial"] = vt
+                if meta:
+                    novo["metadados"] = meta
 
                 if existing:
                     jogos[jogos.index(existing)] = novo

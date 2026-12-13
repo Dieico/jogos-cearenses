@@ -80,7 +80,7 @@
     if (!detailEls.modal || !jogo) return;
     detailEls.cover.innerHTML = "";
     detailEls.cover.appendChild(buildDetailCover(jogo));
-    detailEls.status.textContent = jogo.status || "—";
+    detailEls.status.textContent = jogo.status || "Sem status";
     const pub = jogo.data_lancamento ? String(jogo.data_lancamento).trim() : jogo.ano ? String(jogo.ano) : "";
     detailEls.metaInline.textContent = [jogo.cidade, pub].filter(Boolean).join(" · ");
     detailEls.title.textContent = jogo.titulo || "Sem título";

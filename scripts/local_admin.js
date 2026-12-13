@@ -107,6 +107,23 @@
             <label class="cf-field"><span>Link Google Play</span><input type="url" id="la-gplay" /></label>
             <label class="cf-field"><span>Link Site</span><input type="url" id="la-site" /></label>
             <label class="cf-field cf-full"><span>Descrição / Sinopse</span><textarea id="la-sinopse" rows="3"></textarea></label>
+            <label class="cf-field">
+              <span>Validação geral (metadados)</span>
+              <select id="la-validacao">
+                <option value="nao_verificado">nao_verificado</option>
+                <option value="parcialmente_verificado">parcialmente_verificado</option>
+                <option value="verificado">verificado</option>
+                <option value="divergente">divergente</option>
+              </select>
+            </label>
+            <label class="cf-field">
+              <span>Evidência territorial (metadados)</span>
+              <input type="text" id="la-vinculo-evidencia" placeholder="Evidência do vínculo territorial..." />
+            </label>
+            <label class="cf-field cf-full">
+              <span>Fontes registradas (metadados.fontes)</span>
+              <textarea id="la-fontes-resumo" rows="2" readonly placeholder="Nenhuma fonte registrada"></textarea>
+            </label>
           </div>
           <div class="contact-form-footer">
             <button type="submit" id="la-save-btn" class="btn-solid">Salvar</button>
@@ -151,9 +168,23 @@
     q("la-gplay").value = links.google_play || "";
     q("la-site").value = links.site || "";
     q("la-sinopse").value = isEdit ? jogo.sinopse || "" : "";
+    const meta = (isEdit && jogo.metadados) || {};
+    q("la-validacao").value = meta.validacao_geral || (isEdit && jogo.validacao_geral) || "nao_verificado";
+    q("la-vinculo-evidencia").value = (meta.vinculo_territorial && meta.vinculo_territorial.evidencia) || "";
+    const fontesArr = Array.isArray(meta.fontes) ? meta.fontes : [];
+    q("la-fontes-resumo").value = fontesArr.map((f) => `${f.tipo || "fonte"}: ${f.url || ""}`).join("\n");
 
     modal.hidden = false;
     document.body.style.overflow = "hidden";
+    modal.querySelectorAll("input, select, textarea").forEach((el) => {
+      const sync = () => el.classList.toggle("is-filled", Boolean(String(el.value || "").trim()));
+      sync();
+      if (!el.dataset.laFilledWired) {
+        el.dataset.laFilledWired = "1";
+        el.addEventListener("input", sync);
+        el.addEventListener("change", sync);
+      }
+    });
     q("la-titulo").focus();
   }
 
@@ -234,6 +265,10 @@
         itch: q("la-itch").value.trim(),
         google_play: q("la-gplay").value.trim(),
         site: q("la-site").value.trim(),
+      },
+      metadados_update: {
+        validacao_geral: q("la-validacao").value,
+        vinculo_evidencia: q("la-vinculo-evidencia").value.trim(),
       },
     };
     const saveBtn = q("la-save-btn");

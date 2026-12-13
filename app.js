@@ -1131,6 +1131,42 @@
       els.detailLinksWrap.hidden = true;
     }
 
+    const VALIDACAO_LABELS = {
+      nao_verificado: "Não verificado",
+      parcialmente_verificado: "Parcialmente verificado",
+      verificado: "Verificado",
+      divergente: "Divergente",
+    };
+    let valWrap = document.getElementById("detail-validation-wrap");
+    if (!valWrap && els.detailLinksWrap && els.detailLinksWrap.parentNode) {
+      valWrap = document.createElement("div");
+      valWrap.id = "detail-validation-wrap";
+      valWrap.className = "detail-links-wrap";
+      valWrap.style.fontSize = "0.85rem";
+      valWrap.style.opacity = "0.85";
+      els.detailLinksWrap.parentNode.insertBefore(valWrap, els.detailLinksWrap.nextSibling);
+    }
+    if (valWrap) {
+      valWrap.innerHTML = "";
+      const meta = jogo.metadados && typeof jogo.metadados === "object" ? jogo.metadados : {};
+      const validacaoGeral = meta.validacao_geral ?? jogo.validacao_geral;
+      const rawFontes = meta.fontes ?? jogo.fontes;
+      const hasVal = Boolean(validacaoGeral);
+      const fontesList = Array.isArray(rawFontes) ? rawFontes.filter((f) => f && f.url) : [];
+      if (hasVal || fontesList.length > 0) {
+        valWrap.hidden = false;
+        const label = VALIDACAO_LABELS[validacaoGeral] || "Não verificado";
+        const strong = document.createElement("strong");
+        strong.textContent = "Validação: ";
+        valWrap.appendChild(strong);
+        const span = document.createElement("span");
+        span.textContent = label;
+        valWrap.appendChild(span);
+      } else {
+        valWrap.hidden = true;
+      }
+    }
+
     els.detailModal.hidden = false;
     document.body.style.overflow = "hidden";
     const closeBtn = els.detailModal.querySelector("[data-close-detail]");
@@ -1166,8 +1202,14 @@
       els.corrData.value = jogo.data_lancamento || (jogo.ano ? String(jogo.ano) : "");
     }
     if (els.corrStatus) {
-      const validStatuses = ["Lançado", "Em desenvolvimento", "Demo", "Game Jam"];
-      els.corrStatus.value = validStatuses.includes(jogo.status) ? jogo.status : "Lançado";
+      const currentStatus = jogo.status ? String(jogo.status).trim() : "";
+      if (currentStatus && !Array.from(els.corrStatus.options).some((opt) => opt.value === currentStatus)) {
+        const opt = document.createElement("option");
+        opt.value = currentStatus;
+        opt.textContent = currentStatus;
+        els.corrStatus.appendChild(opt);
+      }
+      els.corrStatus.value = currentStatus || "Lançado";
     }
     if (els.corrPlataformas) {
       els.corrPlataformas.value = (jogo.plataformas || []).join(", ");
@@ -1946,6 +1988,123 @@
         }
         renderCatalog();
       });
+    });
+  }
+
+  const subForm = document.getElementById("game-submit-form");
+  if (subForm) {
+    const syncFilled = (el) => {
+      if (!el) return;
+      el.classList.toggle("is-filled", Boolean(String(el.value || "").trim()));
+    };
+    subForm.querySelectorAll("input, select, textarea").forEach((el) => {
+      syncFilled(el);
+      el.addEventListener("input", () => syncFilled(el));
+      el.addEventListener("change", () => syncFilled(el));
+    });
+
+    const statusSel = document.getElementById("sub-status");
+    const dataInput = document.getElementById("sub-data-lancamento");
+    if (statusSel && dataInput) {
+      const updateDateLock = () => {
+        const hasStatus = Boolean(statusSel.value);
+        dataInput.disabled = !hasStatus;
+        dataInput.placeholder = hasStatus ? "Ex: 09/01/2026 ou 2026" : "Escolha o status primeiro";
+      };
+      updateDateLock();
+      statusSel.addEventListener("change", updateDateLock);
+    }
+
+    const genInput = document.getElementById("sub-genero");
+    const genPrev = document.getElementById("sub-genero-preview");
+    if (genInput && genPrev) {
+      const updateGenPreview = () => {
+        const parts = genInput.value.split(",").map((s) => s.trim()).filter(Boolean);
+        if (!parts.length) {
+          genPrev.innerHTML = "";
+          return;
+        }
+        const [first, ...rest] = parts;
+        genPrev.innerHTML = `Gênero principal: <strong>${first}</strong>` + (rest.length ? ` · Subgêneros: ${rest.join(", ")}` : "");
+      };
+      genInput.addEventListener("input", updateGenPreview);
+    }
+
+    const engSel = document.getElementById("sub-engine-select");
+    const engCustom = document.getElementById("sub-engine-custom");
+    if (engSel && engCustom) {
+      engSel.addEventListener("change", () => {
+        const isOther = engSel.value === "__outra__";
+        engCustom.style.display = isOther ? "block" : "none";
+        engCustom.required = isOther;
+        if (isOther) engCustom.name = "Engine / Tecnologia";
+        else engCustom.removeAttribute("name");
+      });
+    }
+  }
+
+  const subFetchBtn = document.getElementById("sub-fetch-btn");
+  if (subFetchBtn) {
+    subFetchBtn.addEventListener("click", async () => {
+      const linkInput = document.getElementById("sub-link-principal");
+      const linksArea = document.querySelector('#game-submit-form textarea[name="links"]');
+      const msg = document.getElementById("sub-fetch-msg");
+      const url = linkInput ? linkInput.value.trim() : "";
+      if (!url) {
+        if (msg) msg.textContent = "Informe um link válido antes de puxar dados.";
+        return;
+      }
+      if (linksArea && !linksArea.value.includes(url)) {
+        linksArea.value = linksArea.value.trim() ? `${linksArea.value.trim()}\n${url}` : url;
+        linksArea.dispatchEvent(new Event("input"));
+      }
+      const isLocal = ["127.0.0.1", "localhost"].includes(window.location.hostname);
+      if (!isLocal) {
+        if (msg) msg.textContent = "Link adicionado aos links extras. Preencha os dados básicos abaixo.";
+        return;
+      }
+      if (msg) msg.textContent = "Puxando dados...";
+      try {
+        const endpoint = url.includes("steampowered.com")
+          ? "/api/import-steam"
+          : url.includes("itch.io")
+            ? "/api/import-itch"
+            : null;
+        if (!endpoint) {
+          if (msg) msg.textContent = "Link adicionado aos links extras (extração automática suporta Steam e itch.io).";
+          return;
+        }
+        const res = await fetch(endpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ url, itch_url: url, steam_input: url }),
+        });
+        const payload = await res.json();
+        const data = payload.jogo || payload;
+        if (!res.ok || payload.error) {
+          if (msg) msg.textContent = payload.error || "Não foi possível extrair os dados automaticamente.";
+          return;
+        }
+        const setVal = (sel, val) => {
+          const el = document.querySelector(`#game-submit-form ${sel}`);
+          if (el && val) {
+            el.value = val;
+            el.dispatchEvent(new Event("input"));
+            el.dispatchEvent(new Event("change"));
+          }
+        };
+        setVal('input[name="Nome do jogo"]', data.titulo || data.name);
+        setVal('input[name="Estúdio / Dev"]', data.estudio || data.developer);
+        setVal('select[name="status"]', data.status || "Lançado");
+        setVal('input[name="Data de lançamento"]', data.data_lancamento || data.ano);
+        setVal('input[name="Plataformas"]', Array.isArray(data.plataformas) ? data.plataformas.join(", ") : data.plataformas);
+        setVal('input[name="Gênero"]', Array.isArray(data.generos) ? data.generos.join(", ") : data.generos);
+        setVal('input[name="capa"]', data.capa || data.header_image);
+        setVal('textarea[name="Descrição / Sinopse"]', data.sinopse || data.short_description);
+        if (msg) msg.textContent = "Dados extraídos e preenchidos!";
+      } catch {
+        if (msg) msg.textContent = "Link adicionado aos links extras. Preencha os dados manualmente.";
+      }
     });
   }
 

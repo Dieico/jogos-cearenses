@@ -499,11 +499,39 @@
       );
       renderBars(document.getElementById("ch-plataformas"), count(jogos, (j) => splitList(j.plataformas)), "plataforma");
       renderBars(document.getElementById("ch-cidades"), cidades, "cidade");
-      renderBars(document.getElementById("ch-status"), count(jogos, (j) => [j.status || "Não informado"]), "status");
+      renderBars(document.getElementById("ch-status"), count(jogos, (j) => [j.status || "Sem status"]), "status");
       renderBars(document.getElementById("ch-devs"), devs, "estudio", 10);
       renderBars(document.getElementById("ch-generos"), count(jogos, (j) => splitList(j.generos)), null, 10);
       renderBars(document.getElementById("ch-engine"), count(jogos, (j) => splitList(j.engine)), null);
       renderIaOverTime(document.getElementById("ch-ia"), jogos);
+
+      const appendMethodNote = (el, text) => {
+        if (!el || !el.parentNode) return;
+        const p = document.createElement("p");
+        p.className = "st-method-note";
+        p.style.fontSize = "0.82rem";
+        p.style.opacity = "0.75";
+        p.style.marginTop = "0.5rem";
+        p.textContent = text;
+        el.parentNode.insertBefore(p, el.nextSibling);
+      };
+
+      const semGenero = jogos.filter((j) => splitList(j.generos).length === 0).length;
+      const semEngine = jogos.filter((j) => splitList(j.engine).length === 0).length;
+      const semCidade = jogos.filter((j) => splitList(j.cidade).length === 0).length;
+      const semIa = jogos.filter((j) => !j.uso_ia || !String(j.uso_ia).trim()).length;
+
+      const updatedLabel = data.atualizado_em
+        ? data.atualizado_em.split("-").reverse().join("/")
+        : "data não informada";
+      appendMethodNote(
+        kpis,
+        `Nota metodológica: dados de ${jogos.length} registros em data/jogos.json (última atualização: ${updatedLabel}).`
+      );
+      appendMethodNote(document.getElementById("ch-cidades"), `Sem informação de cidade: ${semCidade} de ${jogos.length} registros.`);
+      appendMethodNote(document.getElementById("ch-generos"), `Sem informação de gênero: ${semGenero} de ${jogos.length} registros.`);
+      appendMethodNote(document.getElementById("ch-engine"), `Sem informação de engine: ${semEngine} de ${jogos.length} registros.`);
+      appendMethodNote(document.getElementById("ch-ia"), `Sem informação de uso de IA: ${semIa} de ${jogos.length} registros.`);
     })
     .catch(() => {
       document.getElementById("st-updated").textContent = "Não foi possível carregar os dados.";

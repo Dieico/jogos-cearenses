@@ -450,6 +450,7 @@
               <li>Criado ou dirigido por pessoa(s) nascida(s) ou residente(s) no Ceará durante a produção;</li>
               <li>Produzido em iniciativas, instituições de ensino, Game Jams ou editais do Ceará.</li>
             </ul>
+            <p><a href="./docs/metodologia_validacao.md" target="_blank" rel="noopener noreferrer">[ver metodologia de validação e metadados →]</a></p>
           </section>
           <hr class="dir-hr" />
           <section class="download-section">

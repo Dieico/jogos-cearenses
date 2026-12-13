@@ -25,7 +25,57 @@
         "site": ""
       },
       "data_lancamento": "10 set. 2026",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Ação",
+          "Aventura"
+        ],
+        "subgeneros": [
+          "Metroidvania"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/3488640/Magical_Blush/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Alkacer Game Studio\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "10 set. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "muse",
@@ -51,7 +101,57 @@
         "site": ""
       },
       "data_lancamento": "Em breve",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Quebra-Cabeça",
+          "Narrativo"
+        ],
+        "subgeneros": [
+          "Visual Novel"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/3517180/Muse/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Ruma Games\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": "Em breve",
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "stellar-howl-galactic-repairs",
@@ -76,7 +176,55 @@
         "site": ""
       },
       "data_lancamento": "Em breve",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Quebra-Cabeça",
+          "Aventura"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/3624640/Stellar_Howl__Galactic_Repairs/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Ruma Games\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": "Em breve",
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "85top-traffic-madness",
@@ -102,7 +250,56 @@
         "site": ""
       },
       "data_lancamento": "Por anunciar",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Corrida",
+          "Arcade",
+          "Ação"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/3753090/85Top_Traffic_Madness/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Action 5 Studio\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": "Por anunciar",
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "empty-heaven-liminal-dream",
@@ -128,7 +325,56 @@
         "site": ""
       },
       "data_lancamento": "Por anunciar",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Terror Psicológico",
+          "Exploração",
+          "Narrativo"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/4591130/Empty_Heaven_Liminal_Dream/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Deep One Games\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": "Por anunciar",
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "vem-exu",
@@ -154,7 +400,56 @@
         "site": ""
       },
       "data_lancamento": "1.º trimestre de 2027",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Narrativo",
+          "Casual"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Android"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/4605020/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Tejo Estúdio\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": "1.º trimestre de 2027",
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "pontos-culturais-fortaleza",
@@ -181,7 +476,61 @@
       },
       "data_lancamento": "15 jan. 2026",
       "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
-      "engine": "Unity"
+      "engine": "Unity",
+      "taxonomia": {
+        "generos": [
+          "Quebra-Cabeça",
+          "Educativo"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Unity"
+        ],
+        "plataformas": [
+          "Web",
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Edital Público"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://studiobravika.itch.io/pontos-culturais-capitulo-fortaleza",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Lei Paulo Gustavo (Secult CE, 2023)\"; estudio=\"Studio Bravika\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "15 jan. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "herois-do-ceara",
@@ -210,7 +559,62 @@
       "data_lancamento": "29 ago. 2025",
       "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
       "engine": "Unity",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Ação",
+          "Shoot 'em up",
+          "Arcade"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Unity"
+        ],
+        "plataformas": [
+          "Web",
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Edital Público"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://studiobravika.itch.io/heroisdoceara",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Lei Paulo Gustavo (Secult CE, 2023)\"; estudio=\"Studio Bravika\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "29 ago. 2025",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "bode-ioio-a-aventura",
@@ -237,7 +641,61 @@
       },
       "data_lancamento": "15 jan. 2026",
       "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
-      "engine": "Unity"
+      "engine": "Unity",
+      "taxonomia": {
+        "generos": [
+          "Aventura",
+          "Plataforma"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Unity"
+        ],
+        "plataformas": [
+          "Web",
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Edital Público"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://studiobravika.itch.io/bode-io-io-a-aventura",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Lei Paulo Gustavo (Secult CE, 2023)\"; estudio=\"Studio Bravika\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "15 jan. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "cordels-and-spells",
@@ -263,7 +721,57 @@
         "site": ""
       },
       "data_lancamento": "9 set. 2026",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Ação",
+          "Shoot 'em up"
+        ],
+        "subgeneros": [
+          "Roguelike"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/3543070/Cordels__Spells/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Supernova Games\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "9 set. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "farm-break",
@@ -289,7 +797,56 @@
         "site": ""
       },
       "data_lancamento": "2027",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Arcade",
+          "Quebra-Cabeça"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Android"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/4775810/Farm_Break/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Studio 85 / Studio Bravika\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": "2027",
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "a-taca-magica",
@@ -311,7 +868,55 @@
       "links": {
         "site": "https://bojoga.com.br/artigos/retroplay/computadores/a-taca-magica-pisc-1990/"
       },
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Aventura",
+          "Retrô"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "MSX"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://bojoga.com.br/artigos/retroplay/computadores/a-taca-magica-pisc-1990/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"PISC / GENES Informática\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "1990",
+          "encerramento": null,
+          "estimativa": true
+        }
+      }
     },
     {
       "id": "buxim-chei",
@@ -337,7 +942,55 @@
       },
       "data_lancamento": "27 jan. 2025",
       "contexto": "",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Casual",
+          "Narrativo"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://rastrolabs.itch.io/buxin-chei",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Rastrolabs Game Studio\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "27 jan. 2025",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "cage-alone-with-you",
@@ -365,7 +1018,57 @@
       "contexto": "",
       "engine": "Aseprite, Godot, FL Studio",
       "idiomas": "Portuguese (Brazil)",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Terror Psicológico",
+          "Exploração"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://l-duck-studio.itch.io/cage-alone-with-you",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"L. Duck Studio\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": "10 ago. 2025",
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "project-1bit",
@@ -390,7 +1093,55 @@
         "site": ""
       },
       "contexto": "",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Quebra-Cabeça",
+          "Plataforma"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://rgbzen.itch.io/project-1bit",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Eduardo Cristian (CVT Fortaleza)\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": "2024",
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      }
     },
     {
       "id": "patrulha-pet",
@@ -416,7 +1167,70 @@
       },
       "data_lancamento": "28 jun. 2025",
       "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Simulação",
+          "Educativo"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Android"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Edital Público"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://bojoga.itch.io/patrulha-pet",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          },
+          {
+            "url": "https://bojoga.com.br/solucoes/produtos/patrulha-pet/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Lei Paulo Gustavo (Secult CE, 2023)\"; estudio=\"Instituto Bojogá\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "28 jun. 2025",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "gametrunfo-quest",
@@ -439,7 +1253,56 @@
       "links": {
         "site": "https://bojoga.com.br/solucoes/produtos/gametrunfo-quest/"
       },
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Cartas",
+          "Educativo"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "Web",
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://bojoga.com.br/solucoes/produtos/gametrunfo-quest/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Instituto Bojogá\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "2023",
+          "encerramento": null,
+          "estimativa": true
+        }
+      }
     },
     {
       "id": "river-attack",
@@ -464,7 +1327,57 @@
         "steam": "https://store.steampowered.com/app/1415630/"
       },
       "data_lancamento": "23 out. 2020",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Ação",
+          "Aventura",
+          "Indie",
+          "Acesso Antecipado"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/1415630/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Phoenix Steel Games\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "23 out. 2020",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "dragon-mission",
@@ -487,7 +1400,55 @@
         "steam": "https://store.steampowered.com/app/1479540/"
       },
       "data_lancamento": "21 jan. 2021",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Ação",
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/1479540/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Ideal Games, Action 5 Studio\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "21 jan. 2021",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "teodoro",
@@ -510,7 +1471,55 @@
         "steam": "https://store.steampowered.com/app/1482130/"
       },
       "data_lancamento": "7 mar. 2021",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Casual",
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/1482130/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"CosMonkeys\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "7 mar. 2021",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "box-s-dream",
@@ -534,7 +1543,56 @@
         "steam": "https://store.steampowered.com/app/1837630/"
       },
       "data_lancamento": "14 jan. 2022",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Casual",
+          "Indie",
+          "Estratégia"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/1837630/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"EspirArt Games\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "14 jan. 2022",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "arsene-bomber-cosmic",
@@ -558,7 +1616,56 @@
         "steam": "https://store.steampowered.com/app/2792270/"
       },
       "data_lancamento": "8 abr. 2024",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Ação",
+          "Casual",
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/2792270/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Jamlab\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "8 abr. 2024",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "don-t-stop-looking",
@@ -583,7 +1690,57 @@
         "steam": "https://store.steampowered.com/app/3151880/"
       },
       "data_lancamento": "Em breve",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Aventura",
+          "Casual",
+          "Indie",
+          "Simulação"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/3151880/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"CroWn Studios\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": "Em breve",
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "meu-dinheiro-meu-negocio",
@@ -605,7 +1762,54 @@
         "google_play": "https://play.google.com/store/apps/details?id=com.gameplanja.meudinheiromeunegocio"
       },
       "data_lancamento": "7 fev. 2022",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "Android"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://play.google.com/store/apps/details?id=com.gameplanja.meudinheiromeunegocio",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Game Plan Já\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "7 fev. 2022",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "cats-solary",
@@ -629,7 +1833,56 @@
         "itch": "https://action5.itch.io/cats-solary"
       },
       "data_lancamento": "22 out. 2023",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Simulação"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://action5.itch.io/cats-solary",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Action 5 Studio\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "22 out. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "sale-away",
@@ -652,7 +1905,55 @@
         "itch": "https://adonaidio.itch.io/sale-away"
       },
       "data_lancamento": "17 mai. 2023",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://adonaidio.itch.io/sale-away",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Adonaidio\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "17 mai. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "quintaanoite",
@@ -676,7 +1977,55 @@
       },
       "data_lancamento": "3 fev. 2022",
       "contexto": "",
-      "idiomas": "Portuguese (Brazil)"
+      "idiomas": "Portuguese (Brazil)",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://alexandersheep.itch.io/quintaanoite",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Alexander Sheep\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "3 fev. 2022",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "dungeon-unleashed",
@@ -702,7 +2051,58 @@
       "data_lancamento": "12 nov. 2021",
       "contexto": "",
       "engine": "Construct",
-      "idiomas": "English, Portuguese (Brazil)"
+      "idiomas": "English, Portuguese (Brazil)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Ação"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Construct"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://amazing-block.itch.io/dungeon-unleashed",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Amazing Block\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "12 nov. 2021",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "cara-nova-ja",
@@ -728,7 +2128,58 @@
       "data_lancamento": "1 fev. 2026",
       "contexto": "",
       "engine": "Godot",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Quebra-Cabeça"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://cururugames.itch.io/cara-nova-ja",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Cururu Games\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "1 fev. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "astercys",
@@ -754,7 +2205,58 @@
         "itch": "https://elsenyh.itch.io/astercys"
       },
       "data_lancamento": "28 jan. 2024",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Aventura",
+          "Plataforma",
+          "Sobrevivência"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://elsenyh.itch.io/astercys",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Elsenyh\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "28 jan. 2024",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "tomatotal",
@@ -779,7 +2281,58 @@
       },
       "data_lancamento": "22 out. 2023",
       "contexto": "",
-      "engine": "Godot"
+      "engine": "Godot",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Ação"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://elsenyh.itch.io/tomatotal",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Elsenyh\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "22 out. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "block-on-block",
@@ -805,7 +2358,59 @@
       },
       "data_lancamento": "20 ago. 2024",
       "contexto": "",
-      "engine": "Godot"
+      "engine": "Godot",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Plataforma",
+          "Quebra-Cabeça"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://erizon18.itch.io/block-on-block",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Erizon18\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "20 ago. 2024",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "spaceinspector",
@@ -830,7 +2435,57 @@
       "data_lancamento": "23 out. 2023",
       "contexto": "",
       "engine": "GameMaker, Inkscape, Adobe Photoshop, LMMS",
-      "idiomas": "Portuguese (Brazil)"
+      "idiomas": "Portuguese (Brazil)",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "GameMaker"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://erizon18.itch.io/spaceinspector",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Erizon18\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "23 out. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "merge-clean",
@@ -854,7 +2509,56 @@
         "itch": "https://gabriel-pereira-dev.itch.io/merge-clean"
       },
       "data_lancamento": "23 out. 2023",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Educativo"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://gabriel-pereira-dev.itch.io/merge-clean",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Gabriel Pereira Dev\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "23 out. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "tower-shield",
@@ -879,7 +2583,57 @@
         "itch": "https://gustavorochadev.itch.io/tower-shield"
       },
       "data_lancamento": "23 out. 2023",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Luta",
+          "Plataforma"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://gustavorochadev.itch.io/tower-shield",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Gustavorochadev\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "23 out. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "adon",
@@ -905,7 +2659,61 @@
       "data_lancamento": "9 ago. 2023",
       "contexto": "IGDA Fortaleza (Game Jam) 2023",
       "engine": "Unity",
-      "idiomas": "Portuguese (Brazil)"
+      "idiomas": "Portuguese (Brazil)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Plataforma",
+          "Aventura"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Unity"
+        ],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://igda-fortaleza.itch.io/adon",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"IGDA Fortaleza (Game Jam) 2023\"; estudio=\"IGDA Fortaleza, Hangetsu Studio, Riibaisu, leogolas, LoboGuarah\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "9 ago. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "aeternum-agonia",
@@ -929,7 +2737,60 @@
       },
       "data_lancamento": "3 ago. 2024",
       "contexto": "IGDA Fortaleza (Game Jam) 2024",
-      "engine": "Godot"
+      "engine": "Godot",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://igda-fortaleza.itch.io/aeternum-agonia",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"IGDA Fortaleza (Game Jam) 2024\"; estudio=\"IGDA Fortaleza, GabrielRG, KaimPG, P5pixel, renanhonorato\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "3 ago. 2024",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "all-hail-the-lich",
@@ -954,7 +2815,61 @@
       },
       "data_lancamento": "3 ago. 2024",
       "contexto": "IGDA Fortaleza (Game Jam) 2024",
-      "engine": "Unity"
+      "engine": "Unity",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Estratégia"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Unity"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://igda-fortaleza.itch.io/all-hail-the-lich",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"IGDA Fortaleza (Game Jam) 2024\"; estudio=\"IGDA Fortaleza, Daniel \"Savu\", Ednar Pinho, mangetsuZ, Deep One Games\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "3 ago. 2024",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "analog-tale",
@@ -977,7 +2892,58 @@
         "itch": "https://igda-fortaleza.itch.io/analog-tale"
       },
       "data_lancamento": "8 abr. 2023",
-      "contexto": "IGDA Fortaleza (Game Jam) 2023"
+      "contexto": "IGDA Fortaleza (Game Jam) 2023",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://igda-fortaleza.itch.io/analog-tale",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"IGDA Fortaleza (Game Jam) 2023\"; estudio=\"IGDA Fortaleza, Bisdante, MichelMiron, LoboGuarah\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "8 abr. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "battle-beetle",
@@ -1001,7 +2967,59 @@
         "itch": "https://igda-fortaleza.itch.io/battle-beetle"
       },
       "data_lancamento": "6 abr. 2024",
-      "contexto": "IGDA Fortaleza (Game Jam) 2024"
+      "contexto": "IGDA Fortaleza (Game Jam) 2024",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Luta"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://igda-fortaleza.itch.io/battle-beetle",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"IGDA Fortaleza (Game Jam) 2024\"; estudio=\"IGDA Fortaleza, ingryd;), Luska, Raptorey, LoboGuarah\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "6 abr. 2024",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "bus-experience",
@@ -1025,31 +3043,59 @@
         "itch": "https://igda-fortaleza.itch.io/bus-experience"
       },
       "data_lancamento": "12 ago. 2023",
-      "contexto": "IGDA Fortaleza (Game Jam) 2023"
-    },
-    {
-      "id": "cell-swarm",
-      "titulo": "Cell Swarm",
-      "estudio": "IGDA Fortaleza, Wlad, Erick Gomes, LoboGuarah, Ednar Pinho, GabrielRG, AdonaiDiogenes",
-      "cidade": "Fortaleza",
-      "ano": 2024,
-      "status": "Lançado",
-      "generos": [
-        "Indie",
-        "Ação"
-      ],
-      "plataformas": [
-        "PC",
-        "Web"
-      ],
-      "sinopse": "A vampire survivors about cells killing virus",
-      "capa": "https://img.itch.zone/aW1nLzE1NzEwMjY2LnBuZw==/original/B%2BVAlW.png",
-      "cor_destaque": "#7AB8FF",
-      "links": {
-        "itch": "https://igda-fortaleza.itch.io/cell-swarm"
+      "contexto": "IGDA Fortaleza (Game Jam) 2023",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Quebra-Cabeça"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
       },
-      "data_lancamento": "5 abr. 2024",
-      "contexto": "IGDA Fortaleza (Game Jam) 2024"
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://igda-fortaleza.itch.io/bus-experience",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"IGDA Fortaleza (Game Jam) 2023\"; estudio=\"IGDA Fortaleza, LucasTursi, Felithius, AdonaiDiogenes\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "12 ago. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "cyberluz",
@@ -1073,7 +3119,59 @@
         "itch": "https://igda-fortaleza.itch.io/cyberluz"
       },
       "data_lancamento": "5 mar. 2023",
-      "contexto": "IGDA Fortaleza (Game Jam) 2023"
+      "contexto": "IGDA Fortaleza (Game Jam) 2023",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Tiro"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://igda-fortaleza.itch.io/cyberluz",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"IGDA Fortaleza (Game Jam) 2023\"; estudio=\"IGDA Fortaleza, Chris Mendes\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "5 mar. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "cybertoothy-adventures",
@@ -1097,7 +3195,59 @@
         "itch": "https://igda-fortaleza.itch.io/cybertoothy-adventures"
       },
       "data_lancamento": "12 ago. 2023",
-      "contexto": "IGDA Fortaleza (Game Jam) 2023"
+      "contexto": "IGDA Fortaleza (Game Jam) 2023",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Plataforma"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://igda-fortaleza.itch.io/cybertoothy-adventures",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"IGDA Fortaleza (Game Jam) 2023\"; estudio=\"IGDA Fortaleza, Wesley Costa | Game Artist, LoboGuarah\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "12 ago. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "festa-em-grupo",
@@ -1120,7 +3270,58 @@
         "itch": "https://igda-fortaleza.itch.io/festa-em-grupo"
       },
       "data_lancamento": "3 mar. 2023",
-      "contexto": "IGDA Fortaleza (Game Jam) 2023"
+      "contexto": "IGDA Fortaleza (Game Jam) 2023",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://igda-fortaleza.itch.io/festa-em-grupo",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"IGDA Fortaleza (Game Jam) 2023\"; estudio=\"IGDA Fortaleza, mangetsuZ, LoboGuarah, jneto_94, pepe2709\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "3 mar. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "horror-in-whitechapel",
@@ -1146,7 +3347,61 @@
       "data_lancamento": "27 out. 2023",
       "contexto": "IGDA Fortaleza (Game Jam) 2023",
       "engine": "Unity",
-      "idiomas": "English"
+      "idiomas": "English",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Sobrevivência"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Unity"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://igda-fortaleza.itch.io/horror-in-whitechapel",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"IGDA Fortaleza (Game Jam) 2023\"; estudio=\"IGDA Fortaleza, Douglas Silva, Pedro Gustavo (pgzim), leogolas\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "27 out. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "manima",
@@ -1170,7 +3425,59 @@
         "itch": "https://igda-fortaleza.itch.io/manima"
       },
       "data_lancamento": "12 ago. 2023",
-      "contexto": "IGDA Fortaleza (Game Jam) 2023"
+      "contexto": "IGDA Fortaleza (Game Jam) 2023",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Plataforma"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://igda-fortaleza.itch.io/manima",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"IGDA Fortaleza (Game Jam) 2023\"; estudio=\"IGDA Fortaleza, DarkThorn94, Joaomelov\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "12 ago. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "medonho",
@@ -1194,7 +3501,59 @@
         "itch": "https://igda-fortaleza.itch.io/medonho"
       },
       "data_lancamento": "6 abr. 2024",
-      "contexto": "IGDA Fortaleza (Game Jam) 2024"
+      "contexto": "IGDA Fortaleza (Game Jam) 2024",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Ação"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://igda-fortaleza.itch.io/medonho",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"IGDA Fortaleza (Game Jam) 2024\"; estudio=\"IGDA Fortaleza, phae, renanhonorato\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "6 abr. 2024",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "project-market",
@@ -1218,7 +3577,59 @@
         "itch": "https://igda-fortaleza.itch.io/project-market"
       },
       "data_lancamento": "9 ago. 2023",
-      "contexto": "IGDA Fortaleza (Game Jam) 2023"
+      "contexto": "IGDA Fortaleza (Game Jam) 2023",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Cartas"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://igda-fortaleza.itch.io/project-market",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"IGDA Fortaleza (Game Jam) 2023\"; estudio=\"IGDA Fortaleza, Erick Gomes, mangetsuZ, Dlira, LoboGuarah\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "9 ago. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "sanctuary",
@@ -1241,7 +3652,58 @@
         "itch": "https://igda-fortaleza.itch.io/sanctuary"
       },
       "data_lancamento": "3 ago. 2024",
-      "contexto": "IGDA Fortaleza (Game Jam) 2024"
+      "contexto": "IGDA Fortaleza (Game Jam) 2024",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://igda-fortaleza.itch.io/sanctuary",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"IGDA Fortaleza (Game Jam) 2024\"; estudio=\"IGDA Fortaleza, Ednar Pinho, Raptorey, phae, Luska, André Theophilo\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "3 ago. 2024",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "shaman-heart",
@@ -1264,7 +3726,58 @@
         "itch": "https://igda-fortaleza.itch.io/shaman-heart"
       },
       "data_lancamento": "28 out. 2023",
-      "contexto": "IGDA Fortaleza (Game Jam) 2023"
+      "contexto": "IGDA Fortaleza (Game Jam) 2023",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://igda-fortaleza.itch.io/shaman-heart",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"IGDA Fortaleza (Game Jam) 2023\"; estudio=\"IGDA Fortaleza, De.ni.lo\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "28 out. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "sliding",
@@ -1287,7 +3800,58 @@
         "itch": "https://igda-fortaleza.itch.io/sliding"
       },
       "data_lancamento": "27 out. 2023",
-      "contexto": "IGDA Fortaleza (Game Jam) 2023"
+      "contexto": "IGDA Fortaleza (Game Jam) 2023",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://igda-fortaleza.itch.io/sliding",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"IGDA Fortaleza (Game Jam) 2023\"; estudio=\"IGDA Fortaleza, mangetsuZ, Wesley Costa | Game Artist, Erick Gomes, LoboGuarah\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "27 out. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "space-opera",
@@ -1311,7 +3875,59 @@
         "itch": "https://igda-fortaleza.itch.io/space-opera"
       },
       "data_lancamento": "8 mai. 2023",
-      "contexto": "IGDA Fortaleza (Game Jam) 2023"
+      "contexto": "IGDA Fortaleza (Game Jam) 2023",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Plataforma"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://igda-fortaleza.itch.io/space-opera",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"IGDA Fortaleza (Game Jam) 2023\"; estudio=\"IGDA Fortaleza, Hangetsu Studio, MichelMiron, novoverso\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "8 mai. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "square-wiser",
@@ -1335,7 +3951,59 @@
         "itch": "https://igda-fortaleza.itch.io/square-wiser"
       },
       "data_lancamento": "2 mai. 2023",
-      "contexto": "IGDA Fortaleza (Game Jam) 2023"
+      "contexto": "IGDA Fortaleza (Game Jam) 2023",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Quebra-Cabeça"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://igda-fortaleza.itch.io/square-wiser",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"IGDA Fortaleza (Game Jam) 2023\"; estudio=\"IGDA Fortaleza, jneto_94, Riibaisu, LoboGuarah\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "2 mai. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "sukeban-sisters",
@@ -1362,7 +4030,63 @@
       "data_lancamento": "31 mar. 2024",
       "contexto": "IGDA Fortaleza (Game Jam) 2024",
       "engine": "Unity",
-      "idiomas": "English, Spanish; Latin America, French, Hindi, Italian, Japanese, Dutch, Portuguese (Brazil), Russian, Chinese (Simplified)"
+      "idiomas": "English, Spanish; Latin America, French, Hindi, Italian, Japanese, Dutch, Portuguese (Brazil), Russian, Chinese (Simplified)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Luta"
+        ],
+        "subgeneros": [
+          "Visual Novel"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Unity"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://igda-fortaleza.itch.io/sukeban-sisters",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"IGDA Fortaleza (Game Jam) 2024\"; estudio=\"IGDA Fortaleza, Daniel \"Savu\", LoboGuarah, sof_tales, Felithius, Joaomelov, Tassi\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "31 mar. 2024",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "zipzaprun",
@@ -1386,7 +4110,56 @@
         "itch": "https://impietuoso.itch.io/zipzaprun"
       },
       "data_lancamento": "23 out. 2023",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Corrida"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://impietuoso.itch.io/zipzaprun",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Impietuoso\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "23 out. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "memorias",
@@ -1411,7 +4184,58 @@
       },
       "data_lancamento": "3 abr. 2020",
       "contexto": "",
-      "engine": "Unity"
+      "engine": "Unity",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Narrativo"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Unity"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://jeffersonjales.itch.io/memorias",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Jeffersonjales\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "3 abr. 2020",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "fena-tactical-operations",
@@ -1437,7 +4261,56 @@
       "data_lancamento": "4 jan. 2026",
       "contexto": "",
       "idiomas": "English, Portuguese (Brazil)",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Estratégia"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://loboguarah.itch.io/fena-tactical-operations",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Loboguarah\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "4 jan. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "nozama-cafe",
@@ -1462,7 +4335,59 @@
       },
       "data_lancamento": "23 out. 2023",
       "contexto": "",
-      "engine": "Godot"
+      "engine": "Godot",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Visual Novel"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://loboguarah.itch.io/nozama-cafe",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Loboguarah\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "23 out. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "queen-slayer",
@@ -1488,7 +4413,58 @@
       "data_lancamento": "1 mar. 2024",
       "contexto": "",
       "engine": "Godot",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Ação"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://loboguarah.itch.io/queen-slayer",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Loboguarah\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "1 mar. 2024",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "lilfella",
@@ -1514,7 +4490,58 @@
       "data_lancamento": "27 dez. 2024",
       "contexto": "",
       "engine": "GameMaker",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Simulação"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "GameMaker"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://luruska.itch.io/lilfella",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Luruska\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "27 dez. 2024",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "haroldjam-2024",
@@ -1539,7 +4566,56 @@
       },
       "data_lancamento": "29 jun. 2024",
       "contexto": "",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Ação"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://nate-the-bard.itch.io/haroldjam-2024",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Nate The Bard\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "29 jun. 2024",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "red-reality",
@@ -1563,7 +4639,56 @@
         "itch": "https://tharlless.itch.io/red-reality"
       },
       "data_lancamento": "7 fev. 2023",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Narrativo"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://tharlless.itch.io/red-reality",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Tharlless\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "7 fev. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "nostalgic-lane",
@@ -1586,7 +4711,55 @@
         "itch": "https://tim-p.itch.io/nostalgic-lane"
       },
       "data_lancamento": "4 jul. 2023",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://tim-p.itch.io/nostalgic-lane",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Tim P\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "4 jul. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "qg-queer-the-game",
@@ -1616,6 +4789,58 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://rebuild-studio.itch.io/qgqueer"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Sobrevivência"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Edital Público"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://rebuild-studio.itch.io/qgqueer",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Política Nacional Aldir Blanc de Fomento à Cultura 2024\"; estudio=\"Rebuild Studio\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "1 jul. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
       }
     },
     {
@@ -1642,7 +4867,59 @@
       },
       "data_lancamento": "21 mai. 2023",
       "contexto": "",
-      "engine": "Godot"
+      "engine": "Godot",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Aventura",
+          "Plataforma"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://elsenyh.itch.io/astercysprototype",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Elsenyh\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "21 mai. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "avoren",
@@ -1667,7 +4944,56 @@
       },
       "data_lancamento": "29 dez. 2024",
       "contexto": "",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Tiro"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://elsenyh.itch.io/avoren",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Elsenyh\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "29 dez. 2024",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "cucurucu",
@@ -1693,7 +5019,57 @@
       },
       "data_lancamento": "21 mar. 2025",
       "contexto": "",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Ação",
+          "Tiro"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://elsenyh.itch.io/cucurucu",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Elsenyh\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "21 mar. 2025",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "cyles",
@@ -1718,7 +5094,58 @@
       },
       "data_lancamento": "14 fev. 2024",
       "contexto": "",
-      "engine": "Godot"
+      "engine": "Godot",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Tiro"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://elsenyh.itch.io/cyles",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Elsenyh\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "14 fev. 2024",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "filmustus",
@@ -1743,7 +5170,57 @@
         "itch": "https://elsenyh.itch.io/filmustus"
       },
       "data_lancamento": "2 dez. 2023",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Quebra-Cabeça",
+          "Plataforma"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://elsenyh.itch.io/filmustus",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Elsenyh\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "2 dez. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "histerya",
@@ -1768,7 +5245,58 @@
       },
       "data_lancamento": "9 abr. 2024",
       "contexto": "",
-      "engine": "Godot"
+      "engine": "Godot",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Sobrevivência"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://elsenyh.itch.io/histerya",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Elsenyh\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "9 abr. 2024",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "home-survivor-2000",
@@ -1791,7 +5319,55 @@
         "itch": "https://elsenyh.itch.io/home-survivor-2000"
       },
       "data_lancamento": "30 ago. 2024",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://elsenyh.itch.io/home-survivor-2000",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Elsenyh\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "30 ago. 2024",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "lipsu-draw",
@@ -1815,7 +5391,57 @@
       },
       "data_lancamento": "23 dez. 2023",
       "contexto": "",
-      "engine": "Godot"
+      "engine": "Godot",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://elsenyh.itch.io/lipsu",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Elsenyh\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "23 dez. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "onyongami",
@@ -1841,7 +5467,58 @@
         "itch": "https://elsenyh.itch.io/onyongami"
       },
       "data_lancamento": "14 mar. 2022",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Aventura",
+          "Plataforma",
+          "Tiro"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://elsenyh.itch.io/onyongami",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Elsenyh\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "14 mar. 2022",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "phorartia",
@@ -1866,7 +5543,56 @@
       },
       "data_lancamento": "1 set. 2023",
       "contexto": "",
-      "idiomas": "English"
+      "idiomas": "English",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Cartas"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://elsenyh.itch.io/phorartia",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Elsenyh\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "1 set. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "sea-har",
@@ -1890,7 +5616,56 @@
         "itch": "https://elsenyh.itch.io/sea-har"
       },
       "data_lancamento": "28 mai. 2024",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Ação"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://elsenyh.itch.io/sea-har",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Elsenyh\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "28 mai. 2024",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "the-encounter",
@@ -1914,7 +5689,56 @@
         "itch": "https://elsenyh.itch.io/the-encounter"
       },
       "data_lancamento": "24 jan. 2022",
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Sobrevivência"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://elsenyh.itch.io/the-encounter",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Elsenyh\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "24 jan. 2022",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "vavalos",
@@ -1940,7 +5764,57 @@
       },
       "data_lancamento": "17 jul. 2025",
       "contexto": "",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Simulação",
+          "Corrida"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://elsenyh.itch.io/vavalos",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Elsenyh\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "17 jul. 2025",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "the-deep-horde",
@@ -1962,8 +5836,69 @@
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636090/265606eb9e283f57a6c803a2b9a338cb9ac59ce8/header.jpg?t=1796904287",
       "cor_destaque": "#7AB8FF",
       "links": {
-        "steam": "https://store.steampowered.com/app/5636090/ https://frozenbraingames.itch.io/the-deep-horde",
+        "steam": "https://store.steampowered.com/app/5636090/",
         "itch": "https://frozenbraingames.itch.io/the-deep-horde"
+      },
+      "taxonomia": {
+        "generos": [
+          "Ação",
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Independente"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/5636090/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          },
+          {
+            "url": "https://frozenbraingames.itch.io/the-deep-horde",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Independente\"; estudio=\"Frozen Brain Games\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": "jan. 2027",
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
       }
     },
     {
@@ -1988,7 +5923,66 @@
         "steam": "https://store.steampowered.com/app/1829270/",
         "site": "https://roadout.dangenentertainment.com"
       },
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Ação",
+          "RPG"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/1829270/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          },
+          {
+            "url": "https://roadout.dangenentertainment.com",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Rastrolabs Game Studio\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "14 mai. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "versos-e-feiticos",
@@ -2013,7 +6007,59 @@
       },
       "data_lancamento": "7 ago. 2025",
       "contexto": "Lei Paulo Gustavo (SECULTFOR)",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Ação"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Edital Público"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://supernovagames.itch.io/versos-e-feiticos",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Lei Paulo Gustavo (SECULTFOR)\"; estudio=\"Supernova Games\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "7 ago. 2025",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "templo-da-capivara",
@@ -2040,7 +6086,61 @@
       "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
       "engine": "Unreal Engine",
       "idiomas": "Portuguese (Brazil)",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Ação"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Unreal Engine"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Edital Público"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://guildsight-game-studio.itch.io/capytemple",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Lei Paulo Gustavo (Secult CE, 2023)\"; estudio=\"Guildsight game studio, Daniel Portela, Jangerows\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "6 abr. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "resistencia",
@@ -2067,7 +6167,58 @@
       "contexto": "",
       "engine": "Unreal Engine, Blender",
       "idiomas": "Portuguese (Brazil)",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Estratégia"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Unreal Engine"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://andretlf.itch.io/resistance",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"André Theophilo, Otavio_5150, n1elz, ren\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "10 out. 2025",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "paleo-araripe",
@@ -2092,7 +6243,61 @@
       },
       "data_lancamento": "28 jun. 2025",
       "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
-      "engine": "Unity"
+      "engine": "Unity",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Quebra-Cabeça"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Unity"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Edital Público"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://tewrocha.itch.io/paleo-araripe",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Lei Paulo Gustavo (Secult CE, 2023)\"; estudio=\"TewRocha\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "28 jun. 2025",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "isa-e-o-coco-encantado",
@@ -2119,7 +6324,61 @@
       },
       "data_lancamento": "2 mar. 2025",
       "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Aventura",
+          "Educativo",
+          "Quebra-Cabeça"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Edital Público"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://flowerbotsgames.itch.io/isa-e-o-coc-encantado",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Lei Paulo Gustavo (Secult CE, 2023)\"; estudio=\"Flowerbotsgames\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "2 mar. 2025",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "cordeline",
@@ -2144,7 +6403,59 @@
       },
       "data_lancamento": "20 jun. 2025",
       "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Plataforma"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Edital Público"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://joycatgames.itch.io/cordeline",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Lei Paulo Gustavo (Secult CE, 2023)\"; estudio=\"JoycatGames\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "20 jun. 2025",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "harmonia-dos-ventos",
@@ -2167,7 +6478,58 @@
         "itch": "https://negative-one.itch.io/harmonia-dos-ventos"
       },
       "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Edital Público"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://negative-one.itch.io/harmonia-dos-ventos",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Lei Paulo Gustavo (Secult CE, 2023)\"; estudio=\"Bruno Carvalho, n1elz\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "2026",
+          "encerramento": null,
+          "estimativa": true
+        }
+      }
     },
     {
       "id": "arrudeio",
@@ -2192,7 +6554,59 @@
       },
       "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
       "idiomas": "Portuguese (Brazil)",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Aventura"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Edital Público"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://arrudeiojogo.itch.io/arrudeio",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Lei Paulo Gustavo (Secult CE, 2023)\"; estudio=\"arrudeiojogo\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "2026",
+          "encerramento": null,
+          "estimativa": true
+        }
+      }
     },
     {
       "id": "mar-adentro",
@@ -2217,7 +6631,57 @@
         "itch": "https://alexandersheep.itch.io/maradentro"
       },
       "contexto": "",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Aventura",
+          "Quebra-Cabeça"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://alexandersheep.itch.io/maradentro",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Alexander Sheep\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "2026",
+          "encerramento": null,
+          "estimativa": true
+        }
+      }
     },
     {
       "id": "olho-d-agua",
@@ -2243,7 +6707,61 @@
       },
       "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026",
       "engine": "GDevelop",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Plataforma"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "GDevelop"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://comunapixel26.itch.io/olho-dgua",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Game Jam Horizonte Digital (Rede CUCA) 2026\"; estudio=\"comuna.pixel26\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "29 nov. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "speed-renda",
@@ -2269,7 +6787,60 @@
         "itch": "https://cururugames.itch.io/speed-renda"
       },
       "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Ação",
+          "Simulação"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://cururugames.itch.io/speed-renda",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Game Jam Horizonte Digital (Rede CUCA) 2026\"; estudio=\"Cururu Games, Action 5 Studio\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "29 nov. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "oji-ecos-do-tempo",
@@ -2293,7 +6864,59 @@
       "links": {
         "itch": "https://daniel-portela.itch.io/oji-ecos"
       },
-      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Simulação"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://daniel-portela.itch.io/oji-ecos",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Game Jam Horizonte Digital (Rede CUCA) 2026\"; estudio=\"Daniel Portela\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "29 nov. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "efeito-sankofa-a-heranca-inventiva",
@@ -2318,7 +6941,61 @@
         "itch": "https://dayv117.itch.io/efeito-sankofa"
       },
       "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026",
-      "engine": "Godot"
+      "engine": "Godot",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Aventura"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://dayv117.itch.io/efeito-sankofa",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Game Jam Horizonte Digital (Rede CUCA) 2026\"; estudio=\"Dayv117, lupito3d\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "29 nov. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "boteco-3000",
@@ -2343,7 +7020,62 @@
         "itch": "https://edubom.itch.io/boteco-3000"
       },
       "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026",
-      "engine": "Godot"
+      "engine": "Godot",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Visual Novel"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://edubom.itch.io/boteco-3000",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Game Jam Horizonte Digital (Rede CUCA) 2026\"; estudio=\"Edubom\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "29 nov. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "nymori",
@@ -2369,7 +7101,61 @@
       },
       "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026",
       "engine": "Godot",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Aventura"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://estudiosemnome.itch.io/nymori",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Game Jam Horizonte Digital (Rede CUCA) 2026\"; estudio=\"EstudioSemNome\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "29 nov. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "baoba",
@@ -2395,7 +7181,62 @@
         "itch": "https://finisu.itch.io/baoba"
       },
       "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026",
-      "engine": "Godot"
+      "engine": "Godot",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Aventura",
+          "Quebra-Cabeça"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://finisu.itch.io/baoba",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Game Jam Horizonte Digital (Rede CUCA) 2026\"; estudio=\"Finisu\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "29 nov. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "inicio-de-reika",
@@ -2419,7 +7260,58 @@
         "itch": "https://guilu.itch.io/incio-de-raika"
       },
       "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://guilu.itch.io/incio-de-raika",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Game Jam Horizonte Digital (Rede CUCA) 2026\"; estudio=\"Guilu\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "29 nov. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "aerials",
@@ -2444,7 +7336,61 @@
         "itch": "https://ismael-maciel.itch.io/aerials"
       },
       "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026",
-      "engine": "Unity"
+      "engine": "Unity",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Aventura"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Unity"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://ismael-maciel.itch.io/aerials",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Game Jam Horizonte Digital (Rede CUCA) 2026\"; estudio=\"Ismael Maciel\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "29 nov. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "metro-fortal-2040",
@@ -2468,7 +7414,59 @@
       "links": {
         "itch": "https://negative-one.itch.io/metro-fortal-2040"
       },
-      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Simulação"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://negative-one.itch.io/metro-fortal-2040",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Game Jam Horizonte Digital (Rede CUCA) 2026\"; estudio=\"Bruno Carvalho\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "29 nov. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "subida",
@@ -2492,7 +7490,58 @@
         "itch": "https://rennsam.itch.io/subida"
       },
       "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://rennsam.itch.io/subida",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Game Jam Horizonte Digital (Rede CUCA) 2026\"; estudio=\"ren\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "29 nov. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "calice",
@@ -2517,7 +7566,59 @@
         "itch": "https://victorfranklin.itch.io/calice"
       },
       "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Quebra-Cabeça"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://victorfranklin.itch.io/calice",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Game Jam Horizonte Digital (Rede CUCA) 2026\"; estudio=\"Victor Franklin, JoJonatasCoelho, Jowoyxy, Israelcomsono, ImHoshii\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "29 nov. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "arua-guardia-das-terras-cearenses",
@@ -2540,7 +7641,55 @@
       "links": {
         "itch": "https://henriqueneto.itch.io/arua-guardia-terras"
       },
-      "contexto": ""
+      "contexto": "",
+      "taxonomia": {
+        "generos": [
+          "Aventura",
+          "Educativo"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://henriqueneto.itch.io/arua-guardia-terras",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Jaguaruana\"; estudio=\"IDEIA Game Lab, Neabi-Jga\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "21 out. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "oakpie-bakery",
@@ -2566,7 +7715,60 @@
         "itch": "https://cururugames.itch.io/oakpiebakery"
       },
       "engine": "Unity",
-      "uso_ia": "NoIA"
+      "uso_ia": "NoIA",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Quebra-Cabeça"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Unity"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://cururugames.itch.io/oakpiebakery",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Comfy Jam: Autumn 2026\"; estudio=\"Cururu Games\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "17 out. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
     },
     {
       "id": "stridehold-the-walking-fortress",
@@ -2595,6 +7797,61 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://gabasart.itch.io/stridehold"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Ação"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Gratuito"
+        ],
+        "origem": [
+          "Comercial"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://gabasart.itch.io/stridehold",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Comercial\"; estudio=\"gabasart\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "24 nov. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
       }
     },
     {
@@ -2631,6 +7888,70 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://cururugames.itch.io/springwings"
+      },
+      "taxonomia": {
+        "generos": [
+          "Casual",
+          "Indie",
+          "Magic",
+          "No AI",
+          "Relaxing",
+          "Singleplayer",
+          "Unity"
+        ],
+        "subgeneros": [
+          "Cozy"
+        ],
+        "mecanicas": [],
+        "estetica": [
+          "Hand-drawn"
+        ],
+        "engines": [
+          "Unity"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Gratuito"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://cururugames.itch.io/springwings",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Comfy Jam: Spring 🌺\"; estudio=\"Cururu Games\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "14 nov. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
       }
     },
     {
@@ -2659,6 +7980,54 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://rgbzen.itch.io/project-1bit"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Ação"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "Android"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://rgbzen.itch.io/project-1bit",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Astrum Games\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "2024",
+          "encerramento": null,
+          "estimativa": true
+        }
       }
     },
     {
@@ -2687,6 +8056,54 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "site": "https://www.worldofus.info/pt/game/amana"
+      },
+      "taxonomia": {
+        "generos": [
+          "Aventura",
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://www.worldofus.info/pt/game/amana",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Action 5 Studio\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "2023",
+          "encerramento": null,
+          "estimativa": true
+        }
       }
     },
     {
@@ -2716,6 +8133,55 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "steam": "https://store.steampowered.com/app/1787160/"
+      },
+      "taxonomia": {
+        "generos": [
+          "Casual",
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "macOS"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/1787160/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Supernova Games\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "19 nov. 2021",
+          "encerramento": null,
+          "estimativa": false
+        }
       }
     },
     {
@@ -2746,6 +8212,56 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "steam": "https://store.steampowered.com/app/1722660/"
+      },
+      "taxonomia": {
+        "generos": [
+          "Aventura",
+          "Casual",
+          "Indie",
+          "Estratégia"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/1722660/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Virtual Arts Studio\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "26 out. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
       }
     },
     {
@@ -2774,6 +8290,54 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "steam": "https://store.steampowered.com/app/1746700/"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Estratégia"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/1746700/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Lumo Entertainment\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "22 ago. 2022",
+          "encerramento": null,
+          "estimativa": false
+        }
       }
     },
     {
@@ -2804,35 +8368,61 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://redtwig.itch.io/roads-of-yby"
-      }
-    },
-    {
-      "id": "fortalstep-prototype",
-      "titulo": "FortalStep (Prototype)",
-      "estudio": "Rebuild Studio",
-      "cidade": "Itapipoca",
-      "ano": 2023,
-      "data_lancamento": "25 dez. 2023",
-      "status": "Lançado",
-      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
-      "engine": "",
-      "distribuicao": "",
-      "tematica": "",
-      "idiomas": "",
-      "uso_ia": "NoIA",
-      "generos": [
-        "Indie",
-        "Ritmo"
-      ],
-      "plataformas": [
-        "PC",
-        "Web"
-      ],
-      "sinopse": "FortalStep é um jogo de ritmo e temos o prazer de apresentar sua primeira versão jogável! 🎉 Esta é uma etapa importante do nosso desenvolvimento e sabemos que ainda há ajustes e melhorias a serem feitos. Agradecemos muito por jogar e contamos com o seu feedback para continuarmos aprimorando a experiência. ❤️",
-      "capa": "https://img.itch.zone/aW1nLzI3MzQ1MjA5LmpwZWc=/original/SCHdPh.jpeg",
-      "cor_destaque": "#0b57d0",
-      "links": {
-        "itch": "https://pedro-gustavo-pgzim.itch.io/fortalstep"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Estratégia",
+          "Simulação"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Unreal Engine"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Edital Público"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://redtwig.itch.io/roads-of-yby",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Lei Paulo Gustavo (SECULTFOR)\"; estudio=\"Redtwig\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "22 jun. 2025",
+          "encerramento": null,
+          "estimativa": false
+        }
       }
     },
     {
@@ -2861,6 +8451,57 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://rebuild-studio.itch.io/sertania"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Ação"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Edital Público"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://rebuild-studio.itch.io/sertania",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Itapipoca\"; contexto=\"Lei Paulo Gustavo (Secult CE, 2023)\"; estudio=\"Rebuild Studio\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "27 out. 2025",
+          "encerramento": null,
+          "estimativa": false
+        }
       }
     },
     {
@@ -2890,6 +8531,59 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://rebuild-studio.itch.io/gatos-de-rua"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Visual Novel"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Edital Público"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://rebuild-studio.itch.io/gatos-de-rua",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "projeto_institucional",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Itapipoca\"; contexto=\"Lei Paulo Gustavo (Secult CE, 2023)\"; estudio=\"Rebuild Studio\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "27 out. 2025",
+          "encerramento": null,
+          "estimativa": false
+        }
       }
     },
     {
@@ -2921,7 +8615,116 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "steam": "https://store.steampowered.com/app/4246300/"
+      },
+      "taxonomia": {
+        "generos": [
+          "RPG",
+          "Terror Psicológico",
+          "Combate em Turnos",
+          "Terror"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [
+          "2D"
+        ],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [
+          "Pago"
+        ],
+        "origem": [
+          "Comercial"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/4246300/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-13",
+            "responsavel": "data-auditor",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; contexto=\"Comercial\"; estudio=\"ikiru997\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "12 ago. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
       }
+    },
+    {
+      "id": "fortalstep-prototype",
+      "titulo": "FortalStep (Prototype)",
+      "estudio": "Pedro Gustavo (pgzim), Douglas Silva, Dieico, Matheus Serafim",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Ritmo"
+      ],
+      "plataformas": [
+        "Windows"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "NoIA",
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzE2NTI2MjI5LnBuZw==/original/W4%2FSyi.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://pedro-gustavo-pgzim.itch.io/fortalstep"
+      },
+      "contexto": ""
+    },
+    {
+      "id": "cell-swarm",
+      "titulo": "Cell Swarm",
+      "estudio": "IGDA Fortaleza, Wlad, Erick Gomes, LoboGuarah, Ednar Pinho, GabrielRG, AdonaiDiogenes",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Ação"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "A vampire survivors about cells killing virus",
+      "capa": "https://img.itch.zone/aW1nLzE1NzEwMjY2LnBuZw==/original/B%2BVAlW.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://igda-fortaleza.itch.io/cell-swarm"
+      },
+      "contexto": ""
     }
   ]
 }

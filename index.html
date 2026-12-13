@@ -384,6 +384,7 @@
               <span>Plataformas</span>
               <input type="text" id="corr-plataformas" name="Plataformas" />
             </label>
+            <div class="cf-full" style="border-bottom:1px solid var(--border, #d0d7de); padding-bottom:0.35rem; margin-top:0.5rem; margin-bottom:0.25rem; font-weight:600;">Nível 2 — Informações extras</div>
             <label class="cf-field cf-full">
               <span>Contexto / Origem / Edital</span>
               <input type="text" id="corr-contexto" name="Contexto / Origem / Edital" list="form-contexto-opcoes" />
@@ -415,6 +416,28 @@
               <input type="text" id="corr-idiomas" name="Idiomas" placeholder="Ex: PT-BR, Inglês" />
             </label>
             <label class="cf-field cf-full">
+              <span>Contexto / Origem / Edital</span>
+              <input
+                type="text"
+                name="contexto"
+                list="form-contexto-opcoes"
+                placeholder="Ex: Comercial, Game Jam, Acadêmico / TCC ou Lei Paulo Gustavo (Secult CE, 2023)"
+              />
+              <datalist id="form-contexto-opcoes">
+                <option value="Comercial"></option>
+                <option value="Game Jam"></option>
+                <option value="Acadêmico / TCC"></option>
+                <option value="Lei Paulo Gustavo (Secult CE, 2023)"></option>
+                <option value="Lei Paulo Gustavo (Secultfor, 2023)"></option>
+                <option value="Lei Aldir Blanc"></option>
+                <option value="Edital Secult CE"></option>
+              </datalist>
+            </label>
+            <label class="cf-field">
+              <span>Publicadora</span>
+              <input type="text" name="Publicadora" value="Autopublicado" placeholder="Ex: Autopublicado, QUByte..." />
+            </label>
+            <label class="cf-field">
               <span>Uso de IA generativa (opcional)</span>
               <select id="corr-ia" name="Uso de IA generativa">
                 <option value="">Não informado</option>
@@ -479,6 +502,15 @@
           <input type="hidden" name="_captcha" value="false" />
 
           <div class="contact-form-grid">
+            <div class="cf-full" style="border-bottom:1px solid var(--border, #d0d7de); padding-bottom:0.35rem; margin-bottom:0.25rem; font-weight:600;">Nível 1 — Link e dados básicos</div>
+            <label class="cf-field cf-full">
+              <span>Link principal (Steam, itch.io ou site)</span>
+              <div style="display:flex; gap:0.5rem; align-items:center;">
+                <input type="url" id="sub-link-principal" name="Link principal" placeholder="https://store.steampowered.com/app/... ou https://estudio.itch.io/jogo" style="flex:1;" />
+                <button type="button" id="sub-fetch-btn" class="btn-outline">Puxar dados</button>
+              </div>
+              <small id="sub-fetch-msg" class="cf-feedback" aria-live="polite"></small>
+            </label>
             <label class="cf-field">
               <span>Nome do jogo *</span>
               <input type="text" name="Nome do jogo" required placeholder="Ex: Lendas do Sertão" />
@@ -492,20 +524,54 @@
               <input type="text" name="Cidade (CE)" value="Fortaleza" />
             </label>
             <label class="cf-field">
-              <span>Data de lançamento</span>
-              <input type="text" name="Data de lançamento" placeholder="Ex: 09/01/2026 ou 2026" />
+              <span>Plataformas</span>
+              <input type="text" name="Plataformas" placeholder="Ex: PC, Web, Mobile" />
             </label>
             <label class="cf-field">
               <span>Status *</span>
-              <select name="status" required>
+              <select name="status" id="sub-status" required>
+                <option value="">Selecione...</option>
                 <option value="Lançado">Lançado</option>
                 <option value="Em desenvolvimento">Em desenvolvimento</option>
                 <option value="Demo">Demo</option>
+                <option value="Protótipo">Protótipo</option>
+                <option value="Acesso antecipado">Acesso antecipado</option>
               </select>
             </label>
             <label class="cf-field">
-              <span>Plataformas</span>
-              <input type="text" name="Plataformas" placeholder="Ex: PC, Web, Mobile" />
+              <span>Data de lançamento</span>
+              <input type="text" name="Data de lançamento" id="sub-data-lancamento" disabled placeholder="Escolha o status primeiro" />
+            </label>
+            <label class="cf-field cf-full">
+              <span>Gênero * (o 1º é o gênero principal; os seguintes após vírgula são subgêneros)</span>
+              <input type="text" name="Gênero" id="sub-genero" required placeholder="Ex: Ação, Metroidvania, Plataformas" />
+              <small id="sub-genero-preview" style="opacity:0.85;"></small>
+            </label>
+            <label class="cf-field">
+              <span>Engine / Tecnologia *</span>
+              <select name="Engine / Tecnologia" id="sub-engine-select" required>
+                <option value="">Selecione...</option>
+                <option value="Unity">Unity</option>
+                <option value="Godot">Godot</option>
+                <option value="Unreal Engine">Unreal Engine</option>
+                <option value="GameMaker">GameMaker</option>
+                <option value="Construct">Construct</option>
+                <option value="RPG Maker">RPG Maker</option>
+                <option value="Phaser">Phaser</option>
+                <option value="Própria / Web">Própria / Web</option>
+                <option value="__outra__">Outra (escrever)</option>
+              </select>
+              <input type="text" id="sub-engine-custom" placeholder="Digite o nome da engine" style="display:none; margin-top:0.35rem;" />
+            </label>
+            <label class="cf-field">
+              <span>Modelo de distribuição *</span>
+              <select name="Modelo de distribuição" required>
+                <option value="">Selecione...</option>
+                <option value="Gratuito">Gratuito</option>
+                <option value="Pago">Pago</option>
+                <option value="Freemium">Freemium</option>
+                <option value="Open Source">Open Source</option>
+              </select>
             </label>
             <label class="cf-field cf-full">
               <span>Contexto / Origem / Edital</span>
@@ -526,31 +592,33 @@
               </datalist>
             </label>
             <label class="cf-field">
-              <span>Publicadora (opcional)</span>
-              <input type="text" name="Publicadora" placeholder="Ex: Autopublicado, QUByte..." />
+              <span>Publicadora</span>
+              <input type="text" name="Publicadora" value="Autopublicado" placeholder="Ex: Autopublicado, QUByte..." />
             </label>
             <label class="cf-field">
-              <span>Engine / Tecnologia (opcional)</span>
-              <input type="text" name="Engine / Tecnologia" list="form-engine-opcoes" placeholder="Ex: Unity, Godot, Unreal..." />
-              <datalist id="form-engine-opcoes">
-                <option value="Unity"></option>
-                <option value="Godot"></option>
-                <option value="Unreal Engine"></option>
-                <option value="GameMaker"></option>
-                <option value="Construct"></option>
-                <option value="RPG Maker"></option>
-                <option value="Própria / Web"></option>
-              </datalist>
-            </label>
-            <label class="cf-field">
-              <span>Modelo de distribuição (opcional)</span>
-              <select name="Modelo de distribuição">
+              <span>Uso de IA generativa (opcional)</span>
+              <select name="uso_ia">
                 <option value="">Não informado</option>
-                <option value="Gratuito">Gratuito</option>
-                <option value="Pago">Pago</option>
-                <option value="Freemium">Freemium</option>
-                <option value="Open Source">Open Source</option>
+                <option value="NoIA">NoIA (sem uso de IA generativa)</option>
+                <option value="Usa IA">Usa IA generativa</option>
               </select>
+            </label>
+            <label class="cf-field cf-full">
+              <span>Descrição / Sinopse</span>
+              <textarea name="Descrição / Sinopse" rows="3" placeholder="Conte um pouco sobre o jogo..."></textarea>
+            </label>
+
+            <div class="cf-full" style="border-bottom:1px solid var(--border, #d0d7de); padding-bottom:0.35rem; margin-top:0.5rem; margin-bottom:0.25rem; font-weight:600;">Informações Importantes</div>
+            <label class="cf-field">
+              <span>Estética (opcional)</span>
+              <input type="text" name="Estética" list="form-estetica-opcoes" placeholder="Ex: Pixel art, Low-poly, 3D estilizado" />
+              <datalist id="form-estetica-opcoes">
+                <option value="Pixel art"></option>
+                <option value="Low-poly"></option>
+                <option value="3D estilizado"></option>
+                <option value="2D ilustrado"></option>
+                <option value="Realista"></option>
+              </datalist>
             </label>
             <label class="cf-field">
               <span>Temática / Recorte Cultural (opcional)</span>
@@ -562,7 +630,7 @@
                 <option value="Universal / Ficção"></option>
               </datalist>
             </label>
-            <label class="cf-field cf-full">
+            <label class="cf-field">
               <span>Idiomas disponíveis (opcional)</span>
               <input type="text" name="Idiomas" placeholder="Ex: PT-BR, Inglês, Espanhol" />
             </label>
@@ -571,20 +639,15 @@
               <input type="url" name="capa" placeholder="https://..." />
             </label>
             <label class="cf-field cf-full">
-              <span>Uso de IA generativa (opcional)</span>
-              <select name="uso_ia">
-                <option value="">Não informado</option>
-                <option value="NoIA">NoIA (sem uso de IA generativa)</option>
-                <option value="Usa IA">Usa IA generativa</option>
-              </select>
+              <span>Links extras:</span>
+              <textarea name="links" rows="2" placeholder="https://store.steampowered.com/...&#10;https://estudio.itch.io/jogo"></textarea>
             </label>
+
+            <div class="cf-full" style="border-bottom:1px solid var(--border, #d0d7de); padding-bottom:0.35rem; margin-top:0.5rem; font-weight:600;">Nível 3 — Contato para verificação</div>
             <label class="cf-field cf-full">
-              <span>Links para acessar a página do jogo *</span>
-              <textarea name="links" rows="3" required placeholder="https://store.steampowered.com/...&#10;https://estudio.itch.io/jogo"></textarea>
-            </label>
-            <label class="cf-field cf-full">
-              <span>Descrição / Sinopse</span>
-              <textarea name="Descrição / Sinopse" rows="3" placeholder="Conte um pouco sobre o jogo..."></textarea>
+              <span>E-mail ou contato de quem registrou (opcional, nunca publicado)</span>
+              <input type="email" name="Contato para verificação (privado)" placeholder="seu@email.com" />
+              <small style="opacity:0.75;">Enviado apenas na submissão para ajudar a confirmar a fonte declaratória; nunca é publicado no JSON público.</small>
             </label>
           </div>
 
@@ -644,6 +707,9 @@
           </ul>
           <p>
             Qualquer temática é aceita, e coproduções entram quando há participação central cearense nos créditos.
+          </p>
+          <p>
+            <a href="./docs/metodologia_validacao.md" target="_blank" rel="noopener noreferrer">[ver metodologia de validação e metadados →]</a>
           </p>
         </section>
 

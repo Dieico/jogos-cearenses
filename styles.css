@@ -1838,3 +1838,10 @@ textarea:focus-visible {
     grid-template-columns: 1fr;
   }
 }
+
+.contact-form input.is-filled,
+.contact-form select.is-filled,
+.contact-form textarea.is-filled {
+  border-color: #16a34a;
+  background-color: #f0fdf4;
+}
