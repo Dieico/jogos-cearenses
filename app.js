@@ -60,6 +60,7 @@
     lastUpdated: document.getElementById("last-updated"),
     topLastUpdated: document.getElementById("top-last-updated"),
     topUpdatedSep: document.getElementById("top-updated-sep"),
+    adminToolbar: document.getElementById("admin-toolbar"),
     editModeBtn: document.getElementById("edit-mode-btn"),
     adminAddBtn: document.getElementById("admin-add-btn"),
     adminPanelLink: document.getElementById("admin-panel-link"),
@@ -97,6 +98,15 @@
     admSinopse: document.getElementById("adm-sinopse"),
     openAboutBtn: document.getElementById("open-about-btn"),
     aboutModal: document.getElementById("about-modal"),
+    abntCitationText: document.getElementById("abnt-citation-text"),
+    copyCitationBtn: document.getElementById("copy-citation-btn"),
+    featuredRandom: document.getElementById("featured-random"),
+    featuredCover: document.getElementById("featured-cover"),
+    featuredTitle: document.getElementById("featured-title"),
+    featuredMeta: document.getElementById("featured-meta"),
+    featuredSynopsis: document.getElementById("featured-synopsis"),
+    featuredKv: document.getElementById("featured-kv"),
+    featuredLinks: document.getElementById("featured-links"),
     randomGameBtn: document.getElementById("random-game-btn"),
     downloadJsonBtn: document.getElementById("download-json-btn"),
     downloadModal: document.getElementById("download-modal"),
@@ -194,6 +204,7 @@
 
   if (!IS_ADMIN_LOCAL) {
     [
+      els.adminToolbar,
       els.openEditorBtn,
       els.editModeBtn,
       els.adminAddBtn,
@@ -1276,7 +1287,19 @@
     }
   }
 
+  function formatAbntToday() {
+    const months = ["jan.", "fev.", "mar.", "abr.", "mai.", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."];
+    const now = new Date();
+    return `${now.getDate()} ${months[now.getMonth()]} ${now.getFullYear()}`;
+  }
+
+  function updateAbntCitation() {
+    if (!els.abntCitationText) return;
+    els.abntCitationText.textContent = `JOGOS CEARENSES. Diretório aberto de jogos digitais feitos no Ceará. Disponível em: <https://jogoscearenses.com.br>. Acesso em: ${formatAbntToday()}.`;
+  }
+
   function openAboutModal() {
+    updateAbntCitation();
     els.aboutModal.hidden = false;
     document.body.style.overflow = "hidden";
     const closeBtn = els.aboutModal.querySelector("[data-close-about]");
@@ -1290,10 +1313,97 @@
     }
   }
 
-  function openRandomGame() {
-    if (!state.jogos.length) return;
-    const randomIndex = Math.floor(Math.random() * state.jogos.length);
-    openDetailModal(state.jogos[randomIndex]);
+  let currentFeaturedGame = null;
+
+  function renderFeaturedRandom(avoidCurrent = false) {
+    if (!els.featuredRandom || !state.jogos.length) return;
+    let pool = state.jogos;
+    if (avoidCurrent && currentFeaturedGame && pool.length > 1) {
+      pool = pool.filter((j) => j !== currentFeaturedGame);
+    }
+    const jogo = pool[Math.floor(Math.random() * pool.length)];
+    currentFeaturedGame = jogo;
+
+    els.featuredCover.innerHTML = "";
+    els.featuredCover.appendChild(buildDetailCover(jogo));
+
+    els.featuredTitle.textContent = jogo.titulo || "Sem título";
+
+    const pub = jogo.data_lancamento ? String(jogo.data_lancamento).trim() : jogo.ano ? String(jogo.ano) : "";
+    const metaParts = [jogo.estudio, jogo.cidade, pub, jogo.status]
+      .map((s) => String(s || "").trim())
+      .filter(Boolean);
+    els.featuredMeta.textContent = metaParts.join(" · ");
+
+    const sinopse = String(jogo.sinopse || "").trim();
+    if (sinopse) {
+      els.featuredSynopsis.textContent = sinopse;
+      els.featuredSynopsis.hidden = false;
+    } else {
+      els.featuredSynopsis.textContent = "";
+      els.featuredSynopsis.hidden = true;
+    }
+
+    if (els.featuredKv) {
+      els.featuredKv.innerHTML = "";
+      const formatVal = (v) =>
+        Array.isArray(v) ? v.filter(Boolean).join(", ") : String(v || "").trim();
+      const kvItems = [
+        ["Gêneros", formatVal(jogo.generos)],
+        ["Plataformas", formatVal(jogo.plataformas)],
+        ["Contexto", formatVal(jogo.contexto)],
+        ["Engine", formatVal(jogo.engine)],
+        ["Distribuição", formatVal(jogo.distribuicao)],
+        ["Temática", formatVal(jogo.tematica)],
+        ["Idiomas", formatVal(jogo.idiomas)],
+        ["IA", formatVal(jogo.uso_ia)],
+      ].filter(([, val]) => Boolean(val));
+
+      if (kvItems.length > 0) {
+        els.featuredKv.hidden = false;
+        kvItems.forEach(([label, val]) => {
+          const item = document.createElement("span");
+          item.className = "featured-kv-item";
+          const strong = document.createElement("strong");
+          strong.textContent = `${label}: `;
+          item.append(strong, document.createTextNode(val));
+          els.featuredKv.appendChild(item);
+        });
+      } else {
+        els.featuredKv.hidden = true;
+      }
+    }
+
+    els.featuredLinks.innerHTML = "";
+    const entries = Object.entries(jogo.links || {}).filter(
+      ([, url]) => Boolean(url && String(url).trim())
+    );
+    const steamUrl = jogo.links && jogo.links.steam ? String(jogo.links.steam).trim() : "";
+    const steamAppIdMatch = steamUrl.match(/\/app\/(\d+)/);
+
+    if (entries.length > 0 || steamAppIdMatch) {
+      els.featuredLinks.hidden = false;
+      entries.forEach(([key, url]) => {
+        const a = document.createElement("a");
+        a.href = url.trim();
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.textContent = `${STORE_LABELS[key] || key} ↗`;
+        els.featuredLinks.appendChild(a);
+      });
+      if (steamAppIdMatch) {
+        const gamalyticLink = document.createElement("a");
+        gamalyticLink.href = `https://gamalytic.com/game/${steamAppIdMatch[1]}`;
+        gamalyticLink.target = "_blank";
+        gamalyticLink.rel = "noopener noreferrer";
+        gamalyticLink.textContent = "Gamalytic ↗";
+        els.featuredLinks.appendChild(gamalyticLink);
+      }
+    } else {
+      els.featuredLinks.hidden = true;
+    }
+
+    els.featuredRandom.hidden = false;
   }
 
   function openCollectionModal(titleText, metaText, jogosList) {
@@ -1455,6 +1565,12 @@
     const cidade = params.get("cidade");
     if (cidade) {
       openCityModal(cidade);
+      return;
+    }
+    if (window.location.hash === "#sobre") {
+      openAboutModal();
+    } else if (window.location.hash === "#enviar") {
+      openContactModal();
     }
   }
 
@@ -2003,6 +2119,7 @@
         if (els.topLastUpdated) els.topLastUpdated.hidden = true;
         if (els.topUpdatedSep) els.topUpdatedSep.hidden = true;
       }
+      renderFeaturedRandom(false);
       renderCatalog();
       handleInitialDeepLink();
     } catch (error) {
@@ -2016,7 +2133,9 @@
 
   function bindEvents() {
     els.openAboutBtn.addEventListener("click", openAboutModal);
-    els.randomGameBtn.addEventListener("click", openRandomGame);
+    if (els.randomGameBtn) {
+      els.randomGameBtn.addEventListener("click", () => renderFeaturedRandom(true));
+    }
     if (els.downloadJsonBtn) els.downloadJsonBtn.addEventListener("click", openDownloadModal);
     if (els.downloadCurrentBtn) els.downloadCurrentBtn.addEventListener("click", downloadJson);
     els.retryBtn.addEventListener("click", loadCatalog);
@@ -2133,6 +2252,25 @@
       });
     }
 
+    if (els.copyCitationBtn && els.abntCitationText) {
+      updateAbntCitation();
+      els.copyCitationBtn.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(els.abntCitationText.textContent);
+          const original = els.copyCitationBtn.textContent;
+          els.copyCitationBtn.textContent = "Copiado!";
+          setTimeout(() => {
+            els.copyCitationBtn.textContent = original;
+          }, 1800);
+        } catch {
+          els.copyCitationBtn.textContent = "Selecione e copie";
+          setTimeout(() => {
+            els.copyCitationBtn.textContent = "[copiar citação]";
+          }, 2000);
+        }
+      });
+    }
+
     if (els.gameSubmitForm) {
       els.gameSubmitForm.addEventListener("submit", async (event) => {
         event.preventDefault();
@@ -2242,6 +2380,9 @@
     });
 
     if (IS_ADMIN_LOCAL) {
+      if (els.adminToolbar) {
+        els.adminToolbar.hidden = false;
+      }
       if (els.editModeBtn) {
         els.editModeBtn.hidden = false;
         els.editModeBtn.addEventListener("click", () => {

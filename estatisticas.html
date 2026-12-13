@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=3" />
+  <link rel="stylesheet" href="./styles.css?v=4" />
   <style>
     .st-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; margin-top: 16px; }
     .st-card { background: var(--surface, #fff); border: 1px solid var(--border); border-radius: var(--radius, 10px); padding: 14px 16px; }
@@ -55,6 +55,28 @@
     .st-kpi strong { display: block; font-family: var(--font-display, inherit); font-size: 1.6rem; color: var(--accent); }
     .st-kpi span { font-size: 0.78rem; opacity: 0.75; }
     .st-empty { font-size: 0.8rem; opacity: 0.6; }
+    .st-map-wrap { display: grid; grid-template-columns: minmax(250px, 340px) minmax(0, 1fr); gap: 20px; align-items: start; }
+    .st-map-svg { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius, 10px); padding: 10px; }
+    .st-map-svg svg { width: 100%; height: auto; display: block; }
+    .ce-outline { fill: #edeae0; stroke: #b8b3a6; stroke-width: 1.5; }
+    .ce-pin-group { cursor: pointer; }
+    .ce-pin { fill: var(--accent); fill-opacity: 0.85; stroke: #ffffff; stroke-width: 2; transition: transform 0.15s ease, fill-opacity 0.15s ease; transform-box: fill-box; transform-origin: center; }
+    .ce-pin-group:hover .ce-pin, .ce-pin-group.is-active .ce-pin { fill-opacity: 1; stroke: #161616; stroke-width: 2.5; transform: scale(1.12); }
+    .ce-pin-count { font-size: 9px; font-weight: 700; fill: #ffffff; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+    .ce-pin-label { font-size: 10px; font-weight: 600; fill: var(--text); paint-order: stroke; stroke: #edeae0; stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+    .st-map-info { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+    .st-map-cities { display: flex; flex-wrap: wrap; gap: 6px; }
+    .st-map-city-btn { background: var(--bg); border: 1px solid var(--border); border-radius: 999px; padding: 4px 10px; font-size: 0.8rem; cursor: pointer; }
+    .st-map-city-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .st-map-city-btn.is-active { background: var(--accent); border-color: var(--accent); color: #ffffff; font-weight: 600; }
+    .st-map-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+    .st-map-head h3 { margin: 0; font-family: var(--font-display, inherit); font-size: 1.05rem; }
+    .st-map-region { font-size: 0.78rem; color: var(--text-muted); }
+    .st-map-games { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 6px 12px; max-height: 290px; overflow-y: auto; padding-right: 4px; }
+    .st-map-game { display: flex; flex-direction: column; padding: 6px 8px; border: 1px solid var(--border); border-radius: 6px; background: var(--bg); font-size: 0.82rem; }
+    .st-map-game a { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .st-map-game span { font-size: 0.75rem; color: var(--text-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    @media (max-width: 720px) { .st-map-wrap { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
@@ -62,9 +84,12 @@
     <header class="dir-header">
       <div class="dir-title-row">
         <h1>Índice de /jogos-cearenses/estatisticas/</h1>
-        <nav class="dir-actions" aria-label="Ações">
-          <a href="./index.html" class="link-btn link-btn-accent">[← voltar ao diretório]</a>
-          <a href="./timeline.html" class="link-btn">[timeline]</a>
+        <nav class="dir-actions" aria-label="Ações da página">
+          <a href="./index.html" class="link-btn">Diretório</a>
+          <a href="./timeline.html" class="link-btn">Timeline</a>
+          <a href="./estatisticas.html" class="link-btn is-current" aria-current="page">Estatísticas</a>
+          <a href="./index.html#sobre" class="link-btn">Sobre</a>
+          <a href="./index.html#enviar" class="btn-header-cta">+ Enviar jogo</a>
         </nav>
       </div>
       <p class="dir-subtitle">Números abertos da cena de jogos do Ceará, gerados automaticamente a partir do acervo. Clique em qualquer barra para ver os jogos.</p>
@@ -76,6 +101,16 @@
     <section class="st-kpis" id="st-kpis"></section>
 
     <section class="st-grid">
+      <div class="st-card st-wide">
+        <h2>Mapa de jogos no Ceará</h2>
+        <p class="st-note">Distribuição geográfica por cidade e região. Clique em uma cidade no mapa ou nos botões para ver os jogos.</p>
+        <div class="st-map-wrap">
+          <div id="ch-mapa" class="st-map-svg"></div>
+          <div id="ch-mapa-info" class="st-map-info">
+            <p class="st-empty">Carregando mapa...</p>
+          </div>
+        </div>
+      </div>
       <div class="st-card st-wide">
         <h2>Produção por ano</h2>
         <p class="st-note">Quantidade de jogos por ano de lançamento.</p>
@@ -132,6 +167,6 @@
       <p>Dados abertos: <a href="./data/jogos.json">data/jogos.json</a></p>
     </footer>
   </div>
-  <script src="./estatisticas.js?v=2"></script>
+  <script src="./estatisticas.js?v=3"></script>
 </body>
 </html>

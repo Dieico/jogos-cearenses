@@ -75,102 +75,106 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@400;600&family=Space+Grotesk:wght@600;700&family=Syne:wght@600;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="./styles.css?v=3" />
+  <link rel="stylesheet" href="./styles.css?v=6" />
 </head>
 <body>
   <a class="skip-link" href="#catalogo">Ir para o índice</a>
 
   <div class="page-wrap">
     <header class="dir-header" id="topo">
-      <p class="wip-banner" role="status">
-        <strong>[AVISO]</strong> Site em construção — catálogo em andamento.
-      </p>
+      <div id="admin-toolbar" class="admin-toolbar" hidden>
+        <span class="admin-toolbar-label">Admin local:</span>
+        <button
+          type="button"
+          id="open-editor-btn"
+          class="link-btn"
+          aria-expanded="false"
+          aria-controls="visual-editor"
+          hidden
+        >[personalizar]</button>
+        <button
+          type="button"
+          id="edit-mode-btn"
+          class="link-btn"
+          hidden
+        >[modo edição: OFF]</button>
+        <button
+          type="button"
+          id="admin-add-btn"
+          class="link-btn link-btn-accent"
+          hidden
+        >[+ adicionar jogo]</button>
+        <a
+          id="admin-panel-link"
+          href="/admin"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-btn"
+          hidden
+        >[admin / importar]</a>
+        <button
+          type="button"
+          id="publish-git-btn"
+          class="link-btn"
+          hidden
+        >[publicar no GitHub]</button>
+      </div>
 
       <div class="dir-title-row">
         <h1 id="hero-title">Índice de /jogos-cearenses/</h1>
         <nav class="dir-actions" aria-label="Ações da página">
-          <button
-            type="button"
-            id="open-editor-btn"
-            class="link-btn"
-            aria-expanded="false"
-            aria-controls="visual-editor"
-            hidden
-          >[personalizar]</button>
-          <button
-            type="button"
-            id="edit-mode-btn"
-            class="link-btn"
-            hidden
-          >[modo edição: OFF]</button>
-          <button
-            type="button"
-            id="admin-add-btn"
-            class="link-btn link-btn-accent"
-            hidden
-          >[+ adicionar jogo]</button>
+          <a href="./timeline.html" class="link-btn">Timeline</a>
+          <a href="./estatisticas.html" class="link-btn">Estatísticas</a>
+          <button type="button" id="open-about-btn" class="link-btn">Sobre</button>
           <a
-            id="admin-panel-link"
-            href="/admin"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="link-btn"
-            hidden
-          >[admin / importar]</a>
-          <button
-            type="button"
-            id="publish-git-btn"
-            class="link-btn"
-            hidden
-          >[publicar no GitHub]</button>
-          <button
-            type="button"
-            id="open-about-btn"
-            class="link-btn"
-          >[sobre]</button>
-          <button
-            type="button"
-            id="random-game-btn"
-            class="link-btn"
-          >[jogo aleatório]</button>
-          <a
-            href="./timeline.html"
-            class="link-btn"
-          >[timeline]</a>
-          <a href="./estatisticas.html" class="link-btn">[estatísticas]</a>
+            id="email-submit-link"
+            class="btn-header-cta"
+            href="mailto:contato@jogoscearenses.com.br?subject=Jogos%20Cearenses"
+          >+ Enviar jogo</a>
+        </nav>
+      </div>
+
+      <p class="dir-subtitle">
+        <span id="hero-subtitle">Acervo independente e aberto de jogos digitais feitos no Ceará.</span>
+      </p>
+
+      <div class="dir-meta-row">
+        <p class="dir-stats" aria-label="Resumo do diretório">
+          <span class="stat-chip"><strong id="stat-jogos">0</strong> jogos</span>
+          <span class="stat-chip"><strong id="stat-estudios">0</strong> desenvolvedores</span>
+          <span class="stat-chip"><strong id="stat-cidades">0</strong> cidades</span>
+          <span id="top-updated-sep" aria-hidden="true" hidden>·</span>
+          <span id="top-last-updated" hidden></span>
+        </p>
+
+        <div class="dir-utilities" aria-label="Utilitários do acervo">
           <button
             type="button"
             id="download-json-btn"
             class="link-btn"
           >[baixar dados (.json)]</button>
-        </nav>
+        </div>
       </div>
-
-      <p class="dir-subtitle">
-        <span id="hero-subtitle">Acervo independente e manual de jogos feitos no Ceará.</span>
-      </p>
-
-      <p class="dir-contact">
-        Faltou algum jogo ou encontrou algum erro? Nos mande uma mensagem:
-        <a
-          id="email-submit-link"
-          class="link-btn link-btn-accent"
-          href="mailto:contato@jogoscearenses.com.br?subject=Jogos%20Cearenses"
-        >[enviar jogo / contato]</a>
-      </p>
-
-      <p class="dir-stats" aria-label="Resumo do diretório">
-        <span><strong id="stat-jogos">0</strong> jogos</span>
-        <span aria-hidden="true">|</span>
-        <span><strong id="stat-estudios">0</strong> desenvolvedores</span>
-        <span aria-hidden="true">|</span>
-        <span><strong id="stat-cidades">0</strong> cidades</span>
-        <span id="top-updated-sep" aria-hidden="true" hidden>|</span>
-        <span id="top-last-updated" hidden></span>
-      </p>
     </header>
 
     <hr class="dir-hr" />
+
+    <section id="featured-random" class="featured-random" aria-label="Jogo em destaque aleatório" hidden>
+      <div id="featured-cover" class="featured-cover"></div>
+      <div class="featured-info">
+        <div class="featured-top">
+          <span class="featured-eyebrow">Destaque aleatório</span>
+          <div class="featured-actions">
+            <button type="button" id="random-game-btn" class="link-btn link-btn-accent">[outro jogo aleatório]</button>
+          </div>
+        </div>
+        <h2 id="featured-title" class="featured-title"></h2>
+        <p id="featured-meta" class="featured-meta"></p>
+        <p id="featured-synopsis" class="featured-synopsis"></p>
+        <div id="featured-kv" class="featured-kv"></div>
+        <div id="featured-links" class="featured-links"></div>
+      </div>
+    </section>
 
     <main id="catalogo">
       <div class="search-bar">
@@ -643,13 +647,43 @@
       <div class="about-body">
         <p>
           O <strong>Jogos Cearenses</strong> é um diretório independente e aberto dedicado a registrar
-          jogos feitos por desenvolvedores e estúdios do Ceará — incluindo jogos comerciais, projetos
+          jogos digitais feitos por desenvolvedores e estúdios do Ceará — incluindo jogos comerciais, projetos
           de faculdade, game jams, demos e marcos históricos.
         </p>
         <p>
           A ideia é manter um índice leve, consultável e vivo da produção cearense de jogos, sem
           barreiras comerciais ou burocracia.
         </p>
+
+        <hr class="dir-hr" />
+
+        <section class="download-section">
+          <h3 class="download-section-title">O que entra no acervo (definição de jogo cearense)</h3>
+          <p>
+            Seguindo os critérios territoriais adotados nos editais recentes do estado (Lei Paulo Gustavo — Secult CE / Secultfor e PNAB), entra no catálogo qualquer jogo digital (comercial, indie, gratuito, demo, protótipo funcional, TCC ou de Game Jam) que atenda a pelo menos um critério:
+          </p>
+          <ul>
+            <li>Desenvolvido por estúdio ou coletivo sediado no Ceará;</li>
+            <li>Criado ou dirigido por pessoa(s) nascida(s) ou residente(s) no Ceará durante a produção;</li>
+            <li>Produzido em iniciativas, instituições de ensino, Game Jams ou editais do Ceará.</li>
+          </ul>
+          <p>
+            Qualquer temática é aceita, e coproduções entram quando há participação central cearense nos créditos.
+          </p>
+        </section>
+
+        <hr class="dir-hr" />
+
+        <section class="download-section">
+          <h3 class="download-section-title">Como citar este acervo (ABNT)</h3>
+          <div class="contact-email-box">
+            <code id="abnt-citation-text">JOGOS CEARENSES. Diretório aberto de jogos digitais feitos no Ceará. Disponível em: &lt;https://jogoscearenses.com.br&gt;. Acesso em: [data].</code>
+            <button type="button" id="copy-citation-btn" class="btn-outline">[copiar citação]</button>
+          </div>
+        </section>
+
+        <hr class="dir-hr" />
+
         <p>
           Faltou algum jogo, estúdio ou encontrou alguma informação errada? Mande um e-mail para
           <a href="mailto:contato@jogoscearenses.com.br?subject=Jogos%20Cearenses">contato@jogoscearenses.com.br</a>
@@ -947,6 +981,6 @@
     </div>
   </aside>
 
-  <script src="./app.js?v=3" defer></script>
+  <script src="./app.js?v=6" defer></script>
 </body>
 </html>

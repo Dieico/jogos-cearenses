@@ -119,6 +119,208 @@
     }
   }
 
+  const CE_OUTLINE_PATH =
+    "M102.3,20.7L96.0,20.0L85.9,23.2L73.2,23.4L47.6,27.3L34.9,26.3L31.1,28.9L34.9,32.6L35.7,38.8L31.1,48.3L24.2,61.1L31.0,63.8L32.6,71.8L27.8,77.0L30.2,86.2L37.3,88.4L36.9,102.2L38.1,107.6L41.6,111.3L44.8,119.1L47.9,123.5L47.8,123.6L46.3,134.3L44.1,137.6L42.0,145.1L37.3,153.1L42.1,160.0L37.8,170.9L36.6,175.4L46.2,186.9L49.3,192.0L60.6,198.1L60.0,218.1L60.5,222.2L62.2,233.4L62.0,242.7L64.7,258.3L62.3,263.8L65.9,268.3L66.3,277.2L71.8,286.0L71.0,298.0L75.0,305.5L76.9,311.2L94.4,315.4L102.4,320.7L98.3,330.7L95.7,341.4L92.2,351.4L90.9,359.5L97.7,363.1L104.3,360.3L112.0,359.4L118.3,363.5L137.3,361.0L138.3,361.1L149.5,360.1L160.1,367.8L164.1,371.9L170.5,370.9L171.5,378.5L175.6,381.2L177.3,382.1L185.0,385.5L194.0,389.5L197.3,393.5L198.0,400.0L203.6,396.6L207.5,399.1L207.8,399.0L212.8,391.9L226.1,382.7L226.3,382.3L228.7,379.0L238.7,360.7L238.3,354.5L233.4,352.1L231.6,349.3L229.7,339.1L229.4,339.0L222.6,335.1L222.5,328.8L229.5,324.0L233.9,319.2L231.0,317.3L229.5,313.4L231.2,307.5L234.4,300.1L234.1,300.4L239.5,292.0L237.7,287.1L237.1,282.4L240.9,277.1L244.9,269.5L249.5,264.6L254.4,266.2L259.3,265.3L260.9,261.1L267.6,255.7L267.9,254.7L275.4,241.9L273.6,235.7L277.7,232.0L287.2,222.8L293.8,209.0L295.8,207.5L295.9,203.2L295.7,201.6L304.0,189.1L306.8,179.6L319.7,176.6L321.3,176.2L328.0,174.5L335.8,172.5L330.3,162.6L314.2,158.4L309.5,156.4L297.1,142.0L291.4,138.7L268.8,117.6L263.1,110.5L249.8,96.7L245.1,88.0L235.8,87.1L231.0,86.1L219.4,76.0L210.1,69.8L200.1,65.4L192.6,59.3L185.7,51.3L176.6,48.6L163.8,40.7L151.0,34.5L134.4,24.7L116.2,20.6L102.3,20.7Z";
+
+  const CE_CITIES = {
+    fortaleza: [-3.7172, -38.5434, "Grande Fortaleza"],
+    caucaia: [-3.7361, -38.6531, "Grande Fortaleza"],
+    maracanau: [-3.8767, -38.6253, "Grande Fortaleza"],
+    eusebio: [-3.8903, -38.4508, "Grande Fortaleza"],
+    aquiraz: [-3.9014, -38.3911, "Grande Fortaleza"],
+    maranguape: [-3.8908, -38.6856, "Grande Fortaleza"],
+    pacatuba: [-3.9817, -38.6203, "Grande Fortaleza"],
+    pacajus: [-4.1725, -38.4606, "Grande Fortaleza"],
+    horizonte: [-4.0997, -38.4956, "Grande Fortaleza"],
+    "sao goncalo do amarante": [-3.6056, -38.9694, "Grande Fortaleza"],
+    itapipoca: [-3.4944, -39.5786, "Litoral Oeste / Vale do Curu"],
+    acarau: [-2.8856, -40.1200, "Litoral Norte"],
+    camocim: [-2.9022, -40.8411, "Litoral Norte"],
+    sobral: [-3.6861, -40.3497, "Sertão de Sobral"],
+    tiangua: [-3.7322, -40.9919, "Serra da Ibiapaba"],
+    ubajara: [-3.8544, -40.9211, "Serra da Ibiapaba"],
+    caninde: [-4.3589, -39.3117, "Sertão de Canindé"],
+    baturite: [-4.3289, -38.8847, "Maciço de Baturité"],
+    redencao: [-4.2256, -38.7306, "Maciço de Baturité"],
+    aracati: [-4.5617, -37.7697, "Litoral Leste"],
+    jaguaruana: [-4.8339, -37.7811, "Vale do Jaguaribe"],
+    russas: [-4.9403, -37.9758, "Vale do Jaguaribe"],
+    "limoeiro do norte": [-5.1456, -38.0981, "Vale do Jaguaribe"],
+    "morada nova": [-5.1069, -38.3728, "Vale do Jaguaribe"],
+    quixada: [-4.9714, -39.0153, "Sertão Central"],
+    quixeramobim: [-5.1992, -39.2928, "Sertão Central"],
+    crateus: [-5.1783, -40.6775, "Sertão dos Crateús"],
+    taua: [-6.0031, -40.2928, "Sertão dos Inhamuns"],
+    iguatu: [-6.3594, -39.2986, "Centro-Sul"],
+    ico: [-6.4008, -38.8622, "Centro-Sul"],
+    "juazeiro do norte": [-7.2131, -39.3153, "Cariri"],
+    crato: [-7.2342, -39.4094, "Cariri"],
+    barbalha: [-7.3111, -39.3042, "Cariri"],
+    "brejo santo": [-7.4931, -38.9853, "Cariri"],
+  };
+
+  function projectCe(lat, lon) {
+    const minLon = -41.4144;
+    const maxLat = -2.8034;
+    const scale = 75.185;
+    const offX = 24.23;
+    const offY = 20.0;
+    const cosLat = 0.99568;
+    const x = offX + (lon - minLon) * cosLat * scale;
+    const y = offY + (maxLat - lat) * scale;
+    return [Number(x.toFixed(1)), Number(y.toFixed(1))];
+  }
+
+  function renderCearaMap(jogos) {
+    const mapEl = document.getElementById("ch-mapa");
+    const infoEl = document.getElementById("ch-mapa-info");
+    if (!mapEl || !infoEl) return;
+
+    const groups = new Map();
+    for (const j of jogos) {
+      const label = String(j.cidade || "").trim() || "Não informada";
+      const key = normKey(label);
+      if (!groups.has(key)) groups.set(key, { key, label, jogos: [] });
+      groups.get(key).jogos.push(j);
+    }
+
+    const sortedCities = [...groups.values()].sort(
+      (a, b) => b.jogos.length - a.jogos.length || a.label.localeCompare(b.label, "pt-BR")
+    );
+
+    if (!sortedCities.length) {
+      infoEl.innerHTML = `<p class="st-empty">Sem dados de cidades ainda.</p>`;
+      return;
+    }
+
+    const svgNS = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(svgNS, "svg");
+    svg.setAttribute("viewBox", "0 0 360 420");
+    svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", "Mapa interativo de jogos digitais por cidade no Ceará");
+
+    const outline = document.createElementNS(svgNS, "path");
+    outline.setAttribute("d", CE_OUTLINE_PATH);
+    outline.setAttribute("class", "ce-outline");
+    svg.appendChild(outline);
+
+    const pinMap = new Map();
+    const btnMap = new Map();
+
+    const citiesBar = document.createElement("div");
+    citiesBar.className = "st-map-cities";
+
+    const detailBox = document.createElement("div");
+
+    const selectCity = (cityObj) => {
+      pinMap.forEach((g, k) => g.classList.toggle("is-active", k === cityObj.key));
+      btnMap.forEach((b, k) => b.classList.toggle("is-active", k === cityObj.key));
+
+      const coords = CE_CITIES[cityObj.key];
+      const regionText = coords ? coords[2] : "Ceará";
+
+      detailBox.innerHTML = "";
+      const head = document.createElement("div");
+      head.className = "st-map-head";
+      const h3 = document.createElement("h3");
+      h3.textContent = `${cityObj.label} — ${cityObj.jogos.length} jogo(s)`;
+      const reg = document.createElement("span");
+      reg.className = "st-map-region";
+      reg.textContent = regionText;
+      const dirLink = document.createElement("a");
+      dirLink.href = link("cidade", cityObj.label);
+      dirLink.textContent = "[ver no diretório →]";
+      dirLink.style.fontSize = "0.8rem";
+      head.append(h3, reg, dirLink);
+
+      const list = document.createElement("div");
+      list.className = "st-map-games";
+      const sortedGames = cityObj.jogos
+        .slice()
+        .sort((a, b) => (Number(b.ano) || 0) - (Number(a.ano) || 0) || String(a.titulo || "").localeCompare(String(b.titulo || ""), "pt-BR"));
+
+      for (const jogo of sortedGames) {
+        const card = document.createElement("div");
+        card.className = "st-map-game";
+        const a = document.createElement("a");
+        a.href = `./index.html?jogo=${encodeURIComponent(jogo.id || "")}`;
+        a.textContent = jogo.titulo || "Sem título";
+        a.title = jogo.titulo || "";
+        const sub = document.createElement("span");
+        const pub = jogo.data_lancamento || jogo.ano || "";
+        sub.textContent = [jogo.estudio, pub].filter(Boolean).join(" · ");
+        sub.title = sub.textContent;
+        card.append(a, sub);
+        list.appendChild(card);
+      }
+
+      detailBox.append(head, list);
+    };
+
+    for (const cityObj of sortedCities) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "st-map-city-btn";
+      btn.textContent = `${cityObj.label} (${cityObj.jogos.length})`;
+      btn.addEventListener("click", () => selectCity(cityObj));
+      btnMap.set(cityObj.key, btn);
+      citiesBar.appendChild(btn);
+
+      const coords = CE_CITIES[cityObj.key];
+      if (!coords) continue;
+
+      const [cx, cy] = projectCe(coords[0], coords[1]);
+      const r = Math.min(22, Math.max(7, Math.round(6 + Math.sqrt(cityObj.jogos.length) * 1.5)));
+
+      const g = document.createElementNS(svgNS, "g");
+      g.setAttribute("class", "ce-pin-group");
+      g.setAttribute("tabindex", "0");
+      g.setAttribute("role", "button");
+      g.setAttribute("aria-label", `${cityObj.label}: ${cityObj.jogos.length} jogo(s)`);
+
+      const title = document.createElementNS(svgNS, "title");
+      title.textContent = `${cityObj.label} (${coords[2]}): ${cityObj.jogos.length} jogo(s)`;
+
+      const circle = document.createElementNS(svgNS, "circle");
+      circle.setAttribute("cx", cx);
+      circle.setAttribute("cy", cy);
+      circle.setAttribute("r", r);
+      circle.setAttribute("class", "ce-pin");
+
+      const countTxt = document.createElementNS(svgNS, "text");
+      countTxt.setAttribute("x", cx);
+      countTxt.setAttribute("y", cy);
+      countTxt.setAttribute("class", "ce-pin-count");
+      countTxt.textContent = String(cityObj.jogos.length);
+
+      const labelTxt = document.createElementNS(svgNS, "text");
+      labelTxt.setAttribute("x", cx);
+      labelTxt.setAttribute("y", cy + r + 11);
+      labelTxt.setAttribute("text-anchor", cx > 260 ? "end" : cx < 100 ? "start" : "middle");
+      labelTxt.setAttribute("class", "ce-pin-label");
+      labelTxt.textContent = cityObj.label;
+
+      g.append(title, circle, countTxt, labelTxt);
+      g.addEventListener("click", () => selectCity(cityObj));
+      g.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          selectCity(cityObj);
+        }
+      });
+
+      pinMap.set(cityObj.key, g);
+      svg.appendChild(g);
+    }
+
+    mapEl.innerHTML = "";
+    mapEl.appendChild(svg);
+
+    infoEl.innerHTML = "";
+    infoEl.append(citiesBar, detailBox);
+    selectCity(sortedCities[0]);
+  }
+
   function kpi(container, value, label) {
     const d = document.createElement("div");
     d.className = "st-kpi";
@@ -151,6 +353,7 @@
       kpi(kpis, anos.length ? `${anos[0][0]}–${anos[anos.length - 1][0]}` : "—", "período coberto");
       kpi(kpis, comLoja, "com link público");
 
+      renderCearaMap(jogos);
       renderCols(document.getElementById("ch-anos"), anos);
       renderBars(document.getElementById("ch-contexto"), count(jogos, (j) => [j.contexto || "Não informado"]), "contexto", 10);
       renderBars(

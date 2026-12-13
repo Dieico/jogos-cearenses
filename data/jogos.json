@@ -861,8 +861,7 @@
         "Indie"
       ],
       "plataformas": [
-        "PC",
-        "Web"
+        "PC"
       ],
       "sinopse": "",
       "capa": "https://img.itch.zone/aW1nLzEzMDc0MzA0LnBuZw==/original/YFTUOD.png",
@@ -1518,29 +1517,6 @@
       "contexto": ""
     },
     {
-      "id": "gatos-de-rua",
-      "titulo": "Gatos de Rua",
-      "estudio": "Rebuild Studio",
-      "cidade": "Itapipoca",
-      "ano": 2025,
-      "status": "Lançado",
-      "generos": [
-        "Indie"
-      ],
-      "plataformas": [
-        "PC",
-        "Web"
-      ],
-      "sinopse": "",
-      "capa": "https://img.itch.zone/aW1nLzI2ODQyOTE4LnBuZw==/original/BBhjRl.png",
-      "cor_destaque": "#7AB8FF",
-      "links": {
-        "itch": "https://rebuild-studio.itch.io/gatos-de-rua"
-      },
-      "data_lancamento": "27 out. 2025",
-      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
-    },
-    {
       "id": "qg-queer-the-game",
       "titulo": "QG Queer The Game",
       "estudio": "Rebuild Studio",
@@ -1562,28 +1538,6 @@
       },
       "data_lancamento": "1 jul. 2026",
       "contexto": "Política Nacional Aldir Blanc de Fomento à Cultura 2024"
-    },
-    {
-      "id": "sertania",
-      "titulo": "Sertania",
-      "estudio": "Rebuild Studio",
-      "cidade": "Itapipoca",
-      "ano": 2025,
-      "status": "Lançado",
-      "generos": [
-        "Indie"
-      ],
-      "plataformas": [
-        "PC"
-      ],
-      "sinopse": "",
-      "capa": "https://img.itch.zone/aW1nLzI2ODQzNDA5LmpwZw==/original/eMU2GA.jpg",
-      "cor_destaque": "#7AB8FF",
-      "links": {
-        "itch": "https://rebuild-studio.itch.io/sertania"
-      },
-      "data_lancamento": "27 out. 2025",
-      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
     },
     {
       "id": "astercys-holandajam-winner",
@@ -1885,29 +1839,6 @@
       "contexto": ""
     },
     {
-      "id": "roads-of-yby",
-      "titulo": "Roads of Yby",
-      "estudio": "Redtwig",
-      "cidade": "Fortaleza",
-      "ano": 2025,
-      "data_lancamento": "22 jun. 2025",
-      "status": "Lançado",
-      "generos": [
-        "Indie"
-      ],
-      "plataformas": [
-        "PC",
-        "Web"
-      ],
-      "sinopse": "",
-      "capa": "https://img.itch.zone/aW1nLzIxOTY0MzQ3LnBuZw==/original/DooqAw.png",
-      "cor_destaque": "#7AB8FF",
-      "links": {
-        "itch": "https://redtwig.itch.io/roads-of-yby"
-      },
-      "contexto": "Lei Paulo Gustavo (SECULTFOR)"
-    },
-    {
       "id": "the-deep-horde",
       "titulo": "The Deep Horde",
       "estudio": "Frozen Brain Games",
@@ -1954,29 +1885,6 @@
         "site": "https://roadout.dangenentertainment.com"
       },
       "contexto": ""
-    },
-    {
-      "id": "fortalstep-prototype",
-      "titulo": "FortalStep (Prototype)",
-      "estudio": "Rebuild Studio",
-      "cidade": "Itapipoca",
-      "ano": 2023,
-      "data_lancamento": "25 dez. 2023",
-      "status": "Lançado",
-      "generos": [
-        "Indie"
-      ],
-      "plataformas": [
-        "PC",
-        "Web"
-      ],
-      "sinopse": "FortalStep é um jogo de ritmo e temos o prazer de apresentar sua primeira versão jogável! 🎉 Esta é uma etapa importante do nosso desenvolvimento e sabemos que ainda há ajustes e melhorias a serem feitos. Agradecemos muito por jogar e contamos com o seu feedback para continuarmos aprimorando a experiência. ❤️",
-      "capa": "https://img.itch.zone/aW1nLzI3MzQ1MjA5LmpwZWc=/original/SCHdPh.jpeg",
-      "cor_destaque": "#7AB8FF",
-      "links": {
-        "itch": "https://pedro-gustavo-pgzim.itch.io/fortalstep"
-      },
-      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
     },
     {
       "id": "versos-e-feiticos",
@@ -2516,7 +2424,7 @@
       "engine": "Godot",
       "distribuicao": "Gratuito",
       "tematica": "",
-      "idiomas": "['EN', 'BR']",
+      "idiomas": "EN, BR",
       "uso_ia": "Usa IA",
       "generos": [
         "Indie"
@@ -2544,7 +2452,7 @@
       "engine": "Unity",
       "distribuicao": "Gratuito",
       "tematica": "",
-      "idiomas": "['EN']",
+      "idiomas": "EN",
       "uso_ia": "NoIA",
       "generos": [
         "Casual",
@@ -2708,6 +2616,117 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "steam": "https://store.steampowered.com/app/1746700/"
+      }
+    },
+    {
+      "id": "roads-of-yby",
+      "titulo": "Roads of Yby",
+      "estudio": "Redtwig",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "data_lancamento": "22 jun. 2025",
+      "status": "Lançado",
+      "contexto": "Lei Paulo Gustavo (SECULTFOR)",
+      "engine": "",
+      "distribuicao": "",
+      "tematica": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "Yby foi descoberto recentemente pelos Reinos do Velho Mundo. Suas riquezas e mistérios atraem aventureiros e ambiciosos, criando uma corrida para explorar, colonizar e mapear as principais rotas de especiarias, artefatos e preciosidades.",
+      "capa": "https://img.itch.zone/aW1nLzIxOTY0MzQ3LnBuZw==/original/DooqAw.png",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://redtwig.itch.io/roads-of-yby"
+      }
+    },
+    {
+      "id": "fortalstep-prototype",
+      "titulo": "FortalStep (Prototype)",
+      "estudio": "Rebuild Studio",
+      "cidade": "Itapipoca",
+      "ano": 2023,
+      "data_lancamento": "25 dez. 2023",
+      "status": "Lançado",
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
+      "engine": "",
+      "distribuicao": "",
+      "tematica": "",
+      "idiomas": "",
+      "uso_ia": "NoIA",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "FortalStep é um jogo de ritmo e temos o prazer de apresentar sua primeira versão jogável! 🎉 Esta é uma etapa importante do nosso desenvolvimento e sabemos que ainda há ajustes e melhorias a serem feitos. Agradecemos muito por jogar e contamos com o seu feedback para continuarmos aprimorando a experiência. ❤️",
+      "capa": "https://img.itch.zone/aW1nLzI3MzQ1MjA5LmpwZWc=/original/SCHdPh.jpeg",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://pedro-gustavo-pgzim.itch.io/fortalstep"
+      }
+    },
+    {
+      "id": "sertania",
+      "titulo": "Sertania",
+      "estudio": "Rebuild Studio",
+      "cidade": "Itapipoca",
+      "ano": 2025,
+      "data_lancamento": "27 out. 2025",
+      "status": "Lançado",
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
+      "engine": "",
+      "distribuicao": "",
+      "tematica": "",
+      "idiomas": "",
+      "uso_ia": "NoIA",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzI2ODQzNDA5LmpwZw==/original/eMU2GA.jpg",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://rebuild-studio.itch.io/sertania"
+      }
+    },
+    {
+      "id": "gatos-de-rua",
+      "titulo": "Gatos de Rua",
+      "estudio": "Rebuild Studio",
+      "cidade": "Itapipoca",
+      "ano": 2025,
+      "data_lancamento": "27 out. 2025",
+      "status": "Lançado",
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
+      "engine": "",
+      "distribuicao": "",
+      "tematica": "",
+      "idiomas": "",
+      "uso_ia": "NoIA",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzI2ODQyOTE4LnBuZw==/original/BBhjRl.png",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://rebuild-studio.itch.io/gatos-de-rua"
       }
     }
   ]

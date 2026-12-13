@@ -533,6 +533,20 @@ class AdminHandler(BaseHTTPRequestHandler):
                         res = [x.strip() for x in str(val or "").split(",") if x.strip()]
                     return res or default
 
+                def clean_csv(val):
+                    if isinstance(val, list):
+                        return ", ".join(str(x).strip() for x in val if str(x).strip())
+                    s = str(val or "").strip()
+                    if s.startswith("[") and s.endswith("]"):
+                        try:
+                            import ast
+                            parsed = ast.literal_eval(s)
+                            if isinstance(parsed, list):
+                                return ", ".join(str(x).strip() for x in parsed if str(x).strip())
+                        except Exception:
+                            pass
+                    return s
+
                 novo = {
                     "id": original_id or slugify(titulo),
                     "titulo": titulo,
@@ -545,7 +559,7 @@ class AdminHandler(BaseHTTPRequestHandler):
                     "engine": str(body.get("engine") or "").strip(),
                     "distribuicao": str(body.get("distribuicao") or "").strip(),
                     "tematica": str(body.get("tematica") or "").strip(),
-                    "idiomas": str(body.get("idiomas") or "").strip(),
+                    "idiomas": clean_csv(body.get("idiomas")),
                     "uso_ia": str(body.get("uso_ia") or "").strip(),
                     "generos": to_list(body.get("generos"), ["Indie"]),
                     "plataformas": to_list(body.get("plataformas"), ["PC"]),
