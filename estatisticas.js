@@ -218,55 +218,101 @@
 
     const detailBox = document.createElement("div");
 
+    const PIE_COLORS = ["#2c4a9e", "#0e5a7a", "#3b82f6", "#c26a00", "#15803d", "#6d28d9", "#be123c", "#475569"];
+    const totalJogosMap = sortedCities.reduce((s, c) => s + c.jogos.length, 0) || 1;
+
     const selectCity = (cityObj) => {
       pinMap.forEach((g, k) => g.classList.toggle("is-active", k === cityObj.key));
       btnMap.forEach((b, k) => b.classList.toggle("is-active", k === cityObj.key));
 
       const coords = CE_CITIES[cityObj.key];
       const regionText = coords ? coords[2] : "Ceará";
+      const pct = ((cityObj.jogos.length / totalJogosMap) * 100).toFixed(1).replace(".", ",");
 
       detailBox.innerHTML = "";
       const head = document.createElement("div");
       head.className = "st-map-head";
       const h3 = document.createElement("h3");
-      h3.textContent = `${cityObj.label} — ${cityObj.jogos.length} jogo(s)`;
+      h3.textContent = `${cityObj.label} — ${cityObj.jogos.length} jogo(s) (${pct}%)`;
       const reg = document.createElement("span");
       reg.className = "st-map-region";
       reg.textContent = regionText;
       const dirLink = document.createElement("a");
       dirLink.href = link("cidade", cityObj.label);
-      dirLink.textContent = "[ver no diretório →]";
+      dirLink.textContent = "[ver jogos no diretório →]";
       dirLink.style.fontSize = "0.8rem";
       head.append(h3, reg, dirLink);
 
-      const list = document.createElement("div");
-      list.className = "st-map-games";
-      const sortedGames = cityObj.jogos
-        .slice()
-        .sort((a, b) => (Number(b.ano) || 0) - (Number(a.ano) || 0) || String(a.titulo || "").localeCompare(String(b.titulo || ""), "pt-BR"));
+      // Gráfico de pizza por cidade
+      const pieWrap = document.createElement("div");
+      pieWrap.className = "ce-pie-wrap";
 
-      for (const jogo of sortedGames) {
-        const card = document.createElement("div");
-        card.className = "st-map-game";
-        const a = document.createElement("a");
-        a.href = `./index.html?jogo=${encodeURIComponent(jogo.id || "")}`;
-        a.textContent = jogo.titulo || "Sem título";
-        a.title = jogo.titulo || "";
-        a.addEventListener("click", (e) => {
-          if (typeof window.openGameDetailModal === "function") {
-            e.preventDefault();
-            window.openGameDetailModal(jogo);
-          }
-        });
-        const sub = document.createElement("span");
-        const pub = jogo.data_lancamento || jogo.ano || "";
-        sub.textContent = [jogo.estudio, pub].filter(Boolean).join(" · ");
-        sub.title = sub.textContent;
-        card.append(a, sub);
-        list.appendChild(card);
-      }
+      const pieSvg = document.createElementNS(svgNS, "svg");
+      pieSvg.setAttribute("viewBox", "0 0 100 100");
+      pieSvg.setAttribute("class", "ce-pie-svg");
+      pieSvg.setAttribute("role", "img");
+      pieSvg.setAttribute("aria-label", "Gráfico em pizza de jogos por cidade");
 
-      detailBox.append(head, list);
+      const legend = document.createElement("div");
+      legend.className = "ce-pie-legend";
+
+      let startAngle = -Math.PI / 2;
+      sortedCities.forEach((c, idx) => {
+        const frac = c.jogos.length / totalJogosMap;
+        const angle = frac * Math.PI * 2;
+        const endAngle = startAngle + angle;
+        const color = PIE_COLORS[idx % PIE_COLORS.length];
+
+        if (sortedCities.length === 1 || frac >= 0.999) {
+          const circ = document.createElementNS(svgNS, "circle");
+          circ.setAttribute("cx", "50");
+          circ.setAttribute("cy", "50");
+          circ.setAttribute("r", "44");
+          circ.setAttribute("fill", color);
+          circ.setAttribute("class", `ce-pie-slice${c.key === cityObj.key ? " is-active" : ""}`);
+          circ.addEventListener("click", () => selectCity(c));
+          pieSvg.appendChild(circ);
+        } else {
+          const x1 = 50 + 44 * Math.cos(startAngle);
+          const y1 = 50 + 44 * Math.sin(startAngle);
+          const x2 = 50 + 44 * Math.cos(endAngle);
+          const y2 = 50 + 44 * Math.sin(endAngle);
+          const largeArc = angle > Math.PI ? 1 : 0;
+          const path = document.createElementNS(svgNS, "path");
+          path.setAttribute("d", `M50,50 L${x1.toFixed(2)},${y1.toFixed(2)} A44,44 0 ${largeArc},1 ${x2.toFixed(2)},${y2.toFixed(2)} Z`);
+          path.setAttribute("fill", color);
+          path.setAttribute("class", `ce-pie-slice${c.key === cityObj.key ? " is-active" : ""}`);
+          const t = document.createElementNS(svgNS, "title");
+          t.textContent = `${c.label}: ${c.jogos.length} jogo(s) (${(frac * 100).toFixed(1)}%)`;
+          path.appendChild(t);
+          path.addEventListener("click", () => selectCity(c));
+          pieSvg.appendChild(path);
+        }
+        startAngle = endAngle;
+
+        const item = document.createElement("div");
+        item.className = `ce-pie-item${c.key === cityObj.key ? " is-active" : ""}`;
+        item.addEventListener("click", () => selectCity(c));
+
+        const left = document.createElement("span");
+        left.className = "ce-pie-left";
+        const sw = document.createElement("span");
+        sw.className = "ce-pie-swatch";
+        sw.style.background = color;
+        const nm = document.createElement("span");
+        nm.textContent = c.label;
+        left.append(sw, nm);
+
+        const val = document.createElement("span");
+        val.className = "ce-pie-val";
+        val.textContent = `${c.jogos.length} (${(frac * 100).toFixed(1).replace(".", ",")}%)`;
+
+        item.append(left, val);
+        legend.appendChild(item);
+      });
+
+      pieWrap.append(pieSvg, legend);
+      detailBox.append(head, pieWrap);
     };
 
     for (const cityObj of sortedCities) {
@@ -329,7 +375,7 @@
     mapEl.appendChild(svg);
 
     infoEl.innerHTML = "";
-    infoEl.append(citiesBar, detailBox);
+    infoEl.append(detailBox);
     selectCity(sortedCities[0]);
   }
 

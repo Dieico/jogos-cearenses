@@ -92,6 +92,17 @@
     .st-map-game { display: flex; flex-direction: column; padding: 6px 8px; border: 1px solid var(--border); border-radius: 6px; background: var(--bg); font-size: 0.82rem; }
     .st-map-game a { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .st-map-game span { font-size: 0.75rem; color: var(--text-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .ce-pie-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 8px; }
+    .ce-pie-svg { width: 220px; height: 220px; flex-shrink: 0; transform: perspective(480px) rotateX(32deg); filter: drop-shadow(0 8px 0 rgba(16, 26, 43, 0.16)); }
+    .ce-pie-slice { cursor: pointer; transition: opacity 0.15s ease, transform 0.15s ease; transform-origin: center; }
+    .ce-pie-slice:hover, .ce-pie-slice.is-active { opacity: 0.92; stroke: #161616; stroke-width: 0.7; }
+    .ce-pie-legend { display: flex; flex-direction: column; gap: 6px; min-width: 180px; flex: 1; }
+    .ce-pie-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 0.82rem; padding: 4px 8px; border-radius: 6px; cursor: pointer; border: 1px solid transparent; }
+    .ce-pie-item:hover { background: var(--bg); }
+    .ce-pie-item.is-active { background: var(--bg); border-color: var(--accent); font-weight: 600; }
+    .ce-pie-left { display: inline-flex; align-items: center; gap: 7px; min-width: 0; }
+    .ce-pie-swatch { width: 11px; height: 11px; border-radius: 3px; flex-shrink: 0; }
+    .ce-pie-val { font-variant-numeric: tabular-nums; color: var(--text-muted); white-space: nowrap; }
     .st-ia-legend { display: flex; gap: 14px; font-size: 0.78rem; color: var(--text-muted); margin-bottom: 8px; }
     .st-ia-legend span { display: inline-flex; align-items: center; gap: 5px; }
     .st-ia-dot { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
@@ -301,7 +312,7 @@
   </div>
 
   <script src="./chart-utils.js?v=4" defer></script>
-  <script src="./estatisticas.js?v=6" defer></script>
+  <script src="./estatisticas.js?v=8" defer></script>
   <script src="./timeline.js?v=5" defer></script>
 </body>
 </html>

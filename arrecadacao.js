@@ -439,8 +439,16 @@
       const y = String(j.ano || "—");
       yearMap.set(y, (yearMap.get(y) || 0) + applyRevMode(Number(j.gross_revenue_usd) || 0));
     }
-    const yearEntries = [...yearMap.entries()].sort((a, b) => Number(a[0]) - Number(b[0]));
-    renderCols(document.getElementById("ar-ch-anos"), yearEntries);
+    const yearEntries = [...yearMap.entries()].sort((a, b) => Number(b[0]) - Number(a[0]));
+    renderBars(
+      document.getElementById("ar-ch-anos"),
+      yearEntries.map(([y, rev]) => ({
+        label: y,
+        value: convertMoney(rev),
+        title: `${y} — ${fmtMoney(rev)}`,
+      })),
+      fmtConverted
+    );
 
     const byCopies = jogos
       .slice()
@@ -503,20 +511,16 @@
       }
     }
     const totalTierRev = tiers.reduce((s, t) => s + t.rev, 0) || 1;
-    renderBars(
+    renderCols(
       document.getElementById("ar-ch-preco"),
-      tiers
-        .slice()
-        .sort((a, b) => b.rev - a.rev)
-        .map((t) => {
-          const share = Math.round((t.rev / totalTierRev) * 100);
-          return {
-            label: `${t.label} · ${t.count} jogos (${share}%)`,
-            value: convertMoney(t.rev),
-            title: `${t.label} — ${t.count} jogo(s) · ${fmtMoney(t.rev)} (${share}% do total)`,
-          };
-        }),
-      fmtConverted
+      tiers.map((t) => {
+        const share = Math.round((t.rev / totalTierRev) * 100);
+        const shortLabel = t.label
+          .replace("Até US$ 4.99", "Até $4.99")
+          .replace("US$ 5 – 9.99", "$5–$9.99")
+          .replace("US$ 10+", "$10+");
+        return [`${shortLabel} (${t.count} · ${share}%)`, convertMoney(t.rev)];
+      })
     );
 
     const tbody = document.getElementById("ar-tbody");
