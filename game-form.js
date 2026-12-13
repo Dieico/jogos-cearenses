@@ -456,7 +456,8 @@
           linksArea.value = linksArea.value.trim() ? `${linksArea.value.trim()}\n${url}` : url;
           syncFilled();
         }
-        const apiBase = window.JOGOS_IMPORT_API || "";
+        const isLocal = ["127.0.0.1", "localhost"].includes(window.location.hostname);
+        const apiBase = window.JOGOS_IMPORT_API || (isLocal ? "" : "https://jogos-import-proxy.diegolimd3.workers.dev");
         const endpoint = url.includes("steampowered.com")
           ? `${apiBase}/api/import-steam`
           : url.includes("itch.io")

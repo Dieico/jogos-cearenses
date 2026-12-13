@@ -4763,78 +4763,6 @@
       }
     },
     {
-      "id": "nostalgic-lane",
-      "titulo": "Nostalgic Lane",
-      "estudio": "Tim P",
-      "cidade": "Fortaleza",
-      "ano": 2023,
-      "status": "Lançado",
-      "generos": [
-        "Indie"
-      ],
-      "plataformas": [
-        "PC",
-        "Web"
-      ],
-      "sinopse": "",
-      "capa": "https://img.itch.zone/aW1nLzEyNjY0NjgwLnBuZw==/original/T24B2H.png",
-      "cor_destaque": "#7AB8FF",
-      "links": {
-        "itch": "https://tim-p.itch.io/nostalgic-lane"
-      },
-      "data_lancamento": "4 jul. 2023",
-      "contexto": "",
-      "taxonomia": {
-        "generos": [
-          "Indie"
-        ],
-        "subgeneros": [],
-        "mecanicas": [],
-        "estetica": [],
-        "engines": [],
-        "plataformas": [
-          "PC",
-          "Web"
-        ],
-        "distribuicao": [],
-        "origem": []
-      },
-      "metadados": {
-        "validacao_geral": "parcialmente_verificado",
-        "fontes": [
-          {
-            "url": "https://tim-p.itch.io/nostalgic-lane",
-            "tipo": "primaria",
-            "comprova": [
-              "existencia",
-              "pagina_oficial"
-            ],
-            "data_consulta": "2026-12-13",
-            "responsavel": "data-auditor",
-            "validacao": "parcialmente_verificado"
-          }
-        ],
-        "vinculo_territorial": {
-          "categorias": [
-            "producao_no_ceara",
-            "estudio_cearense"
-          ],
-          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Tim P\""
-        },
-        "cronologia": {
-          "inicio_desenvolvimento": null,
-          "primeira_apresentacao": null,
-          "lancamento_prototipo": null,
-          "lancamento_demo": null,
-          "acesso_antecipado": null,
-          "lancamento_comercial": "4 jul. 2023",
-          "encerramento": null,
-          "estimativa": false
-        },
-        "ultima_validacao": "2026-12-13"
-      }
-    },
-    {
       "id": "qg-queer-the-game",
       "titulo": "QG Queer The Game",
       "estudio": "Rebuild Studio",
@@ -8789,6 +8717,32 @@
       },
       "contexto": "",
       "autor_tipo": "Estúdio"
+    },
+    {
+      "id": "nostalgic-lane",
+      "titulo": "Nostalgic Lane",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "FallenSunArcade, Forcy, SaltyTakumi, Tyger2, MichelMiron, after hours with the moon",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "Windows"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzEyNjY0NjgwLnBuZw==/original/T24B2H.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://fallensunarcade.itch.io/nostalgic-lane"
+      },
+      "contexto": ""
     }
   ]
 }
