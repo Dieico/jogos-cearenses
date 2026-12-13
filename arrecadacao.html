@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arrecadação Steam — Jogos Digitais do Ceará | Jogos Cearenses</title>
+  <meta name="description" content="Estimativas públicas de arrecadação bruta, cópias vendidas e aprovação na Steam dos jogos digitais desenvolvidos no Ceará, com base nos dados do Gamalytic." />
+  <meta name="keywords" content="Arrecadação Jogos Digitais Ceará, Faturamento Steam Brasil, Estúdios de Games Cearenses, Gamalytic, Mercado de Games Ceará" />
+  <link rel="canonical" href="https://jogoscearenses.com.br/arrecadacao.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jogoscearenses.com.br/arrecadacao.html" />
+  <meta property="og:title" content="Arrecadação Steam — Jogos Digitais do Ceará | Jogos Cearenses" />
+  <meta property="og:description" content="Panorama de estimativas públicas de faturamento bruto e vendas na Steam para jogos cearenses (fonte: Gamalytic)." />
+  <meta property="og:image" content="https://jogoscearenses.com.br/assets/og-cover.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Arrecadação Steam — Jogos Digitais do Ceará | Jogos Cearenses" />
+  <meta name="twitter:description" content="Panorama de estimativas públicas de faturamento bruto e vendas na Steam para jogos cearenses (fonte: Gamalytic)." />
+  <meta name="twitter:image" content="https://jogoscearenses.com.br/assets/og-cover.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://jogoscearenses.com.br/arrecadacao.html",
+    "name": "Arrecadação Steam dos Jogos Digitais do Ceará",
+    "inLanguage": "pt-BR",
+    "isPartOf": { "@id": "https://jogoscearenses.com.br/#website" }
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' fill='%230e5a7a'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='monospace' font-size='18' font-weight='bold'%3ECE%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=7" />
+  <style>
+    body.theme-arrecadacao {
+      --bg: #eef4f9;
+      --surface: #ffffff;
+      --accent: #0e5a7a;
+      --accent-soft: #d9ebf5;
+      --border: #bfd4e2;
+      --text: #10212e;
+      --text-muted: #466175;
+    }
+    body.theme-arrecadacao .btn-header-cta {
+      background: var(--accent);
+    }
+    .ar-note-box {
+      margin-top: 14px;
+      padding: 12px 14px;
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius, 10px);
+      font-size: 0.84rem;
+      line-height: 1.5;
+      color: var(--text);
+    }
+    .ar-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin-top: 16px; }
+    .ar-kpi { border: 1px solid var(--border); border-radius: var(--radius, 10px); padding: 12px 14px; background: var(--surface); }
+    .ar-kpi strong { display: block; font-family: var(--font-display, inherit); font-size: 1.45rem; color: var(--accent); }
+    .ar-kpi span { display: block; font-size: 0.78rem; color: var(--text-muted); margin-top: 2px; }
+    .ar-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 16px; margin-top: 18px; }
+    .ar-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius, 10px); padding: 14px 16px; min-width: 0; }
+    .ar-card.ar-wide { grid-column: 1 / -1; }
+    .ar-card h2 { font-family: var(--font-display, inherit); font-size: 1rem; margin: 0 0 4px; }
+    .ar-card p.ar-sub { margin: 0 0 12px; font-size: 0.8rem; color: var(--text-muted); }
+    .ar-bars { display: flex; flex-direction: column; gap: 8px; }
+    .ar-row { display: grid; grid-template-columns: minmax(120px, 38%) 1fr 88px; align-items: center; gap: 10px; font-size: 0.82rem; }
+    .ar-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: inherit; }
+    .ar-label:hover { color: var(--accent); text-decoration: underline; }
+    .ar-track { position: relative; background: var(--accent-soft); border-radius: 4px; height: 15px; overflow: visible; }
+    .ar-fill { height: 100%; background: var(--accent); border-radius: 4px; width: 0; transition: width 0.5s ease; }
+    .ar-whisker { position: absolute; top: 50%; height: 2px; background: #10212e; transform: translateY(-50%); pointer-events: none; z-index: 2; }
+    .ar-whisker::before, .ar-whisker::after { content: ""; position: absolute; top: -4px; width: 2px; height: 10px; background: #10212e; }
+    .ar-whisker::before { left: 0; }
+    .ar-whisker::after { right: 0; }
+    .ar-val { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
+    .ar-cols { display: flex; align-items: flex-end; gap: 12px; height: 210px; padding-top: 22px; overflow-x: auto; }
+    .ar-col { flex: 1 0 54px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+    .ar-colbar { width: 62%; max-width: 56px; background: var(--accent); border-radius: 4px 4px 0 0; height: 0; transition: height 0.5s ease; }
+    .ar-colval { font-size: 0.75rem; font-weight: 600; margin-bottom: 4px; white-space: nowrap; }
+    .ar-collabel { font-size: 0.76rem; margin-top: 5px; color: var(--text-muted); }
+    .ar-table-wrap { overflow-x: auto; margin-top: 8px; }
+    .ar-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+    .ar-table th, .ar-table td { padding: 8px 10px; border-bottom: 1px solid var(--border); text-align: left; }
+    .ar-table th { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.03em; color: var(--text-muted); background: var(--bg); }
+    .ar-table td.num, .ar-table th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .ar-table tr:hover td { background: rgba(14, 90, 122, 0.04); }
+    .ar-badge-note { display: block; font-size: 0.74rem; color: var(--text-muted); margin-top: 2px; }
+    .ar-currency-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 14px; font-size: 0.84rem; }
+    .ar-currency-label { color: var(--text-muted); font-weight: 500; }
+    .ar-curr-btn { background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 4px 12px; font-size: 0.82rem; cursor: pointer; color: var(--text); }
+    .ar-curr-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .ar-curr-btn.is-active { background: var(--accent); border-color: var(--accent); color: #ffffff; font-weight: 600; }
+    .ar-rate-info { font-size: 0.78rem; color: var(--text-muted); margin-left: 4px; }
+    .ar-bar-sep { color: var(--border); margin: 0 4px; }
+    @media (max-width: 640px) {
+      .ar-grid { grid-template-columns: 1fr; }
+      .ar-row { grid-template-columns: minmax(90px, 40%) 1fr 72px; }
+    }
+  </style>
+</head>
+<body class="theme-arrecadacao">
+  <div class="page-wrap page-wrap-wide">
+    <header class="dir-header">
+      <div class="dir-title-row">
+        <h1>Índice de /jogos-cearenses/arrecadacao/</h1>
+        <nav class="dir-actions" aria-label="Ações da página">
+          <a href="./index.html" class="link-btn">Diretório</a>
+          <a href="./estatisticas.html" class="link-btn">Estatísticas</a>
+          <a href="./arrecadacao.html" class="link-btn is-current" aria-current="page">Arrecadação</a>
+          <a href="./index.html#sobre" class="link-btn">Sobre</a>
+          <a href="./index.html#enviar" class="btn-header-cta">+ Enviar jogo</a>
+        </nav>
+      </div>
+      <p class="dir-subtitle">
+        Estimativas públicas de faturamento bruto e desempenho comercial na Steam dos jogos cearenses já lançados (fonte: Gamalytic).
+      </p>
+      <p class="dir-stats" id="ar-updated"></p>
+    </header>
+
+    <hr class="dir-hr" />
+
+    <div class="ar-note-box" role="note">
+      <strong>Nota metodológica:</strong> os números abaixo refletem estimativas públicas de <strong>faturamento bruto (Gross Revenue)</strong> na plataforma <strong>Steam</strong> obtidas via <a href="https://gamalytic.com" target="_blank" rel="noopener noreferrer">Gamalytic</a>. Esses valores não descontam a comissão da loja (30%), impostos ou reembolsos, nem contabilizam vendas em consoles, Itch.io, lojas mobile ou recursos de editais públicos.
+    </div>
+
+    <div class="ar-currency-bar" role="group" aria-label="Moeda e visão de exibição">
+      <span class="ar-currency-label">Exibir valores em:</span>
+      <button type="button" id="btn-curr-usd" class="ar-curr-btn is-active" aria-pressed="true">Dólar (USD)</button>
+      <button type="button" id="btn-curr-brl" class="ar-curr-btn" aria-pressed="false">Real (BRL)</button>
+      <span class="ar-bar-sep" aria-hidden="true">|</span>
+      <span class="ar-currency-label">Visão:</span>
+      <button type="button" id="btn-mode-gross" class="ar-curr-btn is-active" aria-pressed="true">Bruto (Gross)</button>
+      <button type="button" id="btn-mode-net" class="ar-curr-btn" aria-pressed="false" title="Estimativa após 30% da Steam e ~5% de impostos/reembolsos">Líquido est. (~65%)</button>
+      <span id="ar-rate-info" class="ar-rate-info"></span>
+    </div>
+
+    <section class="ar-kpis" id="ar-kpis"></section>
+
+    <section class="ar-grid">
+      <div class="ar-card ar-wide" data-help="Valor central de Gross Revenue estimado pelo Gamalytic (baseado em número de reviews, preço e histórico de descontos na Steam). Valor bruto: antes da taxa de 30% da Steam, impostos e reembolsos.">
+        <h2 id="ar-h2-jogos">Faturamento bruto estimado por jogo (USD)</h2>
+        <p class="ar-sub">Estimativa central do Gamalytic em dólares americanos (passe o mouse ou veja a tabela para a faixa min–max).</p>
+        <div class="ar-bars" id="ar-ch-jogos"></div>
+      </div>
+
+      <div class="ar-card" data-help="Soma o faturamento bruto acumulado (lifetime) de todos os jogos Steam cujo ano de lançamento é aquele ano. Não representa vendas ocorridas apenas dentro daquele ano calendário.">
+        <h2 id="ar-h2-anos">Faturamento estimado por ano (USD)</h2>
+        <p class="ar-sub">Soma das estimativas dos jogos Steam lançados em cada ano.</p>
+        <div class="ar-cols" id="ar-ch-anos"></div>
+      </div>
+
+      <div class="ar-card" data-help="Estimativa central de unidades vendidas na Steam calculada pelo Gamalytic a partir do volume de avaliações e multiplicador de reviews.">
+        <h2>Cópias estimadas vendidas por jogo</h2>
+        <p class="ar-sub">Volume estimado de cópias distribuídas na Steam.</p>
+        <div class="ar-bars" id="ar-ch-copias"></div>
+      </div>
+
+      <div class="ar-card ar-wide" data-help="Soma das estimativas de faturamento bruto (USD) de todos os jogos lançados na Steam atribuídos ao mesmo estúdio/desenvolvedor.">
+        <h2 id="ar-h2-devs">Faturamento estimado por estúdio / desenvolvedor (USD)</h2>
+        <p class="ar-sub">Soma das estimativas dos jogos comerciais lançados na Steam (clique para ver os jogos do estúdio no diretório).</p>
+        <div class="ar-bars" id="ar-ch-devs"></div>
+      </div>
+
+      <div class="ar-card" data-help="Agrupa os jogos Steam lançados por faixa de preço base em dólar (até US$ 4,99 vs. US$ 5,00 a US$ 9,99 vs. US$ 10,00+) e soma o faturamento estimado de cada faixa.">
+        <h2 id="ar-h2-preco">Faturamento por faixa de preço (USD)</h2>
+        <p class="ar-sub">Comparativo entre jogos de ticket baixo, médio e premium na Steam.</p>
+        <div class="ar-bars" id="ar-ch-preco"></div>
+      </div>
+
+      <div class="ar-card ar-wide">
+        <h2>Detalhamento por jogo (fonte: Gamalytic)</h2>
+        <p class="ar-sub">Comparativo completo com preço base, cópias estimadas, avaliações e link direto para o Gamalytic.</p>
+        <div class="ar-table-wrap">
+          <table class="ar-table">
+            <thead>
+              <tr>
+                <th>Jogo</th>
+                <th>Desenvolvedor</th>
+                <th class="num">Ano</th>
+                <th class="num">Preço</th>
+                <th class="num">Cópias est.</th>
+                <th class="num">Reviews</th>
+                <th class="num" id="ar-th-gross">Faturamento bruto est.</th>
+                <th>Faixa (min–max)</th>
+                <th>Fonte</th>
+              </tr>
+            </thead>
+            <tbody id="ar-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <footer class="dir-footer" style="margin-top:24px;">
+      <span>Dados abertos de arrecadação: <a href="./data/arrecadacao.json">data/arrecadacao.json</a></span>
+      <a href="./estatisticas.html" class="link-btn">[← voltar para estatísticas]</a>
+    </footer>
+  </div>
+
+  <!-- Modal: Detalhes do Jogo -->
+  <div id="detail-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog modal-detail" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+      <button type="button" class="modal-close" data-close-detail aria-label="Fechar detalhes">
+        [x]
+      </button>
+      <div id="detail-cover" class="detail-cover"></div>
+      <div class="detail-body">
+        <p class="detail-meta-line">
+          <span id="detail-status"></span>
+          <span aria-hidden="true">·</span>
+          <span id="detail-meta-inline"></span>
+        </p>
+        <h2 id="detail-title"></h2>
+        <p id="detail-studio" class="detail-studio"></p>
+        <p id="detail-synopsis" class="detail-synopsis"></p>
+
+        <div class="detail-kv">
+          <div>
+            <strong>Gêneros:</strong>
+            <span id="detail-genres"></span>
+          </div>
+          <div>
+            <strong>Plataformas:</strong>
+            <span id="detail-platforms"></span>
+          </div>
+          <div id="detail-context-wrap" hidden>
+            <strong>Contexto:</strong>
+            <span id="detail-context"></span>
+          </div>
+          <div id="detail-publisher-wrap" hidden>
+            <strong>Publicadora:</strong>
+            <span id="detail-publisher"></span>
+          </div>
+          <div id="detail-engine-wrap" hidden>
+            <strong>Engine:</strong>
+            <span id="detail-engine"></span>
+          </div>
+          <div id="detail-dist-wrap" hidden>
+            <strong>Distribuição:</strong>
+            <span id="detail-dist"></span>
+          </div>
+          <div id="detail-theme-wrap" hidden>
+            <strong>Temática:</strong>
+            <span id="detail-theme"></span>
+          </div>
+          <div id="detail-langs-wrap" hidden>
+            <strong>Idiomas:</strong>
+            <span id="detail-langs"></span>
+          </div>
+          <div id="detail-ia-wrap" hidden>
+            <strong>IA:</strong>
+            <span id="detail-ia"></span>
+          </div>
+        </div>
+
+        <div id="detail-links-wrap" class="detail-links-wrap">
+          <strong>Links:</strong>
+          <span id="detail-links" class="detail-links"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./chart-utils.js?v=3" defer></script>
+  <script src="./arrecadacao.js?v=6" defer></script>
+</body>
+</html>

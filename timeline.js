@@ -50,7 +50,6 @@
   }
 
   const els = {
-    replayBtn: document.getElementById("replay-btn"),
     statJogos: document.getElementById("tl-stat-jogos"),
     statAnos: document.getElementById("tl-stat-anos"),
     timelineChart: document.getElementById("timeline-chart"),
@@ -67,6 +66,8 @@
     detailPlatforms: document.getElementById("detail-platforms"),
     detailContextWrap: document.getElementById("detail-context-wrap"),
     detailContext: document.getElementById("detail-context"),
+    detailPublisherWrap: document.getElementById("detail-publisher-wrap"),
+    detailPublisher: document.getElementById("detail-publisher"),
     detailEngineWrap: document.getElementById("detail-engine-wrap"),
     detailEngine: document.getElementById("detail-engine"),
     detailDistWrap: document.getElementById("detail-dist-wrap"),
@@ -83,10 +84,6 @@
 
   let jogos = [];
   let selectedYear = null;
-  let trackEl = null;
-  let scrollWrapEl = null;
-  let totalAnimDurationMs = 3000;
-  let autoScrollRafId = null;
 
   function normalizeText(value) {
     return String(value || "")
@@ -189,54 +186,6 @@
     return jogo.ano ? String(jogo.ano) : fallbackYear || "";
   }
 
-  function stopAutoScroll() {
-    if (autoScrollRafId !== null) {
-      cancelAnimationFrame(autoScrollRafId);
-      autoScrollRafId = null;
-    }
-  }
-
-  function startAutoScroll() {
-    stopAutoScroll();
-    if (!scrollWrapEl) return;
-
-    scrollWrapEl.scrollLeft = 0;
-    const startTime = performance.now();
-    const duration = Math.max(1200, totalAnimDurationMs);
-
-    const step = (now) => {
-      if (!scrollWrapEl) {
-        autoScrollRafId = null;
-        return;
-      }
-      const maxScroll = scrollWrapEl.scrollWidth - scrollWrapEl.clientWidth;
-      if (maxScroll <= 0) {
-        autoScrollRafId = null;
-        return;
-      }
-
-      const elapsed = now - startTime;
-      const progress = Math.min(1, elapsed / duration);
-      // Smooth slight ease-in-out while keeping pace with the growing line
-      const eased =
-        progress < 0.1
-          ? (progress / 0.1) * 0.08
-          : progress > 0.9
-          ? 0.92 + ((progress - 0.9) / 0.1) * 0.08
-          : 0.08 + ((progress - 0.1) / 0.8) * 0.84;
-
-      scrollWrapEl.scrollLeft = maxScroll * eased;
-
-      if (progress < 1) {
-        autoScrollRafId = requestAnimationFrame(step);
-      } else {
-        autoScrollRafId = null;
-      }
-    };
-
-    autoScrollRafId = requestAnimationFrame(step);
-  }
-
   function sanitizeColor(hex) {
     return /^#[0-9a-fA-F]{6}$/.test(hex || "") ? hex : "#2A4365";
   }
@@ -318,6 +267,7 @@
     };
 
     setOptionalField(els.detailContextWrap, els.detailContext, jogo.contexto);
+    setOptionalField(els.detailPublisherWrap, els.detailPublisher, jogo.publicadora);
     setOptionalField(els.detailEngineWrap, els.detailEngine, jogo.engine);
     setOptionalField(els.detailDistWrap, els.detailDist, jogo.distribuicao);
     setOptionalField(els.detailThemeWrap, els.detailTheme, jogo.tematica);
@@ -364,23 +314,6 @@
     document.body.style.overflow = "";
   }
 
-  function skipEntranceAnimation() {
-    stopAutoScroll();
-    if (trackEl) {
-      trackEl.classList.remove("is-animating");
-    }
-  }
-
-  function playEntranceAnimation() {
-    if (!trackEl) return;
-    stopAutoScroll();
-    trackEl.classList.remove("is-animating");
-    // Force reflow so the CSS animation restarts cleanly
-    void trackEl.offsetWidth;
-    trackEl.classList.add("is-animating");
-    startAutoScroll();
-  }
-
   function hasRealReleaseDate(jogo) {
     const raw = jogo && jogo.data_lancamento ? String(jogo.data_lancamento).trim() : "";
     if (!raw) return false;
@@ -397,7 +330,7 @@
     return /\b(19|20)\d{2}\b/.test(raw);
   }
 
-  function renderTimeline(animate = false) {
+  function renderTimeline() {
     const datedJogos = jogos.filter(hasRealReleaseDate);
     const byYear = new Map();
     datedJogos.forEach((jogo) => {
@@ -478,16 +411,13 @@
 
     const scrollWrap = document.createElement("div");
     scrollWrap.className = "tl-axis-scroll tl-axis-scroll-full";
-    scrollWrapEl = scrollWrap;
 
     const track = document.createElement("div");
     track.className = "tl-track";
-    trackEl = track;
 
     const allBubbles = [];
     const yearGroupEls = new Map();
     let didDrag = false;
-    let nodeIndex = 0;
 
     const selectGame = (jogo, bubbleEl, nodeEl) => {
       allBubbles.forEach(({ bubble, node }) => {
@@ -499,9 +429,8 @@
     };
 
     const toggleYearFilter = (year) => {
-      stopAutoScroll();
       selectedYear = selectedYear === year ? null : year;
-      renderTimeline(false);
+      renderTimeline();
     };
 
     // Botão [todos]
@@ -512,9 +441,8 @@
     allBtn.setAttribute("aria-pressed", String(selectedYear === null));
     allBtn.addEventListener("click", () => {
       if (selectedYear !== null) {
-        stopAutoScroll();
         selectedYear = null;
-        renderTimeline(false);
+        renderTimeline();
       }
     });
     yearJumps.appendChild(allBtn);
@@ -542,9 +470,6 @@
 
       const group = document.createElement("div");
       group.className = "tl-year-group";
-      const STEP_MS = 140;
-      const START_DELAY_MS = 180;
-      group.style.setProperty("--year-delay", `${START_DELAY_MS + nodeIndex * STEP_MS}ms`);
       yearGroupEls.set(year, group);
 
       const laneAbove = document.createElement("div");
@@ -577,8 +502,6 @@
       const renderSlotNode = (slotJogos, isBelow) => {
         const node = document.createElement("div");
         node.className = isBelow ? "tl-bubble-node tl-node-below" : "tl-bubble-node";
-        node.style.setProperty("--node-delay", `${START_DELAY_MS + nodeIndex * STEP_MS}ms`);
-        nodeIndex += 1;
 
         const stack = document.createElement("div");
         stack.className =
@@ -676,13 +599,9 @@
       track.appendChild(group);
     });
 
-    totalAnimDurationMs = Math.max(1800, 180 + nodeIndex * 140 + 400);
-    track.style.setProperty("--line-duration", `${totalAnimDurationMs}ms`);
-
     scrollWrap.addEventListener(
       "wheel",
       (event) => {
-        stopAutoScroll();
         event.preventDefault();
         const delta = event.deltaY < 0 ? 0.15 : -0.15;
         setZoom(zoom + delta);
@@ -690,14 +609,11 @@
       { passive: false }
     );
 
-    scrollWrap.addEventListener("touchstart", stopAutoScroll, { passive: true });
-
     let isDragging = false;
     let startX = 0;
     let startScrollLeft = 0;
 
     scrollWrap.addEventListener("mousedown", (event) => {
-      stopAutoScroll();
       if (event.button !== 0) return;
       isDragging = true;
       didDrag = false;
@@ -722,42 +638,47 @@
       }, 0);
     });
 
-    scrollWrap.addEventListener("dblclick", skipEntranceAnimation);
-
     scrollWrap.appendChild(track);
     els.timelineChart.append(toolbar, scrollWrap);
-    if (animate) {
-      playEntranceAnimation();
-    }
   }
 
   async function loadData() {
-    els.errorState.hidden = true;
+    if (els.errorState) els.errorState.hidden = true;
     try {
       const data = await fetchJsonWithRetry(DATA_URL, 3);
       jogos = Array.isArray(data.jogos) ? data.jogos : [];
-      renderTimeline(true);
+      renderTimeline();
     } catch (error) {
-      els.errorMessage.textContent =
-        "Não foi possível ler data/jogos.json. Rode um servidor local simples (ex.: python -m http.server 8000).";
-      els.errorState.hidden = false;
+      if (els.errorMessage) {
+        els.errorMessage.textContent =
+          "Não foi possível ler data/jogos.json. Rode um servidor local simples (ex.: python -m http.server 8000).";
+      }
+      if (els.errorState) els.errorState.hidden = false;
       console.error(error);
     }
   }
 
-  els.replayBtn.addEventListener("click", playEntranceAnimation);
-
-  els.detailModal.addEventListener("click", (event) => {
-    if (event.target === els.detailModal || event.target.closest("[data-close-detail]")) {
-      closeDetailModal();
-    }
-  });
+  if (els.detailModal) {
+    els.detailModal.addEventListener("click", (event) => {
+      if (event.target === els.detailModal || event.target.closest("[data-close-detail]")) {
+        closeDetailModal();
+      }
+    });
+  }
 
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && !els.detailModal.hidden) {
+    if (event.key === "Escape" && els.detailModal && !els.detailModal.hidden) {
       closeDetailModal();
     }
   });
+
+  window.openGameDetailModal = (jogoOrId) => {
+    const target =
+      typeof jogoOrId === "string"
+        ? jogos.find((j) => j.id === jogoOrId)
+        : jogoOrId;
+    if (target) openDetailModal(target);
+  };
 
   loadData();
 })();

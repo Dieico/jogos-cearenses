@@ -10,7 +10,7 @@
 
   const splitList = (v) =>
     (Array.isArray(v) ? v : [v])
-      .flatMap((item) => String(item || "").split(/[,;]/))
+      .flatMap((item) => String(item || "").split(/[,;](?![^(]*\))/))
       .map((s) => s.trim())
       .filter(Boolean);
 
@@ -103,7 +103,7 @@
     for (const [label, val] of entries) {
       const col = document.createElement("a");
       col.className = "st-col";
-      col.href = `./timeline.html`;
+      col.href = `#bloco-timeline`;
       col.title = `${label}: ${val} jogo(s)`;
       const v = document.createElement("span");
       v.className = "st-colval";
@@ -178,10 +178,16 @@
 
     const groups = new Map();
     for (const j of jogos) {
-      const label = String(j.cidade || "").trim() || "Não informada";
-      const key = normKey(label);
-      if (!groups.has(key)) groups.set(key, { key, label, jogos: [] });
-      groups.get(key).jogos.push(j);
+      const cityLabels = splitList(j.cidade);
+      const list = cityLabels.length ? cityLabels : ["Não informada"];
+      const seen = new Set();
+      for (const label of list) {
+        const key = normKey(label);
+        if (!key || seen.has(key)) continue;
+        seen.add(key);
+        if (!groups.has(key)) groups.set(key, { key, label, jogos: [] });
+        groups.get(key).jogos.push(j);
+      }
     }
 
     const sortedCities = [...groups.values()].sort(
@@ -246,6 +252,12 @@
         a.href = `./index.html?jogo=${encodeURIComponent(jogo.id || "")}`;
         a.textContent = jogo.titulo || "Sem título";
         a.title = jogo.titulo || "";
+        a.addEventListener("click", (e) => {
+          if (typeof window.openGameDetailModal === "function") {
+            e.preventDefault();
+            window.openGameDetailModal(jogo);
+          }
+        });
         const sub = document.createElement("span");
         const pub = jogo.data_lancamento || jogo.ano || "";
         sub.textContent = [jogo.estudio, pub].filter(Boolean).join(" · ");
@@ -321,6 +333,70 @@
     selectCity(sortedCities[0]);
   }
 
+  function renderIaOverTime(el, jogos) {
+    if (!el) return;
+    el.innerHTML = "";
+    const byYear = new Map();
+    for (const j of jogos) {
+      const ia = normKey(j.uso_ia);
+      if (!ia || !j.ano) continue;
+      const y = String(j.ano);
+      if (!byYear.has(y)) byYear.set(y, { noia: 0, usa: 0 });
+      const bucket = byYear.get(y);
+      if (ia.includes("noia") || ia.includes("nao")) bucket.noia += 1;
+      else bucket.usa += 1;
+    }
+
+    const entries = [...byYear.entries()].sort((a, b) => Number(a[0]) - Number(b[0]));
+    if (!entries.length) {
+      el.innerHTML = `<p class="st-empty">Ainda sem dados preenchidos.</p>`;
+      return;
+    }
+
+    const legend = document.createElement("div");
+    legend.className = "st-ia-legend";
+    legend.innerHTML =
+      '<span><i class="st-ia-dot st-ia-dot-no"></i> NoIA</span>' +
+      '<span><i class="st-ia-dot st-ia-dot-yes"></i> Usa IA</span>';
+
+    const cols = document.createElement("div");
+    cols.className = "st-ia-cols";
+    const maxVal = Math.max(1, ...entries.flatMap(([, b]) => [b.noia, b.usa]));
+
+    for (const [year, b] of entries) {
+      const grp = document.createElement("div");
+      grp.className = "st-ia-group";
+      grp.title = `${year}: NoIA (${b.noia}) · Usa IA (${b.usa})`;
+
+      const pair = document.createElement("div");
+      pair.className = "st-ia-pair";
+
+      const makeBar = (val, cls) => {
+        const wrap = document.createElement("div");
+        wrap.className = "st-ia-barwrap";
+        const v = document.createElement("span");
+        v.className = "st-ia-val";
+        v.textContent = val ? String(val) : "";
+        const bar = document.createElement("div");
+        bar.className = `st-ia-bar ${cls}`;
+        bar.style.height = val ? `${Math.max(4, Math.round((val / maxVal) * 118))}px` : "0px";
+        wrap.append(v, bar);
+        return wrap;
+      };
+
+      pair.append(makeBar(b.noia, "st-ia-bar-no"), makeBar(b.usa, "st-ia-bar-yes"));
+
+      const yr = document.createElement("span");
+      yr.className = "st-ia-year";
+      yr.textContent = year;
+
+      grp.append(pair, yr);
+      cols.appendChild(grp);
+    }
+
+    el.append(legend, cols);
+  }
+
   function kpi(container, value, label) {
     const d = document.createElement("div");
     d.className = "st-kpi";
@@ -342,7 +418,10 @@
       }
 
       const devs = count(jogos, (j) => splitList(j.estudio));
-      const cidades = count(jogos, (j) => [j.cidade || "Não informada"]);
+      const cidades = count(jogos, (j) => {
+        const list = splitList(j.cidade);
+        return list.length ? list : ["Não informada"];
+      });
       const anos = count(jogos, (j) => (j.ano ? [String(j.ano)] : [])).sort((a, b) => Number(a[0]) - Number(b[0]));
       const comLoja = jogos.filter((j) => Object.values(j.links || {}).some(Boolean)).length;
 
@@ -355,7 +434,15 @@
 
       renderCearaMap(jogos);
       renderCols(document.getElementById("ch-anos"), anos);
-      renderBars(document.getElementById("ch-contexto"), count(jogos, (j) => [j.contexto || "Não informado"]), "contexto", 10);
+      renderBars(
+        document.getElementById("ch-contexto"),
+        count(jogos, (j) => {
+          const list = splitList(j.contexto);
+          return list.length ? list : ["Não informado"];
+        }),
+        "contexto",
+        10
+      );
       renderBars(
         document.getElementById("ch-lojas"),
         count(jogos, (j) => {
@@ -369,8 +456,8 @@
       renderBars(document.getElementById("ch-status"), count(jogos, (j) => [j.status || "Não informado"]), "status");
       renderBars(document.getElementById("ch-devs"), devs, "estudio", 10);
       renderBars(document.getElementById("ch-generos"), count(jogos, (j) => splitList(j.generos)), null, 10);
-      renderBars(document.getElementById("ch-engine"), count(jogos, (j) => (j.engine ? [j.engine] : [])), null);
-      renderBars(document.getElementById("ch-ia"), count(jogos, (j) => (j.uso_ia ? [j.uso_ia] : [])), null);
+      renderBars(document.getElementById("ch-engine"), count(jogos, (j) => splitList(j.engine)), null);
+      renderIaOverTime(document.getElementById("ch-ia"), jogos);
     })
     .catch(() => {
       document.getElementById("st-updated").textContent = "Não foi possível carregar os dados.";

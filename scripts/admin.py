@@ -14,6 +14,8 @@ import json
 import mimetypes
 import re
 import subprocess
+import sys
+import threading
 import unicodedata
 import urllib.request
 from datetime import date, datetime
@@ -26,6 +28,125 @@ from importar_steam import buscar_dados_steam, extrair_appid, montar_jogo
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) JogosCearenses/1.0"}
 
 
+ITCH_GENRE_MAP = {
+    "action": "Ação",
+    "adventure": "Aventura",
+    "rhythm": "Ritmo",
+    "role playing": "RPG",
+    "rpg": "RPG",
+    "simulation": "Simulação",
+    "strategy": "Estratégia",
+    "platformer": "Plataforma",
+    "fighting": "Luta",
+    "racing": "Corrida",
+    "survival": "Sobrevivência",
+    "visual novel": "Visual Novel",
+    "puzzle": "Puzzle",
+    "card game": "Cartas",
+    "shooter": "Tiro",
+    "educational": "Educativo",
+    "interactive fiction": "Narrativo",
+    "sports": "Esportes",
+}
+
+ITCH_EN_TO_PT_MON = {
+    "jan": "jan.", "feb": "fev.", "mar": "mar.", "apr": "abr.",
+    "may": "mai.", "jun": "jun.", "jul": "jul.", "aug": "ago.",
+    "sep": "set.", "oct": "out.", "nov": "nov.", "dec": "dez.",
+}
+
+
+def extrair_more_info_itch(html_body: str) -> dict:
+    m_panel = re.search(
+        r'<div[^>]+class="[^"]*game_info_panel_widget[^"]*"[^>]*>(.*?)</table>',
+        html_body,
+        re.S | re.I,
+    )
+    if not m_panel:
+        return {}
+
+    rows = re.findall(
+        r"<tr[^>]*>\s*<td[^>]*>(.*?)</td>\s*<td[^>]*>(.*?)</td>\s*</tr>",
+        m_panel.group(1),
+        re.S | re.I,
+    )
+    raw_info = {}
+    for k_html, v_html in rows:
+        k = html.unescape(re.sub(r"<[^>]+>", "", k_html)).strip().lower()
+        v = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", v_html))).strip()
+        v = re.sub(r"\s+,", ",", v)
+        if k and v:
+            raw_info[k] = v
+
+    parsed = {}
+
+    authors = raw_info.get("authors") or raw_info.get("author")
+    if authors:
+        parsed["estudio"] = authors
+
+    if raw_info.get("platforms"):
+        plats = []
+        for p in raw_info["platforms"].split(","):
+            pl = p.strip()
+            if not pl:
+                continue
+            low = pl.lower()
+            if low == "html5":
+                pl = "Web"
+            elif low == "windows":
+                pl = "Windows"
+            elif low == "macos" or low == "osx":
+                pl = "macOS"
+            elif low == "linux":
+                pl = "Linux"
+            elif low == "android":
+                pl = "Android"
+            elif low == "ios":
+                pl = "iOS"
+            if pl not in plats:
+                plats.append(pl)
+        if plats:
+            parsed["plataformas"] = plats
+
+    if raw_info.get("genre"):
+        gens = []
+        for g in raw_info["genre"].split(","):
+            gl = g.strip()
+            if not gl or gl.lower() == "other":
+                continue
+            mapped = ITCH_GENRE_MAP.get(gl.lower(), gl)
+            if mapped not in gens:
+                gens.append(mapped)
+        if gens:
+            parsed["generos"] = gens
+
+    if raw_info.get("made with"):
+        parsed["engine"] = raw_info["made with"]
+
+    if raw_info.get("languages"):
+        langs = [x.strip() for x in raw_info["languages"].split(",") if x.strip()]
+        if langs:
+            parsed["idiomas"] = ", ".join(langs)
+
+    if raw_info.get("content"):
+        c_low = raw_info["content"].lower()
+        if "no generative ai" in c_low:
+            parsed["uso_ia"] = "NoIA"
+        elif "generative ai" in c_low or "ai generated" in c_low:
+            parsed["uso_ia"] = "Usa IA"
+
+    if raw_info.get("published"):
+        pub = raw_info["published"].strip()
+        m_dt = re.search(r"\b([A-Za-z]{3})\s+0?(\d{1,2}),\s*(\d{4})\b", pub)
+        if m_dt:
+            mon_pt = ITCH_EN_TO_PT_MON.get(m_dt.group(1).lower())
+            if mon_pt:
+                parsed["data_lancamento"] = f"{int(m_dt.group(2))} {mon_pt} {m_dt.group(3)}"
+                parsed["ano"] = int(m_dt.group(3))
+
+    return parsed
+
+
 def importar_do_itch(url: str, cidade: str) -> dict:
     clean_u = url.strip().rstrip("/").split("?")[0]
     m = re.match(r"https?://([^.]+)\.itch\.io/([^/]+)$", clean_u, re.I)
@@ -35,6 +156,8 @@ def importar_do_itch(url: str, cidade: str) -> dict:
     req = urllib.request.Request(clean_u, headers=HEADERS)
     gh = urllib.request.urlopen(req, timeout=15).read().decode("utf-8", errors="ignore")
 
+    more = extrair_more_info_itch(gh)
+
     m_title = re.search(r'<meta[^>]+property="og:title"[^>]+content="([^"]+)"', gh, re.I)
     if not m_title:
         m_title = re.search(r"<title>([^<]+)</title>", gh, re.I)
@@ -42,7 +165,9 @@ def importar_do_itch(url: str, cidade: str) -> dict:
     titulo = re.sub(r"\s+by\s+.*$", "", raw_title, flags=re.I).strip()
 
     m_author = re.search(r"\s+by\s+(.+)$", raw_title, flags=re.I)
-    estudio = m_author.group(1).strip() if m_author else " ".join(w.capitalize() for w in re.split(r"[-_]+", author_slug) if w)
+    estudio = more.get("estudio") or (
+        m_author.group(1).strip() if m_author else " ".join(w.capitalize() for w in re.split(r"[-_]+", author_slug) if w)
+    )
 
     m_desc = re.search(r'<meta[^>]+property="og:description"[^>]+content="([^"]+)"', gh, re.I)
     sinopse = html.unescape(m_desc.group(1)).strip() if m_desc else ""
@@ -52,15 +177,23 @@ def importar_do_itch(url: str, cidade: str) -> dict:
     m_img = re.search(r'<meta[^>]+property="og:image"[^>]+content="([^"]+)"', gh, re.I)
     capa = m_img.group(1) if (m_img and "itch.zone" in m_img.group(1)) else ""
 
+    generos = more.get("generos") or ["Indie"]
+    if "Indie" not in generos:
+        generos = ["Indie"] + generos
+
     return {
         "id": slugify(titulo),
         "titulo": titulo,
         "estudio": estudio,
         "cidade": cidade or "Fortaleza",
-        "ano": date.today().year,
+        "ano": more.get("ano") or date.today().year,
+        "data_lancamento": more.get("data_lancamento", ""),
         "status": "Lançado",
-        "generos": ["Indie"],
-        "plataformas": ["PC", "Web"],
+        "generos": generos,
+        "plataformas": more.get("plataformas") or ["PC", "Web"],
+        "engine": more.get("engine", ""),
+        "idiomas": more.get("idiomas", ""),
+        "uso_ia": more.get("uso_ia", ""),
         "sinopse": sinopse,
         "capa": capa,
         "cor_destaque": "#7AB8FF",
@@ -69,8 +202,40 @@ def importar_do_itch(url: str, cidade: str) -> dict:
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT_DIR / "data" / "jogos.json"
+ARREC_FILE = ROOT_DIR / "data" / "arrecadacao.json"
 HOST = "127.0.0.1"
 PORT = 8001
+
+
+def agendar_arrecadacao_steam(jogo: dict) -> None:
+    if not jogo or str(jogo.get("status") or "").strip().lower() != "lançado":
+        return
+    steam_url = ((jogo.get("links") or {}).get("steam") or "").strip()
+    m = re.search(r"/app/(\d+)", steam_url)
+    if not m:
+        return
+    appid = m.group(1)
+    try:
+        if ARREC_FILE.exists():
+            arr = json.loads(ARREC_FILE.read_text(encoding="utf-8"))
+            if any(str(x.get("appid")) == appid for x in arr.get("jogos", [])):
+                return
+    except Exception:
+        pass
+
+    def _run():
+        try:
+            subprocess.run(
+                [sys.executable, str(ROOT_DIR / "scripts" / "atualizar_arrecadacao.py"), "--appid", appid],
+                cwd=str(ROOT_DIR),
+                capture_output=True,
+                text=True,
+                timeout=60,
+            )
+        except Exception:
+            pass
+
+    threading.Thread(target=_run, daemon=True).start()
 
 
 def slugify(texto: str) -> str:
@@ -268,7 +433,7 @@ def render_pagina(mensagem: str = "", erro: str = "", editando: dict | None = No
             <label>Contexto / Origem / Edital (opcional)</label>
             <input name="contexto" list="contexto-sugestoes" value="{esc(e.get('contexto', ''))}" placeholder="Ex: Lei Paulo Gustavo (Secult CE, 2023) ou Game Jam">
             <datalist id="contexto-sugestoes">
-              <option value="Estúdio Comercial">
+              <option value="Comercial">
               <option value="Game Jam">
               <option value="Acadêmico / TCC">
               <option value="Independente / Hobby">
@@ -278,6 +443,9 @@ def render_pagina(mensagem: str = "", erro: str = "", editando: dict | None = No
             </datalist>
           </div>
         </div>
+
+        <label>Publicadora (opcional)</label>
+        <input name="publicadora" value="{esc(e.get('publicadora', ''))}" placeholder="Ex: Autopublicado, QUByte, Nuuvem...">
 
         <label>Plataformas (separadas por vírgula)</label>
         <input name="plataformas" value="{esc(', '.join(e.get('plataformas', ['PC'])))}" placeholder="PC, Android, Web">
@@ -392,6 +560,14 @@ class AdminHandler(BaseHTTPRequestHandler):
             return False
         ctype, _ = mimetypes.guess_type(str(target))
         data = target.read_bytes()
+        if target.suffix.lower() == ".html":
+            text = data.decode("utf-8", errors="ignore")
+            inject = '\n  <script src="/local-admin.js" defer></script>\n</body>'
+            if "</body>" in text:
+                text = text.replace("</body>", inject, 1)
+            else:
+                text += inject
+            data = text.encode("utf-8")
         self.send_response(200)
         self.send_header("Content-Type", (ctype or "application/octet-stream") + ("; charset=utf-8" if (ctype or "").startswith(("text/", "application/javascript", "application/json")) else ""))
         self.send_header("Content-Length", str(len(data)))
@@ -403,6 +579,18 @@ class AdminHandler(BaseHTTPRequestHandler):
     def do_GET(self) -> None:
         parsed = urlparse(self.path)
         params = parse_qs(parsed.query)
+
+        if parsed.path == "/local-admin.js":
+            script_path = ROOT_DIR / "scripts" / "local_admin.js"
+            if script_path.is_file():
+                data = script_path.read_bytes()
+                self.send_response(200)
+                self.send_header("Content-Type", "application/javascript; charset=utf-8")
+                self.send_header("Content-Length", str(len(data)))
+                self.send_header("Cache-Control", "no-store")
+                self.end_headers()
+                self.wfile.write(data)
+                return
 
         # Painel admin completo em /admin (ou quando vier ?editar=...)
         if parsed.path == "/admin" or "editar" in params:
@@ -440,7 +628,7 @@ class AdminHandler(BaseHTTPRequestHandler):
                     self._send_json({"ok": False, "error": "Jogo não encontrado"}, status=404)
                     return
 
-                if field in ("titulo", "estudio", "cidade", "status", "contexto", "capa", "engine", "distribuicao", "tematica", "idiomas", "uso_ia"):
+                if field in ("titulo", "estudio", "cidade", "status", "contexto", "publicadora", "capa", "engine", "distribuicao", "tematica", "idiomas", "uso_ia"):
                     if field in ("titulo", "estudio") and not value:
                         self._send_json({"ok": False, "error": "Campo obrigatório"}, status=400)
                         return
@@ -556,6 +744,7 @@ class AdminHandler(BaseHTTPRequestHandler):
                     "data_lancamento": data_lanc,
                     "status": str(body.get("status") or "Lançado").strip() or "Lançado",
                     "contexto": str(body.get("contexto") or "").strip(),
+                    "publicadora": str(body.get("publicadora") or "").strip(),
                     "engine": str(body.get("engine") or "").strip(),
                     "distribuicao": str(body.get("distribuicao") or "").strip(),
                     "tematica": str(body.get("tematica") or "").strip(),
@@ -576,6 +765,7 @@ class AdminHandler(BaseHTTPRequestHandler):
                     jogos.append(novo)
                 catalogo["jogos"] = jogos
                 salvar_catalogo(catalogo)
+                agendar_arrecadacao_steam(novo)
                 self._send_json({"ok": True, "jogo": novo})
             except Exception as exc:
                 self._send_json({"ok": False, "error": str(exc)}, status=400)
@@ -593,6 +783,7 @@ class AdminHandler(BaseHTTPRequestHandler):
                 jogos.append(novo)
                 catalogo["jogos"] = jogos
                 salvar_catalogo(catalogo)
+                agendar_arrecadacao_steam(novo)
                 self._send_json({"ok": True, "jogo": novo})
             except Exception as exc:
                 self._send_json({"ok": False, "error": str(exc)}, status=400)
@@ -685,6 +876,26 @@ class AdminHandler(BaseHTTPRequestHandler):
                 self._send_json({"ok": False, "error": str(exc)}, status=500)
             return
 
+        if self.path == "/api/update-arrecadacao":
+            try:
+                script_path = ROOT_DIR / "scripts" / "atualizar_arrecadacao.py"
+                proc = subprocess.run(
+                    [sys.executable, str(script_path)],
+                    cwd=str(ROOT_DIR),
+                    capture_output=True,
+                    text=True,
+                    timeout=180,
+                )
+                if proc.returncode != 0:
+                    err_msg = (proc.stderr or proc.stdout or "Falha ao atualizar arrecadação").strip()
+                    self._send_json({"ok": False, "error": err_msg}, status=500)
+                    return
+                last_line = (proc.stdout or "").strip().splitlines()[-1] if (proc.stdout or "").strip() else "Arrecadação atualizada!"
+                self._send_json({"ok": True, "message": last_line})
+            except Exception as exc:
+                self._send_json({"ok": False, "error": str(exc)}, status=500)
+            return
+
         form = {k: v[0].strip() for k, v in parse_qs(raw).items()}
 
         try:
@@ -727,6 +938,7 @@ class AdminHandler(BaseHTTPRequestHandler):
                     "data_lancamento": data_lanc,
                     "status": form.get("status") or "Lançado",
                     "contexto": form.get("contexto", ""),
+                    "publicadora": form.get("publicadora", ""),
                     "generos": [g.strip() for g in form.get("generos", "Indie").split(",") if g.strip()] or ["Indie"],
                     "plataformas": [p.strip() for p in form.get("plataformas", "PC").split(",") if p.strip()] or ["PC"],
                     "sinopse": form.get("sinopse", ""),
@@ -746,6 +958,7 @@ class AdminHandler(BaseHTTPRequestHandler):
 
                 catalogo["jogos"] = jogos
                 salvar_catalogo(catalogo)
+                agendar_arrecadacao_steam(novo)
                 self._send_html(render_pagina(mensagem=msg))
                 return
 
@@ -757,6 +970,7 @@ class AdminHandler(BaseHTTPRequestHandler):
                 jogos.append(novo)
                 catalogo["jogos"] = jogos
                 salvar_catalogo(catalogo)
+                agendar_arrecadacao_steam(novo)
                 self._send_html(render_pagina(mensagem=f"Jogo '{novo['titulo']}' importado da Steam e salvo!"))
                 return
 

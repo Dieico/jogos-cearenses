@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=4" />
+  <link rel="stylesheet" href="./styles.css?v=7" />
   <style>
     .st-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; margin-top: 16px; }
     .st-card { background: var(--surface, #fff); border: 1px solid var(--border); border-radius: var(--radius, 10px); padding: 14px 16px; }
@@ -55,6 +55,10 @@
     .st-kpi strong { display: block; font-family: var(--font-display, inherit); font-size: 1.6rem; color: var(--accent); }
     .st-kpi span { font-size: 0.78rem; opacity: 0.75; }
     .st-empty { font-size: 0.8rem; opacity: 0.6; }
+    .st-block { margin-top: 28px; }
+    .st-block-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; padding-bottom: 6px; border-bottom: 1px solid var(--border); margin-bottom: 14px; }
+    .st-block-title { margin: 0; font-family: var(--font-display, inherit); font-size: 1.12rem; }
+    .st-block-sub { margin: 0; font-size: 0.82rem; color: var(--text-muted); }
     .st-map-wrap { display: grid; grid-template-columns: minmax(250px, 340px) minmax(0, 1fr); gap: 20px; align-items: start; }
     .st-map-svg { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius, 10px); padding: 10px; }
     .st-map-svg svg { width: 100%; height: auto; display: block; }
@@ -76,6 +80,20 @@
     .st-map-game { display: flex; flex-direction: column; padding: 6px 8px; border: 1px solid var(--border); border-radius: 6px; background: var(--bg); font-size: 0.82rem; }
     .st-map-game a { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .st-map-game span { font-size: 0.75rem; color: var(--text-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .st-ia-legend { display: flex; gap: 14px; font-size: 0.78rem; color: var(--text-muted); margin-bottom: 8px; }
+    .st-ia-legend span { display: inline-flex; align-items: center; gap: 5px; }
+    .st-ia-dot { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+    .st-ia-dot-no { background: var(--accent); }
+    .st-ia-dot-yes { background: #c26a00; }
+    .st-ia-cols { display: flex; align-items: flex-end; gap: 12px; height: 185px; padding-top: 18px; overflow-x: auto; }
+    .st-ia-group { flex: 1 0 46px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+    .st-ia-pair { display: flex; align-items: flex-end; gap: 4px; height: 145px; }
+    .st-ia-barwrap { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+    .st-ia-val { font-size: 0.7rem; font-weight: 600; margin-bottom: 2px; }
+    .st-ia-bar { width: 14px; border-radius: 3px 3px 0 0; }
+    .st-ia-bar-no { background: var(--accent); }
+    .st-ia-bar-yes { background: #c26a00; }
+    .st-ia-year { font-size: 0.72rem; margin-top: 5px; opacity: 0.75; }
     @media (max-width: 720px) { .st-map-wrap { grid-template-columns: 1fr; } }
   </style>
 </head>
@@ -86,8 +104,8 @@
         <h1>Índice de /jogos-cearenses/estatisticas/</h1>
         <nav class="dir-actions" aria-label="Ações da página">
           <a href="./index.html" class="link-btn">Diretório</a>
-          <a href="./timeline.html" class="link-btn">Timeline</a>
           <a href="./estatisticas.html" class="link-btn is-current" aria-current="page">Estatísticas</a>
+          <a href="./arrecadacao.html" class="link-btn">Arrecadação</a>
           <a href="./index.html#sobre" class="link-btn">Sobre</a>
           <a href="./index.html#enviar" class="btn-header-cta">+ Enviar jogo</a>
         </nav>
@@ -100,66 +118,100 @@
 
     <section class="st-kpis" id="st-kpis"></section>
 
-    <section class="st-grid">
-      <div class="st-card st-wide">
-        <h2>Mapa de jogos no Ceará</h2>
-        <p class="st-note">Distribuição geográfica por cidade e região. Clique em uma cidade no mapa ou nos botões para ver os jogos.</p>
-        <div class="st-map-wrap">
-          <div id="ch-mapa" class="st-map-svg"></div>
-          <div id="ch-mapa-info" class="st-map-info">
-            <p class="st-empty">Carregando mapa...</p>
+    <!-- Bloco 1: Estado + Produção por ano -->
+    <section class="st-block" id="bloco-estado">
+      <div class="st-block-head">
+        <h2 class="st-block-title">1. Estado &amp; Produção por ano</h2>
+        <p class="st-block-sub">Onde os jogos são produzidos no Ceará e a evolução anual</p>
+      </div>
+      <div class="st-grid">
+        <div class="st-card st-wide" data-help="Agrupa os jogos pelo campo cidade (normalizado sem acentos/maiúsculas). O tamanho de cada círculo é proporcional à raiz quadrada do total de jogos na cidade.">
+          <h2>Mapa de jogos no Ceará</h2>
+          <p class="st-note">Distribuição geográfica por cidade e região. Clique em uma cidade no mapa ou nos botões para ver os jogos.</p>
+          <div class="st-map-wrap">
+            <div id="ch-mapa" class="st-map-svg"></div>
+            <div id="ch-mapa-info" class="st-map-info">
+              <p class="st-empty">Carregando mapa...</p>
+            </div>
           </div>
         </div>
+        <div class="st-card st-wide" data-help="Conta quantos jogos têm aquele ano registrado no campo ano de publicação. Jogos sem ano informado não entram na soma.">
+          <h2>Produção por ano</h2>
+          <p class="st-note">Quantidade de jogos por ano de lançamento.</p>
+          <div class="st-cols" id="ch-anos"></div>
+        </div>
       </div>
-      <div class="st-card st-wide">
-        <h2>Produção por ano</h2>
-        <p class="st-note">Quantidade de jogos por ano de lançamento.</p>
-        <div class="st-cols" id="ch-anos"></div>
+    </section>
+
+    <!-- Bloco 2: Gráficos gerais -->
+    <section class="st-block" id="bloco-gerais">
+      <div class="st-block-head">
+        <h2 class="st-block-title">2. Gráficos gerais</h2>
+        <p class="st-block-sub">Editais, lojas, plataformas, cidades, gêneros e ferramentas</p>
       </div>
-      <div class="st-card">
-        <h2>Contexto / Editais</h2>
-        <p class="st-note">De onde os jogos nasceram (editais, jams, estúdios...).</p>
-        <div class="st-bars" id="ch-contexto"></div>
+      <div class="st-grid">
+        <div class="st-card" data-help="Conta a frequência de cada valor no campo contexto (editais, game jams, estúdios). Exibe os 10 mais frequentes.">
+          <h2>Contexto / Editais</h2>
+          <p class="st-note">De onde os jogos nasceram (editais, jams, estúdios...).</p>
+          <div class="st-bars" id="ch-contexto"></div>
+        </div>
+        <div class="st-card" data-help="Conta cada loja/link preenchido no objeto links de cada jogo. Um mesmo jogo pode pontuar em mais de uma loja.">
+          <h2>Onde estão publicados</h2>
+          <p class="st-note">Lojas e páginas cadastradas.</p>
+          <div class="st-bars" id="ch-lojas"></div>
+        </div>
+        <div class="st-card" data-help="Separa o campo plataformas por vírgula e soma quantos jogos suportam cada plataforma (um jogo pode contar em várias).">
+          <h2>Plataformas</h2>
+          <p class="st-note">Um jogo pode estar em várias.</p>
+          <div class="st-bars" id="ch-plataformas"></div>
+        </div>
+        <div class="st-card" data-help="Contagem total de jogos cadastrados por cidade de origem.">
+          <h2>Cidades</h2>
+          <p class="st-note">Capital e interior.</p>
+          <div class="st-bars" id="ch-cidades"></div>
+        </div>
+        <div class="st-card" data-help="Distribuição direta pelo campo status (Lançado, Demo, Em desenvolvimento).">
+          <h2>Status</h2>
+          <p class="st-note">Situação atual dos jogos.</p>
+          <div class="st-bars" id="ch-status"></div>
+        </div>
+        <div class="st-card" data-help="Separa o campo desenvolvedor por vírgula/ponto e vírgula, normaliza acentos e maiúsculas e conta 1 vez por jogo para cada pessoa/estúdio listado.">
+          <h2>Top 10 desenvolvedores</h2>
+          <p class="st-note">Quem mais tem jogos no acervo.</p>
+          <div class="st-bars" id="ch-devs"></div>
+        </div>
+        <div class="st-card" data-help="Separa os gêneros de cada jogo por vírgula, remove duplicatas no mesmo jogo e exibe os 10 gêneros mais frequentes.">
+          <h2>Top 10 gêneros</h2>
+          <p class="st-note">Gêneros mais desenvolvidos (jogos podem ter vários).</p>
+          <div class="st-bars" id="ch-generos"></div>
+        </div>
+        <div class="st-card" data-help="Contagem simples do campo engine entre os jogos que já têm essa informação preenchida.">
+          <h2>Engines</h2>
+          <p class="st-note">Preenchido aos poucos pela comunidade.</p>
+          <div class="st-bars" id="ch-engine"></div>
+        </div>
+        <div class="st-card" data-help="Agrupa por ano os jogos que informaram o campo uso_ia, comparando quantos declararam NoIA vs. Usa IA ao longo do tempo.">
+          <h2>Uso de IA ao longo do tempo</h2>
+          <p class="st-note">Evolução anual entre jogos que declararam NoIA vs. Usa IA.</p>
+          <div id="ch-ia"></div>
+        </div>
       </div>
-      <div class="st-card">
-        <h2>Onde estão publicados</h2>
-        <p class="st-note">Lojas e páginas cadastradas.</p>
-        <div class="st-bars" id="ch-lojas"></div>
+    </section>
+
+    <!-- Bloco 3: Timeline -->
+    <section class="st-block" id="bloco-timeline">
+      <div class="st-block-head">
+        <h2 class="st-block-title">3. Timeline</h2>
+        <p class="st-block-sub">Arraste para navegar · Roda do mouse para zoom · Clique em uma capa para ver detalhes</p>
       </div>
-      <div class="st-card">
-        <h2>Plataformas</h2>
-        <p class="st-note">Um jogo pode estar em várias.</p>
-        <div class="st-bars" id="ch-plataformas"></div>
-      </div>
-      <div class="st-card">
-        <h2>Cidades</h2>
-        <p class="st-note">Capital e interior.</p>
-        <div class="st-bars" id="ch-cidades"></div>
-      </div>
-      <div class="st-card">
-        <h2>Status</h2>
-        <p class="st-note">Situação atual dos jogos.</p>
-        <div class="st-bars" id="ch-status"></div>
-      </div>
-      <div class="st-card">
-        <h2>Top 10 desenvolvedores</h2>
-        <p class="st-note">Quem mais tem jogos no acervo.</p>
-        <div class="st-bars" id="ch-devs"></div>
-      </div>
-      <div class="st-card">
-        <h2>Top 10 gêneros</h2>
-        <p class="st-note">Gêneros mais desenvolvidos (jogos podem ter vários).</p>
-        <div class="st-bars" id="ch-generos"></div>
-      </div>
-      <div class="st-card">
-        <h2>Engines</h2>
-        <p class="st-note">Preenchido aos poucos pela comunidade.</p>
-        <div class="st-bars" id="ch-engine"></div>
-      </div>
-      <div class="st-card">
-        <h2>Uso de IA generativa</h2>
-        <p class="st-note">NoIA vs. Usa IA (quando informado).</p>
-        <div class="st-bars" id="ch-ia"></div>
+      <p class="dir-stats" id="tl-stats" aria-label="Resumo da timeline" style="margin-bottom:10px;">
+        <span class="stat-chip"><strong id="tl-stat-jogos">0</strong> jogos com data</span>
+        <span class="stat-chip"><strong id="tl-stat-anos">0</strong> anos</span>
+        <span class="tl-legend">▲ publicados / jams / editais · ▼ em desenvolvimento</span>
+      </p>
+      <div id="timeline-chart" class="tl-chart tl-chart-full"></div>
+      <div id="error-state" class="state-box" hidden>
+        <p id="error-message">Erro ao carregar <code>data/jogos.json</code>.</p>
       </div>
     </section>
 
@@ -167,6 +219,73 @@
       <p>Dados abertos: <a href="./data/jogos.json">data/jogos.json</a></p>
     </footer>
   </div>
-  <script src="./estatisticas.js?v=3"></script>
+
+  <!-- Modal: Detalhes do Jogo (usado pela Timeline) -->
+  <div id="detail-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog modal-detail" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+      <button type="button" class="modal-close" data-close-detail aria-label="Fechar detalhes">
+        [x]
+      </button>
+      <div id="detail-cover" class="detail-cover"></div>
+      <div class="detail-body">
+        <p class="detail-meta-line">
+          <span id="detail-status"></span>
+          <span aria-hidden="true">·</span>
+          <span id="detail-meta-inline"></span>
+        </p>
+        <h2 id="detail-title"></h2>
+        <p id="detail-studio" class="detail-studio"></p>
+        <p id="detail-synopsis" class="detail-synopsis"></p>
+
+        <div class="detail-kv">
+          <div>
+            <strong>Gêneros:</strong>
+            <span id="detail-genres"></span>
+          </div>
+          <div>
+            <strong>Plataformas:</strong>
+            <span id="detail-platforms"></span>
+          </div>
+          <div id="detail-context-wrap" hidden>
+            <strong>Contexto:</strong>
+            <span id="detail-context"></span>
+          </div>
+          <div id="detail-publisher-wrap" hidden>
+            <strong>Publicadora:</strong>
+            <span id="detail-publisher"></span>
+          </div>
+          <div id="detail-engine-wrap" hidden>
+            <strong>Engine:</strong>
+            <span id="detail-engine"></span>
+          </div>
+          <div id="detail-dist-wrap" hidden>
+            <strong>Distribuição:</strong>
+            <span id="detail-dist"></span>
+          </div>
+          <div id="detail-theme-wrap" hidden>
+            <strong>Temática:</strong>
+            <span id="detail-theme"></span>
+          </div>
+          <div id="detail-langs-wrap" hidden>
+            <strong>Idiomas:</strong>
+            <span id="detail-langs"></span>
+          </div>
+          <div id="detail-ia-wrap" hidden>
+            <strong>IA:</strong>
+            <span id="detail-ia"></span>
+          </div>
+        </div>
+
+        <div id="detail-links-wrap" class="detail-links-wrap">
+          <strong>Links:</strong>
+          <span id="detail-links" class="detail-links"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./chart-utils.js?v=3" defer></script>
+  <script src="./estatisticas.js?v=6" defer></script>
+  <script src="./timeline.js?v=4" defer></script>
 </body>
 </html>

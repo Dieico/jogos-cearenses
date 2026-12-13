@@ -1,29 +1,6 @@
 (() => {
   const CONTACT_EMAIL = "contato@jogoscearenses.com.br";
   const DATA_URL = "./data/jogos.json";
-  const VISUAL_CONFIG_KEY = "jogos-cearenses-visual-config";
-  const IS_LOCAL =
-    location.hostname === "127.0.0.1" || location.hostname === "localhost";
-  const IS_ADMIN_LOCAL = IS_LOCAL && location.port === "8001";
-
-  const DEFAULT_HERO_TITLE = "Índice de /jogos-cearenses/";
-  const DEFAULT_HERO_SUBTITLE =
-    "Acervo independente e manual de jogos feitos no Ceará.";
-
-  const DEFAULT_VISUAL_CONFIG = {
-    bg: "#f7f6f2",
-    accent: "#0b57d0",
-    text: "#161616",
-    border: "#d0cdc4",
-    fontDisplay: '"Space Grotesk", system-ui, sans-serif',
-    fontBody: '"Inter", system-ui, sans-serif',
-    radius: 10,
-    rowPad: 4,
-    heroTitle: DEFAULT_HERO_TITLE,
-    heroSubtitle: DEFAULT_HERO_SUBTITLE,
-  };
-
-  let visualConfig = { ...DEFAULT_VISUAL_CONFIG };
 
   const state = {
     jogos: [],
@@ -36,8 +13,6 @@
     cidade: "",
     sortKey: "titulo",
     sortDir: "asc",
-    editMode: false,
-    lastSavedCell: null,
   };
 
   const els = {
@@ -60,42 +35,6 @@
     lastUpdated: document.getElementById("last-updated"),
     topLastUpdated: document.getElementById("top-last-updated"),
     topUpdatedSep: document.getElementById("top-updated-sep"),
-    adminToolbar: document.getElementById("admin-toolbar"),
-    editModeBtn: document.getElementById("edit-mode-btn"),
-    adminAddBtn: document.getElementById("admin-add-btn"),
-    adminPanelLink: document.getElementById("admin-panel-link"),
-    publishGitBtn: document.getElementById("publish-git-btn"),
-    adminGameModal: document.getElementById("admin-game-modal"),
-    adminModalTitle: document.getElementById("admin-modal-title"),
-    adminImportSection: document.getElementById("admin-import-section"),
-    adminSteamInput: document.getElementById("admin-steam-input"),
-    adminSteamBtn: document.getElementById("admin-steam-btn"),
-    adminItchInput: document.getElementById("admin-itch-input"),
-    adminItchBtn: document.getElementById("admin-itch-btn"),
-    adminImportFeedback: document.getElementById("admin-import-feedback"),
-    adminGameForm: document.getElementById("admin-game-form"),
-    adminSaveBtn: document.getElementById("admin-save-btn"),
-    adminSaveFeedback: document.getElementById("admin-save-feedback"),
-    admId: document.getElementById("adm-id"),
-    admTitulo: document.getElementById("adm-titulo"),
-    admEstudio: document.getElementById("adm-estudio"),
-    admCidade: document.getElementById("adm-cidade"),
-    admData: document.getElementById("adm-data"),
-    admStatus: document.getElementById("adm-status"),
-    admContexto: document.getElementById("adm-contexto"),
-    admPlataformas: document.getElementById("adm-plataformas"),
-    admGeneros: document.getElementById("adm-generos"),
-    admEngine: document.getElementById("adm-engine"),
-    admDistribuicao: document.getElementById("adm-distribuicao"),
-    admTematica: document.getElementById("adm-tematica"),
-    admIdiomas: document.getElementById("adm-idiomas"),
-    admIa: document.getElementById("adm-ia"),
-    admCapa: document.getElementById("adm-capa"),
-    admLinkSteam: document.getElementById("adm-link-steam"),
-    admLinkItch: document.getElementById("adm-link-itch"),
-    admLinkGplay: document.getElementById("adm-link-gplay"),
-    admLinkSite: document.getElementById("adm-link-site"),
-    admSinopse: document.getElementById("adm-sinopse"),
     openAboutBtn: document.getElementById("open-about-btn"),
     aboutModal: document.getElementById("about-modal"),
     abntCitationText: document.getElementById("abnt-citation-text"),
@@ -133,6 +72,8 @@
     detailPlatforms: document.getElementById("detail-platforms"),
     detailContextWrap: document.getElementById("detail-context-wrap"),
     detailContext: document.getElementById("detail-context"),
+    detailPublisherWrap: document.getElementById("detail-publisher-wrap"),
+    detailPublisher: document.getElementById("detail-publisher"),
     detailEngineWrap: document.getElementById("detail-engine-wrap"),
     detailEngine: document.getElementById("detail-engine"),
     detailDistWrap: document.getElementById("detail-dist-wrap"),
@@ -159,6 +100,7 @@
     corrStatus: document.getElementById("corr-status"),
     corrPlataformas: document.getElementById("corr-plataformas"),
     corrContexto: document.getElementById("corr-contexto"),
+    corrPublicadora: document.getElementById("corr-publicadora"),
     corrEngine: document.getElementById("corr-engine"),
     corrDistribuicao: document.getElementById("corr-distribuicao"),
     corrTematica: document.getElementById("corr-tematica"),
@@ -179,43 +121,7 @@
 
     heroTitle: document.getElementById("hero-title"),
     heroSubtitle: document.getElementById("hero-subtitle"),
-    openEditorBtn: document.getElementById("open-editor-btn"),
-    closeEditorBtn: document.getElementById("close-editor-btn"),
-    visualEditor: document.getElementById("visual-editor"),
-    veBg: document.getElementById("ve-bg"),
-    veBgHex: document.getElementById("ve-bg-hex"),
-    veAccent: document.getElementById("ve-accent"),
-    veAccentHex: document.getElementById("ve-accent-hex"),
-    veText: document.getElementById("ve-text"),
-    veTextHex: document.getElementById("ve-text-hex"),
-    veBorder: document.getElementById("ve-border"),
-    veBorderHex: document.getElementById("ve-border-hex"),
-    veFontDisplay: document.getElementById("ve-font-display"),
-    veFontBody: document.getElementById("ve-font-body"),
-    veRadius: document.getElementById("ve-radius"),
-    veRadiusVal: document.getElementById("ve-radius-val"),
-    veDensity: document.getElementById("ve-density"),
-    veDensityVal: document.getElementById("ve-density-val"),
-    veHeroTitle: document.getElementById("ve-hero-title"),
-    veHeroSubtitle: document.getElementById("ve-hero-subtitle"),
-    veCopyBtn: document.getElementById("ve-copy-btn"),
-    veResetBtn: document.getElementById("ve-reset-btn"),
   };
-
-  if (!IS_ADMIN_LOCAL) {
-    [
-      els.adminToolbar,
-      els.openEditorBtn,
-      els.editModeBtn,
-      els.adminAddBtn,
-      els.adminPanelLink,
-      els.publishGitBtn,
-      els.visualEditor,
-      els.adminGameModal,
-    ].forEach((el) => {
-      if (el && el.parentNode) el.remove();
-    });
-  }
 
   async function fetchJsonWithRetry(url, retries = 3) {
     const delays = [400, 900, 1500];
@@ -291,18 +197,24 @@
     }
   }
 
-  function parseDevelopers(estudioStr) {
-    return String(estudioStr || "")
-      .split(/[,;]/)
-      .map((name) => name.trim())
+  function parseList(val) {
+    return (Array.isArray(val) ? val : [val])
+      .flatMap((item) => String(item || "").split(/[,;](?![^(]*\))/))
+      .map((s) => s.trim())
       .filter(Boolean);
+  }
+
+  function parseDevelopers(estudioStr) {
+    return parseList(estudioStr);
   }
 
   function updateStats(jogos) {
     const devs = new Set(
-      jogos.flatMap((j) => parseDevelopers(j.estudio).map((d) => normalizeText(d))).filter(Boolean)
+      jogos.flatMap((j) => parseList(j.estudio).map((d) => normalizeText(d))).filter(Boolean)
     );
-    const cidades = new Set(jogos.map((j) => normalizeText(j.cidade)).filter(Boolean));
+    const cidades = new Set(
+      jogos.flatMap((j) => parseList(j.cidade).map((c) => normalizeText(c))).filter(Boolean)
+    );
 
     els.statJogos.textContent = String(jogos.length);
     els.statEstudios.textContent = String(devs.size);
@@ -450,11 +362,11 @@
     ).sort((a, b) => a.localeCompare(b, "pt-BR"));
 
     const contextos = Array.from(
-      new Set(jogos.map((j) => (j.contexto ? String(j.contexto).trim() : "")).filter(Boolean))
+      new Set(jogos.flatMap((j) => parseList(j.contexto)))
     ).sort((a, b) => a.localeCompare(b, "pt-BR"));
 
     const plataformas = Array.from(
-      new Set(jogos.flatMap((j) => (Array.isArray(j.plataformas) ? j.plataformas : [])))
+      new Set(jogos.flatMap((j) => parseList(j.plataformas)))
     ).sort((a, b) => a.localeCompare(b, "pt-BR"));
 
     const lojas = Array.from(
@@ -468,7 +380,7 @@
     ).sort((a, b) => a.localeCompare(b, "pt-BR"));
 
     const cidades = Array.from(
-      new Set(jogos.map((j) => (j.cidade ? String(j.cidade).trim() : "")).filter(Boolean))
+      new Set(jogos.flatMap((j) => parseList(j.cidade)))
     ).sort((a, b) => a.localeCompare(b, "pt-BR"));
 
     populateSelect(els.filterStatus, statuses, "Todos os status");
@@ -490,13 +402,13 @@
         if (jogo.contexto && String(jogo.contexto).trim()) return false;
       } else if (
         state.contexto &&
-        normalizeText(jogo.contexto) !== normalizeText(state.contexto)
+        !parseList(jogo.contexto).some((c) => normalizeText(c) === normalizeText(state.contexto))
       ) {
         return false;
       }
       if (
         state.plataforma &&
-        !(jogo.plataformas || []).some((p) => normalizeText(p) === normalizeText(state.plataforma))
+        !parseList(jogo.plataformas).some((p) => normalizeText(p) === normalizeText(state.plataforma))
       ) {
         return false;
       }
@@ -506,7 +418,10 @@
           .map(([key]) => normalizeText(STORE_LABELS[key] || key));
         if (!gameStores.includes(normalizeText(state.loja))) return false;
       }
-      if (state.cidade && normalizeText(jogo.cidade) !== normalizeText(state.cidade)) {
+      if (
+        state.cidade &&
+        !parseList(jogo.cidade).some((c) => normalizeText(c) === normalizeText(state.cidade))
+      ) {
         return false;
       }
       if (query) {
@@ -1180,6 +1095,7 @@
       }
     }
 
+    setOptionalField(els.detailPublisherWrap, els.detailPublisher, jogo.publicadora);
     setOptionalField(els.detailEngineWrap, els.detailEngine, jogo.engine);
     setOptionalField(els.detailDistWrap, els.detailDist, jogo.distribuicao);
     setOptionalField(els.detailThemeWrap, els.detailTheme, jogo.tematica);
@@ -1259,6 +1175,7 @@
     if (els.corrContexto) {
       els.corrContexto.value = jogo.contexto || "";
     }
+    if (els.corrPublicadora) els.corrPublicadora.value = jogo.publicadora || "";
     if (els.corrEngine) els.corrEngine.value = jogo.engine || "";
     if (els.corrDistribuicao) els.corrDistribuicao.value = jogo.distribuicao || "";
     if (els.corrTematica) els.corrTematica.value = jogo.tematica || "";
@@ -1352,6 +1269,7 @@
         ["Gêneros", formatVal(jogo.generos)],
         ["Plataformas", formatVal(jogo.plataformas)],
         ["Contexto", formatVal(jogo.contexto)],
+        ["Publicadora", formatVal(jogo.publicadora)],
         ["Engine", formatVal(jogo.engine)],
         ["Distribuição", formatVal(jogo.distribuicao)],
         ["Temática", formatVal(jogo.tematica)],
@@ -1482,8 +1400,8 @@
   function openContextModal(contextName) {
     setUrlParam("contexto", contextName);
     const targetNorm = normalizeText(contextName);
-    const matches = state.jogos.filter(
-      (j) => normalizeText(j.contexto) === targetNorm
+    const matches = state.jogos.filter((j) =>
+      parseList(j.contexto).some((c) => normalizeText(c) === targetNorm)
     );
     const countLabel = `${matches.length} ${matches.length === 1 ? "jogo" : "jogos"}`;
     openCollectionModal(`Contexto: ${contextName}`, countLabel, matches);
@@ -1501,7 +1419,7 @@
     setUrlParam("plataforma", platformName);
     const targetNorm = normalizeText(platformName);
     const matches = state.jogos.filter((j) =>
-      (j.plataformas || []).some((p) => normalizeText(p) === targetNorm)
+      parseList(j.plataformas).some((p) => normalizeText(p) === targetNorm)
     );
     const countLabel = `${matches.length} ${matches.length === 1 ? "jogo" : "jogos"}`;
     openCollectionModal(`Plataforma: ${platformName}`, countLabel, matches);
@@ -1510,7 +1428,9 @@
   function openCityModal(cityName) {
     setUrlParam("cidade", cityName);
     const targetNorm = normalizeText(cityName);
-    const matches = state.jogos.filter((j) => normalizeText(j.cidade) === targetNorm);
+    const matches = state.jogos.filter((j) =>
+      parseList(j.cidade).some((c) => normalizeText(c) === targetNorm)
+    );
     const countLabel = `${matches.length} ${matches.length === 1 ? "jogo" : "jogos"}`;
     openCollectionModal(`Cidade: ${cityName}`, countLabel, matches);
   }
@@ -1574,233 +1494,37 @@
     }
   }
 
-  function getEditableFieldValue(jogo, field) {
-    if (field === "data_lancamento") {
-      return jogo.data_lancamento || (jogo.ano ? String(jogo.ano) : "");
-    }
-    if (field === "plataformas") {
-      return (jogo.plataformas || []).join(", ");
-    }
-    if (field === "link") {
-      const l = jogo.links || {};
-      return l.site || l.steam || l.itch || l.google_play || l.instagram || "";
-    }
-    return jogo[field] ? String(jogo[field]) : "";
-  }
-
-  function startInlineEdit(td, jogo, field) {
-    if (td.querySelector(".inline-edit-input")) return;
-
-    const initialValue = getEditableFieldValue(jogo, field);
-    const originalNodes = Array.from(td.childNodes);
-
-    const input = document.createElement("input");
-    input.type = "text";
-    input.className = "inline-edit-input";
-    input.value = initialValue;
-    if (field === "link") {
-      input.placeholder = "https://...";
-    } else if (field === "capa") {
-      input.placeholder = "https://... (URL da capa)";
-    }
-
-    td.innerHTML = "";
-    td.appendChild(input);
-    input.focus();
-    input.select();
-
-    let finished = false;
-
-    const restore = () => {
-      td.innerHTML = "";
-      originalNodes.forEach((n) => td.appendChild(n));
-    };
-
-    const commit = async () => {
-      if (finished) return;
-      finished = true;
-
-      const nextValue = input.value.trim();
-      if (nextValue === initialValue.trim()) {
-        restore();
-        return;
-      }
-
-      input.disabled = true;
-      try {
-        const res = await fetch("/api/inline-update", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ id: jogo.id, field, value: nextValue }),
-        });
-        const data = await res.json();
-        if (!res.ok || !data.ok) {
-          throw new Error(data.error || `HTTP ${res.status}`);
-        }
-        const idx = state.jogos.findIndex((j) => j.id === jogo.id);
-        if (idx !== -1 && data.jogo) {
-          state.jogos[idx] = data.jogo;
-        }
-        state.lastSavedCell = { id: jogo.id, field };
-        updateStats(state.jogos);
-      populateFilters(state.jogos);
-        renderCatalog();
-      } catch (err) {
-        console.error("Erro ao salvar edição inline:", err);
-        restore();
-      }
-    };
-
-    input.addEventListener("keydown", (event) => {
-      if (event.key === "Enter") {
-        event.preventDefault();
-        commit();
-      } else if (event.key === "Escape") {
-        event.preventDefault();
-        finished = true;
-        restore();
-      }
-    });
-
-    input.addEventListener("blur", () => {
-      commit();
-    });
-  }
-
-  function makeCellEditable(td, jogo, field) {
-    if (!state.editMode) return;
-    td.dataset.editField = field;
-    if (
-      state.lastSavedCell &&
-      state.lastSavedCell.id === jogo.id &&
-      state.lastSavedCell.field === field
-    ) {
-      td.classList.add("cell-saved");
-    }
-    td.addEventListener("click", (event) => {
-      if (event.target.closest(".inline-edit-input")) return;
-      event.preventDefault();
-      event.stopPropagation();
-      startInlineEdit(td, jogo, field);
-    });
-  }
-
-  function openAdminGameModal(jogo = null) {
-    if (!IS_ADMIN_LOCAL || !els.adminGameModal) return;
-    const isEdit = Boolean(jogo);
-
-    els.adminModalTitle.textContent = isEdit ? `Editar: ${jogo.titulo || "jogo"}` : "Adicionar jogo";
-    els.adminImportSection.hidden = isEdit;
-    els.adminImportFeedback.textContent = "";
-    els.adminSaveFeedback.textContent = "";
-    if (els.adminSteamInput) els.adminSteamInput.value = "";
-    if (els.adminItchInput) els.adminItchInput.value = "";
-
-    const links = (jogo && jogo.links) || {};
-    els.admId.value = isEdit ? jogo.id || "" : "";
-    els.admTitulo.value = isEdit ? jogo.titulo || "" : "";
-    els.admEstudio.value = isEdit ? jogo.estudio || "" : "";
-    els.admCidade.value = isEdit ? jogo.cidade || "" : "Fortaleza";
-    els.admData.value = isEdit ? jogo.data_lancamento || (jogo.ano ? String(jogo.ano) : "") : "";
-    els.admStatus.value = isEdit && ["Lançado", "Em desenvolvimento", "Demo"].includes(jogo.status) ? jogo.status : "Lançado";
-    els.admContexto.value = isEdit ? jogo.contexto || "" : "";
-    els.admPlataformas.value = isEdit ? (jogo.plataformas || []).join(", ") : "PC";
-    els.admGeneros.value = isEdit ? (jogo.generos || []).join(", ") : "";
-    els.admEngine.value = isEdit ? jogo.engine || "" : "";
-    els.admDistribuicao.value = isEdit ? jogo.distribuicao || "" : "";
-    els.admTematica.value = isEdit ? jogo.tematica || "" : "";
-    els.admIdiomas.value = isEdit
-      ? Array.isArray(jogo.idiomas)
-        ? jogo.idiomas.join(", ")
-        : jogo.idiomas || ""
-      : "";
-    if (els.admIa) els.admIa.value = isEdit ? jogo.uso_ia || "" : "";
-    els.admCapa.value = isEdit ? jogo.capa || "" : "";
-    els.admLinkSteam.value = links.steam || "";
-    els.admLinkItch.value = links.itch || "";
-    els.admLinkGplay.value = links.google_play || "";
-    els.admLinkSite.value = links.site || "";
-    els.admSinopse.value = isEdit ? jogo.sinopse || "" : "";
-
-    els.adminGameModal.hidden = false;
-    document.body.style.overflow = "hidden";
-    els.admTitulo.focus();
-  }
-
-  function closeAdminGameModal() {
-    if (!els.adminGameModal) return;
-    els.adminGameModal.hidden = true;
-    if (els.detailModal.hidden && els.studioModal.hidden && els.aboutModal.hidden) {
-      document.body.style.overflow = "";
-    }
-  }
-
-  function upsertGameInState(savedJogo) {
-    if (!savedJogo || !savedJogo.id) return;
-    const idx = state.jogos.findIndex((j) => j.id === savedJogo.id);
-    if (idx !== -1) {
-      state.jogos[idx] = savedJogo;
-    } else {
-      state.jogos.push(savedJogo);
-    }
-    updateStats(state.jogos);
-    populateFilters(state.jogos);
-    renderCatalog();
-  }
-
   function createTableRow(jogo) {
     const tr = document.createElement("tr");
+    tr.dataset.jogoId = jogo.id || "";
 
-    // Capa (clicável para editar URL no modo edição)
+    // Capa
     const tdCapa = document.createElement("td");
     tdCapa.className = "col-cover";
     tdCapa.appendChild(buildCoverThumb(jogo));
-    makeCellEditable(tdCapa, jogo, "capa");
 
-    // Jogo (clicável para abrir modal de detalhes, ou edição inline + [edit])
+    // Jogo (clicável para abrir modal de detalhes)
     const tdJogo = document.createElement("td");
-    if (state.editMode) {
-      if (IS_ADMIN_LOCAL) {
-        const editBtn = document.createElement("button");
-        editBtn.type = "button";
-        editBtn.className = "row-edit-btn";
-        editBtn.textContent = "[edit]";
-        editBtn.title = `Editar "${jogo.titulo || "jogo"}"`;
-        editBtn.addEventListener("click", (event) => {
-          event.stopPropagation();
-          openAdminGameModal(jogo);
-        });
-        tdJogo.appendChild(editBtn);
-      }
-      const titleSpan = document.createElement("span");
-      titleSpan.textContent = jogo.titulo || "Sem título";
-      tdJogo.appendChild(titleSpan);
-      makeCellEditable(tdJogo, jogo, "titulo");
-    } else {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "game-link-btn";
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "game-link-btn";
 
-      const marker = document.createElement("span");
-      marker.className = "row-marker";
-      marker.setAttribute("aria-hidden", "true");
-      marker.textContent = "▸";
-      btn.appendChild(marker);
+    const marker = document.createElement("span");
+    marker.className = "row-marker";
+    marker.setAttribute("aria-hidden", "true");
+    marker.textContent = "▸";
+    btn.appendChild(marker);
 
-      const nameSpan = document.createElement("span");
-      nameSpan.textContent = jogo.titulo || "Sem título";
-      btn.appendChild(nameSpan);
-      btn.addEventListener("click", () => openDetailModal(jogo));
-      tdJogo.appendChild(btn);
-    }
+    const nameSpan = document.createElement("span");
+    nameSpan.textContent = jogo.titulo || "Sem título";
+    btn.appendChild(nameSpan);
+    btn.addEventListener("click", () => openDetailModal(jogo));
+    tdJogo.appendChild(btn);
 
-    // Desenvolvedor(es) (cada nome separado por vírgula clicável, ou edição inline)
+    // Desenvolvedor(es) (cada nome separado por vírgula clicável)
     const tdEstudio = document.createElement("td");
     const rowDevs = parseDevelopers(jogo.estudio);
-    if (state.editMode) {
-      tdEstudio.textContent = jogo.estudio || "—";
-      makeCellEditable(tdEstudio, jogo, "estudio");
-    } else if (rowDevs.length > 0) {
+    if (rowDevs.length > 0) {
       rowDevs.forEach((devName, idx) => {
         if (idx > 0) tdEstudio.appendChild(document.createTextNode(", "));
         const studioBtn = document.createElement("button");
@@ -1818,25 +1542,16 @@
     const tdCidade = document.createElement("td");
     tdCidade.className = "cell-muted";
     tdCidade.textContent = jogo.cidade || "—";
-    makeCellEditable(tdCidade, jogo, "cidade");
 
-    // Ano / data_lancamento
+    // Publicação (ano)
     const tdAno = document.createElement("td");
     tdAno.className = "col-num cell-muted";
-    tdAno.textContent = state.editMode
-      ? jogo.data_lancamento || (jogo.ano ? String(jogo.ano) : "—")
-      : jogo.ano
-      ? String(jogo.ano)
-      : "—";
-    makeCellEditable(tdAno, jogo, "data_lancamento");
+    tdAno.textContent = jogo.ano ? String(jogo.ano) : "—";
 
-    // Status (clicável, ou edição inline)
+    // Status
     const tdStatus = document.createElement("td");
     tdStatus.className = "cell-status";
-    if (state.editMode) {
-      tdStatus.textContent = jogo.status || "—";
-      makeCellEditable(tdStatus, jogo, "status");
-    } else if (jogo.status && String(jogo.status).trim()) {
+    if (jogo.status && String(jogo.status).trim()) {
       const statusBtn = document.createElement("button");
       statusBtn.type = "button";
       statusBtn.className = "cell-filter-btn";
@@ -1847,35 +1562,29 @@
       tdStatus.textContent = "—";
     }
 
-    // Contexto (clicável quando preenchido, ou edição inline)
+    // Contexto
     const tdContexto = document.createElement("td");
     tdContexto.className = "cell-muted";
-    if (state.editMode) {
-      tdContexto.textContent =
-        jogo.contexto && String(jogo.contexto).trim()
-          ? String(jogo.contexto).trim()
-          : "—";
-      makeCellEditable(tdContexto, jogo, "contexto");
-    } else if (jogo.contexto && String(jogo.contexto).trim()) {
-      const ctxText = String(jogo.contexto).trim();
-      const ctxBtn = document.createElement("button");
-      ctxBtn.type = "button";
-      ctxBtn.className = "cell-filter-btn";
-      ctxBtn.textContent = ctxText;
-      ctxBtn.addEventListener("click", () => openContextModal(ctxText));
-      tdContexto.appendChild(ctxBtn);
+    const ctxItems = parseList(jogo.contexto);
+    if (ctxItems.length > 0) {
+      ctxItems.forEach((ctxText, idx) => {
+        if (idx > 0) tdContexto.appendChild(document.createTextNode(", "));
+        const ctxBtn = document.createElement("button");
+        ctxBtn.type = "button";
+        ctxBtn.className = "cell-filter-btn";
+        ctxBtn.textContent = ctxText;
+        ctxBtn.addEventListener("click", () => openContextModal(ctxText));
+        tdContexto.appendChild(ctxBtn);
+      });
     } else {
       tdContexto.textContent = "—";
     }
 
-    // Plataformas (cada plataforma clicável separadamente, ou edição inline)
+    // Plataformas
     const tdPlat = document.createElement("td");
     tdPlat.className = "cell-muted";
-    const plats = jogo.plataformas || [];
-    if (state.editMode) {
-      tdPlat.textContent = plats.join(", ") || "—";
-      makeCellEditable(tdPlat, jogo, "plataformas");
-    } else if (plats.length > 0) {
+    const plats = parseList(jogo.plataformas);
+    if (plats.length > 0) {
       plats.forEach((plat, idx) => {
         if (idx > 0) tdPlat.appendChild(document.createTextNode(", "));
         const platBtn = document.createElement("button");
@@ -1889,7 +1598,7 @@
       tdPlat.textContent = "—";
     }
 
-    // Lojas (links diretos para cada loja; "—" fica texto simples)
+    // Lojas
     const tdLojas = document.createElement("td");
     tdLojas.className = "cell-muted";
     const storeEntries = Object.entries(jogo.links || {}).filter(
@@ -1909,58 +1618,6 @@
       tdLojas.textContent = "—";
     }
 
-    if (state.editMode) {
-      if (
-        state.lastSavedCell &&
-        state.lastSavedCell.id === jogo.id &&
-        state.lastSavedCell.field === "link"
-      ) {
-        tdLojas.classList.add("cell-saved");
-      }
-
-      const delBtn = document.createElement("button");
-      delBtn.type = "button";
-      delBtn.className = "inline-delete-btn";
-      delBtn.textContent = "[×]";
-      delBtn.title = `Remover "${jogo.titulo || "jogo"}"`;
-      delBtn.setAttribute("aria-label", `Remover ${jogo.titulo || "jogo"}`);
-      delBtn.addEventListener("click", async (event) => {
-        event.stopPropagation();
-        if (!confirm(`Remover "${jogo.titulo || "este jogo"}"?`)) return;
-        delBtn.disabled = true;
-        try {
-          const res = await fetch("/api/inline-delete", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ id: jogo.id }),
-          });
-          const data = await res.json().catch(() => ({}));
-          if (!res.ok || data.ok === false) {
-            throw new Error(data.error || `HTTP ${res.status}`);
-          }
-          state.jogos = state.jogos.filter((j) => j.id !== jogo.id);
-          updateStats(state.jogos);
-      populateFilters(state.jogos);
-          renderCatalog();
-        } catch (err) {
-          console.error("Erro ao remover jogo:", err);
-          delBtn.disabled = false;
-        }
-      });
-
-      const linkBtn = document.createElement("button");
-      linkBtn.type = "button";
-      linkBtn.className = "inline-link-btn";
-      linkBtn.textContent = "[link]";
-      linkBtn.title = `Editar link de "${jogo.titulo || "jogo"}"`;
-      linkBtn.addEventListener("click", (event) => {
-        event.stopPropagation();
-        startInlineEdit(tdLojas, jogo, "link");
-      });
-
-      tdLojas.append(delBtn, linkBtn);
-    }
-
     tr.append(tdCapa, tdJogo, tdEstudio, tdCidade, tdAno, tdStatus, tdContexto, tdPlat, tdLojas);
     return tr;
   }
@@ -1976,9 +1633,6 @@
         state.cidade
     );
     els.clearSearchBtn.hidden = !hasAnyFilter;
-    if (els.catalogTable) {
-      els.catalogTable.classList.toggle("is-edit-mode", state.editMode);
-    }
 
     const sorted = getFilteredAndSortedGames();
     els.catalogTbody.innerHTML = "";
@@ -1995,105 +1649,12 @@
         : "Nenhum jogo catalogado.";
       tr.appendChild(td);
       els.catalogTbody.appendChild(tr);
-      state.lastSavedCell = null;
       return;
     }
 
     const fragment = document.createDocumentFragment();
     sorted.forEach((jogo) => fragment.appendChild(createTableRow(jogo)));
     els.catalogTbody.appendChild(fragment);
-    state.lastSavedCell = null;
-  }
-
-  function applyVisualConfig(config) {
-    const root = document.documentElement.style;
-    root.setProperty("--bg", config.bg);
-    root.setProperty("--accent", config.accent);
-    root.setProperty("--text", config.text);
-    root.setProperty("--border", config.border);
-    root.setProperty("--font-display", config.fontDisplay);
-    root.setProperty("--font-body", config.fontBody);
-    root.setProperty("--radius", `${config.radius}px`);
-    root.setProperty("--row-pad", `${config.rowPad}px`);
-
-    els.heroTitle.textContent = config.heroTitle || DEFAULT_HERO_TITLE;
-    els.heroSubtitle.textContent = config.heroSubtitle || DEFAULT_HERO_SUBTITLE;
-  }
-
-  function syncVisualEditorInputs(config) {
-    els.veBg.value = config.bg;
-    els.veBgHex.textContent = config.bg.toUpperCase();
-    els.veAccent.value = config.accent;
-    els.veAccentHex.textContent = config.accent.toUpperCase();
-    els.veText.value = config.text;
-    els.veTextHex.textContent = config.text.toUpperCase();
-    els.veBorder.value = config.border;
-    els.veBorderHex.textContent = config.border.toUpperCase();
-
-    els.veFontDisplay.value = config.fontDisplay;
-    els.veFontBody.value = config.fontBody;
-
-    els.veRadius.value = String(config.radius);
-    els.veRadiusVal.textContent = `${config.radius}px`;
-    els.veDensity.value = String(config.rowPad);
-    els.veDensityVal.textContent = `${config.rowPad}px`;
-
-    els.veHeroTitle.value = config.heroTitle;
-    els.veHeroSubtitle.value = config.heroSubtitle;
-  }
-
-  function saveVisualConfig() {
-    localStorage.setItem(VISUAL_CONFIG_KEY, JSON.stringify(visualConfig));
-  }
-
-  function loadVisualConfig() {
-    if (!IS_ADMIN_LOCAL) return;
-    if (els.openEditorBtn) els.openEditorBtn.hidden = false;
-
-    const defaults = { ...DEFAULT_VISUAL_CONFIG };
-
-    try {
-      const raw = localStorage.getItem(VISUAL_CONFIG_KEY);
-      if (raw) {
-        visualConfig = { ...defaults, ...JSON.parse(raw) };
-        applyVisualConfig(visualConfig);
-        syncVisualEditorInputs(visualConfig);
-        return;
-      }
-    } catch {
-      // Ignore invalid JSON
-    }
-
-    visualConfig = { ...defaults };
-    syncVisualEditorInputs(visualConfig);
-  }
-
-  function resetVisualConfig() {
-    localStorage.removeItem(VISUAL_CONFIG_KEY);
-    const root = document.documentElement.style;
-    [
-      "--bg",
-      "--accent",
-      "--text",
-      "--border",
-      "--font-display",
-      "--font-body",
-      "--radius",
-      "--row-pad",
-    ].forEach((prop) => root.removeProperty(prop));
-
-    visualConfig = { ...DEFAULT_VISUAL_CONFIG };
-
-    els.heroTitle.textContent = DEFAULT_HERO_TITLE;
-    els.heroSubtitle.textContent = DEFAULT_HERO_SUBTITLE;
-    syncVisualEditorInputs(visualConfig);
-  }
-
-  function toggleVisualEditor(forceOpen) {
-    const shouldOpen =
-      typeof forceOpen === "boolean" ? forceOpen : els.visualEditor.hidden;
-    els.visualEditor.hidden = !shouldOpen;
-    els.openEditorBtn.setAttribute("aria-expanded", String(shouldOpen));
   }
 
   async function loadCatalog() {
@@ -2362,7 +1923,6 @@
         if (els.downloadModal && !els.downloadModal.hidden) closeDownloadModal();
         if (els.contactModal && !els.contactModal.hidden) closeContactModal();
         if (els.correctionModal && !els.correctionModal.hidden) closeCorrectionModal();
-        if (els.adminGameModal && !els.adminGameModal.hidden) closeAdminGameModal();
       }
     });
 
@@ -2378,235 +1938,9 @@
         renderCatalog();
       });
     });
-
-    if (IS_ADMIN_LOCAL) {
-      if (els.adminToolbar) {
-        els.adminToolbar.hidden = false;
-      }
-      if (els.editModeBtn) {
-        els.editModeBtn.hidden = false;
-        els.editModeBtn.addEventListener("click", () => {
-          state.editMode = !state.editMode;
-          els.editModeBtn.textContent = state.editMode
-            ? "[modo edição: ON]"
-            : "[modo edição: OFF]";
-          els.editModeBtn.classList.toggle("edit-mode-active", state.editMode);
-          renderCatalog();
-        });
-      }
-
-      if (els.adminAddBtn) {
-        els.adminAddBtn.hidden = false;
-        els.adminAddBtn.addEventListener("click", () => openAdminGameModal(null));
-      }
-
-      if (els.adminGameModal) {
-        els.adminGameModal.addEventListener("click", (event) => {
-          if (event.target === els.adminGameModal || event.target.closest("[data-close-admin]")) {
-            closeAdminGameModal();
-          }
-        });
-      }
-
-      if (els.adminSteamBtn) {
-        els.adminSteamBtn.addEventListener("click", async () => {
-          const steamInput = els.adminSteamInput.value.trim();
-          if (!steamInput) return;
-          els.adminSteamBtn.disabled = true;
-          els.adminImportFeedback.textContent = "Importando da Steam...";
-          try {
-            const res = await fetch("/api/import-steam", {
-              method: "POST",
-              headers: { "Content-Type": "application/json" },
-              body: JSON.stringify({
-                steam_input: steamInput,
-                cidade: els.admCidade.value.trim() || "Fortaleza",
-              }),
-            });
-            const data = await res.json().catch(() => ({}));
-            if (!res.ok || !data.ok) throw new Error(data.error || `HTTP ${res.status}`);
-            if (data.jogo) {
-              upsertGameInState(data.jogo);
-              openAdminGameModal(data.jogo);
-              els.adminSaveFeedback.textContent = "Importado da Steam! Revise e clique em Salvar se quiser ajustar.";
-            } else {
-              closeAdminGameModal();
-            }
-          } catch (err) {
-            els.adminImportFeedback.textContent = `Erro: ${err.message}`;
-          } finally {
-            els.adminSteamBtn.disabled = false;
-          }
-        });
-      }
-
-      if (els.adminItchBtn) {
-        els.adminItchBtn.addEventListener("click", async () => {
-          const itchUrl = els.adminItchInput.value.trim();
-          if (!itchUrl) return;
-          els.adminItchBtn.disabled = true;
-          els.adminImportFeedback.textContent = "Importando do Itch.io...";
-          try {
-            const res = await fetch("/api/import-itch", {
-              method: "POST",
-              headers: { "Content-Type": "application/json" },
-              body: JSON.stringify({
-                itch_url: itchUrl,
-                cidade: els.admCidade.value.trim() || "Fortaleza",
-              }),
-            });
-            const data = await res.json().catch(() => ({}));
-            if (!res.ok || !data.ok) throw new Error(data.error || `HTTP ${res.status}`);
-            if (data.jogo) {
-              upsertGameInState(data.jogo);
-              openAdminGameModal(data.jogo);
-              els.adminSaveFeedback.textContent = "Importado do Itch.io! Revise e clique em Salvar se quiser ajustar.";
-            } else {
-              closeAdminGameModal();
-            }
-          } catch (err) {
-            els.adminImportFeedback.textContent = `Erro: ${err.message}`;
-          } finally {
-            els.adminItchBtn.disabled = false;
-          }
-        });
-      }
-
-      if (els.adminGameForm) {
-        els.adminGameForm.addEventListener("submit", async (event) => {
-          event.preventDefault();
-          if (!els.adminGameForm.reportValidity()) return;
-
-          const splitCsv = (val) =>
-            String(val || "")
-              .split(",")
-              .map((s) => s.trim())
-              .filter(Boolean);
-
-          const payload = {
-            id: els.admId.value.trim() || undefined,
-            titulo: els.admTitulo.value.trim(),
-            estudio: els.admEstudio.value.trim(),
-            cidade: els.admCidade.value.trim() || "Fortaleza",
-            data_lancamento: els.admData.value.trim(),
-            status: els.admStatus.value,
-            contexto: els.admContexto.value.trim(),
-            plataformas: splitCsv(els.admPlataformas.value),
-            generos: splitCsv(els.admGeneros.value),
-            engine: els.admEngine.value.trim(),
-            distribuicao: els.admDistribuicao.value,
-            tematica: els.admTematica.value.trim(),
-            idiomas: splitCsv(els.admIdiomas.value),
-            uso_ia: els.admIa ? els.admIa.value : "",
-            capa: els.admCapa.value.trim(),
-            sinopse: els.admSinopse.value.trim(),
-            links: {
-              steam: els.admLinkSteam.value.trim(),
-              itch: els.admLinkItch.value.trim(),
-              google_play: els.admLinkGplay.value.trim(),
-              site: els.admLinkSite.value.trim(),
-            },
-          };
-
-          els.adminSaveBtn.disabled = true;
-          els.adminSaveBtn.textContent = "Salvando...";
-          els.adminSaveFeedback.textContent = "";
-
-          try {
-            const res = await fetch("/api/save-game", {
-              method: "POST",
-              headers: { "Content-Type": "application/json" },
-              body: JSON.stringify(payload),
-            });
-            const data = await res.json().catch(() => ({}));
-            if (!res.ok || !data.ok) throw new Error(data.error || `HTTP ${res.status}`);
-            if (data.jogo) {
-              upsertGameInState(data.jogo);
-            }
-            closeAdminGameModal();
-          } catch (err) {
-            els.adminSaveFeedback.textContent = `Erro ao salvar: ${err.message}`;
-          } finally {
-            els.adminSaveBtn.disabled = false;
-            els.adminSaveBtn.textContent = "Salvar";
-          }
-        });
-      }
-
-      if (els.adminPanelLink) {
-        els.adminPanelLink.hidden = false;
-      }
-
-      if (els.publishGitBtn) {
-        els.publishGitBtn.hidden = false;
-        els.publishGitBtn.addEventListener("click", async () => {
-          const original = "[publicar no GitHub]";
-          els.publishGitBtn.disabled = true;
-          els.publishGitBtn.textContent = "[Publicando...]";
-          try {
-            const res = await fetch("/api/publish", { method: "POST" });
-            const data = await res.json().catch(() => ({}));
-            if (!res.ok || data.ok === false) {
-              throw new Error(data.error || `HTTP ${res.status}`);
-            }
-            els.publishGitBtn.textContent = "[Publicado!]";
-          } catch (err) {
-            console.error("Erro ao publicar:", err);
-            els.publishGitBtn.textContent = "[Erro ao publicar]";
-          } finally {
-            setTimeout(() => {
-              els.publishGitBtn.disabled = false;
-              els.publishGitBtn.textContent = original;
-            }, 2200);
-          }
-        });
-      }
-    }
-
-    if (IS_ADMIN_LOCAL && els.openEditorBtn) {
-      els.openEditorBtn.addEventListener("click", () => toggleVisualEditor());
-      els.closeEditorBtn.addEventListener("click", () => toggleVisualEditor(false));
-
-      const updateVisual = (patch) => {
-        visualConfig = { ...visualConfig, ...patch };
-        applyVisualConfig(visualConfig);
-        syncVisualEditorInputs(visualConfig);
-        saveVisualConfig();
-      };
-
-      els.veBg.addEventListener("input", (e) => updateVisual({ bg: e.target.value }));
-      els.veAccent.addEventListener("input", (e) => updateVisual({ accent: e.target.value }));
-      els.veText.addEventListener("input", (e) => updateVisual({ text: e.target.value }));
-      els.veBorder.addEventListener("input", (e) => updateVisual({ border: e.target.value }));
-      els.veFontDisplay.addEventListener("change", (e) => updateVisual({ fontDisplay: e.target.value }));
-      els.veFontBody.addEventListener("change", (e) => updateVisual({ fontBody: e.target.value }));
-      els.veRadius.addEventListener("input", (e) => updateVisual({ radius: Number(e.target.value) }));
-      els.veDensity.addEventListener("input", (e) => updateVisual({ rowPad: Number(e.target.value) }));
-      els.veHeroTitle.addEventListener("input", (e) => updateVisual({ heroTitle: e.target.value }));
-      els.veHeroSubtitle.addEventListener("input", (e) => updateVisual({ heroSubtitle: e.target.value }));
-
-      els.veResetBtn.addEventListener("click", resetVisualConfig);
-
-      els.veCopyBtn.addEventListener("click", async () => {
-        try {
-          await navigator.clipboard.writeText(JSON.stringify(visualConfig, null, 2));
-          const original = els.veCopyBtn.textContent;
-          els.veCopyBtn.textContent = "Configuração copiada!";
-          setTimeout(() => {
-            els.veCopyBtn.textContent = original;
-          }, 1800);
-        } catch {
-          els.veCopyBtn.textContent = "Erro ao copiar";
-          setTimeout(() => {
-            els.veCopyBtn.textContent = "Copiar configuração (JSON)";
-          }, 1800);
-        }
-      });
-    }
   }
 
   initEmailLinks();
-  loadVisualConfig();
   bindEvents();
   loadCatalog();
 })();

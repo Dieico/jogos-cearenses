@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-12",
+  "atualizado_em": "2026-12-13",
   "jogos": [
     {
       "id": "magical-blush",
@@ -180,7 +180,8 @@
         "site": ""
       },
       "data_lancamento": "15 jan. 2026",
-      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
+      "engine": "Unity"
     },
     {
       "id": "herois-do-ceara",
@@ -207,7 +208,9 @@
         "site": ""
       },
       "data_lancamento": "29 ago. 2025",
-      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
+      "engine": "Unity",
+      "uso_ia": "NoIA"
     },
     {
       "id": "bode-ioio-a-aventura",
@@ -233,7 +236,8 @@
         "site": ""
       },
       "data_lancamento": "15 jan. 2026",
-      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
+      "engine": "Unity"
     },
     {
       "id": "cordels-and-spells",
@@ -332,7 +336,8 @@
         "site": ""
       },
       "data_lancamento": "27 jan. 2025",
-      "contexto": ""
+      "contexto": "",
+      "uso_ia": "NoIA"
     },
     {
       "id": "cage-alone-with-you",
@@ -357,7 +362,10 @@
         "site": ""
       },
       "data_lancamento": "10 ago. 2025",
-      "contexto": ""
+      "contexto": "",
+      "engine": "Aseprite, Godot, FL Studio",
+      "idiomas": "Portuguese (Brazil)",
+      "uso_ia": "NoIA"
     },
     {
       "id": "project-1bit",
@@ -381,7 +389,8 @@
         "itch": "https://rgbzen.itch.io/project-1bit",
         "site": ""
       },
-      "contexto": ""
+      "contexto": "",
+      "uso_ia": "NoIA"
     },
     {
       "id": "patrulha-pet",
@@ -406,7 +415,8 @@
         "itch": "https://bojoga.itch.io/patrulha-pet"
       },
       "data_lancamento": "28 jun. 2025",
-      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
+      "uso_ia": "NoIA"
     },
     {
       "id": "gametrunfo-quest",
@@ -605,7 +615,8 @@
       "ano": 2023,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Simulação"
       ],
       "plataformas": [
         "PC",
@@ -664,7 +675,8 @@
         "itch": "https://alexandersheep.itch.io/quintaanoite"
       },
       "data_lancamento": "3 fev. 2022",
-      "contexto": ""
+      "contexto": "",
+      "idiomas": "Portuguese (Brazil)"
     },
     {
       "id": "dungeon-unleashed",
@@ -674,7 +686,8 @@
       "ano": 2021,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Ação"
       ],
       "plataformas": [
         "PC",
@@ -687,7 +700,9 @@
         "itch": "https://amazing-block.itch.io/dungeon-unleashed"
       },
       "data_lancamento": "12 nov. 2021",
-      "contexto": ""
+      "contexto": "",
+      "engine": "Construct",
+      "idiomas": "English, Portuguese (Brazil)"
     },
     {
       "id": "cara-nova-ja",
@@ -697,7 +712,8 @@
       "ano": 2026,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Puzzle"
       ],
       "plataformas": [
         "PC",
@@ -710,7 +726,9 @@
         "itch": "https://cururugames.itch.io/cara-nova-ja"
       },
       "data_lancamento": "1 fev. 2026",
-      "contexto": ""
+      "contexto": "",
+      "engine": "Godot",
+      "uso_ia": "NoIA"
     },
     {
       "id": "astercys",
@@ -720,7 +738,10 @@
       "ano": 2024,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Aventura",
+        "Plataforma",
+        "Sobrevivência"
       ],
       "plataformas": [
         "PC",
@@ -743,7 +764,8 @@
       "ano": 2023,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Ação"
       ],
       "plataformas": [
         "PC",
@@ -756,7 +778,8 @@
         "itch": "https://elsenyh.itch.io/tomatotal"
       },
       "data_lancamento": "22 out. 2023",
-      "contexto": ""
+      "contexto": "",
+      "engine": "Godot"
     },
     {
       "id": "block-on-block",
@@ -766,7 +789,9 @@
       "ano": 2024,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Plataforma",
+        "Puzzle"
       ],
       "plataformas": [
         "PC",
@@ -779,7 +804,8 @@
         "itch": "https://erizon18.itch.io/block-on-block"
       },
       "data_lancamento": "20 ago. 2024",
-      "contexto": ""
+      "contexto": "",
+      "engine": "Godot"
     },
     {
       "id": "spaceinspector",
@@ -802,7 +828,9 @@
         "itch": "https://erizon18.itch.io/spaceinspector"
       },
       "data_lancamento": "23 out. 2023",
-      "contexto": ""
+      "contexto": "",
+      "engine": "GameMaker, Inkscape, Adobe Photoshop, LMMS",
+      "idiomas": "Portuguese (Brazil)"
     },
     {
       "id": "merge-clean",
@@ -812,7 +840,8 @@
       "ano": 2023,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Educativo"
       ],
       "plataformas": [
         "PC",
@@ -835,7 +864,9 @@
       "ano": 2023,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Luta",
+        "Plataforma"
       ],
       "plataformas": [
         "PC",
@@ -858,7 +889,9 @@
       "ano": 2023,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Plataforma",
+        "Aventura"
       ],
       "plataformas": [
         "PC"
@@ -870,7 +903,9 @@
         "itch": "https://igda-fortaleza.itch.io/adon"
       },
       "data_lancamento": "9 ago. 2023",
-      "contexto": "IGDA Fortaleza (Game Jam) 2023"
+      "contexto": "IGDA Fortaleza (Game Jam) 2023",
+      "engine": "Unity",
+      "idiomas": "Portuguese (Brazil)"
     },
     {
       "id": "aeternum-agonia",
@@ -893,7 +928,8 @@
         "itch": "https://igda-fortaleza.itch.io/aeternum-agonia"
       },
       "data_lancamento": "3 ago. 2024",
-      "contexto": "IGDA Fortaleza (Game Jam) 2024"
+      "contexto": "IGDA Fortaleza (Game Jam) 2024",
+      "engine": "Godot"
     },
     {
       "id": "all-hail-the-lich",
@@ -903,7 +939,8 @@
       "ano": 2024,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Estratégia"
       ],
       "plataformas": [
         "PC",
@@ -916,7 +953,8 @@
         "itch": "https://igda-fortaleza.itch.io/all-hail-the-lich"
       },
       "data_lancamento": "3 ago. 2024",
-      "contexto": "IGDA Fortaleza (Game Jam) 2024"
+      "contexto": "IGDA Fortaleza (Game Jam) 2024",
+      "engine": "Unity"
     },
     {
       "id": "analog-tale",
@@ -949,7 +987,8 @@
       "ano": 2024,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Luta"
       ],
       "plataformas": [
         "PC",
@@ -972,7 +1011,8 @@
       "ano": 2023,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Puzzle"
       ],
       "plataformas": [
         "PC",
@@ -995,7 +1035,8 @@
       "ano": 2024,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Ação"
       ],
       "plataformas": [
         "PC",
@@ -1018,7 +1059,8 @@
       "ano": 2023,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Tiro"
       ],
       "plataformas": [
         "PC",
@@ -1041,7 +1083,8 @@
       "ano": 2023,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Plataforma"
       ],
       "plataformas": [
         "PC",
@@ -1087,7 +1130,8 @@
       "ano": 2023,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Sobrevivência"
       ],
       "plataformas": [
         "PC",
@@ -1100,7 +1144,9 @@
         "itch": "https://igda-fortaleza.itch.io/horror-in-whitechapel"
       },
       "data_lancamento": "27 out. 2023",
-      "contexto": "IGDA Fortaleza (Game Jam) 2023"
+      "contexto": "IGDA Fortaleza (Game Jam) 2023",
+      "engine": "Unity",
+      "idiomas": "English"
     },
     {
       "id": "manima",
@@ -1110,7 +1156,8 @@
       "ano": 2023,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Plataforma"
       ],
       "plataformas": [
         "PC",
@@ -1133,7 +1180,8 @@
       "ano": 2024,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Ação"
       ],
       "plataformas": [
         "PC",
@@ -1156,7 +1204,8 @@
       "ano": 2023,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Cartas"
       ],
       "plataformas": [
         "PC",
@@ -1248,7 +1297,8 @@
       "ano": 2023,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Plataforma"
       ],
       "plataformas": [
         "PC",
@@ -1271,7 +1321,8 @@
       "ano": 2023,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Puzzle"
       ],
       "plataformas": [
         "PC",
@@ -1294,7 +1345,9 @@
       "ano": 2024,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Luta",
+        "Visual Novel"
       ],
       "plataformas": [
         "PC",
@@ -1307,7 +1360,9 @@
         "itch": "https://igda-fortaleza.itch.io/sukeban-sisters"
       },
       "data_lancamento": "31 mar. 2024",
-      "contexto": "IGDA Fortaleza (Game Jam) 2024"
+      "contexto": "IGDA Fortaleza (Game Jam) 2024",
+      "engine": "Unity",
+      "idiomas": "English, Spanish; Latin America, French, Hindi, Italian, Japanese, Dutch, Portuguese (Brazil), Russian, Chinese (Simplified)"
     },
     {
       "id": "zipzaprun",
@@ -1317,7 +1372,8 @@
       "ano": 2023,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Corrida"
       ],
       "plataformas": [
         "PC",
@@ -1340,7 +1396,8 @@
       "ano": 2020,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Narrativo"
       ],
       "plataformas": [
         "PC",
@@ -1353,7 +1410,8 @@
         "itch": "https://jeffersonjales.itch.io/memorias"
       },
       "data_lancamento": "3 abr. 2020",
-      "contexto": ""
+      "contexto": "",
+      "engine": "Unity"
     },
     {
       "id": "fena-tactical-operations",
@@ -1363,7 +1421,8 @@
       "ano": 2026,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Estratégia"
       ],
       "plataformas": [
         "PC",
@@ -1376,7 +1435,9 @@
         "itch": "https://loboguarah.itch.io/fena-tactical-operations"
       },
       "data_lancamento": "4 jan. 2026",
-      "contexto": ""
+      "contexto": "",
+      "idiomas": "English, Portuguese (Brazil)",
+      "uso_ia": "NoIA"
     },
     {
       "id": "nozama-cafe",
@@ -1386,7 +1447,8 @@
       "ano": 2023,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Visual Novel"
       ],
       "plataformas": [
         "PC",
@@ -1399,7 +1461,8 @@
         "itch": "https://loboguarah.itch.io/nozama-cafe"
       },
       "data_lancamento": "23 out. 2023",
-      "contexto": ""
+      "contexto": "",
+      "engine": "Godot"
     },
     {
       "id": "queen-slayer",
@@ -1409,7 +1472,8 @@
       "ano": 2024,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Ação"
       ],
       "plataformas": [
         "PC",
@@ -1422,7 +1486,9 @@
         "itch": "https://loboguarah.itch.io/queen-slayer"
       },
       "data_lancamento": "1 mar. 2024",
-      "contexto": ""
+      "contexto": "",
+      "engine": "Godot",
+      "uso_ia": "NoIA"
     },
     {
       "id": "lilfella",
@@ -1432,7 +1498,8 @@
       "ano": 2024,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Simulação"
       ],
       "plataformas": [
         "PC",
@@ -1445,7 +1512,9 @@
         "itch": "https://luruska.itch.io/lilfella"
       },
       "data_lancamento": "27 dez. 2024",
-      "contexto": ""
+      "contexto": "",
+      "engine": "GameMaker",
+      "uso_ia": "NoIA"
     },
     {
       "id": "haroldjam-2024",
@@ -1455,7 +1524,8 @@
       "ano": 2024,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Ação"
       ],
       "plataformas": [
         "PC",
@@ -1468,7 +1538,8 @@
         "itch": "https://nate-the-bard.itch.io/haroldjam-2024"
       },
       "data_lancamento": "29 jun. 2024",
-      "contexto": ""
+      "contexto": "",
+      "uso_ia": "NoIA"
     },
     {
       "id": "red-reality",
@@ -1478,7 +1549,8 @@
       "ano": 2023,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Narrativo"
       ],
       "plataformas": [
         "PC",
@@ -1522,9 +1594,18 @@
       "estudio": "Rebuild Studio",
       "cidade": "Fortaleza",
       "ano": 2026,
+      "data_lancamento": "1 jul. 2026",
       "status": "Lançado",
+      "contexto": "Política Nacional Aldir Blanc de Fomento à Cultura 2024",
+      "publicadora": "",
+      "engine": "",
+      "distribuicao": "",
+      "tematica": "",
+      "idiomas": "",
+      "uso_ia": "Usa IA",
       "generos": [
-        "Indie"
+        "Indie",
+        "Sobrevivência"
       ],
       "plataformas": [
         "PC",
@@ -1535,9 +1616,7 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://rebuild-studio.itch.io/qgqueer"
-      },
-      "data_lancamento": "1 jul. 2026",
-      "contexto": "Política Nacional Aldir Blanc de Fomento à Cultura 2024"
+      }
     },
     {
       "id": "astercys-holandajam-winner",
@@ -1547,7 +1626,9 @@
       "ano": 2023,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Aventura",
+        "Plataforma"
       ],
       "plataformas": [
         "PC",
@@ -1560,7 +1641,8 @@
         "itch": "https://elsenyh.itch.io/astercysprototype"
       },
       "data_lancamento": "21 mai. 2023",
-      "contexto": ""
+      "contexto": "",
+      "engine": "Godot"
     },
     {
       "id": "avoren",
@@ -1570,7 +1652,8 @@
       "ano": 2024,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Tiro"
       ],
       "plataformas": [
         "PC",
@@ -1583,7 +1666,8 @@
         "itch": "https://elsenyh.itch.io/avoren"
       },
       "data_lancamento": "29 dez. 2024",
-      "contexto": ""
+      "contexto": "",
+      "uso_ia": "NoIA"
     },
     {
       "id": "cucurucu",
@@ -1593,7 +1677,9 @@
       "ano": 2025,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Ação",
+        "Tiro"
       ],
       "plataformas": [
         "PC",
@@ -1606,7 +1692,8 @@
         "itch": "https://elsenyh.itch.io/cucurucu"
       },
       "data_lancamento": "21 mar. 2025",
-      "contexto": ""
+      "contexto": "",
+      "uso_ia": "NoIA"
     },
     {
       "id": "cyles",
@@ -1616,7 +1703,8 @@
       "ano": 2024,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Tiro"
       ],
       "plataformas": [
         "PC",
@@ -1629,7 +1717,8 @@
         "itch": "https://elsenyh.itch.io/cyles"
       },
       "data_lancamento": "14 fev. 2024",
-      "contexto": ""
+      "contexto": "",
+      "engine": "Godot"
     },
     {
       "id": "filmustus",
@@ -1639,7 +1728,9 @@
       "ano": 2023,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Puzzle",
+        "Plataforma"
       ],
       "plataformas": [
         "PC",
@@ -1662,7 +1753,8 @@
       "ano": 2024,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Sobrevivência"
       ],
       "plataformas": [
         "PC",
@@ -1675,7 +1767,8 @@
         "itch": "https://elsenyh.itch.io/histerya"
       },
       "data_lancamento": "9 abr. 2024",
-      "contexto": ""
+      "contexto": "",
+      "engine": "Godot"
     },
     {
       "id": "home-survivor-2000",
@@ -1721,7 +1814,8 @@
         "itch": "https://elsenyh.itch.io/lipsu"
       },
       "data_lancamento": "23 dez. 2023",
-      "contexto": ""
+      "contexto": "",
+      "engine": "Godot"
     },
     {
       "id": "onyongami",
@@ -1731,7 +1825,10 @@
       "ano": 2022,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Aventura",
+        "Plataforma",
+        "Tiro"
       ],
       "plataformas": [
         "PC",
@@ -1754,7 +1851,8 @@
       "ano": 2023,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Cartas"
       ],
       "plataformas": [
         "PC",
@@ -1767,7 +1865,8 @@
         "itch": "https://elsenyh.itch.io/phorartia"
       },
       "data_lancamento": "1 set. 2023",
-      "contexto": ""
+      "contexto": "",
+      "idiomas": "English"
     },
     {
       "id": "sea-har",
@@ -1777,7 +1876,8 @@
       "ano": 2024,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Ação"
       ],
       "plataformas": [
         "PC",
@@ -1800,7 +1900,8 @@
       "ano": 2022,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Sobrevivência"
       ],
       "plataformas": [
         "PC",
@@ -1823,7 +1924,9 @@
       "ano": 2025,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Simulação",
+        "Corrida"
       ],
       "plataformas": [
         "PC",
@@ -1836,7 +1939,8 @@
         "itch": "https://elsenyh.itch.io/vavalos"
       },
       "data_lancamento": "17 jul. 2025",
-      "contexto": ""
+      "contexto": "",
+      "uso_ia": "NoIA"
     },
     {
       "id": "the-deep-horde",
@@ -1894,7 +1998,8 @@
       "ano": 2025,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Ação"
       ],
       "plataformas": [
         "PC",
@@ -1907,7 +2012,8 @@
         "itch": "https://supernovagames.itch.io/versos-e-feiticos"
       },
       "data_lancamento": "7 ago. 2025",
-      "contexto": "Lei Paulo Gustavo (SECULTFOR)"
+      "contexto": "Lei Paulo Gustavo (SECULTFOR)",
+      "uso_ia": "NoIA"
     },
     {
       "id": "templo-da-capivara",
@@ -1917,7 +2023,8 @@
       "ano": 2026,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Ação"
       ],
       "plataformas": [
         "PC",
@@ -1930,7 +2037,10 @@
         "itch": "https://guildsight-game-studio.itch.io/capytemple"
       },
       "data_lancamento": "6 abr. 2026",
-      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
+      "engine": "Unreal Engine",
+      "idiomas": "Portuguese (Brazil)",
+      "uso_ia": "NoIA"
     },
     {
       "id": "resistencia",
@@ -1940,7 +2050,8 @@
       "ano": 2025,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Estratégia"
       ],
       "plataformas": [
         "PC",
@@ -1953,7 +2064,10 @@
         "itch": "https://andretlf.itch.io/resistance"
       },
       "data_lancamento": "10 out. 2025",
-      "contexto": ""
+      "contexto": "",
+      "engine": "Unreal Engine, Blender",
+      "idiomas": "Portuguese (Brazil)",
+      "uso_ia": "NoIA"
     },
     {
       "id": "paleo-araripe",
@@ -1963,7 +2077,8 @@
       "ano": 2025,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Puzzle"
       ],
       "plataformas": [
         "PC",
@@ -1976,7 +2091,8 @@
         "itch": "https://tewrocha.itch.io/paleo-araripe"
       },
       "data_lancamento": "28 jun. 2025",
-      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
+      "engine": "Unity"
     },
     {
       "id": "isa-e-o-coco-encantado",
@@ -1986,7 +2102,10 @@
       "ano": 2025,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Aventura",
+        "Educativo",
+        "Puzzle"
       ],
       "plataformas": [
         "PC",
@@ -1999,7 +2118,8 @@
         "itch": "https://flowerbotsgames.itch.io/isa-e-o-coc-encantado"
       },
       "data_lancamento": "2 mar. 2025",
-      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
+      "uso_ia": "NoIA"
     },
     {
       "id": "cordeline",
@@ -2009,7 +2129,8 @@
       "ano": 2025,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Plataforma"
       ],
       "plataformas": [
         "PC",
@@ -2022,7 +2143,8 @@
         "itch": "https://joycatgames.itch.io/cordeline"
       },
       "data_lancamento": "20 jun. 2025",
-      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
+      "uso_ia": "NoIA"
     },
     {
       "id": "harmonia-dos-ventos",
@@ -2044,7 +2166,8 @@
       "links": {
         "itch": "https://negative-one.itch.io/harmonia-dos-ventos"
       },
-      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
+      "uso_ia": "NoIA"
     },
     {
       "id": "arrudeio",
@@ -2054,7 +2177,8 @@
       "ano": 2026,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Aventura"
       ],
       "plataformas": [
         "PC",
@@ -2066,7 +2190,9 @@
       "links": {
         "itch": "https://arrudeiojogo.itch.io/arrudeio"
       },
-      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)"
+      "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
+      "idiomas": "Portuguese (Brazil)",
+      "uso_ia": "NoIA"
     },
     {
       "id": "mar-adentro",
@@ -2076,7 +2202,9 @@
       "ano": 2026,
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Aventura",
+        "Puzzle"
       ],
       "plataformas": [
         "PC",
@@ -2088,7 +2216,8 @@
       "links": {
         "itch": "https://alexandersheep.itch.io/maradentro"
       },
-      "contexto": ""
+      "contexto": "",
+      "uso_ia": "NoIA"
     },
     {
       "id": "olho-d-agua",
@@ -2099,7 +2228,8 @@
       "data_lancamento": "29 nov. 2026",
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Plataforma"
       ],
       "plataformas": [
         "PC",
@@ -2111,7 +2241,9 @@
       "links": {
         "itch": "https://comunapixel26.itch.io/olho-dgua"
       },
-      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "engine": "GDevelop",
+      "uso_ia": "NoIA"
     },
     {
       "id": "speed-renda",
@@ -2122,7 +2254,9 @@
       "data_lancamento": "29 nov. 2026",
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Ação",
+        "Simulação"
       ],
       "plataformas": [
         "PC",
@@ -2134,7 +2268,8 @@
       "links": {
         "itch": "https://cururugames.itch.io/speed-renda"
       },
-      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "uso_ia": "NoIA"
     },
     {
       "id": "oji-ecos-do-tempo",
@@ -2145,7 +2280,8 @@
       "data_lancamento": "29 nov. 2026",
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Simulação"
       ],
       "plataformas": [
         "PC",
@@ -2168,7 +2304,8 @@
       "data_lancamento": "29 nov. 2026",
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Aventura"
       ],
       "plataformas": [
         "PC",
@@ -2180,7 +2317,8 @@
       "links": {
         "itch": "https://dayv117.itch.io/efeito-sankofa"
       },
-      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "engine": "Godot"
     },
     {
       "id": "boteco-3000",
@@ -2191,7 +2329,8 @@
       "data_lancamento": "29 nov. 2026",
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Visual Novel"
       ],
       "plataformas": [
         "PC",
@@ -2203,7 +2342,8 @@
       "links": {
         "itch": "https://edubom.itch.io/boteco-3000"
       },
-      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "engine": "Godot"
     },
     {
       "id": "nymori",
@@ -2214,7 +2354,8 @@
       "data_lancamento": "29 nov. 2026",
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Aventura"
       ],
       "plataformas": [
         "PC",
@@ -2226,7 +2367,9 @@
       "links": {
         "itch": "https://estudiosemnome.itch.io/nymori"
       },
-      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "engine": "Godot",
+      "uso_ia": "NoIA"
     },
     {
       "id": "baoba",
@@ -2237,7 +2380,9 @@
       "data_lancamento": "29 nov. 2026",
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Aventura",
+        "Puzzle"
       ],
       "plataformas": [
         "PC",
@@ -2249,7 +2394,8 @@
       "links": {
         "itch": "https://finisu.itch.io/baoba"
       },
-      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "engine": "Godot"
     },
     {
       "id": "inicio-de-reika",
@@ -2272,7 +2418,8 @@
       "links": {
         "itch": "https://guilu.itch.io/incio-de-raika"
       },
-      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "uso_ia": "NoIA"
     },
     {
       "id": "aerials",
@@ -2283,7 +2430,8 @@
       "data_lancamento": "29 nov. 2026",
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Aventura"
       ],
       "plataformas": [
         "PC",
@@ -2295,7 +2443,8 @@
       "links": {
         "itch": "https://ismael-maciel.itch.io/aerials"
       },
-      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "engine": "Unity"
     },
     {
       "id": "metro-fortal-2040",
@@ -2306,7 +2455,8 @@
       "data_lancamento": "29 nov. 2026",
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Simulação"
       ],
       "plataformas": [
         "PC",
@@ -2341,7 +2491,8 @@
       "links": {
         "itch": "https://rennsam.itch.io/subida"
       },
-      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "uso_ia": "NoIA"
     },
     {
       "id": "calice",
@@ -2352,7 +2503,8 @@
       "data_lancamento": "29 nov. 2026",
       "status": "Lançado",
       "generos": [
-        "Indie"
+        "Indie",
+        "Puzzle"
       ],
       "plataformas": [
         "PC",
@@ -2364,7 +2516,8 @@
       "links": {
         "itch": "https://victorfranklin.itch.io/calice"
       },
-      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026"
+      "contexto": "Game Jam Horizonte Digital (Rede CUCA) 2026",
+      "uso_ia": "NoIA"
     },
     {
       "id": "arua-guardia-das-terras-cearenses",
@@ -2399,7 +2552,8 @@
       "status": "Lançado",
       "contexto": "Comfy Jam: Autumn 2026",
       "generos": [
-        "Indie"
+        "Indie",
+        "Puzzle"
       ],
       "plataformas": [
         "PC",
@@ -2410,7 +2564,9 @@
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://cururugames.itch.io/oakpiebakery"
-      }
+      },
+      "engine": "Unity",
+      "uso_ia": "NoIA"
     },
     {
       "id": "stridehold-the-walking-fortress",
@@ -2420,14 +2576,15 @@
       "ano": 2026,
       "data_lancamento": "24 nov. 2026",
       "status": "Lançado",
-      "contexto": "Estúdio Comercial",
+      "contexto": "Comercial",
       "engine": "Godot",
       "distribuicao": "Gratuito",
       "tematica": "",
       "idiomas": "EN, BR",
       "uso_ia": "Usa IA",
       "generos": [
-        "Indie"
+        "Indie",
+        "Ação"
       ],
       "plataformas": [
         "PC",
@@ -2489,9 +2646,10 @@
       "distribuicao": "",
       "tematica": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "NoIA",
       "generos": [
-        "Indie"
+        "Indie",
+        "Ação"
       ],
       "plataformas": [
         "Android"
@@ -2627,13 +2785,15 @@
       "data_lancamento": "22 jun. 2025",
       "status": "Lançado",
       "contexto": "Lei Paulo Gustavo (SECULTFOR)",
-      "engine": "",
+      "engine": "Unreal Engine",
       "distribuicao": "",
       "tematica": "",
-      "idiomas": "",
-      "uso_ia": "",
+      "idiomas": "English, Portuguese (Brazil)",
+      "uso_ia": "NoIA",
       "generos": [
-        "Indie"
+        "Indie",
+        "Estratégia",
+        "Simulação"
       ],
       "plataformas": [
         "PC",
@@ -2661,7 +2821,8 @@
       "idiomas": "",
       "uso_ia": "NoIA",
       "generos": [
-        "Indie"
+        "Indie",
+        "Ritmo"
       ],
       "plataformas": [
         "PC",
@@ -2689,7 +2850,8 @@
       "idiomas": "",
       "uso_ia": "NoIA",
       "generos": [
-        "Indie"
+        "Indie",
+        "Ação"
       ],
       "plataformas": [
         "PC"
@@ -2716,7 +2878,8 @@
       "idiomas": "",
       "uso_ia": "NoIA",
       "generos": [
-        "Indie"
+        "Indie",
+        "Visual Novel"
       ],
       "plataformas": [
         "PC",
@@ -2727,6 +2890,37 @@
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://rebuild-studio.itch.io/gatos-de-rua"
+      }
+    },
+    {
+      "id": "chainsaw",
+      "titulo": "Chainsaw",
+      "estudio": "ikiru997",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "12 ago. 2026",
+      "status": "Lançado",
+      "contexto": "Comercial",
+      "engine": "",
+      "distribuicao": "Pago",
+      "tematica": "",
+      "idiomas": "BR, EN, JA, FRA, ITA",
+      "uso_ia": "NoIA",
+      "generos": [
+        "RPG",
+        "Terror Psicológico",
+        "Combate em Turnos",
+        "Terror",
+        "2D"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Become a GOD in this real-time turn-based combat RPG with non-stop brawling.",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4246300/ae8ca46ffb15b9933f6f6566f8be3fa66f84edb6/header.jpg?t=1796510891",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "steam": "https://store.steampowered.com/app/4246300/"
       }
     }
   ]
