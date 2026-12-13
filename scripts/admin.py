@@ -184,6 +184,7 @@ def importar_do_itch(url: str, cidade: str) -> dict:
     return {
         "id": slugify(titulo),
         "titulo": titulo,
+        "autor_tipo": "Desenvolvedor",
         "estudio": estudio,
         "cidade": cidade or "Fortaleza",
         "ano": more.get("ano") or date.today().year,
@@ -738,6 +739,7 @@ class AdminHandler(BaseHTTPRequestHandler):
                 novo = {
                     "id": original_id or slugify(titulo),
                     "titulo": titulo,
+                    "autor_tipo": str(body.get("autor_tipo") or (existing or {}).get("autor_tipo") or "").strip(),
                     "estudio": estudio,
                     "cidade": str(body.get("cidade") or "Fortaleza").strip() or "Fortaleza",
                     "ano": ano_val,
@@ -792,6 +794,7 @@ class AdminHandler(BaseHTTPRequestHandler):
                 dados = buscar_dados_steam(appid)
                 novo = montar_jogo(appid, dados, str(body.get("cidade") or "Fortaleza").strip() or "Fortaleza", "#0b57d0", None)
                 novo["contexto"] = novo.pop("financiamento", "")
+                novo["autor_tipo"] = "Estúdio"
                 catalogo = carregar_catalogo()
                 jogos = [j for j in catalogo.get("jogos", []) if j.get("id") != novo["id"]]
                 jogos.append(novo)
@@ -946,6 +949,7 @@ class AdminHandler(BaseHTTPRequestHandler):
                 novo = {
                     "id": original_id or slugify(titulo),
                     "titulo": titulo,
+                    "autor_tipo": str(body.get("autor_tipo") or (existing or {}).get("autor_tipo") or "").strip(),
                     "estudio": estudio,
                     "cidade": form.get("cidade") or "Fortaleza",
                     "ano": ano_val,

@@ -162,7 +162,7 @@
       "Olá! Gostaria de enviar um jogo ou correção para o diretório Jogos Cearenses:",
       "",
       "Nome do jogo: ",
-      "Estúdio / Dev: ",
+      "Autor: ",
       "Cidade (CE): ",
       "Ano: ",
       "Status (Lançado / Em desenvolvimento / Demo / Game Jam / Nome do Edital): ",
@@ -2007,6 +2007,18 @@
       el.addEventListener("change", () => syncFilled(el));
     });
 
+    const autorTipo = document.getElementById("sub-autor-tipo");
+    const autorNome = document.getElementById("sub-autor-nome");
+    if (autorTipo && autorNome) {
+      const updateAutorLock = () => {
+        const hasTipo = Boolean(autorTipo.value);
+        autorNome.disabled = !hasTipo;
+        autorNome.placeholder = hasTipo ? "Ex: Sol & Pixel" : "Escolha o tipo primeiro";
+      };
+      updateAutorLock();
+      autorTipo.addEventListener("change", updateAutorLock);
+    }
+
     const statusSel = document.getElementById("sub-status");
     const dataInput = document.getElementById("sub-data-lancamento");
     if (statusSel && dataInput) {
@@ -2098,7 +2110,9 @@
           }
         };
         setVal('input[name="Nome do jogo"]', data.titulo || data.name);
-        setVal('input[name="Estúdio / Dev"]', data.estudio || data.developer);
+        if (url.includes("steampowered.com")) setVal('#sub-autor-tipo', "Estúdio");
+        else if (url.includes("itch.io")) setVal('#sub-autor-tipo', "Desenvolvedor");
+        setVal('#sub-autor-nome', data.estudio || data.developer);
         setVal('select[name="status"]', data.status || "Lançado");
         setVal('input[name="Data de lançamento"]', data.data_lancamento || data.ano);
         setVal('input[name="Plataformas"]', Array.isArray(data.plataformas) ? data.plataformas.join(", ") : data.plataformas);

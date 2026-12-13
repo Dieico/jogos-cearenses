@@ -190,7 +190,7 @@
               </th>
               <th scope="col" aria-sort="none">
                 <button type="button" class="sort-btn" data-sort="estudio">
-                  Desenvolvedor <span class="sort-indicator" aria-hidden="true"></span>
+                  Autor <span class="sort-indicator" aria-hidden="true"></span>
                 </button>
               </th>
               <th scope="col" aria-sort="none">
@@ -361,8 +361,8 @@
               <input type="text" id="corr-titulo" name="Nome do jogo" />
             </label>
             <label class="cf-field">
-              <span>Estúdio / Dev</span>
-              <input type="text" id="corr-estudio" name="Estúdio / Dev" />
+              <span>Autor</span>
+              <input type="text" id="corr-estudio" name="Autor" />
             </label>
             <label class="cf-field">
               <span>Cidade</span>
@@ -511,13 +511,21 @@
               </div>
               <small id="sub-fetch-msg" class="cf-feedback" aria-live="polite"></small>
             </label>
-            <label class="cf-field">
+            <label class="cf-field cf-full">
               <span>Nome do jogo *</span>
               <input type="text" name="Nome do jogo" required placeholder="Ex: Lendas do Sertão" />
             </label>
-            <label class="cf-field">
-              <span>Estúdio / Dev *</span>
-              <input type="text" name="Estúdio / Dev" required placeholder="Ex: Sol & Pixel" />
+            <label class="cf-field cf-full">
+              <span>Autor *</span>
+              <div style="display:flex; gap:0.5rem; align-items:center; width:100%;">
+                <select name="Tipo de autor" id="sub-autor-tipo" required style="flex:0 0 165px; width:165px;">
+                  <option value="">Tipo...</option>
+                  <option value="Estúdio">Estúdio</option>
+                  <option value="Desenvolvedor">Desenvolvedor</option>
+                  <option value="Outro">Outro</option>
+                </select>
+                <input type="text" name="Autor" id="sub-autor-nome" required disabled placeholder="Escolha o tipo primeiro" style="flex:1 1 auto; min-width:0; width:100%;" />
+              </div>
             </label>
             <label class="cf-field">
               <span>Cidade (CE)</span>

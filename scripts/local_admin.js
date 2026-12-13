@@ -64,8 +64,19 @@
         <form id="la-form" class="contact-form">
           <input type="hidden" id="la-id" />
           <div class="contact-form-grid">
-            <label class="cf-field"><span>Nome do jogo *</span><input type="text" id="la-titulo" required /></label>
-            <label class="cf-field"><span>Desenvolvedor *</span><input type="text" id="la-estudio" required placeholder="Separe por vírgula" /></label>
+            <label class="cf-field cf-full"><span>Nome do jogo *</span><input type="text" id="la-titulo" required /></label>
+            <label class="cf-field cf-full">
+              <span>Autor *</span>
+              <div style="display:flex; gap:0.5rem; align-items:center; width:100%;">
+                <select id="la-autor-tipo" style="flex:0 0 155px; width:155px;">
+                  <option value="">Tipo...</option>
+                  <option value="Estúdio">Estúdio</option>
+                  <option value="Desenvolvedor">Desenvolvedor</option>
+                  <option value="Outro">Outro</option>
+                </select>
+                <input type="text" id="la-estudio" required placeholder="Separe por vírgula" style="flex:1 1 auto; min-width:0; width:100%;" />
+              </div>
+            </label>
             <label class="cf-field"><span>Cidade</span><input type="text" id="la-cidade" value="Fortaleza" /></label>
             <label class="cf-field"><span>Data de lançamento</span><input type="text" id="la-data" placeholder="DD/MM/AAAA, 15 mai. 2023 ou 2024" /></label>
             <label class="cf-field">
@@ -149,6 +160,7 @@
     const links = (jogo && jogo.links) || {};
     q("la-id").value = isEdit ? jogo.id || "" : "";
     q("la-titulo").value = isEdit ? jogo.titulo || "" : "";
+    q("la-autor-tipo").value = isEdit ? (jogo.autor_tipo || (links.steam ? "Estúdio" : links.itch ? "Desenvolvedor" : "")) : "";
     q("la-estudio").value = isEdit ? jogo.estudio || "" : "";
     q("la-cidade").value = isEdit ? jogo.cidade || "" : "Fortaleza";
     q("la-data").value = isEdit ? jogo.data_lancamento || (jogo.ano ? String(jogo.ano) : "") : "";
@@ -245,6 +257,7 @@
     const payload = {
       original_id: idVal || undefined,
       titulo: q("la-titulo").value.trim(),
+      autor_tipo: q("la-autor-tipo").value,
       estudio: q("la-estudio").value.trim(),
       cidade: q("la-cidade").value.trim() || "Fortaleza",
       data_lancamento: q("la-data").value.trim(),
