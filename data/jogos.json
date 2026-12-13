@@ -5990,90 +5990,6 @@
       }
     },
     {
-      "id": "roadout",
-      "titulo": "RoadOut",
-      "estudio": "Rastrolabs Game Studio",
-      "cidade": "Fortaleza",
-      "ano": 2026,
-      "data_lancamento": "14 mai. 2026",
-      "status": "Lançado",
-      "generos": [
-        "Ação",
-        "RPG"
-      ],
-      "plataformas": [
-        "PC"
-      ],
-      "sinopse": "Raise hell in this post-apocalyptic action RPG that mixes rotatable dungeon exploration and top-down racing mechanics. You’re Claire, a mercenary who survives by executing sabotage, delivery and murder contracts in The Dead Zone. Work for hire, thrash rival gangs and race for glory!",
-      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1829270/4f5fc13866347b72f67401c3b7401f44d80bd5db/header.jpg?t=1783398726",
-      "cor_destaque": "#7AB8FF",
-      "links": {
-        "steam": "https://store.steampowered.com/app/1829270/",
-        "site": "https://roadout.dangenentertainment.com"
-      },
-      "contexto": "",
-      "taxonomia": {
-        "generos": [
-          "Ação",
-          "RPG"
-        ],
-        "subgeneros": [],
-        "mecanicas": [],
-        "estetica": [],
-        "engines": [],
-        "plataformas": [
-          "PC"
-        ],
-        "distribuicao": [],
-        "origem": []
-      },
-      "metadados": {
-        "validacao_geral": "parcialmente_verificado",
-        "fontes": [
-          {
-            "url": "https://store.steampowered.com/app/1829270/",
-            "tipo": "primaria",
-            "comprova": [
-              "existencia",
-              "pagina_oficial"
-            ],
-            "data_consulta": "2026-12-13",
-            "responsavel": "data-auditor",
-            "validacao": "parcialmente_verificado"
-          },
-          {
-            "url": "https://roadout.dangenentertainment.com",
-            "tipo": "primaria",
-            "comprova": [
-              "existencia",
-              "pagina_oficial"
-            ],
-            "data_consulta": "2026-12-13",
-            "responsavel": "data-auditor",
-            "validacao": "parcialmente_verificado"
-          }
-        ],
-        "vinculo_territorial": {
-          "categorias": [
-            "producao_no_ceara",
-            "estudio_cearense"
-          ],
-          "evidencia": "cidade=\"Fortaleza\"; estudio=\"Rastrolabs Game Studio\""
-        },
-        "cronologia": {
-          "inicio_desenvolvimento": null,
-          "primeira_apresentacao": null,
-          "lancamento_prototipo": null,
-          "lancamento_demo": null,
-          "acesso_antecipado": null,
-          "lancamento_comercial": "14 mai. 2026",
-          "encerramento": null,
-          "estimativa": false
-        },
-        "ultima_validacao": "2026-12-13"
-      }
-    },
-    {
       "id": "versos-e-feiticos",
       "titulo": "Versos e Feitiços",
       "estudio": "Supernova Games",
@@ -8848,6 +8764,31 @@
         "itch": "https://igda-fortaleza.itch.io/cell-swarm"
       },
       "contexto": ""
+    },
+    {
+      "id": "roadout",
+      "titulo": "RoadOut",
+      "estudio": "Rastrolabs Game Studio",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "14 mai. 2026",
+      "status": "Lançado",
+      "generos": [
+        "Ação",
+        "RPG"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Raise hell in this post-apocalyptic action RPG that mixes rotatable dungeon exploration and top-down racing mechanics. You’re Claire, a mercenary who survives by executing sabotage, delivery and murder contracts in The Dead Zone. Work for hire, thrash rival gangs and race for glory!",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1829270/4f5fc13866347b72f67401c3b7401f44d80bd5db/header.jpg?t=1783398726",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "steam": "https://store.steampowered.com/app/1829270/",
+        "site": "https://roadout.dangenentertainment.com"
+      },
+      "contexto": "",
+      "autor_tipo": "Estúdio"
     }
   ]
 }

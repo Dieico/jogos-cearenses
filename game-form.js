@@ -456,15 +456,11 @@
           linksArea.value = linksArea.value.trim() ? `${linksArea.value.trim()}\n${url}` : url;
           syncFilled();
         }
-        const isLocal = ["127.0.0.1", "localhost"].includes(window.location.hostname);
-        if (!isLocal) {
-          if (msg) msg.textContent = "Link adicionado aos links extras. Preencha os dados básicos abaixo.";
-          return;
-        }
+        const apiBase = window.JOGOS_IMPORT_API || "";
         const endpoint = url.includes("steampowered.com")
-          ? "/api/import-steam"
+          ? `${apiBase}/api/import-steam`
           : url.includes("itch.io")
-            ? "/api/import-itch"
+            ? `${apiBase}/api/import-itch`
             : null;
         if (!endpoint) {
           if (msg) msg.textContent = "Link adicionado aos links extras (extração automática suporta Steam e itch.io).";
