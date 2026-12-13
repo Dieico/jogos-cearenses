@@ -268,6 +268,7 @@
       },
       metadados_update: {
         validacao_geral: q("la-validacao").value,
+        ultima_validacao: new Date().toISOString().slice(0, 10),
         vinculo_evidencia: q("la-vinculo-evidencia").value.trim(),
       },
     };

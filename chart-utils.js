@@ -457,6 +457,13 @@
           </section>
           <hr class="dir-hr" />
           <section class="download-section">
+            <h3 class="download-section-title">Colaboradores</h3>
+            <p>
+              Este acervo é construído de forma aberta com a ajuda de desenvolvedores, pesquisadores e membros da comunidade cearense que enviam jogos, correções e fontes. Quer colaborar? Envie um jogo ou correção pelo site.
+            </p>
+          </section>
+          <hr class="dir-hr" />
+          <section class="download-section">
             <h3 class="download-section-title">Como citar este acervo (ABNT)</h3>
             <div class="contact-email-box">
               <code id="abnt-citation-text"></code>

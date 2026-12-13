@@ -1159,8 +1159,12 @@
         const strong = document.createElement("strong");
         strong.textContent = "Validação: ";
         valWrap.appendChild(strong);
+        const ultimaVal = meta.ultima_validacao ? String(meta.ultima_validacao).trim() : "";
+        const valDateFmt = /^\d{4}-\d{2}-\d{2}$/.test(ultimaVal)
+          ? ` (${ultimaVal.slice(8, 10)}/${ultimaVal.slice(5, 7)}/${ultimaVal.slice(0, 4)})`
+          : "";
         const span = document.createElement("span");
-        span.textContent = label;
+        span.textContent = `${label}${valDateFmt}`;
         valWrap.appendChild(span);
       } else {
         valWrap.hidden = true;
