@@ -563,7 +563,7 @@ class AdminHandler(BaseHTTPRequestHandler):
         data = target.read_bytes()
         if target.suffix.lower() == ".html":
             text = data.decode("utf-8", errors="ignore")
-            inject = '\n  <script src="/local-admin.js" defer></script>\n</body>'
+            inject = '\n  <script src="/game-form.js?v=1" defer></script>\n  <script src="/local-admin.js" defer></script>\n</body>'
             if "</body>" in text:
                 text = text.replace("</body>", inject, 1)
             else:
@@ -749,6 +749,7 @@ class AdminHandler(BaseHTTPRequestHandler):
                     "publicadora": str(body.get("publicadora") or "").strip(),
                     "engine": str(body.get("engine") or "").strip(),
                     "distribuicao": str(body.get("distribuicao") or "").strip(),
+                    "estetica": str(body.get("estetica") or "").strip(),
                     "tematica": str(body.get("tematica") or "").strip(),
                     "idiomas": clean_csv(body.get("idiomas")),
                     "uso_ia": str(body.get("uso_ia") or "").strip(),

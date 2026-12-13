@@ -63,79 +63,7 @@
 
         <form id="la-form" class="contact-form">
           <input type="hidden" id="la-id" />
-          <div class="contact-form-grid">
-            <label class="cf-field cf-full"><span>Nome do jogo *</span><input type="text" id="la-titulo" required /></label>
-            <label class="cf-field cf-full">
-              <span>Autor *</span>
-              <div style="display:flex; gap:0.5rem; align-items:center; width:100%;">
-                <select id="la-autor-tipo" style="flex:0 0 155px; width:155px;">
-                  <option value="">Tipo...</option>
-                  <option value="Estúdio">Estúdio</option>
-                  <option value="Desenvolvedor">Desenvolvedor</option>
-                  <option value="Outro">Outro</option>
-                </select>
-                <input type="text" id="la-estudio" required placeholder="Separe por vírgula" style="flex:1 1 auto; min-width:0; width:100%;" />
-              </div>
-            </label>
-            <label class="cf-field"><span>Cidade</span><input type="text" id="la-cidade" value="Fortaleza" /></label>
-            <label class="cf-field"><span>Data de lançamento</span><input type="text" id="la-data" placeholder="DD/MM/AAAA, 15 mai. 2023 ou 2024" /></label>
-            <label class="cf-field">
-              <span>Status</span>
-              <select id="la-status">
-                <option value="Lançado">Lançado</option>
-                <option value="Em desenvolvimento">Em desenvolvimento</option>
-                <option value="Demo">Demo</option>
-              </select>
-            </label>
-            <label class="cf-field"><span>Contexto</span><input type="text" id="la-contexto" placeholder="Ex: Comercial, Game Jam, Edital..." /></label>
-            <label class="cf-field"><span>Publicadora</span><input type="text" id="la-publicadora" placeholder="Ex: Autopublicado, QUByte..." /></label>
-            <label class="cf-field"><span>Plataformas</span><input type="text" id="la-plataformas" placeholder="PC, Web, Android..." /></label>
-            <label class="cf-field"><span>Gêneros</span><input type="text" id="la-generos" placeholder="Indie, Ação, Aventura..." /></label>
-            <label class="cf-field"><span>Engine</span><input type="text" id="la-engine" placeholder="Unity, Godot, Unreal..." /></label>
-            <label class="cf-field">
-              <span>Distribuição</span>
-              <select id="la-dist">
-                <option value="">—</option>
-                <option value="Gratuito">Gratuito</option>
-                <option value="Pago">Pago</option>
-                <option value="Freemium">Freemium</option>
-                <option value="Open Source">Open Source</option>
-              </select>
-            </label>
-            <label class="cf-field"><span>Temática</span><input type="text" id="la-tematica" placeholder="Cultura cearense, Folclore..." /></label>
-            <label class="cf-field"><span>Idiomas</span><input type="text" id="la-idiomas" placeholder="PT-BR, EN..." /></label>
-            <label class="cf-field">
-              <span>Uso de IA</span>
-              <select id="la-ia">
-                <option value="">Não informado</option>
-                <option value="NoIA">NoIA</option>
-                <option value="Usa IA">Usa IA</option>
-              </select>
-            </label>
-            <label class="cf-field cf-full"><span>URL da Capa</span><input type="url" id="la-capa" placeholder="https://..." /></label>
-            <label class="cf-field"><span>Link Steam</span><input type="url" id="la-steam" /></label>
-            <label class="cf-field"><span>Link Itch.io</span><input type="url" id="la-itch" /></label>
-            <label class="cf-field"><span>Link Google Play</span><input type="url" id="la-gplay" /></label>
-            <label class="cf-field"><span>Link Site</span><input type="url" id="la-site" /></label>
-            <label class="cf-field cf-full"><span>Descrição / Sinopse</span><textarea id="la-sinopse" rows="3"></textarea></label>
-            <label class="cf-field">
-              <span>Validação geral (metadados)</span>
-              <select id="la-validacao">
-                <option value="nao_verificado">nao_verificado</option>
-                <option value="parcialmente_verificado">parcialmente_verificado</option>
-                <option value="verificado">verificado</option>
-                <option value="divergente">divergente</option>
-              </select>
-            </label>
-            <label class="cf-field">
-              <span>Evidência territorial (metadados)</span>
-              <input type="text" id="la-vinculo-evidencia" placeholder="Evidência do vínculo territorial..." />
-            </label>
-            <label class="cf-field cf-full">
-              <span>Fontes registradas (metadados.fontes)</span>
-              <textarea id="la-fontes-resumo" rows="2" readonly placeholder="Nenhuma fonte registrada"></textarea>
-            </label>
-          </div>
+          <div id="la-form-grid" class="contact-form-grid"></div>
           <div class="contact-form-footer">
             <button type="submit" id="la-save-btn" class="btn-solid">Salvar</button>
             <span id="la-save-msg" class="cf-feedback" aria-live="polite"></span>
@@ -147,6 +75,9 @@
   document.body.appendChild(modal);
 
   const q = (id) => document.getElementById(id);
+  const laCtrl = window.JogosGameForm
+    ? window.JogosGameForm.mount(q("la-form-grid"), { mode: "admin", prefix: "la" })
+    : null;
 
   function openModal(jogo = null) {
     const isEdit = Boolean(jogo);
@@ -157,47 +88,13 @@
     q("la-steam-in").value = "";
     q("la-itch-in").value = "";
 
-    const links = (jogo && jogo.links) || {};
     q("la-id").value = isEdit ? jogo.id || "" : "";
-    q("la-titulo").value = isEdit ? jogo.titulo || "" : "";
-    q("la-autor-tipo").value = isEdit ? (jogo.autor_tipo || (links.steam ? "Estúdio" : links.itch ? "Desenvolvedor" : "")) : "";
-    q("la-estudio").value = isEdit ? jogo.estudio || "" : "";
-    q("la-cidade").value = isEdit ? jogo.cidade || "" : "Fortaleza";
-    q("la-data").value = isEdit ? jogo.data_lancamento || (jogo.ano ? String(jogo.ano) : "") : "";
-    q("la-status").value = isEdit && ["Lançado", "Em desenvolvimento", "Demo"].includes(jogo.status) ? jogo.status : "Lançado";
-    q("la-contexto").value = isEdit ? jogo.contexto || "" : "";
-    q("la-publicadora").value = isEdit ? jogo.publicadora || "" : "";
-    q("la-plataformas").value = isEdit ? (jogo.plataformas || []).join(", ") : "PC";
-    q("la-generos").value = isEdit ? (jogo.generos || []).join(", ") : "";
-    q("la-engine").value = isEdit ? jogo.engine || "" : "";
-    q("la-dist").value = isEdit ? jogo.distribuicao || "" : "";
-    q("la-tematica").value = isEdit ? jogo.tematica || "" : "";
-    q("la-idiomas").value = isEdit ? (Array.isArray(jogo.idiomas) ? jogo.idiomas.join(", ") : jogo.idiomas || "") : "";
-    q("la-ia").value = isEdit ? jogo.uso_ia || "" : "";
-    q("la-capa").value = isEdit ? jogo.capa || "" : "";
-    q("la-steam").value = links.steam || "";
-    q("la-itch").value = links.itch || "";
-    q("la-gplay").value = links.google_play || "";
-    q("la-site").value = links.site || "";
-    q("la-sinopse").value = isEdit ? jogo.sinopse || "" : "";
-    const meta = (isEdit && jogo.metadados) || {};
-    q("la-validacao").value = meta.validacao_geral || (isEdit && jogo.validacao_geral) || "nao_verificado";
-    q("la-vinculo-evidencia").value = (meta.vinculo_territorial && meta.vinculo_territorial.evidencia) || "";
-    const fontesArr = Array.isArray(meta.fontes) ? meta.fontes : [];
-    q("la-fontes-resumo").value = fontesArr.map((f) => `${f.tipo || "fonte"}: ${f.url || ""}`).join("\n");
+    if (laCtrl) laCtrl.fillFromGame(jogo || {});
 
     modal.hidden = false;
     document.body.style.overflow = "hidden";
-    modal.querySelectorAll("input, select, textarea").forEach((el) => {
-      const sync = () => el.classList.toggle("is-filled", Boolean(String(el.value || "").trim()));
-      sync();
-      if (!el.dataset.laFilledWired) {
-        el.dataset.laFilledWired = "1";
-        el.addEventListener("input", sync);
-        el.addEventListener("change", sync);
-      }
-    });
-    q("la-titulo").focus();
+    const tituloEl = laCtrl ? laCtrl.getEl("titulo") : q("la-titulo");
+    if (tituloEl) tituloEl.focus();
   }
 
   function closeModal() {
@@ -243,47 +140,21 @@
 
   q("la-steam-btn").addEventListener("click", () => {
     const v = q("la-steam-in").value.trim();
-    if (v) importFrom("/api/import-steam", { steam_input: v, cidade: q("la-cidade").value.trim() || "Fortaleza" }, q("la-steam-btn"));
+    const cid = (laCtrl?.getEl("cidade")?.value || "Fortaleza").trim() || "Fortaleza";
+    if (v) importFrom("/api/import-steam", { steam_input: v, cidade: cid }, q("la-steam-btn"));
   });
   q("la-itch-btn").addEventListener("click", () => {
     const v = q("la-itch-in").value.trim();
-    if (v) importFrom("/api/import-itch", { itch_url: v, cidade: q("la-cidade").value.trim() || "Fortaleza" }, q("la-itch-btn"));
+    const cid = (laCtrl?.getEl("cidade")?.value || "Fortaleza").trim() || "Fortaleza";
+    if (v) importFrom("/api/import-itch", { itch_url: v, cidade: cid }, q("la-itch-btn"));
   });
 
   q("la-form").addEventListener("submit", async (e) => {
     e.preventDefault();
-    const splitCsv = (s) => String(s || "").split(",").map((x) => x.trim()).filter(Boolean);
     const idVal = q("la-id").value.trim();
     const payload = {
       original_id: idVal || undefined,
-      titulo: q("la-titulo").value.trim(),
-      autor_tipo: q("la-autor-tipo").value,
-      estudio: q("la-estudio").value.trim(),
-      cidade: q("la-cidade").value.trim() || "Fortaleza",
-      data_lancamento: q("la-data").value.trim(),
-      status: q("la-status").value,
-      contexto: q("la-contexto").value.trim(),
-      publicadora: q("la-publicadora").value.trim(),
-      plataformas: splitCsv(q("la-plataformas").value),
-      generos: splitCsv(q("la-generos").value),
-      engine: q("la-engine").value.trim(),
-      distribuicao: q("la-dist").value,
-      tematica: q("la-tematica").value.trim(),
-      idiomas: splitCsv(q("la-idiomas").value),
-      uso_ia: q("la-ia").value,
-      capa: q("la-capa").value.trim(),
-      sinopse: q("la-sinopse").value.trim(),
-      links: {
-        steam: q("la-steam").value.trim(),
-        itch: q("la-itch").value.trim(),
-        google_play: q("la-gplay").value.trim(),
-        site: q("la-site").value.trim(),
-      },
-      metadados_update: {
-        validacao_geral: q("la-validacao").value,
-        ultima_validacao: new Date().toISOString().slice(0, 10),
-        vinculo_evidencia: q("la-vinculo-evidencia").value.trim(),
-      },
+      ...(laCtrl ? laCtrl.readPayload() : {}),
     };
     const saveBtn = q("la-save-btn");
     saveBtn.disabled = true;

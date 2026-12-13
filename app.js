@@ -93,23 +93,6 @@
     correctionForm: document.getElementById("correction-form"),
     correctionSubtitle: document.getElementById("correction-subtitle"),
     corrSubject: document.getElementById("corr-subject"),
-    corrTitulo: document.getElementById("corr-titulo"),
-    corrEstudio: document.getElementById("corr-estudio"),
-    corrCidade: document.getElementById("corr-cidade"),
-    corrData: document.getElementById("corr-data"),
-    corrStatus: document.getElementById("corr-status"),
-    corrPlataformas: document.getElementById("corr-plataformas"),
-    corrContexto: document.getElementById("corr-contexto"),
-    corrPublicadora: document.getElementById("corr-publicadora"),
-    corrEngine: document.getElementById("corr-engine"),
-    corrDistribuicao: document.getElementById("corr-distribuicao"),
-    corrTematica: document.getElementById("corr-tematica"),
-    corrIdiomas: document.getElementById("corr-idiomas"),
-    corrIa: document.getElementById("corr-ia"),
-    corrCapa: document.getElementById("corr-capa"),
-    corrLinks: document.getElementById("corr-links"),
-    corrSinopse: document.getElementById("corr-sinopse"),
-    corrProva: document.getElementById("corr-prova"),
     correctionSubmitBtn: document.getElementById("correction-submit-btn"),
     correctionFeedback: document.getElementById("correction-feedback"),
 
@@ -1189,6 +1172,13 @@
     }
   }
 
+  const submitCtrl = window.JogosGameForm
+    ? window.JogosGameForm.mount(document.getElementById("submit-form-grid"), { mode: "submit", prefix: "sub" })
+    : null;
+  const corrCtrl = window.JogosGameForm
+    ? window.JogosGameForm.mount(document.getElementById("correction-form-grid"), { mode: "correction", prefix: "corr" })
+    : null;
+
   function openCorrectionModal(jogo) {
     if (!jogo || !els.correctionModal) return;
     const titulo = jogo.titulo || "Sem título";
@@ -1199,47 +1189,13 @@
     if (els.corrSubject) {
       els.corrSubject.value = `Correção sugerida: ${titulo} - Jogos Cearenses`;
     }
-    if (els.corrTitulo) els.corrTitulo.value = jogo.titulo || "";
-    if (els.corrEstudio) els.corrEstudio.value = jogo.estudio || "";
-    if (els.corrCidade) els.corrCidade.value = jogo.cidade || "";
-    if (els.corrData) {
-      els.corrData.value = jogo.data_lancamento || (jogo.ano ? String(jogo.ano) : "");
-    }
-    if (els.corrStatus) {
-      const currentStatus = jogo.status ? String(jogo.status).trim() : "";
-      if (currentStatus && !Array.from(els.corrStatus.options).some((opt) => opt.value === currentStatus)) {
-        const opt = document.createElement("option");
-        opt.value = currentStatus;
-        opt.textContent = currentStatus;
-        els.corrStatus.appendChild(opt);
-      }
-      els.corrStatus.value = currentStatus || "Lançado";
-    }
-    if (els.corrPlataformas) {
-      els.corrPlataformas.value = (jogo.plataformas || []).join(", ");
-    }
-    if (els.corrContexto) {
-      els.corrContexto.value = jogo.contexto || "";
-    }
-    if (els.corrPublicadora) els.corrPublicadora.value = jogo.publicadora || "";
-    if (els.corrEngine) els.corrEngine.value = jogo.engine || "";
-    if (els.corrDistribuicao) els.corrDistribuicao.value = jogo.distribuicao || "";
-    if (els.corrTematica) els.corrTematica.value = jogo.tematica || "";
-    if (els.corrIdiomas) els.corrIdiomas.value = jogo.idiomas || "";
-    if (els.corrIa) {
-      els.corrIa.value = jogo.uso_ia || "";
-    }
-    if (els.corrCapa) els.corrCapa.value = jogo.capa || "";
-    if (els.corrLinks) {
-      els.corrLinks.value = getLinksList(jogo.links).join("\n");
-    }
-    if (els.corrSinopse) els.corrSinopse.value = jogo.sinopse || "";
-    if (els.corrProva) els.corrProva.value = "";
+    if (corrCtrl) corrCtrl.fillFromGame(jogo);
     if (els.correctionFeedback) els.correctionFeedback.textContent = "";
 
     els.correctionModal.hidden = false;
     document.body.style.overflow = "hidden";
-    if (els.corrProva) els.corrProva.focus();
+    const provaEl = corrCtrl ? corrCtrl.getEl("prova") : els.corrProva;
+    if (provaEl) provaEl.focus();
   }
 
   function closeCorrectionModal() {
@@ -1906,6 +1862,7 @@
           if (!response.ok) throw new Error(`HTTP ${response.status}`);
           els.gameSubmitFeedback.textContent = "Enviado! Obrigado por contribuir.";
           els.gameSubmitForm.reset();
+          if (submitCtrl) submitCtrl.syncFilled();
         } catch {
           els.gameSubmitFeedback.textContent =
             "Não foi possível enviar agora. Você pode mandar direto para contato@jogoscearenses.com.br.";
@@ -1992,137 +1949,6 @@
         }
         renderCatalog();
       });
-    });
-  }
-
-  const subForm = document.getElementById("game-submit-form");
-  if (subForm) {
-    const syncFilled = (el) => {
-      if (!el) return;
-      el.classList.toggle("is-filled", Boolean(String(el.value || "").trim()));
-    };
-    subForm.querySelectorAll("input, select, textarea").forEach((el) => {
-      syncFilled(el);
-      el.addEventListener("input", () => syncFilled(el));
-      el.addEventListener("change", () => syncFilled(el));
-    });
-
-    const autorTipo = document.getElementById("sub-autor-tipo");
-    const autorNome = document.getElementById("sub-autor-nome");
-    if (autorTipo && autorNome) {
-      const updateAutorLock = () => {
-        const hasTipo = Boolean(autorTipo.value);
-        autorNome.disabled = !hasTipo;
-        autorNome.placeholder = hasTipo ? "Ex: Sol & Pixel" : "Escolha o tipo primeiro";
-      };
-      updateAutorLock();
-      autorTipo.addEventListener("change", updateAutorLock);
-    }
-
-    const statusSel = document.getElementById("sub-status");
-    const dataInput = document.getElementById("sub-data-lancamento");
-    if (statusSel && dataInput) {
-      const updateDateLock = () => {
-        const hasStatus = Boolean(statusSel.value);
-        dataInput.disabled = !hasStatus;
-        dataInput.placeholder = hasStatus ? "Ex: 09/01/2026 ou 2026" : "Escolha o status primeiro";
-      };
-      updateDateLock();
-      statusSel.addEventListener("change", updateDateLock);
-    }
-
-    const genInput = document.getElementById("sub-genero");
-    const genPrev = document.getElementById("sub-genero-preview");
-    if (genInput && genPrev) {
-      const updateGenPreview = () => {
-        const parts = genInput.value.split(",").map((s) => s.trim()).filter(Boolean);
-        if (!parts.length) {
-          genPrev.innerHTML = "";
-          return;
-        }
-        const [first, ...rest] = parts;
-        genPrev.innerHTML = `Gênero principal: <strong>${first}</strong>` + (rest.length ? ` · Subgêneros: ${rest.join(", ")}` : "");
-      };
-      genInput.addEventListener("input", updateGenPreview);
-    }
-
-    const engSel = document.getElementById("sub-engine-select");
-    const engCustom = document.getElementById("sub-engine-custom");
-    if (engSel && engCustom) {
-      engSel.addEventListener("change", () => {
-        const isOther = engSel.value === "__outra__";
-        engCustom.style.display = isOther ? "block" : "none";
-        engCustom.required = isOther;
-        if (isOther) engCustom.name = "Engine / Tecnologia";
-        else engCustom.removeAttribute("name");
-      });
-    }
-  }
-
-  const subFetchBtn = document.getElementById("sub-fetch-btn");
-  if (subFetchBtn) {
-    subFetchBtn.addEventListener("click", async () => {
-      const linkInput = document.getElementById("sub-link-principal");
-      const linksArea = document.querySelector('#game-submit-form textarea[name="links"]');
-      const msg = document.getElementById("sub-fetch-msg");
-      const url = linkInput ? linkInput.value.trim() : "";
-      if (!url) {
-        if (msg) msg.textContent = "Informe um link válido antes de puxar dados.";
-        return;
-      }
-      if (linksArea && !linksArea.value.includes(url)) {
-        linksArea.value = linksArea.value.trim() ? `${linksArea.value.trim()}\n${url}` : url;
-        linksArea.dispatchEvent(new Event("input"));
-      }
-      const isLocal = ["127.0.0.1", "localhost"].includes(window.location.hostname);
-      if (!isLocal) {
-        if (msg) msg.textContent = "Link adicionado aos links extras. Preencha os dados básicos abaixo.";
-        return;
-      }
-      if (msg) msg.textContent = "Puxando dados...";
-      try {
-        const endpoint = url.includes("steampowered.com")
-          ? "/api/import-steam"
-          : url.includes("itch.io")
-            ? "/api/import-itch"
-            : null;
-        if (!endpoint) {
-          if (msg) msg.textContent = "Link adicionado aos links extras (extração automática suporta Steam e itch.io).";
-          return;
-        }
-        const res = await fetch(endpoint, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ url, itch_url: url, steam_input: url }),
-        });
-        const payload = await res.json();
-        const data = payload.jogo || payload;
-        if (!res.ok || payload.error) {
-          if (msg) msg.textContent = payload.error || "Não foi possível extrair os dados automaticamente.";
-          return;
-        }
-        const setVal = (sel, val) => {
-          const el = document.querySelector(`#game-submit-form ${sel}`);
-          if (el && val) {
-            el.value = val;
-            el.dispatchEvent(new Event("input"));
-            el.dispatchEvent(new Event("change"));
-          }
-        };
-        setVal('input[name="Nome do jogo"]', data.titulo || data.name);
-        if (url.includes("steampowered.com")) setVal('#sub-autor-tipo', "Estúdio");
-        else if (url.includes("itch.io")) setVal('#sub-autor-tipo', "Desenvolvedor");
-        setVal('#sub-autor-nome', data.estudio || data.developer);
-        setVal('select[name="status"]', data.status || "Lançado");
-        setVal('input[name="Data de lançamento"]', data.data_lancamento || data.ano);
-        setVal('input[name="Plataformas"]', Array.isArray(data.plataformas) ? data.plataformas.join(", ") : data.plataformas);
-        setVal('input[name="Gênero"]', Array.isArray(data.generos) ? data.generos.join(", ") : data.generos);
-        setVal('input[name="capa"]', data.capa || data.header_image);
-        setVal('textarea[name="Descrição / Sinopse"]', data.sinopse || data.short_description);
-        if (msg) msg.textContent = "Dados extraídos e preenchidos!";
-      } catch {
-        if (msg) msg.textContent = "Link adicionado aos links extras. Preencha os dados manualmente.";
-      }
     });
   }
 
