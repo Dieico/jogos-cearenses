@@ -30,8 +30,20 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=7" />
+  <link rel="stylesheet" href="./styles.css?v=8" />
   <style>
+    body.theme-estatisticas {
+      --bg: #f3f5fa;
+      --surface: #ffffff;
+      --accent: #2c4a9e;
+      --accent-soft: #e3e8f6;
+      --border: #c5cee3;
+      --text: #141a2b;
+      --text-muted: #525d78;
+    }
+    body.theme-estatisticas .btn-header-cta {
+      background: var(--accent);
+    }
     .st-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; margin-top: 16px; }
     .st-card { background: var(--surface, #fff); border: 1px solid var(--border); border-radius: var(--radius, 10px); padding: 14px 16px; }
     .st-card h2 { font-family: var(--font-display, inherit); font-size: 1rem; margin: 0 0 4px; }
@@ -97,7 +109,7 @@
     @media (max-width: 720px) { .st-map-wrap { grid-template-columns: 1fr; } }
   </style>
 </head>
-<body>
+<body class="theme-estatisticas">
   <div class="page-wrap page-wrap-wide">
     <header class="dir-header">
       <div class="dir-title-row">
