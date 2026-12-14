@@ -55,7 +55,12 @@
         "description": "Base de dados aberta e comunitária com títulos, desenvolvedores, cidades, datas de publicação, gêneros, plataformas, engines e editais de jogos digitais criados no Ceará.",
         "url": "https://jogoscearenses.com.br/",
         "inLanguage": "pt-BR",
-        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "creator": {
+          "@type": "Organization",
+          "name": "Jogos Cearenses",
+          "url": "https://jogoscearenses.com.br/"
+        },
+        "license": "https://creativecommons.org/licenses/by/4.0/deed.pt-br",
         "keywords": ["Jogos Digitais", "Ceará", "Fortaleza", "Desenvolvimento de Jogos", "Estúdios Cearenses", "Game Jam"],
         "distribution": [
           {
@@ -379,11 +384,24 @@
         </button>
       </div>
       <div class="about-body">
+        <div id="submit-criteria-gate" style="padding:0.75rem 0;">
+          <p><strong>Antes de enviar: o que entra no catálogo Jogos Cearenses?</strong></p>
+          <p>Seguindo os critérios territoriais dos editais recentes do estado, entra no acervo qualquer jogo digital que atenda a pelo menos um critério:</p>
+          <ul>
+            <li>Desenvolvido por <strong>estúdio ou coletivo sediado no Ceará</strong>;</li>
+            <li>Criado ou dirigido por <strong>pessoa(s) nascida(s) ou residente(s) no Ceará</strong> durante a produção;</li>
+            <li>Produzido em <strong>instituições de ensino, Game Jams ou editais do Ceará</strong>.</li>
+          </ul>
+          <div class="contact-form-footer" style="margin-top:0.75rem;">
+            <button type="button" id="confirm-ceara-btn" class="btn-solid">Sim, meu jogo se encaixa — continuar →</button>
+          </div>
+        </div>
         <form
           id="game-submit-form"
           class="contact-form"
           action="https://formsubmit.co/contato@jogoscearenses.com.br"
           method="POST"
+          hidden
         >
           <input type="hidden" name="_subject" value="Novo jogo enviado - Jogos Cearenses" />
           <input type="hidden" name="_template" value="table" />

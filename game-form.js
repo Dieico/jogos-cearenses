@@ -61,6 +61,11 @@
       .filter(Boolean);
   }
 
+  function tip(text) {
+    const safe = String(text || "").replace(/"/g, "&quot;");
+    return `<span class="gf-help" tabindex="0" title="${safe}" aria-label="${safe}">?</span>`;
+  }
+
   function mount(gridEl, opts = {}) {
     if (!gridEl) return null;
     const mode = opts.mode || "submit"; // "submit" | "correction" | "admin"
@@ -78,12 +83,12 @@
 
     gridEl.innerHTML = `
       <div class="cf-full" style="border-bottom:1px solid var(--border, #d0d7de); padding-bottom:0.35rem; margin-bottom:0.25rem; font-weight:600;">
-        Nível 1 — Link e dados básicos
+        Link e dados básicos
       </div>
 
       ${isSubmit ? `
       <label class="cf-field cf-full">
-        <span>Link principal (Steam, itch.io ou site)</span>
+        <span>Link principal (Steam, itch.io ou site) ${tip("Cole a URL principal do jogo para tentar preencher os dados automaticamente.")}</span>
         <div style="display:flex; gap:0.5rem; align-items:center;">
           <input type="url" id="${id("link-principal")}" name="Link principal" placeholder="https://store.steampowered.com/app/... ou https://estudio.itch.io/jogo" style="flex:1;" />
           <button type="button" id="${id("fetch-btn")}" class="btn-outline">Puxar dados</button>
@@ -93,12 +98,12 @@
       ` : ""}
 
       <label class="cf-field cf-full">
-        <span>Nome do jogo ${isSubmit || isAdmin ? "*" : ""}</span>
+        <span>Nome do jogo ${isSubmit || isAdmin ? "*" : ""} ${tip("Título oficial do jogo como aparece na loja ou página.")}</span>
         <input type="text" id="${id("titulo")}" name="Nome do jogo" ${isSubmit || isAdmin ? "required" : ""} placeholder="Ex: Lendas do Sertão" />
       </label>
 
       <label class="cf-field cf-full">
-        <span>Autor ${isSubmit || isAdmin ? "*" : ""}</span>
+        <span>Autor ${isSubmit || isAdmin ? "*" : ""} ${tip("Escolha se é Estúdio, Desenvolvedor ou Outro e informe o(s) nome(s) separados por vírgula.")}</span>
         <div style="display:flex; gap:0.5rem; align-items:center; width:100%;">
           <select id="${id("autor-tipo")}" name="Tipo de autor" ${isSubmit ? "required" : ""} style="flex:0 0 165px; width:165px;">
             <option value="">Tipo...</option>
@@ -111,17 +116,17 @@
       </label>
 
       <label class="cf-field">
-        <span>Cidade (CE)</span>
+        <span>Cidade (CE) ${tip("Município cearense onde o jogo ou estúdio está sediado.")}</span>
         <input type="text" id="${id("cidade")}" name="Cidade" value="${isCorrection ? "" : "Fortaleza"}" />
       </label>
 
       <label class="cf-field">
-        <span>Plataformas</span>
+        <span>Plataformas ${tip("Onde o jogo roda (ex: PC, Web, Android, iOS, Console), separadas por vírgula.")}</span>
         <input type="text" id="${id("plataformas")}" name="Plataformas" value="${isAdmin ? "PC" : ""}" placeholder="Ex: PC, Web, Mobile" />
       </label>
 
       <label class="cf-field">
-        <span>Status ${isSubmit ? "*" : ""}</span>
+        <span>Status ${isSubmit ? "*" : ""} ${tip("Estágio atual do projeto (Lançado, Em desenvolvimento, Demo, Protótipo ou Acesso antecipado).")}</span>
         <select id="${id("status")}" name="Status" ${reqAttr}>
           <option value="">Selecione...</option>
           <option value="Lançado">Lançado</option>
@@ -133,18 +138,18 @@
       </label>
 
       <label class="cf-field">
-        <span>Data de lançamento</span>
+        <span>Data de lançamento ${tip("Data completa (DD/MM/AAAA) ou apenas o ano (ex: 2026).")}</span>
         <input type="text" id="${id("data")}" name="Data de lançamento" ${isSubmit ? "disabled placeholder=\"Escolha o status primeiro\"" : "placeholder=\"DD/MM/AAAA, 15 mai. 2023 ou 2026\""} />
       </label>
 
       <label class="cf-field cf-full">
-        <span>Gênero ${isSubmit ? "*" : ""} (o 1º é o gênero principal; os seguintes após vírgula são subgêneros)</span>
+        <span>Gênero ${isSubmit ? "*" : ""} (o 1º é o gênero principal; os seguintes após vírgula são subgêneros) ${tip("Liste separados por vírgula. O primeiro define o gênero principal e os demais entram como subgêneros.")}</span>
         <input type="text" id="${id("generos")}" name="Gênero" ${reqAttr} placeholder="Ex: Ação, Metroidvania, Plataformas" />
         <small id="${id("generos-preview")}" style="opacity:0.85;"></small>
       </label>
 
       <label class="cf-field">
-        <span>Engine / Tecnologia ${isSubmit ? "*" : ""}</span>
+        <span>Engine / Tecnologia ${isSubmit ? "*" : ""} ${tip("Motor gráfico ou framework usado no desenvolvimento (ex: Unity, Godot, Unreal).")}</span>
         <select id="${id("engine-select")}" name="Engine / Tecnologia" ${reqAttr}>
           <option value="">Selecione...</option>
           ${PRESET_ENGINES.map((e) => `<option value="${e}">${e}</option>`).join("")}
@@ -154,7 +159,7 @@
       </label>
 
       <label class="cf-field">
-        <span>Modelo de distribuição ${isSubmit ? "*" : ""}</span>
+        <span>Modelo de distribuição ${isSubmit ? "*" : ""} ${tip("Como o jogo é distribuído: Gratuito, Pago, Freemium ou Open Source.")}</span>
         <select id="${id("distribuicao")}" name="Modelo de distribuição" ${reqAttr}>
           <option value="">${isSubmit ? "Selecione..." : "Não informado"}</option>
           <option value="Gratuito">Gratuito</option>
@@ -165,17 +170,17 @@
       </label>
 
       <label class="cf-field cf-full">
-        <span>Contexto / Origem / Edital</span>
+        <span>Contexto / Origem / Edital ${tip("Como o projeto nasceu: Comercial, Game Jam, Acadêmico / TCC ou Edital (ex: Lei Paulo Gustavo).")}</span>
         <input type="text" id="${id("contexto")}" name="Contexto / Origem / Edital" list="gf-contexto-opcoes" placeholder="Ex: Comercial, Game Jam, Acadêmico / TCC ou Lei Paulo Gustavo (Secult CE, 2023)" />
       </label>
 
       <label class="cf-field">
-        <span>Publicadora</span>
+        <span>Publicadora ${tip("Quem publicou o jogo. Deixe Autopublicado se foi lançado pelo próprio estúdio/dev.")}</span>
         <input type="text" id="${id("publicadora")}" name="Publicadora" value="${isCorrection ? "" : "Autopublicado"}" placeholder="Ex: Autopublicado, QUByte..." />
       </label>
 
       <label class="cf-field">
-        <span>Uso de IA generativa (opcional)</span>
+        <span>Uso de IA generativa (opcional) ${tip("Informe se houve uso de IA generativa na produção ou se é NoIA.")}</span>
         <select id="${id("ia")}" name="Uso de IA generativa">
           <option value="">Não informado</option>
           <option value="NoIA">NoIA (sem uso de IA generativa)</option>
@@ -184,7 +189,7 @@
       </label>
 
       <label class="cf-field cf-full">
-        <span>Descrição / Sinopse</span>
+        <span>Descrição / Sinopse ${tip("Resumo curto sobre a proposta, história ou mecânica do jogo.")}</span>
         <textarea id="${id("sinopse")}" name="Descrição / Sinopse" rows="3" placeholder="Conte um pouco sobre o jogo..."></textarea>
       </label>
 
@@ -193,33 +198,33 @@
       </div>
 
       <label class="cf-field">
-        <span>Estética (opcional)</span>
+        <span>Estética (opcional) ${tip("Estilo visual predominante (ex: Pixel art, Low-poly, 3D estilizado, 2D ilustrado).")}</span>
         <input type="text" id="${id("estetica")}" name="Estética" list="gf-estetica-opcoes" placeholder="Ex: Pixel art, Low-poly, 3D estilizado" />
       </label>
 
       <label class="cf-field">
-        <span>Temática / Recorte Cultural (opcional)</span>
+        <span>Temática / Recorte Cultural (opcional) ${tip("Tema central ou recorte cultural do jogo (ex: Cultura Cearense, Educativo, Ficção).")}</span>
         <input type="text" id="${id("tematica")}" name="Temática / Recorte Cultural" list="gf-tematica-opcoes" placeholder="Ex: Cultura Cearense, Educativo..." />
       </label>
 
       <label class="cf-field">
-        <span>Idiomas disponíveis (opcional)</span>
+        <span>Idiomas disponíveis (opcional) ${tip("Idiomas suportados no jogo, separados por vírgula (ex: PT-BR, Inglês).")}</span>
         <input type="text" id="${id("idiomas")}" name="Idiomas" placeholder="Ex: PT-BR, Inglês, Espanhol" />
       </label>
 
       <label class="cf-field cf-full">
-        <span>Link da imagem da capa</span>
+        <span>Link da imagem da capa ${tip("URL direta da imagem de capa/banner do jogo (https://...).")}</span>
         <input type="url" id="${id("capa")}" name="capa" placeholder="https://..." />
       </label>
 
       ${isAdmin ? `
-      <label class="cf-field"><span>Link Steam</span><input type="url" id="${id("steam")}" placeholder="https://store.steampowered.com/app/..." /></label>
-      <label class="cf-field"><span>Link Itch.io</span><input type="url" id="${id("itch")}" placeholder="https://autor.itch.io/jogo" /></label>
-      <label class="cf-field"><span>Link Google Play</span><input type="url" id="${id("gplay")}" placeholder="https://play.google.com/..." /></label>
-      <label class="cf-field"><span>Link Site</span><input type="url" id="${id("site")}" placeholder="https://..." /></label>
+      <label class="cf-field"><span>Link Steam ${tip("URL da página do jogo na Steam.")}</span><input type="url" id="${id("steam")}" placeholder="https://store.steampowered.com/app/..." /></label>
+      <label class="cf-field"><span>Link Itch.io ${tip("URL da página do jogo no itch.io.")}</span><input type="url" id="${id("itch")}" placeholder="https://autor.itch.io/jogo" /></label>
+      <label class="cf-field"><span>Link Google Play ${tip("URL do jogo na Google Play Store.")}</span><input type="url" id="${id("gplay")}" placeholder="https://play.google.com/..." /></label>
+      <label class="cf-field"><span>Link Site ${tip("Site oficial ou página alternativa do jogo/estúdio.")}</span><input type="url" id="${id("site")}" placeholder="https://..." /></label>
       ` : `
       <label class="cf-field cf-full">
-        <span>Links extras:</span>
+        <span>Links extras: ${tip("Outros links oficiais (Steam, itch.io, site, redes), um por linha.")}</span>
         <textarea id="${id("links")}" name="Links" rows="2" placeholder="https://store.steampowered.com/...&#10;https://estudio.itch.io/jogo"></textarea>
       </label>
       `}
@@ -229,7 +234,7 @@
         Nível 3 — Contato para verificação
       </div>
       <label class="cf-field cf-full">
-        <span>E-mail ou contato de quem registrou (opcional, nunca publicado)</span>
+        <span>E-mail ou contato de quem registrou (opcional, nunca publicado) ${tip("Usado apenas pela curadoria para confirmar dados se necessário; nunca é publicado.")}</span>
         <input type="email" id="${id("contato")}" name="Contato para verificação (privado)" placeholder="seu@email.com" />
         <small style="opacity:0.75;">Enviado apenas na submissão para ajudar a confirmar a fonte declaratória; nunca é publicado no JSON público.</small>
       </label>
@@ -240,7 +245,7 @@
         Nível 3 — Prova e justificativa da correção
       </div>
       <label class="cf-field cf-full">
-        <span>Comentário / Prova da correção *</span>
+        <span>Comentário / Prova da correção * ${tip("Explique o que precisa ser corrigido e cole um link de referência se tiver.")}</span>
         <textarea id="${id("prova")}" name="Comentário / Prova da correção" rows="3" required placeholder="Explique o que mudou ou cole um link de prova (Steam, Itch.io, Instagram do estúdio, edital...)"></textarea>
       </label>
       ` : ""}

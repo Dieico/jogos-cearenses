@@ -1952,6 +1952,15 @@
     });
   }
 
+  const criteriaGate = document.getElementById("submit-criteria-gate");
+  const confirmCearaBtn = document.getElementById("confirm-ceara-btn");
+  if (confirmCearaBtn && criteriaGate && els.gameSubmitForm) {
+    confirmCearaBtn.addEventListener("click", () => {
+      criteriaGate.hidden = true;
+      els.gameSubmitForm.hidden = false;
+    });
+  }
+
   initEmailLinks();
   bindEvents();
   loadCatalog();
