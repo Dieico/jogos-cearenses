@@ -1,6 +1,6 @@
 {
   "licenca": "CC BY 4.0",
-  "atualizado_em": "2026-12-13",
+  "atualizado_em": "2026-12-14",
   "jogos": [
     {
       "id": "magical-blush",
@@ -26,7 +26,7 @@
         "site": ""
       },
       "data_lancamento": "10 set. 2026",
-      "contexto": "",
+      "contexto": "Comercial",
       "taxonomia": {
         "generos": [
           "Ação",
@@ -77,7 +77,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "muse",
@@ -103,7 +104,7 @@
         "site": ""
       },
       "data_lancamento": "Em breve",
-      "contexto": "",
+      "contexto": "Comercial",
       "taxonomia": {
         "generos": [
           "Quebra-Cabeça",
@@ -154,7 +155,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "stellar-howl-galactic-repairs",
@@ -179,7 +181,7 @@
         "site": ""
       },
       "data_lancamento": "Em breve",
-      "contexto": "",
+      "contexto": "Comercial",
       "taxonomia": {
         "generos": [
           "Quebra-Cabeça",
@@ -228,15 +230,26 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "85top-traffic-madness",
       "titulo": "85Top: Traffic Madness!",
+      "autor_tipo": "Estúdio",
       "estudio": "Action 5 Studio",
       "cidade": "Fortaleza",
       "ano": 2025,
+      "data_lancamento": "Por anunciar",
       "status": "Em desenvolvimento",
+      "contexto": "Comercial",
+      "publicadora": "Autopublicado",
+      "engine": "",
+      "distribuicao": "",
+      "estetica": "",
+      "tematica": "",
+      "idiomas": "",
+      "uso_ia": "",
       "generos": [
         "Corrida",
         "Arcade",
@@ -249,12 +262,8 @@
       "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3753090/28f16c9765c5460b7050678b71de30b8f696b721/header.jpg?t=1795390418",
       "cor_destaque": "#F4A261",
       "links": {
-        "steam": "https://store.steampowered.com/app/3753090/85Top_Traffic_Madness/",
-        "itch": "",
-        "site": ""
+        "steam": "https://store.steampowered.com/app/3753090/85Top_Traffic_Madness/"
       },
-      "data_lancamento": "Por anunciar",
-      "contexto": "",
       "taxonomia": {
         "generos": [
           "Corrida",
@@ -330,7 +339,7 @@
         "site": ""
       },
       "data_lancamento": "Por anunciar",
-      "contexto": "",
+      "contexto": "Comercial",
       "taxonomia": {
         "generos": [
           "Terror Psicológico",
@@ -380,7 +389,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "vem-exu",
@@ -406,7 +416,7 @@
         "site": ""
       },
       "data_lancamento": "1.º trimestre de 2027",
-      "contexto": "",
+      "contexto": "Comercial",
       "taxonomia": {
         "generos": [
           "Narrativo",
@@ -456,7 +466,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "pontos-culturais-fortaleza",
@@ -464,7 +475,7 @@
       "estudio": "Studio Bravika",
       "cidade": "Fortaleza",
       "ano": 2026,
-      "status": "Lançado",
+      "status": "Protótipo",
       "generos": [
         "Puzzle",
         "Educativo"
@@ -538,7 +549,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "herois-do-ceara",
@@ -546,7 +558,7 @@
       "estudio": "Studio Bravika",
       "cidade": "Fortaleza",
       "ano": 2025,
-      "status": "Lançado",
+      "status": "Protótipo",
       "generos": [
         "Ação",
         "Shoot 'em up",
@@ -623,7 +635,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "bode-ioio-a-aventura",
@@ -631,7 +644,7 @@
       "estudio": "Studio Bravika",
       "cidade": "Fortaleza",
       "ano": 2026,
-      "status": "Lançado",
+      "status": "Protótipo",
       "generos": [
         "Aventura",
         "Plataforma"
@@ -705,7 +718,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "cordels-and-spells",
@@ -731,7 +745,7 @@
         "site": ""
       },
       "data_lancamento": "9 set. 2026",
-      "contexto": "",
+      "contexto": "Independente",
       "taxonomia": {
         "generos": [
           "Ação",
@@ -782,7 +796,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "farm-break",
@@ -808,7 +823,7 @@
         "site": ""
       },
       "data_lancamento": "2027",
-      "contexto": "",
+      "contexto": "Comercial",
       "taxonomia": {
         "generos": [
           "Arcade",
@@ -858,7 +873,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "a-taca-magica",
@@ -869,7 +885,7 @@
       "ano": 1990,
       "data_lancamento": "",
       "status": "Lançado",
-      "contexto": "",
+      "contexto": "Independente",
       "publicadora": "Autopublicado",
       "engine": "",
       "distribuicao": "",
@@ -938,7 +954,8 @@
           "estimativa": true
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "buxim-chei",
@@ -963,7 +980,7 @@
         "site": ""
       },
       "data_lancamento": "27 jan. 2025",
-      "contexto": "",
+      "contexto": "Independente",
       "uso_ia": "NoIA",
       "taxonomia": {
         "generos": [
@@ -1013,15 +1030,27 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "cage-alone-with-you",
       "titulo": "Cage: Alone With You",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
       "estudio": "L. Duck Studio",
       "cidade": "Fortaleza",
       "ano": 2025,
+      "data_lancamento": "10 ago. 2025",
       "status": "Demo",
+      "contexto": "Independente",
+      "publicadora": "Autopublicado",
+      "engine": "Aseprite, Godot, FL Studio",
+      "distribuicao": "Gratuito",
+      "estetica": "",
+      "tematica": "",
+      "idiomas": "Portuguese (Brazil)",
+      "uso_ia": "NoIA",
       "generos": [
         "Terror Psicológico",
         "Exploração"
@@ -1033,15 +1062,8 @@
       "capa": "https://img.itch.zone/aW1nLzIyNjQyMjY1LnBuZw==/original/IiYH6L.png",
       "cor_destaque": "#6D597A",
       "links": {
-        "steam": "",
-        "itch": "https://l-duck-studio.itch.io/cage-alone-with-you",
-        "site": ""
+        "itch": "https://l-duck-studio.itch.io/cage-alone-with-you"
       },
-      "data_lancamento": "10 ago. 2025",
-      "contexto": "",
-      "engine": "Aseprite, Godot, FL Studio",
-      "idiomas": "Portuguese (Brazil)",
-      "uso_ia": "NoIA",
       "taxonomia": {
         "generos": [
           "Terror Psicológico",
@@ -1116,7 +1138,7 @@
         "itch": "https://rgbzen.itch.io/project-1bit",
         "site": ""
       },
-      "contexto": "",
+      "contexto": "Independente",
       "uso_ia": "NoIA",
       "taxonomia": {
         "generos": [
@@ -1166,7 +1188,8 @@
           "estimativa": true
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "patrulha-pet",
@@ -1174,7 +1197,7 @@
       "estudio": "Instituto Bojogá",
       "cidade": "Fortaleza",
       "ano": 2025,
-      "status": "Lançado",
+      "status": "Protótipo",
       "generos": [
         "Simulação",
         "Educativo"
@@ -1256,7 +1279,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "gametrunfo-quest",
@@ -1279,7 +1303,7 @@
       "links": {
         "site": "https://bojoga.com.br/solucoes/produtos/gametrunfo-quest/"
       },
-      "contexto": "",
+      "contexto": "Independente",
       "taxonomia": {
         "generos": [
           "Cartas",
@@ -1329,7 +1353,8 @@
           "estimativa": true
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "river-attack",
@@ -1354,7 +1379,7 @@
         "steam": "https://store.steampowered.com/app/1415630/"
       },
       "data_lancamento": "23 out. 2020",
-      "contexto": "",
+      "contexto": "Comercial",
       "taxonomia": {
         "generos": [
           "Ação",
@@ -1405,7 +1430,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "dragon-mission",
@@ -1428,7 +1454,7 @@
         "steam": "https://store.steampowered.com/app/1479540/"
       },
       "data_lancamento": "21 jan. 2021",
-      "contexto": "",
+      "contexto": "Comercial",
       "taxonomia": {
         "generos": [
           "Ação",
@@ -1477,7 +1503,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "teodoro",
@@ -1500,7 +1527,7 @@
         "steam": "https://store.steampowered.com/app/1482130/"
       },
       "data_lancamento": "7 mar. 2021",
-      "contexto": "",
+      "contexto": "Comercial",
       "taxonomia": {
         "generos": [
           "Casual",
@@ -1549,7 +1576,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "box-s-dream",
@@ -1573,7 +1601,7 @@
         "steam": "https://store.steampowered.com/app/1837630/"
       },
       "data_lancamento": "14 jan. 2022",
-      "contexto": "",
+      "contexto": "Independente",
       "taxonomia": {
         "generos": [
           "Casual",
@@ -1623,15 +1651,26 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "arsene-bomber-cosmic",
       "titulo": "Arsene Bomber: Cosmic",
+      "autor_tipo": "Estúdio",
       "estudio": "Jamlab",
       "cidade": "Fortaleza",
       "ano": 2024,
+      "data_lancamento": "8 abr. 2024",
       "status": "Lançado",
+      "contexto": "Comercial",
+      "publicadora": "Autopublicado",
+      "engine": "",
+      "distribuicao": "Pago",
+      "estetica": "",
+      "tematica": "",
+      "idiomas": "",
+      "uso_ia": "NoIA",
       "generos": [
         "Ação",
         "Casual",
@@ -1646,8 +1685,6 @@
       "links": {
         "steam": "https://store.steampowered.com/app/2792270/"
       },
-      "data_lancamento": "8 abr. 2024",
-      "contexto": "",
       "taxonomia": {
         "generos": [
           "Ação",
@@ -1722,7 +1759,7 @@
         "steam": "https://store.steampowered.com/app/3151880/"
       },
       "data_lancamento": "Em breve",
-      "contexto": "",
+      "contexto": "Independente",
       "taxonomia": {
         "generos": [
           "Aventura",
@@ -1773,7 +1810,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "meu-dinheiro-meu-negocio",
@@ -1795,7 +1833,7 @@
         "google_play": "https://play.google.com/store/apps/details?id=com.gameplanja.meudinheiromeunegocio"
       },
       "data_lancamento": "7 fev. 2022",
-      "contexto": "",
+      "contexto": "Comercial",
       "taxonomia": {
         "generos": [
           "Indie"
@@ -1843,7 +1881,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "cats-solary",
@@ -1867,7 +1906,7 @@
         "itch": "https://action5.itch.io/cats-solary"
       },
       "data_lancamento": "22 out. 2023",
-      "contexto": "",
+      "contexto": "Independente",
       "taxonomia": {
         "generos": [
           "Indie",
@@ -1917,7 +1956,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "sale-away",
@@ -1940,7 +1980,7 @@
         "itch": "https://adonaidio.itch.io/sale-away"
       },
       "data_lancamento": "17 mai. 2023",
-      "contexto": "",
+      "contexto": "Independente",
       "taxonomia": {
         "generos": [
           "Indie"
@@ -1989,7 +2029,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "quintaanoite",
@@ -2012,7 +2053,7 @@
         "itch": "https://alexandersheep.itch.io/quintaanoite"
       },
       "data_lancamento": "3 fev. 2022",
-      "contexto": "",
+      "contexto": "Independente",
       "idiomas": "Portuguese (Brazil)",
       "taxonomia": {
         "generos": [
@@ -2062,7 +2103,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "dungeon-unleashed",
@@ -2086,7 +2128,7 @@
         "itch": "https://amazing-block.itch.io/dungeon-unleashed"
       },
       "data_lancamento": "12 nov. 2021",
-      "contexto": "",
+      "contexto": "Independente",
       "engine": "Construct",
       "idiomas": "English, Portuguese (Brazil)",
       "taxonomia": {
@@ -2140,7 +2182,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "cara-nova-ja",
@@ -2164,7 +2207,7 @@
         "itch": "https://cururugames.itch.io/cara-nova-ja"
       },
       "data_lancamento": "1 fev. 2026",
-      "contexto": "",
+      "contexto": "Independente",
       "engine": "Godot",
       "uso_ia": "NoIA",
       "taxonomia": {
@@ -2218,15 +2261,27 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "astercys",
       "titulo": "Astercys",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
       "estudio": "Elsenyh",
       "cidade": "Fortaleza",
       "ano": 2024,
+      "data_lancamento": "28 jan. 2024",
       "status": "Lançado",
+      "contexto": "Comercial",
+      "publicadora": "Autopublicado",
+      "engine": "",
+      "distribuicao": "Gratuito",
+      "estetica": "",
+      "tematica": "",
+      "idiomas": "",
+      "uso_ia": "",
       "generos": [
         "Indie",
         "Aventura",
@@ -2243,8 +2298,6 @@
       "links": {
         "itch": "https://elsenyh.itch.io/astercys"
       },
-      "data_lancamento": "28 jan. 2024",
-      "contexto": "",
       "taxonomia": {
         "generos": [
           "Indie",
@@ -2320,7 +2373,7 @@
         "itch": "https://elsenyh.itch.io/tomatotal"
       },
       "data_lancamento": "22 out. 2023",
-      "contexto": "",
+      "contexto": "Independente",
       "engine": "Godot",
       "taxonomia": {
         "generos": [
@@ -2373,7 +2426,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "block-on-block",
@@ -2398,7 +2452,7 @@
         "itch": "https://erizon18.itch.io/block-on-block"
       },
       "data_lancamento": "20 ago. 2024",
-      "contexto": "",
+      "contexto": "Independente",
       "engine": "Godot",
       "taxonomia": {
         "generos": [
@@ -2452,7 +2506,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "spaceinspector",
@@ -2475,7 +2530,7 @@
         "itch": "https://erizon18.itch.io/spaceinspector"
       },
       "data_lancamento": "23 out. 2023",
-      "contexto": "",
+      "contexto": "Independente",
       "engine": "GameMaker, Inkscape, Adobe Photoshop, LMMS",
       "idiomas": "Portuguese (Brazil)",
       "taxonomia": {
@@ -2528,7 +2583,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "merge-clean",
@@ -2552,7 +2608,7 @@
         "itch": "https://gabriel-pereira-dev.itch.io/merge-clean"
       },
       "data_lancamento": "23 out. 2023",
-      "contexto": "",
+      "contexto": "Independente",
       "taxonomia": {
         "generos": [
           "Indie",
@@ -2602,7 +2658,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "tower-shield",
@@ -2627,7 +2684,7 @@
         "itch": "https://gustavorochadev.itch.io/tower-shield"
       },
       "data_lancamento": "23 out. 2023",
-      "contexto": "",
+      "contexto": "Independente",
       "taxonomia": {
         "generos": [
           "Indie",
@@ -2678,7 +2735,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "adon",
@@ -2759,7 +2817,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "aeternum-agonia",
@@ -2837,7 +2896,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "all-hail-the-lich",
@@ -2917,7 +2977,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "analog-tale",
@@ -2992,7 +3053,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "battle-beetle",
@@ -3069,7 +3131,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "bus-experience",
@@ -3146,7 +3209,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "cyberluz",
@@ -3223,7 +3287,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "cybertoothy-adventures",
@@ -3300,7 +3365,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "festa-em-grupo",
@@ -3375,7 +3441,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "horror-in-whitechapel",
@@ -3456,7 +3523,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "manima",
@@ -3533,7 +3601,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "medonho",
@@ -3610,7 +3679,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "project-market",
@@ -3687,7 +3757,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "sanctuary",
@@ -3762,7 +3833,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "shaman-heart",
@@ -3837,7 +3909,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "sliding",
@@ -3912,7 +3985,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "space-opera",
@@ -3989,7 +4063,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "square-wiser",
@@ -4066,7 +4141,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "sukeban-sisters",
@@ -4150,7 +4226,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "zipzaprun",
@@ -4174,7 +4251,7 @@
         "itch": "https://impietuoso.itch.io/zipzaprun"
       },
       "data_lancamento": "23 out. 2023",
-      "contexto": "",
+      "contexto": "Independente",
       "taxonomia": {
         "generos": [
           "Indie",
@@ -4224,7 +4301,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "memorias",
@@ -4248,7 +4326,7 @@
         "itch": "https://jeffersonjales.itch.io/memorias"
       },
       "data_lancamento": "3 abr. 2020",
-      "contexto": "",
+      "contexto": "Independente",
       "engine": "Unity",
       "taxonomia": {
         "generos": [
@@ -4301,7 +4379,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "fena-tactical-operations",
@@ -4325,7 +4404,7 @@
         "itch": "https://loboguarah.itch.io/fena-tactical-operations"
       },
       "data_lancamento": "4 jan. 2026",
-      "contexto": "",
+      "contexto": "Independente",
       "idiomas": "English, Portuguese (Brazil)",
       "uso_ia": "NoIA",
       "taxonomia": {
@@ -4377,7 +4456,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "nozama-cafe",
@@ -4401,7 +4481,7 @@
         "itch": "https://loboguarah.itch.io/nozama-cafe"
       },
       "data_lancamento": "23 out. 2023",
-      "contexto": "",
+      "contexto": "Independente",
       "engine": "Godot",
       "taxonomia": {
         "generos": [
@@ -4455,7 +4535,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "queen-slayer",
@@ -4479,7 +4560,7 @@
         "itch": "https://loboguarah.itch.io/queen-slayer"
       },
       "data_lancamento": "1 mar. 2024",
-      "contexto": "",
+      "contexto": "Independente",
       "engine": "Godot",
       "uso_ia": "NoIA",
       "taxonomia": {
@@ -4533,7 +4614,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "lilfella",
@@ -4557,7 +4639,7 @@
         "itch": "https://luruska.itch.io/lilfella"
       },
       "data_lancamento": "27 dez. 2024",
-      "contexto": "",
+      "contexto": "Independente",
       "engine": "GameMaker",
       "uso_ia": "NoIA",
       "taxonomia": {
@@ -4611,7 +4693,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "haroldjam-2024",
@@ -4635,7 +4718,7 @@
         "itch": "https://nate-the-bard.itch.io/haroldjam-2024"
       },
       "data_lancamento": "29 jun. 2024",
-      "contexto": "",
+      "contexto": "Independente",
       "uso_ia": "NoIA",
       "taxonomia": {
         "generos": [
@@ -4686,7 +4769,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "red-reality",
@@ -4710,7 +4794,7 @@
         "itch": "https://tharlless.itch.io/red-reality"
       },
       "data_lancamento": "7 fev. 2023",
-      "contexto": "",
+      "contexto": "Independente",
       "taxonomia": {
         "generos": [
           "Indie",
@@ -4760,7 +4844,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "qg-queer-the-game",
@@ -4843,7 +4928,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "astercys-holandajam-winner",
@@ -4868,7 +4954,7 @@
         "itch": "https://elsenyh.itch.io/astercysprototype"
       },
       "data_lancamento": "21 mai. 2023",
-      "contexto": "",
+      "contexto": "Independente",
       "engine": "Godot",
       "taxonomia": {
         "generos": [
@@ -4922,7 +5008,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "avoren",
@@ -4946,7 +5033,7 @@
         "itch": "https://elsenyh.itch.io/avoren"
       },
       "data_lancamento": "29 dez. 2024",
-      "contexto": "",
+      "contexto": "Independente",
       "uso_ia": "NoIA",
       "taxonomia": {
         "generos": [
@@ -4997,7 +5084,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "cucurucu",
@@ -5022,7 +5110,7 @@
         "itch": "https://elsenyh.itch.io/cucurucu"
       },
       "data_lancamento": "21 mar. 2025",
-      "contexto": "",
+      "contexto": "Independente",
       "uso_ia": "NoIA",
       "taxonomia": {
         "generos": [
@@ -5074,7 +5162,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "cyles",
@@ -5098,7 +5187,7 @@
         "itch": "https://elsenyh.itch.io/cyles"
       },
       "data_lancamento": "14 fev. 2024",
-      "contexto": "",
+      "contexto": "Comercial",
       "engine": "Godot",
       "taxonomia": {
         "generos": [
@@ -5151,7 +5240,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "filmustus",
@@ -5176,7 +5266,7 @@
         "itch": "https://elsenyh.itch.io/filmustus"
       },
       "data_lancamento": "2 dez. 2023",
-      "contexto": "",
+      "contexto": "Independente",
       "taxonomia": {
         "generos": [
           "Indie",
@@ -5227,7 +5317,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "histerya",
@@ -5251,7 +5342,7 @@
         "itch": "https://elsenyh.itch.io/histerya"
       },
       "data_lancamento": "9 abr. 2024",
-      "contexto": "",
+      "contexto": "Independente",
       "engine": "Godot",
       "taxonomia": {
         "generos": [
@@ -5304,7 +5395,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "home-survivor-2000",
@@ -5327,7 +5419,7 @@
         "itch": "https://elsenyh.itch.io/home-survivor-2000"
       },
       "data_lancamento": "30 ago. 2024",
-      "contexto": "",
+      "contexto": "Independente",
       "taxonomia": {
         "generos": [
           "Indie"
@@ -5376,7 +5468,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "lipsu-draw",
@@ -5399,7 +5492,7 @@
         "itch": "https://elsenyh.itch.io/lipsu"
       },
       "data_lancamento": "23 dez. 2023",
-      "contexto": "",
+      "contexto": "Independente",
       "engine": "Godot",
       "taxonomia": {
         "generos": [
@@ -5451,7 +5544,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "onyongami",
@@ -5477,7 +5571,7 @@
         "itch": "https://elsenyh.itch.io/onyongami"
       },
       "data_lancamento": "14 mar. 2022",
-      "contexto": "",
+      "contexto": "Independente",
       "taxonomia": {
         "generos": [
           "Indie",
@@ -5529,7 +5623,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "phorartia",
@@ -5553,7 +5648,7 @@
         "itch": "https://elsenyh.itch.io/phorartia"
       },
       "data_lancamento": "1 set. 2023",
-      "contexto": "",
+      "contexto": "Independente",
       "idiomas": "English",
       "taxonomia": {
         "generos": [
@@ -5604,7 +5699,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "sea-har",
@@ -5628,7 +5724,7 @@
         "itch": "https://elsenyh.itch.io/sea-har"
       },
       "data_lancamento": "28 mai. 2024",
-      "contexto": "",
+      "contexto": "Independente",
       "taxonomia": {
         "generos": [
           "Indie",
@@ -5678,7 +5774,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "the-encounter",
@@ -5702,7 +5799,7 @@
         "itch": "https://elsenyh.itch.io/the-encounter"
       },
       "data_lancamento": "24 jan. 2022",
-      "contexto": "",
+      "contexto": "Independente",
       "taxonomia": {
         "generos": [
           "Indie",
@@ -5752,7 +5849,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "vavalos",
@@ -5777,7 +5875,7 @@
         "itch": "https://elsenyh.itch.io/vavalos"
       },
       "data_lancamento": "17 jul. 2025",
-      "contexto": "",
+      "contexto": "Independente",
       "uso_ia": "NoIA",
       "taxonomia": {
         "generos": [
@@ -5829,7 +5927,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "the-deep-horde",
@@ -5915,7 +6014,8 @@
           "estimativa": true
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "versos-e-feiticos",
@@ -5923,7 +6023,7 @@
       "estudio": "Supernova Games",
       "cidade": "Fortaleza",
       "ano": 2025,
-      "status": "Lançado",
+      "status": "Protótipo",
       "generos": [
         "Indie",
         "Ação"
@@ -5993,7 +6093,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "templo-da-capivara",
@@ -6001,7 +6102,7 @@
       "estudio": "Guildsight game studio, Daniel Portela, Jangerows",
       "cidade": "Fortaleza",
       "ano": 2026,
-      "status": "Lançado",
+      "status": "Protótipo",
       "generos": [
         "Indie",
         "Ação"
@@ -6075,7 +6176,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "resistencia",
@@ -6099,7 +6201,7 @@
         "itch": "https://andretlf.itch.io/resistance"
       },
       "data_lancamento": "10 out. 2025",
-      "contexto": "",
+      "contexto": "Independente",
       "engine": "Unreal Engine, Blender",
       "idiomas": "Portuguese (Brazil)",
       "uso_ia": "NoIA",
@@ -6154,7 +6256,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "paleo-araripe",
@@ -6162,7 +6265,7 @@
       "estudio": "TewRocha",
       "cidade": "Fortaleza",
       "ano": 2025,
-      "status": "Lançado",
+      "status": "Protótipo",
       "generos": [
         "Indie",
         "Puzzle"
@@ -6234,7 +6337,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "isa-e-o-coco-encantado",
@@ -6242,7 +6346,7 @@
       "estudio": "Flowerbotsgames",
       "cidade": "Fortaleza",
       "ano": 2025,
-      "status": "Lançado",
+      "status": "Protótipo",
       "generos": [
         "Indie",
         "Aventura",
@@ -6316,7 +6420,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "cordeline",
@@ -6324,7 +6429,7 @@
       "estudio": "JoycatGames",
       "cidade": "Fortaleza",
       "ano": 2025,
-      "status": "Lançado",
+      "status": "Protótipo",
       "generos": [
         "Indie",
         "Plataforma"
@@ -6394,7 +6499,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "harmonia-dos-ventos",
@@ -6402,7 +6508,7 @@
       "estudio": "Bruno Carvalho, n1elz",
       "cidade": "Fortaleza",
       "ano": 2026,
-      "status": "Lançado",
+      "status": "Protótipo",
       "generos": [
         "Indie"
       ],
@@ -6469,7 +6575,8 @@
           "estimativa": true
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "arrudeio",
@@ -6477,7 +6584,7 @@
       "estudio": "arrudeiojogo",
       "cidade": "Fortaleza",
       "ano": 2026,
-      "status": "Lançado",
+      "status": "Protótipo",
       "generos": [
         "Indie",
         "Aventura"
@@ -6547,7 +6654,8 @@
           "estimativa": true
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "mar-adentro",
@@ -6571,7 +6679,7 @@
       "links": {
         "itch": "https://alexandersheep.itch.io/maradentro"
       },
-      "contexto": "",
+      "contexto": "Independente",
       "uso_ia": "NoIA",
       "taxonomia": {
         "generos": [
@@ -6623,7 +6731,8 @@
           "estimativa": true
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "olho-d-agua",
@@ -6704,7 +6813,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "speed-renda",
@@ -6784,7 +6894,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "oji-ecos-do-tempo",
@@ -6861,7 +6972,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "efeito-sankofa-a-heranca-inventiva",
@@ -6941,7 +7053,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "boteco-3000",
@@ -7022,7 +7135,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "nymori",
@@ -7103,7 +7217,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "baoba",
@@ -7185,7 +7300,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "inicio-de-reika",
@@ -7261,7 +7377,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "aerials",
@@ -7341,7 +7458,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "metro-fortal-2040",
@@ -7418,7 +7536,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "subida",
@@ -7494,7 +7613,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "calice",
@@ -7572,7 +7692,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "arua-guardia-das-terras-cearenses",
@@ -7595,7 +7716,7 @@
       "links": {
         "itch": "https://henriqueneto.itch.io/arua-guardia-terras"
       },
-      "contexto": "",
+      "contexto": "Independente",
       "taxonomia": {
         "generos": [
           "Aventura",
@@ -7644,7 +7765,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "oakpie-bakery",
@@ -7724,7 +7846,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "stridehold-the-walking-fortress",
@@ -7809,7 +7932,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "spring-wings",
@@ -7910,7 +8034,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "high-five",
@@ -7920,7 +8045,7 @@
       "ano": 2024,
       "data_lancamento": "",
       "status": "Lançado",
-      "contexto": "",
+      "contexto": "Independente",
       "engine": "",
       "distribuicao": "",
       "tematica": "",
@@ -7987,7 +8112,8 @@
           "estimativa": true
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "amana-the-acai-legend",
@@ -7997,7 +8123,7 @@
       "ano": 2023,
       "data_lancamento": "",
       "status": "Lançado",
-      "contexto": "",
+      "contexto": "Independente",
       "engine": "",
       "distribuicao": "",
       "tematica": "",
@@ -8064,7 +8190,8 @@
           "estimativa": true
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "cupid-nonogram",
@@ -8074,7 +8201,7 @@
       "ano": 2021,
       "data_lancamento": "19 nov. 2021",
       "status": "Lançado",
-      "contexto": "",
+      "contexto": "Independente",
       "engine": "",
       "distribuicao": "",
       "tematica": "",
@@ -8143,7 +8270,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "hamster-on-rails",
@@ -8153,7 +8281,7 @@
       "ano": 2023,
       "data_lancamento": "26 out. 2023",
       "status": "Lançado",
-      "contexto": "",
+      "contexto": "Comercial",
       "engine": "",
       "distribuicao": "",
       "tematica": "",
@@ -8224,7 +8352,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "the-alchemist-shop-an-apprentice-s-life",
@@ -8234,7 +8363,7 @@
       "ano": 2022,
       "data_lancamento": "22 ago. 2022",
       "status": "Lançado",
-      "contexto": "",
+      "contexto": "Independente",
       "engine": "",
       "distribuicao": "",
       "tematica": "",
@@ -8301,7 +8430,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "roads-of-yby",
@@ -8310,7 +8440,7 @@
       "cidade": "Fortaleza",
       "ano": 2025,
       "data_lancamento": "22 jun. 2025",
-      "status": "Lançado",
+      "status": "Protótipo",
       "contexto": "Lei Paulo Gustavo (SECULTFOR)",
       "engine": "Unreal Engine",
       "distribuicao": "",
@@ -8387,7 +8517,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "sertania",
@@ -8396,7 +8527,7 @@
       "cidade": "Itapipoca",
       "ano": 2025,
       "data_lancamento": "27 out. 2025",
-      "status": "Lançado",
+      "status": "Protótipo",
       "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
       "engine": "",
       "distribuicao": "",
@@ -8467,7 +8598,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "gatos-de-rua",
@@ -8476,7 +8608,7 @@
       "cidade": "Itapipoca",
       "ano": 2025,
       "data_lancamento": "27 out. 2025",
-      "status": "Lançado",
+      "status": "Protótipo",
       "contexto": "Lei Paulo Gustavo (Secult CE, 2023)",
       "engine": "",
       "distribuicao": "",
@@ -8550,7 +8682,8 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "chainsaw",
@@ -8638,16 +8771,27 @@
           "estimativa": false
         },
         "ultima_validacao": "2026-12-13"
-      }
+      },
+      "tipo": "Digital"
     },
     {
       "id": "fortalstep-prototype",
       "titulo": "FortalStep (Prototype)",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
       "estudio": "Pedro Gustavo (pgzim), Douglas Silva, Dieico, Matheus Serafim",
-      "cidade": "Fortaleza",
+      "cidade": "Itapipoca",
       "ano": 2026,
       "data_lancamento": "",
       "status": "Lançado",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "engine": "",
+      "distribuicao": "",
+      "estetica": "",
+      "tematica": "",
+      "idiomas": "",
+      "uso_ia": "NoIA",
       "generos": [
         "Indie",
         "Ritmo"
@@ -8655,16 +8799,19 @@
       "plataformas": [
         "Windows"
       ],
-      "engine": "",
-      "idiomas": "",
-      "uso_ia": "NoIA",
       "sinopse": "",
       "capa": "https://img.itch.zone/aW1nLzE2NTI2MjI5LnBuZw==/original/W4%2FSyi.png",
       "cor_destaque": "#7AB8FF",
       "links": {
         "itch": "https://pedro-gustavo-pgzim.itch.io/fortalstep"
       },
-      "contexto": ""
+      "metadados": {
+        "validacao_geral": "nao_verificado",
+        "vinculo_territorial": {
+          "categorias": [],
+          "evidencia": ""
+        }
+      }
     },
     {
       "id": "cell-swarm",
@@ -8691,7 +8838,8 @@
       "links": {
         "itch": "https://igda-fortaleza.itch.io/cell-swarm"
       },
-      "contexto": ""
+      "contexto": "Independente",
+      "tipo": "Digital"
     },
     {
       "id": "roadout",
@@ -8715,8 +8863,9 @@
         "steam": "https://store.steampowered.com/app/1829270/",
         "site": "https://roadout.dangenentertainment.com"
       },
-      "contexto": "",
-      "autor_tipo": "Estúdio"
+      "contexto": "Comercial",
+      "autor_tipo": "Estúdio",
+      "tipo": "Digital"
     },
     {
       "id": "nostalgic-lane",
@@ -8742,7 +8891,5598 @@
       "links": {
         "itch": "https://fallensunarcade.itch.io/nostalgic-lane"
       },
-      "contexto": ""
+      "contexto": "Independente",
+      "tipo": "Digital"
+    },
+    {
+      "id": "the-bom-jardim-s-game",
+      "titulo": "The Bom Jardim's Game",
+      "autor_tipo": "Estúdio",
+      "estudio": "CCBJ Digital",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Aventura"
+      ],
+      "plataformas": [
+        "Web",
+        "Windows",
+        "Linux"
+      ],
+      "engine": "GDevelop",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://digital-ccbj.itch.io/the-bom-jardims-game"
+      },
+      "contexto": "Oficina / Formação (CCBJ)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Aventura"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "GDevelop"
+        ],
+        "plataformas": [
+          "Web",
+          "Windows",
+          "Linux"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Oficina / Formação"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://digital-ccbj.itch.io/the-bom-jardims-game",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ccbj",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "projeto_institucional",
+            "producao_no_ceara"
+          ],
+          "evidencia": "CCBJ (Centro Cultural Bom Jardim), Fortaleza - CE"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "tamagotchi-do-ccbj",
+      "titulo": "TAMAGOTCHI DO CCBJ",
+      "autor_tipo": "Estúdio",
+      "estudio": "CCBJ Digital",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Puzzle"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://digital-ccbj.itch.io/tamagotchi-do-ccbj"
+      },
+      "contexto": "Oficina / Formação (CCBJ)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Puzzle"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Oficina / Formação"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://digital-ccbj.itch.io/tamagotchi-do-ccbj",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ccbj",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "projeto_institucional",
+            "producao_no_ceara"
+          ],
+          "evidencia": "CCBJ (Centro Cultural Bom Jardim), Fortaleza - CE"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "museu-de-arte-digital-ccbj",
+      "titulo": "Museu de Arte Digital CCBJ",
+      "autor_tipo": "Estúdio",
+      "estudio": "CCBJ Digital",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://digital-ccbj.itch.io/museu-virtual-de-arte-digital"
+      },
+      "contexto": "Oficina / Formação (CCBJ)",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Oficina / Formação"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://digital-ccbj.itch.io/museu-virtual-de-arte-digital",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ccbj",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "projeto_institucional",
+            "producao_no_ceara"
+          ],
+          "evidencia": "CCBJ (Centro Cultural Bom Jardim), Fortaleza - CE"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "aventuras-em-meu-bairro",
+      "titulo": "AVENTURAS EM MEU BAIRRO",
+      "autor_tipo": "Estúdio",
+      "estudio": "CCBJ Digital",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Plataforma"
+      ],
+      "plataformas": [
+        "Web",
+        "Windows",
+        "Linux",
+        "Android"
+      ],
+      "engine": "GDevelop",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://digital-ccbj.itch.io/aventuras-em-meu-bairro"
+      },
+      "contexto": "Oficina / Formação (CCBJ)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Plataforma"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "GDevelop"
+        ],
+        "plataformas": [
+          "Web",
+          "Windows",
+          "Linux",
+          "Android"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Oficina / Formação"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://digital-ccbj.itch.io/aventuras-em-meu-bairro",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ccbj",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "projeto_institucional",
+            "producao_no_ceara"
+          ],
+          "evidencia": "CCBJ (Centro Cultural Bom Jardim), Fortaleza - CE"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "meu-bairro",
+      "titulo": "MEU BAIRRO",
+      "autor_tipo": "Estúdio",
+      "estudio": "CCBJ Digital",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Educativo"
+      ],
+      "plataformas": [
+        "Web",
+        "Windows",
+        "Linux"
+      ],
+      "engine": "GDevelop",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://digital-ccbj.itch.io/meu-bairro"
+      },
+      "contexto": "Oficina / Formação (CCBJ)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Educativo"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "GDevelop"
+        ],
+        "plataformas": [
+          "Web",
+          "Windows",
+          "Linux"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Oficina / Formação"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://digital-ccbj.itch.io/meu-bairro",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ccbj",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "projeto_institucional",
+            "producao_no_ceara"
+          ],
+          "evidencia": "CCBJ (Centro Cultural Bom Jardim), Fortaleza - CE"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "de-volta-ao-meu-bairro",
+      "titulo": "de volta ao meu bairro",
+      "autor_tipo": "Estúdio",
+      "estudio": "CCBJ Digital",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "Web",
+        "Windows",
+        "Linux"
+      ],
+      "engine": "GDevelop",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://digital-ccbj.itch.io/de-volta-ao-meu-bairro"
+      },
+      "contexto": "Oficina / Formação (CCBJ)",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "GDevelop"
+        ],
+        "plataformas": [
+          "Web",
+          "Windows",
+          "Linux"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Oficina / Formação"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://digital-ccbj.itch.io/de-volta-ao-meu-bairro",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ccbj",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "projeto_institucional",
+            "producao_no_ceara"
+          ],
+          "evidencia": "CCBJ (Centro Cultural Bom Jardim), Fortaleza - CE"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "futuro-do-meu-bairro",
+      "titulo": "futuro do meu bairro",
+      "autor_tipo": "Estúdio",
+      "estudio": "CCBJ Digital",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Aventura"
+      ],
+      "plataformas": [
+        "Web",
+        "Windows",
+        "Linux"
+      ],
+      "engine": "GDevelop",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://digital-ccbj.itch.io/futuro-do-meu-bairro"
+      },
+      "contexto": "Oficina / Formação (CCBJ)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Aventura"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "GDevelop"
+        ],
+        "plataformas": [
+          "Web",
+          "Windows",
+          "Linux"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Oficina / Formação"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://digital-ccbj.itch.io/futuro-do-meu-bairro",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ccbj",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "projeto_institucional",
+            "producao_no_ceara"
+          ],
+          "evidencia": "CCBJ (Centro Cultural Bom Jardim), Fortaleza - CE"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "entre-comunidades",
+      "titulo": "Entre Comunidades",
+      "autor_tipo": "Estúdio",
+      "estudio": "CCBJ Digital",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://digital-ccbj.itch.io/entre-comunidades"
+      },
+      "contexto": "Oficina / Formação (CCBJ)",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Oficina / Formação"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://digital-ccbj.itch.io/entre-comunidades",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ccbj",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "projeto_institucional",
+            "producao_no_ceara"
+          ],
+          "evidencia": "CCBJ (Centro Cultural Bom Jardim), Fortaleza - CE"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "as-marias",
+      "titulo": "As marias",
+      "autor_tipo": "Estúdio",
+      "estudio": "CCBJ Digital",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "engine": "GDevelop",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://digital-ccbj.itch.io/as-marias"
+      },
+      "contexto": "Oficina / Formação (CCBJ)",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "GDevelop"
+        ],
+        "plataformas": [
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Oficina / Formação"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://digital-ccbj.itch.io/as-marias",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ccbj",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "projeto_institucional",
+            "producao_no_ceara"
+          ],
+          "evidencia": "CCBJ (Centro Cultural Bom Jardim), Fortaleza - CE"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "capivara-migrante",
+      "titulo": "Capivara Migrante",
+      "autor_tipo": "Estúdio",
+      "estudio": "CCBJ Digital",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Plataforma"
+      ],
+      "plataformas": [
+        "Web",
+        "Windows",
+        "Linux"
+      ],
+      "engine": "GDevelop",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://digital-ccbj.itch.io/capivara-migrante"
+      },
+      "contexto": "Oficina / Formação (CCBJ)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Plataforma"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "GDevelop"
+        ],
+        "plataformas": [
+          "Web",
+          "Windows",
+          "Linux"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Oficina / Formação"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://digital-ccbj.itch.io/capivara-migrante",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ccbj",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "projeto_institucional",
+            "producao_no_ceara"
+          ],
+          "evidencia": "CCBJ (Centro Cultural Bom Jardim), Fortaleza - CE"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "aldeia-das-anace",
+      "titulo": "Aldeia das Anacé",
+      "autor_tipo": "Estúdio",
+      "estudio": "CCBJ Digital",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Plataforma"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "engine": "GDevelop",
+      "idiomas": "",
+      "uso_ia": "NoIA",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://digital-ccbj.itch.io/aldeia-das-anac"
+      },
+      "contexto": "Oficina / Formação (CCBJ)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Plataforma"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "GDevelop"
+        ],
+        "plataformas": [
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Oficina / Formação"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://digital-ccbj.itch.io/aldeia-das-anac",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ccbj",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "projeto_institucional",
+            "producao_no_ceara"
+          ],
+          "evidencia": "CCBJ (Centro Cultural Bom Jardim), Fortaleza - CE"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "o-indigena",
+      "titulo": "O indígena",
+      "autor_tipo": "Estúdio",
+      "estudio": "CCBJ Digital",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Plataforma"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "engine": "GDevelop",
+      "idiomas": "",
+      "uso_ia": "NoIA",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://digital-ccbj.itch.io/o-indgena"
+      },
+      "contexto": "Oficina / Formação (CCBJ)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Plataforma"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "GDevelop"
+        ],
+        "plataformas": [
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Oficina / Formação"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://digital-ccbj.itch.io/o-indgena",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ccbj",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "projeto_institucional",
+            "producao_no_ceara"
+          ],
+          "evidencia": "CCBJ (Centro Cultural Bom Jardim), Fortaleza - CE"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "comunidade-lgbt",
+      "titulo": "Comunidade LGBT",
+      "autor_tipo": "Estúdio",
+      "estudio": "CCBJ Digital",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Educativo"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://digital-ccbj.itch.io/comunidade-lgbt"
+      },
+      "contexto": "Oficina / Formação (CCBJ)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Educativo"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Oficina / Formação"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://digital-ccbj.itch.io/comunidade-lgbt",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ccbj",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "projeto_institucional",
+            "producao_no_ceara"
+          ],
+          "evidencia": "CCBJ (Centro Cultural Bom Jardim), Fortaleza - CE"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "refugiados-e-uma-nova-vida",
+      "titulo": "REFUGIADOS E UMA NOVA VIDA",
+      "autor_tipo": "Estúdio",
+      "estudio": "CCBJ Digital",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Educativo"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://digital-ccbj.itch.io/refugiados-e-uma-nova-vida"
+      },
+      "contexto": "Oficina / Formação (CCBJ)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Educativo"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Oficina / Formação"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://digital-ccbj.itch.io/refugiados-e-uma-nova-vida",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ccbj",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "projeto_institucional",
+            "producao_no_ceara"
+          ],
+          "evidencia": "CCBJ (Centro Cultural Bom Jardim), Fortaleza - CE"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "guardia-da-floresta",
+      "titulo": "Guardiã da floresta",
+      "autor_tipo": "Estúdio",
+      "estudio": "CCBJ Digital",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Plataforma"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "engine": "GDevelop",
+      "idiomas": "",
+      "uso_ia": "NoIA",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://digital-ccbj.itch.io/guardi-da-floresta"
+      },
+      "contexto": "Oficina / Formação (CCBJ)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Plataforma"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "GDevelop"
+        ],
+        "plataformas": [
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Oficina / Formação"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://digital-ccbj.itch.io/guardi-da-floresta",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ccbj",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "projeto_institucional",
+            "producao_no_ceara"
+          ],
+          "evidencia": "CCBJ (Centro Cultural Bom Jardim), Fortaleza - CE"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "proteja-a-terra-2018",
+      "titulo": "Proteja a Terra 2018",
+      "autor_tipo": "Estúdio",
+      "estudio": "CCBJ Digital",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Puzzle"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://digital-ccbj.itch.io/proteja-a-terra-2018"
+      },
+      "contexto": "Oficina / Formação (CCBJ)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Puzzle"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Oficina / Formação"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://digital-ccbj.itch.io/proteja-a-terra-2018",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ccbj",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "projeto_institucional",
+            "producao_no_ceara"
+          ],
+          "evidencia": "CCBJ (Centro Cultural Bom Jardim), Fortaleza - CE"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "salve-o-parque-2018",
+      "titulo": "Salve o PARQUE 2018",
+      "autor_tipo": "Estúdio",
+      "estudio": "CCBJ Digital",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Educativo"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://digital-ccbj.itch.io/salve-o-parque-2018"
+      },
+      "contexto": "Oficina / Formação (CCBJ)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Educativo"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Oficina / Formação"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://digital-ccbj.itch.io/salve-o-parque-2018",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ccbj",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "projeto_institucional",
+            "producao_no_ceara"
+          ],
+          "evidencia": "CCBJ (Centro Cultural Bom Jardim), Fortaleza - CE"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "colecao-de-games-ccbj-2018",
+      "titulo": "Coleção de Games CCBJ 2018",
+      "autor_tipo": "Estúdio",
+      "estudio": "CCBJ Digital",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Educativo"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://digital-ccbj.itch.io/coleo-de-games-ccbj-2018"
+      },
+      "contexto": "Oficina / Formação (CCBJ)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Educativo"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Oficina / Formação"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://digital-ccbj.itch.io/coleo-de-games-ccbj-2018",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ccbj",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "projeto_institucional",
+            "producao_no_ceara"
+          ],
+          "evidencia": "CCBJ (Centro Cultural Bom Jardim), Fortaleza - CE"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "shard-squad",
+      "titulo": "Shard Squad",
+      "autor_tipo": "Estúdio",
+      "estudio": "The Root Studios",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "data_lancamento": "10 nov. 2025",
+      "status": "Lançado",
+      "contexto": "Comercial",
+      "publicadora": "Nuntius Games, Vsoo Games",
+      "engine": "Unity",
+      "distribuicao": "Pago",
+      "estetica": "Pixel art",
+      "uso_ia": "NoIA",
+      "generos": [
+        "Ação",
+        "Aventura",
+        "Casual",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Forme um esquadrão de criaturas elementais e encare hordas de inimigos desafiadores! Escolha seus Shards de acordo com suas sinergias para ganhar novas habilidades e equipe-se com relíquias que farão os ventos soprar ao seu favor! Sobreviva a diferentes cenários e salve suas terras!",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3363560/975df03cacac484f5009dbe85f1633ef4b343873/header.jpg?t=1783040096",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "steam": "https://store.steampowered.com/app/3363560/Shard_Squad/"
+      },
+      "taxonomia": {
+        "generos": [
+          "Ação",
+          "Aventura",
+          "Casual",
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [
+          "Pixel art"
+        ],
+        "engines": [
+          "Unity"
+        ],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [
+          "Pago"
+        ],
+        "origem": [
+          "Comercial"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/3363560/Shard_Squad/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "submissao-usuario",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "estudio_cearense"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; estudio=\"The Root Studios\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "10 nov. 2025",
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "talamasca",
+      "titulo": "Talamasca",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "GGJ Cariri 2026",
+      "cidade": "Juazeiro do Norte",
+      "ano": 2026,
+      "data_lancamento": "1 fev. 2026",
+      "status": "Protótipo",
+      "contexto": "Game Jam (GGJ Cariri 2026)",
+      "generos": [
+        "Indie",
+        "Game Jam"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "site": "https://globalgamejam.org/games/2026/talamasca-7"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://globalgamejam.org/games/2026/talamasca-7",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ggj-cariri",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Global Game Jam Cariri 2026 (group/31200)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "1 fev. 2026",
+          "lancamento_prototipo": "1 fev. 2026",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "rei-das-mascaras",
+      "titulo": "Rei das Máscaras",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "GGJ Cariri 2026",
+      "cidade": "Juazeiro do Norte",
+      "ano": 2026,
+      "data_lancamento": "1 fev. 2026",
+      "status": "Protótipo",
+      "contexto": "Game Jam (GGJ Cariri 2026)",
+      "generos": [
+        "Indie",
+        "Game Jam"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "site": "https://globalgamejam.org/games/2026/rei-das-mascaras-4"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://globalgamejam.org/games/2026/rei-das-mascaras-4",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ggj-cariri",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Global Game Jam Cariri 2026 (group/31200)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "1 fev. 2026",
+          "lancamento_prototipo": "1 fev. 2026",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "alter-ego",
+      "titulo": "Alter Ego",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "GGJ Cariri 2026",
+      "cidade": "Juazeiro do Norte",
+      "ano": 2026,
+      "data_lancamento": "1 fev. 2026",
+      "status": "Protótipo",
+      "contexto": "Game Jam (GGJ Cariri 2026)",
+      "generos": [
+        "Indie",
+        "Game Jam"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "site": "https://globalgamejam.org/games/2026/alter-ego-3"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://globalgamejam.org/games/2026/alter-ego-3",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ggj-cariri",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Global Game Jam Cariri 2026 (group/31200)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "1 fev. 2026",
+          "lancamento_prototipo": "1 fev. 2026",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "culture-mask-game",
+      "titulo": "Culture Mask Game",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "GGJ Cariri 2026",
+      "cidade": "Juazeiro do Norte",
+      "ano": 2026,
+      "data_lancamento": "1 fev. 2026",
+      "status": "Protótipo",
+      "contexto": "Game Jam (GGJ Cariri 2026)",
+      "generos": [
+        "Indie",
+        "Game Jam"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "site": "https://globalgamejam.org/games/2026/culture-mask-game-3"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://globalgamejam.org/games/2026/culture-mask-game-3",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ggj-cariri",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Global Game Jam Cariri 2026 (group/31200)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "1 fev. 2026",
+          "lancamento_prototipo": "1 fev. 2026",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "sala-zero",
+      "titulo": "Sala Zero",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "GGJ Cariri 2026",
+      "cidade": "Juazeiro do Norte",
+      "ano": 2026,
+      "data_lancamento": "1 fev. 2026",
+      "status": "Protótipo",
+      "contexto": "Game Jam (GGJ Cariri 2026)",
+      "generos": [
+        "Indie",
+        "Game Jam"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "site": "https://globalgamejam.org/games/2026/sala-zero-5"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://globalgamejam.org/games/2026/sala-zero-5",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ggj-cariri",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Global Game Jam Cariri 2026 (group/31200)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "1 fev. 2026",
+          "lancamento_prototipo": "1 fev. 2026",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "noite-das-mascaras",
+      "titulo": "Noite das máscaras",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "GGJ Cariri 2026",
+      "cidade": "Juazeiro do Norte",
+      "ano": 2026,
+      "data_lancamento": "1 fev. 2026",
+      "status": "Protótipo",
+      "contexto": "Game Jam (GGJ Cariri 2026)",
+      "generos": [
+        "Indie",
+        "Game Jam"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "site": "https://globalgamejam.org/games/2026/noite-das-mascaras-3"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://globalgamejam.org/games/2026/noite-das-mascaras-3",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ggj-cariri",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Global Game Jam Cariri 2026 (group/31200)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "1 fev. 2026",
+          "lancamento_prototipo": "1 fev. 2026",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "baile-de-mascaras",
+      "titulo": "Baile de Máscaras",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "GGJ Cariri 2026",
+      "cidade": "Juazeiro do Norte",
+      "ano": 2026,
+      "data_lancamento": "1 fev. 2026",
+      "status": "Protótipo",
+      "contexto": "Game Jam (GGJ Cariri 2026)",
+      "generos": [
+        "Indie",
+        "Game Jam"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "site": "https://globalgamejam.org/games/2026/baile-de-mascaras-6"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://globalgamejam.org/games/2026/baile-de-mascaras-6",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ggj-cariri",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Global Game Jam Cariri 2026 (group/31200)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "1 fev. 2026",
+          "lancamento_prototipo": "1 fev. 2026",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "ha-lf-mask",
+      "titulo": "Ha-lf Mask",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "GGJ Cariri 2026",
+      "cidade": "Juazeiro do Norte",
+      "ano": 2026,
+      "data_lancamento": "1 fev. 2026",
+      "status": "Protótipo",
+      "contexto": "Game Jam (GGJ Cariri 2026)",
+      "generos": [
+        "Indie",
+        "Game Jam"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "site": "https://globalgamejam.org/games/2026/ha-lf-mask-4"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://globalgamejam.org/games/2026/ha-lf-mask-4",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ggj-cariri",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Global Game Jam Cariri 2026 (group/31200)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "1 fev. 2026",
+          "lancamento_prototipo": "1 fev. 2026",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "4-faces",
+      "titulo": "4 faces",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "GGJ Cariri 2026",
+      "cidade": "Juazeiro do Norte",
+      "ano": 2026,
+      "data_lancamento": "1 fev. 2026",
+      "status": "Protótipo",
+      "contexto": "Game Jam (GGJ Cariri 2026)",
+      "publicadora": "Autopublicado",
+      "engine": "",
+      "distribuicao": "",
+      "estetica": "",
+      "tematica": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "generos": [
+        "Indie",
+        "Game Jam"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "https://storage-v4.globalgamejam.org/files/styles/sidebar_full/s3/games/2026/867061/featured/Captura%20de%20tela%202026-01-31%20111317.png",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "site": "https://globalgamejam.org/games/2026/4-faces-2"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://globalgamejam.org/games/2026/4-faces-2",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ggj-cariri",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Global Game Jam Cariri 2026 (group/31200)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "1 fev. 2026",
+          "lancamento_prototipo": "1 fev. 2026",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
+    },
+    {
+      "id": "corre-cola",
+      "titulo": "Corre-Cola",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "GGJ Cariri 2026",
+      "cidade": "Juazeiro do Norte",
+      "ano": 2026,
+      "data_lancamento": "1 fev. 2026",
+      "status": "Protótipo",
+      "contexto": "Game Jam (GGJ Cariri 2026)",
+      "generos": [
+        "Indie",
+        "Game Jam"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "site": "https://globalgamejam.org/games/2026/corre-cole-7"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://globalgamejam.org/games/2026/corre-cole-7",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ggj-cariri",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Global Game Jam Cariri 2026 (group/31200)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "1 fev. 2026",
+          "lancamento_prototipo": "1 fev. 2026",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "coracoes-suspeitos",
+      "titulo": "Corações suspeitos",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "GGJ Cariri 2026",
+      "cidade": "Juazeiro do Norte",
+      "ano": 2026,
+      "data_lancamento": "1 fev. 2026",
+      "status": "Protótipo",
+      "contexto": "Game Jam (GGJ Cariri 2026)",
+      "generos": [
+        "Indie",
+        "Game Jam"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "site": "https://globalgamejam.org/games/2026/um-romance-suspeito-8"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://globalgamejam.org/games/2026/um-romance-suspeito-8",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ggj-cariri",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Global Game Jam Cariri 2026 (group/31200)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "1 fev. 2026",
+          "lancamento_prototipo": "1 fev. 2026",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "trick-of-masks",
+      "titulo": "Trick of Masks",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "GGJ Cariri 2026",
+      "cidade": "Juazeiro do Norte",
+      "ano": 2026,
+      "data_lancamento": "1 fev. 2026",
+      "status": "Protótipo",
+      "contexto": "Game Jam (GGJ Cariri 2026)",
+      "generos": [
+        "Indie",
+        "Game Jam"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "site": "https://globalgamejam.org/games/2026/trick-masks-3"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://globalgamejam.org/games/2026/trick-masks-3",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ggj-cariri",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Global Game Jam Cariri 2026 (group/31200)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "1 fev. 2026",
+          "lancamento_prototipo": "1 fev. 2026",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "a-ascencao-da-mascara",
+      "titulo": "A Ascenção da Máscara",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "GGJ Cariri 2026",
+      "cidade": "Juazeiro do Norte",
+      "ano": 2026,
+      "data_lancamento": "1 fev. 2026",
+      "status": "Protótipo",
+      "contexto": "Game Jam (GGJ Cariri 2026)",
+      "generos": [
+        "Indie",
+        "Game Jam"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "site": "https://globalgamejam.org/games/2026/ascencao-da-mascara-2"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://globalgamejam.org/games/2026/ascencao-da-mascara-2",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ggj-cariri",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Global Game Jam Cariri 2026 (group/31200)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "1 fev. 2026",
+          "lancamento_prototipo": "1 fev. 2026",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "kipea-9",
+      "titulo": "Kipeá 9",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "GGJ Cariri 2026",
+      "cidade": "Juazeiro do Norte",
+      "ano": 2026,
+      "data_lancamento": "1 fev. 2026",
+      "status": "Protótipo",
+      "contexto": "Game Jam (GGJ Cariri 2026)",
+      "generos": [
+        "Indie",
+        "Game Jam"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "site": "https://globalgamejam.org/games/2026/kipea-9"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://globalgamejam.org/games/2026/kipea-9",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ggj-cariri",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Global Game Jam Cariri 2026 (group/31200)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "1 fev. 2026",
+          "lancamento_prototipo": "1 fev. 2026",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "a-face-da-culpa",
+      "titulo": "A Face da Culpa",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "GGJ Cariri 2026",
+      "cidade": "Juazeiro do Norte",
+      "ano": 2026,
+      "data_lancamento": "1 fev. 2026",
+      "status": "Protótipo",
+      "contexto": "Game Jam (GGJ Cariri 2026)",
+      "generos": [
+        "Indie",
+        "Game Jam"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "site": "https://globalgamejam.org/games/2026/revele-mascara-do-assassino-7"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://globalgamejam.org/games/2026/revele-mascara-do-assassino-7",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ggj-cariri",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Global Game Jam Cariri 2026 (group/31200)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "1 fev. 2026",
+          "lancamento_prototipo": "1 fev. 2026",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "aku-aku-up-high",
+      "titulo": "Aku aku up high",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "GGJ Cariri 2026",
+      "cidade": "Juazeiro do Norte",
+      "ano": 2026,
+      "data_lancamento": "1 fev. 2026",
+      "status": "Protótipo",
+      "contexto": "Game Jam (GGJ Cariri 2026)",
+      "generos": [
+        "Indie",
+        "Game Jam"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "site": "https://globalgamejam.org/games/2026/aku-aku-high-6"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://globalgamejam.org/games/2026/aku-aku-high-6",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ggj-cariri",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Global Game Jam Cariri 2026 (group/31200)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "1 fev. 2026",
+          "lancamento_prototipo": "1 fev. 2026",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "fabulas-de-seca-e-chuva",
+      "titulo": "Fábulas de Seca e Chuva",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "GGJ Cariri 2026",
+      "cidade": "Juazeiro do Norte",
+      "ano": 2026,
+      "data_lancamento": "1 fev. 2026",
+      "status": "Protótipo",
+      "contexto": "Game Jam (GGJ Cariri 2026)",
+      "generos": [
+        "Indie",
+        "Game Jam"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "site": "https://globalgamejam.org/games/2026/fabulas-de-seca-e-chuva-4"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://globalgamejam.org/games/2026/fabulas-de-seca-e-chuva-4",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ggj-cariri",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Global Game Jam Cariri 2026 (group/31200)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "1 fev. 2026",
+          "lancamento_prototipo": "1 fev. 2026",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "guardioes",
+      "titulo": "Guardiões",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "GGJ Cariri 2026",
+      "cidade": "Juazeiro do Norte",
+      "ano": 2026,
+      "data_lancamento": "1 fev. 2026",
+      "status": "Protótipo",
+      "contexto": "Game Jam (GGJ Cariri 2026)",
+      "generos": [
+        "Indie",
+        "Game Jam"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "site": "https://globalgamejam.org/games/2026/guardioes-8"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://globalgamejam.org/games/2026/guardioes-8",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ggj-cariri",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Global Game Jam Cariri 2026 (group/31200)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "1 fev. 2026",
+          "lancamento_prototipo": "1 fev. 2026",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "masks-of-war",
+      "titulo": "MASKS OF WAR",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "GGJ Cariri 2026",
+      "cidade": "Juazeiro do Norte",
+      "ano": 2026,
+      "data_lancamento": "1 fev. 2026",
+      "status": "Protótipo",
+      "contexto": "Game Jam (GGJ Cariri 2026)",
+      "generos": [
+        "Indie",
+        "Game Jam"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "site": "https://globalgamejam.org/games/2026/masks-war-4"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://globalgamejam.org/games/2026/masks-war-4",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-ggj-cariri",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Global Game Jam Cariri 2026 (group/31200)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "1 fev. 2026",
+          "lancamento_prototipo": "1 fev. 2026",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "save-the-dome",
+      "titulo": "Save The Dome",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Gui123Sparda",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "data_lancamento": "16 abr. 2023",
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "Windows"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://gui123sparda.itch.io/save-the-dome"
+      },
+      "contexto": "Game Jam (The Guardian Jam)",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "Windows"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://gui123sparda.itch.io/save-the-dome",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-guardian-jam",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "The Guardian Jam (itch.io/jam/the-guardian-jam)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "16 abr. 2023",
+          "lancamento_prototipo": "16 abr. 2023",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "hamelin-familiar",
+      "titulo": "Hamelin Familiar",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "LewisAlter",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "data_lancamento": "16 abr. 2023",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Puzzle"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "Was for a game jam i missed the timing :cold_sweat:",
+      "capa": "https://img.itch.zone/aW1nLzExODg4NjE1LnBuZw==/original/SFJ1K0.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://lewisalter.itch.io/hamelin-familiar"
+      },
+      "contexto": "Game Jam (The Guardian Jam)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Puzzle"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://lewisalter.itch.io/hamelin-familiar",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-guardian-jam",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "The Guardian Jam (itch.io/jam/the-guardian-jam)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "16 abr. 2023",
+          "lancamento_prototipo": "16 abr. 2023",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "bartolomeu-cachorro-farejador",
+      "titulo": "Bartolomeu Cachorro Farejador",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Niftes",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "data_lancamento": "16 abr. 2023",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Puzzle"
+      ],
+      "plataformas": [
+        "Windows"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://niftes.itch.io/bartolomeu"
+      },
+      "contexto": "Game Jam (The Guardian Jam)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Puzzle"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "Windows"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://niftes.itch.io/bartolomeu",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-guardian-jam",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "The Guardian Jam (itch.io/jam/the-guardian-jam)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "16 abr. 2023",
+          "lancamento_prototipo": "16 abr. 2023",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "bubblepuff",
+      "titulo": "Bubblepuff",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Riibaisu",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "data_lancamento": "16 abr. 2023",
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "Windows"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://riibaisu.itch.io/bubblepuff"
+      },
+      "contexto": "Game Jam (The Guardian Jam)",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "Windows"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://riibaisu.itch.io/bubblepuff",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-guardian-jam",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "The Guardian Jam (itch.io/jam/the-guardian-jam)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "16 abr. 2023",
+          "lancamento_prototipo": "16 abr. 2023",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "dragoes-e-fotos",
+      "titulo": "Dragões e Fotos",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Action 5 Studio",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "data_lancamento": "28 mai. 2024",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Ação"
+      ],
+      "plataformas": [
+        "Windows"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://action5.itch.io/drages-e-fotos"
+      },
+      "contexto": "Game Jam (Hero Game Brasil)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Ação"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "Windows"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://action5.itch.io/drages-e-fotos",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-hero-jam",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Hero Game Brasil Game Jam Edition (itch.io/jam/hero-game-brasil-game-jam-edition)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 mai. 2024",
+          "lancamento_prototipo": "28 mai. 2024",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "dragon-of-sea",
+      "titulo": "Dragon of Sea",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "AlexiaCoelho, claraoliveira44, Vanessa hilario",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "data_lancamento": "28 mai. 2024",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Aventura",
+        "Plataforma"
+      ],
+      "plataformas": [
+        "Web",
+        "Windows",
+        "Linux"
+      ],
+      "engine": "GDevelop",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://alexia01001.itch.io/dragonofsea"
+      },
+      "contexto": "Game Jam (Hero Game Brasil)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Aventura",
+          "Plataforma"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "GDevelop"
+        ],
+        "plataformas": [
+          "Web",
+          "Windows",
+          "Linux"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://alexia01001.itch.io/dragonofsea",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-hero-jam",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Hero Game Brasil Game Jam Edition (itch.io/jam/hero-game-brasil-game-jam-edition)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 mai. 2024",
+          "lancamento_prototipo": "28 mai. 2024",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "o-jangadeiro",
+      "titulo": "O Jangadeiro",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "CafeZack",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "data_lancamento": "28 mai. 2024",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Ação",
+        "Aventura"
+      ],
+      "plataformas": [
+        "Windows"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://cafezack.itch.io/jogo-do-cafezack"
+      },
+      "contexto": "Game Jam (Hero Game Brasil)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Ação",
+          "Aventura"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "Windows"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://cafezack.itch.io/jogo-do-cafezack",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-hero-jam",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Hero Game Brasil Game Jam Edition (itch.io/jam/hero-game-brasil-game-jam-edition)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 mai. 2024",
+          "lancamento_prototipo": "28 mai. 2024",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "em-busca-da-liberdade",
+      "titulo": "EM BUSCA DA LIBERDADE",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Cavlheiro",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "data_lancamento": "28 mai. 2024",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Aventura"
+      ],
+      "plataformas": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "engine": "GDevelop",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://cavlheiro.itch.io/em-busca-da-liberdade"
+      },
+      "contexto": "Game Jam (Hero Game Brasil)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Aventura"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "GDevelop"
+        ],
+        "plataformas": [
+          "Web",
+          "Windows",
+          "macOS",
+          "Linux"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://cavlheiro.itch.io/em-busca-da-liberdade",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-hero-jam",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Hero Game Brasil Game Jam Edition (itch.io/jam/hero-game-brasil-game-jam-edition)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 mai. 2024",
+          "lancamento_prototipo": "28 mai. 2024",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "community",
+      "titulo": "Community",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "d4niel_rs",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "data_lancamento": "28 mai. 2024",
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://d4niel-rs.itch.io/jogo-time-ccommunity"
+      },
+      "contexto": "Game Jam (Hero Game Brasil)",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://d4niel-rs.itch.io/jogo-time-ccommunity",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-hero-jam",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Hero Game Brasil Game Jam Edition (itch.io/jam/hero-game-brasil-game-jam-edition)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 mai. 2024",
+          "lancamento_prototipo": "28 mai. 2024",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "o-caminho-do-dragao",
+      "titulo": "O Caminho do Dragão",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Deep One Games",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "data_lancamento": "28 mai. 2024",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Aventura"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "engine": "Blender, Construct, ZBrush",
+      "idiomas": "Portuguese (Brazil)",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://deeponegames.itch.io/o-caminho-do-dragao"
+      },
+      "contexto": "Game Jam (Hero Game Brasil)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Aventura"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Blender, Construct, ZBrush"
+        ],
+        "plataformas": [
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://deeponegames.itch.io/o-caminho-do-dragao",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-hero-jam",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Hero Game Brasil Game Jam Edition (itch.io/jam/hero-game-brasil-game-jam-edition)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 mai. 2024",
+          "lancamento_prototipo": "28 mai. 2024",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "herdeiro-do-dragao",
+      "titulo": "Herdeiro do dragão",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Duidg, impietuoso, Hangetsu Studio",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "data_lancamento": "28 mai. 2024",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Ação"
+      ],
+      "plataformas": [
+        "Windows"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://duidg.itch.io/herdeiro-do-drago"
+      },
+      "contexto": "Game Jam (Hero Game Brasil)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Ação"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "Windows"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://duidg.itch.io/herdeiro-do-drago",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-hero-jam",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Hero Game Brasil Game Jam Edition (itch.io/jam/hero-game-brasil-game-jam-edition)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 mai. 2024",
+          "lancamento_prototipo": "28 mai. 2024",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "sound-up",
+      "titulo": "Sound'Up",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Jhonathan Game Developer",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "data_lancamento": "28 mai. 2024",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Plataforma",
+        "Ritmo"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://firstuniversede.itch.io/soundsup"
+      },
+      "contexto": "Game Jam (Hero Game Brasil)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Plataforma",
+          "Ritmo"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://firstuniversede.itch.io/soundsup",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-hero-jam",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Hero Game Brasil Game Jam Edition (itch.io/jam/hero-game-brasil-game-jam-edition)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 mai. 2024",
+          "lancamento_prototipo": "28 mai. 2024",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "soldado",
+      "titulo": "Soldado",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "folhaslol",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "data_lancamento": "28 mai. 2024",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Tiro"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://folhaslol.itch.io/soldado"
+      },
+      "contexto": "Game Jam (Hero Game Brasil)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Tiro"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://folhaslol.itch.io/soldado",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-hero-jam",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Hero Game Brasil Game Jam Edition (itch.io/jam/hero-game-brasil-game-jam-edition)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 mai. 2024",
+          "lancamento_prototipo": "28 mai. 2024",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "mare",
+      "titulo": "Maré",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "phae, renanhonorato",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "data_lancamento": "28 mai. 2024",
+      "status": "Lançado",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://hexffc61a.itch.io/mare"
+      },
+      "contexto": "Game Jam (Hero Game Brasil)",
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://hexffc61a.itch.io/mare",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-hero-jam",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Hero Game Brasil Game Jam Edition (itch.io/jam/hero-game-brasil-game-jam-edition)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 mai. 2024",
+          "lancamento_prototipo": "28 mai. 2024",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "ondas-da-liberdade",
+      "titulo": "Ondas da Liberdade",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "JIKS Studios, Luska, ingryd;), luancesar",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "data_lancamento": "28 mai. 2024",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Plataforma",
+        "Aventura"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "engine": "GameMaker, Adobe Photoshop",
+      "idiomas": "Portuguese (Brazil)",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://jiks-studios.itch.io/ondasdaliberdade"
+      },
+      "contexto": "Game Jam (Hero Game Brasil)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Plataforma",
+          "Aventura"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "GameMaker, Adobe Photoshop"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://jiks-studios.itch.io/ondasdaliberdade",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-hero-jam",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Hero Game Brasil Game Jam Edition (itch.io/jam/hero-game-brasil-game-jam-edition)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 mai. 2024",
+          "lancamento_prototipo": "28 mai. 2024",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "project-jangadeiro",
+      "titulo": "Project Jangadeiro",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "LecteoZ",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "data_lancamento": "28 mai. 2024",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Aventura"
+      ],
+      "plataformas": [
+        "Windows"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://lecteoz.itch.io/jangadeirosprojectjam"
+      },
+      "contexto": "Game Jam (Hero Game Brasil)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Aventura"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "Windows"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://lecteoz.itch.io/jangadeirosprojectjam",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-hero-jam",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Hero Game Brasil Game Jam Edition (itch.io/jam/hero-game-brasil-game-jam-edition)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 mai. 2024",
+          "lancamento_prototipo": "28 mai. 2024",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "dragon-adventure",
+      "titulo": "Dragon Adventure",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "miguelitoangelo",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "data_lancamento": "28 mai. 2024",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Aventura"
+      ],
+      "plataformas": [
+        "Web",
+        "Windows",
+        "Linux"
+      ],
+      "engine": "GDevelop",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://miguelitoangelo.itch.io/dragon-adventure"
+      },
+      "contexto": "Game Jam (Hero Game Brasil)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Aventura"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "GDevelop"
+        ],
+        "plataformas": [
+          "Web",
+          "Windows",
+          "Linux"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://miguelitoangelo.itch.io/dragon-adventure",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-hero-jam",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Hero Game Brasil Game Jam Edition (itch.io/jam/hero-game-brasil-game-jam-edition)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 mai. 2024",
+          "lancamento_prototipo": "28 mai. 2024",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "gato-do-mar",
+      "titulo": "Gato do mar",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "PLFA, Playyan",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "data_lancamento": "28 mai. 2024",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Aventura",
+        "Plataforma"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "engine": "Godot",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://plfa.itch.io/gato-do-mar"
+      },
+      "contexto": "Game Jam (Hero Game Brasil)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Aventura",
+          "Plataforma"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://plfa.itch.io/gato-do-mar",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-hero-jam",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Hero Game Brasil Game Jam Edition (itch.io/jam/hero-game-brasil-game-jam-edition)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 mai. 2024",
+          "lancamento_prototipo": "28 mai. 2024",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      },
+      "tipo": "Digital"
+    },
+    {
+      "id": "sertron",
+      "titulo": "Sertron",
+      "tipo": "Analógico",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Jorge Bandeira - Bandeirartes3d",
+      "cidade": "Juazeiro do Norte",
+      "ano": 2027,
+      "data_lancamento": "10 jun. 2027",
+      "status": "Em desenvolvimento",
+      "contexto": "Independente",
+      "publicadora": "Autopublicado",
+      "engine": "Analógico",
+      "distribuicao": "Pago",
+      "estetica": "3D estilizado",
+      "tematica": "Universal / Ficção",
+      "idiomas": "PT-BR, Inglês",
+      "uso_ia": "NoIA",
+      "generos": [
+        "Wargame"
+      ],
+      "plataformas": [
+        "Analógico"
+      ],
+      "sinopse": "Sertron é um wargame ambientado num nordeste pos apocaliptico, onde os cangaceiros sobreviveram e se tornaram uma força antagonista, com riqueza e tecnologia financiaram corpos ciberneticos para onde migraram suas mentes e poderiam viver eternamente em conflito por territorios e tecnologia...",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "instagram": "https://www.instagram.com/sertrons/",
+        "site": "https://www.instagram.com/p/DRIdXeBiZoZ/?img_index=1"
+      },
+      "taxonomia": {
+        "generos": [
+          "Wargame"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [
+          "3D estilizado"
+        ],
+        "engines": [],
+        "plataformas": [
+          "Analógico"
+        ],
+        "distribuicao": [
+          "Pago"
+        ],
+        "origem": [
+          "Independente"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://www.instagram.com/sertrons/",
+            "tipo": "declaratoria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "submissao-usuario",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara",
+            "desenvolvedor_cearense"
+          ],
+          "evidencia": "cidade=\"Juazeiro do Norte\"; autor=\"Jorge Bandeira - Bandeirartes3d\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "10 jun. 2027",
+          "encerramento": null,
+          "estimativa": true
+        }
+      }
+    },
+    {
+      "id": "retratos-de-areia",
+      "titulo": "Retratos de Areia",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Cururu Games",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "data_lancamento": "28 set. 2025",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Educativo"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "engine": "Godot",
+      "idiomas": "",
+      "uso_ia": "NoIA",
+      "sinopse": "Take pictures of marine animals",
+      "capa": "https://img.itch.zone/aW1nLzI2ODQ2NjQ2LnBuZw==/original/q9CEUc.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://cururugames.itch.io/retratos-de-areia"
+      },
+      "tipo": "Digital",
+      "contexto": "Game Jam (Game Jam CE - Mar de Ideias)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Educativo"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://cururugames.itch.io/retratos-de-areia",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-mar-de-ideias",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Game Jam CE - Mar de Ideias (itch.io/jam/game-jam-ce-mar-de-ideias)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 set. 2025",
+          "lancamento_prototipo": "28 set. 2025",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
+    },
+    {
+      "id": "o-oceano-comeca-aqui",
+      "titulo": "O oceano começa aqui",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "felp",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "data_lancamento": "28 set. 2025",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Aventura"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "engine": "Godot",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzIzOTYzNTExLnBuZw==/original/Tah3tD.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://felp-2006.itch.io/o-oceano-comea-aqui"
+      },
+      "tipo": "Digital",
+      "contexto": "Game Jam (Game Jam CE - Mar de Ideias)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Aventura"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://felp-2006.itch.io/o-oceano-comea-aqui",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-mar-de-ideias",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Game Jam CE - Mar de Ideias (itch.io/jam/game-jam-ce-mar-de-ideias)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 set. 2025",
+          "lancamento_prototipo": "28 set. 2025",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
+    },
+    {
+      "id": "um-mar-de-caras-estranhas",
+      "titulo": "Um Mar de Caras Estranhas",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Gabura",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "data_lancamento": "28 set. 2025",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Educativo"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "Mergulhe em diversão e descobertas!",
+      "capa": "https://img.itch.zone/aW1nLzIzOTA1NTI2LnBuZw==/original/FLHrxU.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://gabura.itch.io/mar-de-caras-estranhas"
+      },
+      "tipo": "Digital",
+      "contexto": "Game Jam (Game Jam CE - Mar de Ideias)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Educativo"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://gabura.itch.io/mar-de-caras-estranhas",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-mar-de-ideias",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Game Jam CE - Mar de Ideias (itch.io/jam/game-jam-ce-mar-de-ideias)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 set. 2025",
+          "lancamento_prototipo": "28 set. 2025",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
+    },
+    {
+      "id": "mar-a-dois",
+      "titulo": "Mar a Dois",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "jorismarbarroso",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "data_lancamento": "28 set. 2025",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Puzzle"
+      ],
+      "plataformas": [
+        "Web",
+        "Windows",
+        "Linux"
+      ],
+      "engine": "Godot",
+      "idiomas": "",
+      "uso_ia": "NoIA",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://jorismarbarroso.itch.io/maradois"
+      },
+      "tipo": "Digital",
+      "contexto": "Game Jam (Game Jam CE - Mar de Ideias)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Puzzle"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "Web",
+          "Windows",
+          "Linux"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://jorismarbarroso.itch.io/maradois",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-mar-de-ideias",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Game Jam CE - Mar de Ideias (itch.io/jam/game-jam-ce-mar-de-ideias)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 set. 2025",
+          "lancamento_prototipo": "28 set. 2025",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
+    },
+    {
+      "id": "o-legado-das-aguas",
+      "titulo": "O Legado das Águas",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "KarineDuarte15",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "data_lancamento": "28 set. 2025",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Aventura"
+      ],
+      "plataformas": [
+        "Windows"
+      ],
+      "engine": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "A aventura do descendente de Dragão do Mar",
+      "capa": "https://img.itch.zone/aW1nLzIzMzY0ODAxLmpwZWc=/original/1%2BLy33.jpeg",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://karineduarte15.itch.io/o-legado-das-guas"
+      },
+      "tipo": "Digital",
+      "contexto": "Game Jam (Game Jam CE - Mar de Ideias)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Aventura"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "Windows"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://karineduarte15.itch.io/o-legado-das-guas",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-mar-de-ideias",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Game Jam CE - Mar de Ideias (itch.io/jam/game-jam-ce-mar-de-ideias)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 set. 2025",
+          "lancamento_prototipo": "28 set. 2025",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
+    },
+    {
+      "id": "elo-guardia",
+      "titulo": "Elô Guardiã",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Lia Godoy, humbertofrakt, sanguessuga studio",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "data_lancamento": "28 set. 2025",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Tiro"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "engine": "Construct",
+      "idiomas": "",
+      "uso_ia": "NoIA",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://liagodoy.itch.io/elo-guardi"
+      },
+      "tipo": "Digital",
+      "contexto": "Game Jam (Game Jam CE - Mar de Ideias)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Tiro"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Construct"
+        ],
+        "plataformas": [
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://liagodoy.itch.io/elo-guardi",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-mar-de-ideias",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Game Jam CE - Mar de Ideias (itch.io/jam/game-jam-ce-mar-de-ideias)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 set. 2025",
+          "lancamento_prototipo": "28 set. 2025",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
+    },
+    {
+      "id": "sentinelas-da-praia",
+      "titulo": "Sentinelas da Praia",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Neetww",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "data_lancamento": "28 set. 2025",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Estratégia"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "engine": "Godot",
+      "idiomas": "",
+      "uso_ia": "NoIA",
+      "sinopse": "Você está preparado para salvar o oceano?",
+      "capa": "https://img.itch.zone/aW1nLzIzMzQ4NDI2LnBuZw==/original/xkSUjA.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://neetww.itch.io/turtledefense"
+      },
+      "tipo": "Digital",
+      "contexto": "Game Jam (Game Jam CE - Mar de Ideias)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Estratégia"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://neetww.itch.io/turtledefense",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-mar-de-ideias",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Game Jam CE - Mar de Ideias (itch.io/jam/game-jam-ce-mar-de-ideias)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 set. 2025",
+          "lancamento_prototipo": "28 set. 2025",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
+    },
+    {
+      "id": "marina-ao-resgate",
+      "titulo": "Marina ao Resgate",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "SinderDreamer",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "data_lancamento": "28 set. 2025",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Tiro"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "engine": "Construct",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://sinderdreamer.itch.io/marina-ao-resgate"
+      },
+      "tipo": "Digital",
+      "contexto": "Game Jam (Game Jam CE - Mar de Ideias)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Tiro"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Construct"
+        ],
+        "plataformas": [
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://sinderdreamer.itch.io/marina-ao-resgate",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-mar-de-ideias",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Game Jam CE - Mar de Ideias (itch.io/jam/game-jam-ce-mar-de-ideias)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 set. 2025",
+          "lancamento_prototipo": "28 set. 2025",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
+    },
+    {
+      "id": "a-volta-do-guardiao-das-mares",
+      "titulo": "A Volta do Guardião das Marés",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Sopheu",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "data_lancamento": "28 set. 2025",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Visual Novel"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "engine": "Ren'Py",
+      "idiomas": "",
+      "uso_ia": "NoIA",
+      "sinopse": "Uma visual novel simples com lutas baseadas em turno desenvolvida para Game Jam CE.",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://sopheu.itch.io/gamejamceavoltadoguardiaodasmares"
+      },
+      "tipo": "Digital",
+      "contexto": "Game Jam (Game Jam CE - Mar de Ideias)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Visual Novel"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Ren'Py"
+        ],
+        "plataformas": [
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://sopheu.itch.io/gamejamceavoltadoguardiaodasmares",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-mar-de-ideias",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Game Jam CE - Mar de Ideias (itch.io/jam/game-jam-ce-mar-de-ideias)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 set. 2025",
+          "lancamento_prototipo": "28 set. 2025",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
+    },
+    {
+      "id": "iracemma",
+      "titulo": "iracemma",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "toonwitch isa",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "data_lancamento": "28 set. 2025",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Ação"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "engine": "Godot",
+      "idiomas": "",
+      "uso_ia": "",
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzIzMzY1MjkzLnBuZw==/original/kYN1QQ.png",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://toonwitch-isa.itch.io/iracemma"
+      },
+      "tipo": "Digital",
+      "contexto": "Game Jam (Game Jam CE - Mar de Ideias)",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Ação"
+        ],
+        "subgeneros": [
+          "Game Jam"
+        ],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "Web"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://toonwitch-isa.itch.io/iracemma",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "import-mar-de-ideias",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Game Jam CE - Mar de Ideias (itch.io/jam/game-jam-ce-mar-de-ideias)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "28 set. 2025",
+          "lancamento_prototipo": "28 set. 2025",
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
+    },
+    {
+      "id": "anhanga",
+      "titulo": "Anhangá",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Iana Menezes, Rosa Mística",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "2026",
+      "status": "Demo",
+      "contexto": "Game Jam",
+      "publicadora": "Autopublicado",
+      "engine": "Base44",
+      "distribuicao": "Gratuito",
+      "estetica": "Pixel art",
+      "tematica": "Povos Indígenas / Folclore",
+      "idiomas": "Inglês",
+      "uso_ia": "Usa IA",
+      "generos": [
+        "Ação",
+        "Plataforma"
+      ],
+      "plataformas": [
+        "Web",
+        "Mobile"
+      ],
+      "sinopse": "AHANGÁ — Prologue. Jogo de plataforma 2D em pixel art inspirado na mitologia indígena brasileira, estrelado por Kaibe.",
+      "capa": "",
+      "cor_destaque": "#d97706",
+      "links": {
+        "site": "https://ahang-sound-space.base44.app/"
+      },
+      "taxonomia": {
+        "generos": [
+          "Ação"
+        ],
+        "subgeneros": [
+          "Plataforma"
+        ],
+        "mecanicas": [],
+        "estetica": [
+          "Pixel art"
+        ],
+        "engines": [
+          "Base44"
+        ],
+        "plataformas": [
+          "Web",
+          "Mobile"
+        ],
+        "distribuicao": [
+          "Gratuito"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-14",
+        "fontes": [
+          {
+            "url": "https://ahang-sound-space.base44.app/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-14",
+            "responsavel": "submissao-usuario",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "desenvolvedor_cearense",
+            "producao_no_ceara"
+          ],
+          "evidencia": "Matéria jornalística sobre desenvolvedoras cearenses + página oficial"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": "2026",
+          "lancamento_prototipo": "2026",
+          "lancamento_demo": "2026",
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      }
     }
   ]
 }

@@ -286,36 +286,54 @@ textarea:focus-visible {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.45rem 0.5rem;
-  margin-bottom: 0.85rem;
+  gap: 0.5rem;
+  margin-bottom: 0.95rem;
+  padding: 0.65rem 0.8rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(16, 26, 43, 0.04);
 }
 
 .search-label {
   font-size: 0.84rem;
+  font-weight: 600;
   color: var(--text-muted);
   white-space: nowrap;
 }
 
 .search-input {
-  flex: 1 1 220px;
-  min-width: 180px;
-  max-width: 300px;
-  background: var(--surface);
+  flex: 1 1 260px;
+  min-width: 200px;
+  background: #ffffff;
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 0.34rem 0.6rem;
-  font-size: 0.84rem;
+  padding: 0.44rem 0.7rem;
+  font-size: 0.86rem;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.search-input:focus,
+.filter-select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(11, 87, 208, 0.12);
+  outline: none;
 }
 
 .filter-select {
-  background: var(--surface);
+  background: #ffffff;
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 0.34rem 0.5rem;
+  padding: 0.42rem 0.55rem;
   font-size: 0.82rem;
   color: var(--text);
   cursor: pointer;
   max-width: 190px;
+  transition: border-color 0.15s ease;
+}
+
+.filter-select:hover {
+  border-color: #94a3b8;
 }
 
 .empty-row-cell {
@@ -1868,4 +1886,37 @@ textarea:focus-visible {
   border-color: #1d4ed8;
   color: #1d4ed8;
   outline: none;
+}
+
+.val-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+.val-badge--verificado { background: #dcfce7; color: #166534; border-color: #86efac; }
+.val-badge--parcialmente_verificado { background: #fef3c7; color: #92400e; border-color: #fcd34d; }
+.val-badge--divergente { background: #fee2e2; color: #991b1b; border-color: #fca5a5; }
+.val-badge--nao_verificado { background: #f1f5f9; color: #475569; border-color: #cbd5e1; }
+
+.gf-help[data-open="1"]::after {
+  content: attr(data-tip);
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 6px);
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 240px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: #0f172a;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.35;
+  white-space: normal;
+  z-index: 50;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
 }

@@ -258,7 +258,82 @@
       editModeBtn.textContent = editMode ? "[modo edição: ON]" : "[modo edição: OFF]";
       editModeBtn.classList.toggle("edit-mode-active", editMode);
       applyRowButtons();
+      applyInlineCells();
     });
-    new MutationObserver(applyRowButtons).observe(tbody, { childList: true });
+    function applyInlineCells() {
+      const cols = [
+        { idx: 1, field: "titulo" },
+        { idx: 2, field: "estudio" },
+        { idx: 3, field: "cidade" },
+        { idx: 4, field: "data_lancamento" },
+        { idx: 5, field: "status" },
+        { idx: 6, field: "contexto" },
+        { idx: 7, field: "plataformas" },
+      ];
+      tbody.querySelectorAll("tr").forEach((tr) => {
+        const gameId = tr.dataset.jogoId || tr.dataset.laGameId;
+        if (!gameId) return;
+        cols.forEach(({ idx, field }) => {
+          const td = tr.children[idx];
+          if (!td) return;
+          const target = idx === 1 ? (td.querySelector(".game-link-btn > span:last-child") || td) : td;
+          target.contentEditable = editMode ? "true" : "false";
+          if (editMode && !target.dataset.laInlineWired) {
+            target.dataset.laInlineWired = "1";
+            let orig = target.textContent.trim();
+            const blockNav = (e) => {
+              if (!editMode) return;
+              if (e.target.closest(".la-row-ctrl")) return;
+              e.preventDefault();
+              e.stopPropagation();
+              if (document.activeElement !== target) target.focus();
+            };
+            td.addEventListener("click", blockNav, true);
+            target.addEventListener("focus", () => {
+              orig = target.textContent.trim();
+              if (orig === "—") {
+                target.textContent = "";
+              }
+            });
+            target.addEventListener("keydown", (e) => {
+              if (e.key === "Enter") {
+                e.preventDefault();
+                target.blur();
+              } else if (e.key === "Escape") {
+                target.textContent = orig;
+                target.blur();
+              }
+            });
+            target.addEventListener("blur", async () => {
+              const rawVal = target.textContent.trim();
+              if (!rawVal && orig === "—") {
+                target.textContent = "—";
+                return;
+              }
+              if (rawVal === orig) return;
+              orig = rawVal;
+              try {
+                const res = await fetch("/api/inline-update", {
+                  method: "POST",
+                  headers: { "Content-Type": "application/json" },
+                  body: JSON.stringify({ id: gameId, field, value: rawVal }),
+                });
+                const ok = res.ok && (await res.json().catch(() => ({}))).ok !== false;
+                target.style.outline = ok ? "2px solid #16a34a" : "2px solid #dc2626";
+                setTimeout(() => { target.style.outline = ""; }, 900);
+                gamesCache = null;
+              } catch {
+                target.style.outline = "2px solid #dc2626";
+                setTimeout(() => { target.style.outline = ""; }, 1200);
+              }
+            });
+          }
+        });
+      });
+    }
+    new MutationObserver(() => {
+      applyRowButtons();
+      applyInlineCells();
+    }).observe(tbody, { childList: true });
   }
 })();

@@ -1147,6 +1147,8 @@
           ? ` (${ultimaVal.slice(8, 10)}/${ultimaVal.slice(5, 7)}/${ultimaVal.slice(0, 4)})`
           : "";
         const span = document.createElement("span");
+        const valKey = VALIDACAO_LABELS[validacaoGeral] ? validacaoGeral : "nao_verificado";
+        span.className = `val-badge val-badge--${valKey}`;
         span.textContent = `${label}${valDateFmt}`;
         valWrap.appendChild(span);
       } else {

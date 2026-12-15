@@ -512,6 +512,25 @@
         stack.className =
           slotJogos.length > 3 ? "tl-bubble-stack is-grid" : "tl-bubble-stack";
 
+        if (slotJogos.length > 1) {
+          stack.hidden = true;
+          const clusterBtn = document.createElement("button");
+          clusterBtn.type = "button";
+          clusterBtn.className = "tl-bubble tl-cluster-bubble";
+          clusterBtn.title = `${slotJogos.length} jogos em ${getReleaseLabel(slotJogos[0], year)} — clique para expandir`;
+          clusterBtn.setAttribute("aria-expanded", "false");
+          clusterBtn.style.cssText = "display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:0.95rem;background:#1d4ed8;color:#fff;border:2px solid #fff;box-shadow:0 2px 8px rgba(29,78,216,0.35);";
+          clusterBtn.textContent = String(slotJogos.length);
+          clusterBtn.addEventListener("click", () => {
+            if (didDrag) return;
+            const expanded = stack.hidden;
+            stack.hidden = !expanded;
+            clusterBtn.setAttribute("aria-expanded", String(expanded));
+            clusterBtn.style.background = expanded ? "#0f172a" : "#1d4ed8";
+          });
+          node.appendChild(clusterBtn);
+        }
+
         slotJogos.forEach((jogo) => {
           const bubble = document.createElement("button");
           bubble.type = "button";

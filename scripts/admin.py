@@ -563,7 +563,7 @@ class AdminHandler(BaseHTTPRequestHandler):
         data = target.read_bytes()
         if target.suffix.lower() == ".html":
             text = data.decode("utf-8", errors="ignore")
-            inject = '\n  <script src="/game-form.js?v=1" defer></script>\n  <script src="/local-admin.js" defer></script>\n</body>'
+            inject = '\n  <script src="/game-form.js?v=2" defer></script>\n  <script src="/local-admin.js?v=3" defer></script>\n</body>'
             if "</body>" in text:
                 text = text.replace("</body>", inject, 1)
             else:
@@ -739,6 +739,7 @@ class AdminHandler(BaseHTTPRequestHandler):
                 novo = {
                     "id": original_id or slugify(titulo),
                     "titulo": titulo,
+                    "tipo": str(body.get("tipo") or (existing or {}).get("tipo") or "Digital").strip() or "Digital",
                     "autor_tipo": str(body.get("autor_tipo") or (existing or {}).get("autor_tipo") or "").strip(),
                     "estudio": estudio,
                     "cidade": str(body.get("cidade") or "Fortaleza").strip() or "Fortaleza",
@@ -950,6 +951,7 @@ class AdminHandler(BaseHTTPRequestHandler):
                 novo = {
                     "id": original_id or slugify(titulo),
                     "titulo": titulo,
+                    "tipo": str(body.get("tipo") or (existing or {}).get("tipo") or "Digital").strip() or "Digital",
                     "autor_tipo": str(body.get("autor_tipo") or (existing or {}).get("autor_tipo") or "").strip(),
                     "estudio": estudio,
                     "cidade": form.get("cidade") or "Fortaleza",

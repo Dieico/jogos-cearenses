@@ -63,7 +63,7 @@
 
   function tip(text) {
     const safe = String(text || "").replace(/"/g, "&quot;");
-    return `<span class="gf-help" tabindex="0" title="${safe}" aria-label="${safe}">?</span>`;
+    return `<span class="gf-help" tabindex="0" title="${safe}" data-tip="${safe}" aria-label="${safe}">?</span>`;
   }
 
   function mount(gridEl, opts = {}) {
@@ -116,6 +116,14 @@
       </label>
 
       <label class="cf-field">
+        <span>Tipo ${isSubmit ? "*" : ""} ${tip("Indique se o jogo é Digital (computador, console, mobile, web) ou Analógico (tabuleiro, cartas, RPG de mesa).")}</span>
+        <select id="${id("tipo")}" name="Tipo" ${reqAttr}>
+          <option value="Digital" ${isCorrection ? "" : "selected"}>Digital</option>
+          <option value="Analógico">Analógico</option>
+        </select>
+      </label>
+
+      <label class="cf-field">
         <span>Cidade (CE) ${tip("Município cearense onde o jogo ou estúdio está sediado.")}</span>
         <input type="text" id="${id("cidade")}" name="Cidade" value="${isCorrection ? "" : "Fortaleza"}" />
       </label>
@@ -149,8 +157,8 @@
       </label>
 
       <label class="cf-field">
-        <span>Engine / Tecnologia ${isSubmit ? "*" : ""} ${tip("Motor gráfico ou framework usado no desenvolvimento (ex: Unity, Godot, Unreal).")}</span>
-        <select id="${id("engine-select")}" name="Engine / Tecnologia" ${reqAttr}>
+        <span>Engine / Tecnologia ${tip("Motor gráfico ou framework usado no desenvolvimento (ex: Unity, Godot, Unreal).")}</span>
+        <select id="${id("engine-select")}" name="Engine / Tecnologia">
           <option value="">Selecione...</option>
           ${PRESET_ENGINES.map((e) => `<option value="${e}">${e}</option>`).join("")}
           <option value="__outra__">Outra (escrever)</option>
@@ -277,10 +285,30 @@
     const q = (name) => document.getElementById(id(name));
 
     function syncFilled() {
-      gridEl.querySelectorAll("input, select, textarea").forEach((el) => {
+      gridEl.querySelectorAll(".gf-help").forEach((el) => {
+      el.addEventListener("click", (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        const isOpen = el.getAttribute("data-open") === "1";
+        gridEl.querySelectorAll(".gf-help[data-open='1']").forEach((x) => x.removeAttribute("data-open"));
+        if (!isOpen) el.setAttribute("data-open", "1");
+      });
+    });
+
+    gridEl.querySelectorAll("input, select, textarea").forEach((el) => {
         el.classList.toggle("is-filled", Boolean(String(el.value || "").trim()));
       });
     }
+
+    gridEl.querySelectorAll(".gf-help").forEach((el) => {
+      el.addEventListener("click", (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        const isOpen = el.getAttribute("data-open") === "1";
+        gridEl.querySelectorAll(".gf-help[data-open='1']").forEach((x) => x.removeAttribute("data-open"));
+        if (!isOpen) el.setAttribute("data-open", "1");
+      });
+    });
 
     gridEl.querySelectorAll("input, select, textarea").forEach((el) => {
       el.addEventListener("input", syncFilled);
@@ -337,7 +365,7 @@
       if (!engSel || !engCustom) return;
       const isOther = engSel.value === "__outra__";
       engCustom.style.display = isOther ? "block" : "none";
-      engCustom.required = isOther && isSubmit;
+      engCustom.required = false;
       if (isOther) engCustom.name = "Engine / Tecnologia";
       else engCustom.removeAttribute("name");
     }
@@ -398,6 +426,7 @@
         updateAutorLock();
       }
       if (autorNome) autorNome.value = g.estudio || g.developer || "";
+      if (q("tipo")) q("tipo").value = g.tipo || "Digital";
       if (q("cidade")) q("cidade").value = g.cidade || (isCorrection ? "" : "Fortaleza");
       if (q("plataformas")) {
         q("plataformas").value = Array.isArray(g.plataformas) ? g.plataformas.join(", ") : (g.plataformas || (isAdmin ? "PC" : ""));
@@ -472,13 +501,14 @@
           if (msg) msg.textContent = "Link adicionado aos links extras (extração automática suporta Steam e itch.io).";
           return;
         }
-        if (msg) msg.textContent = "Puxando dados...";
+        if (msg) msg.textContent = "Puxando dados... 25%";
         try {
           const res = await fetch(endpoint, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ url, itch_url: url, steam_input: url }),
           });
+          if (msg) msg.textContent = "Processando resposta... 75%";
           const payload = await res.json();
           const data = payload.jogo || payload;
           if (!res.ok || payload.error) {
@@ -486,7 +516,7 @@
             return;
           }
           fillFromGame(data, { fromUrl: url });
-          if (msg) msg.textContent = "Dados extraídos e preenchidos!";
+          if (msg) msg.textContent = "Dados extraídos e preenchidos! (100%)";
         } catch {
           if (msg) msg.textContent = "Link adicionado aos links extras. Preencha os dados manualmente.";
         }
@@ -497,6 +527,7 @@
       const splitCsv = (s) => String(s || "").split(",").map((x) => x.trim()).filter(Boolean);
       return {
         titulo: (q("titulo")?.value || "").trim(),
+        tipo: q("tipo")?.value || "Digital",
         autor_tipo: autorTipo?.value || "",
         estudio: (autorNome?.value || "").trim(),
         cidade: (q("cidade")?.value || "").trim() || "Fortaleza",
