@@ -112,7 +112,7 @@
           <span class="stat-chip"><strong id="stat-estudios">0</strong> desenvolvedores</span>
           <span class="stat-chip"><strong id="stat-cidades">0</strong> cidades</span>
           <span id="top-updated-sep" aria-hidden="true" hidden>·</span>
-          <span id="top-last-updated" hidden></span>
+          <button type="button" id="top-last-updated" class="link-btn" hidden></button>
         </p>
 
         <div class="dir-utilities" aria-label="Utilitários do acervo">
@@ -364,6 +364,7 @@
 
           <div class="contact-form-footer">
             <button type="submit" id="correction-submit-btn" class="btn-solid">Enviar correção</button>
+            <button type="button" id="correction-email-btn" class="btn-outline">[enviar por e-mail]</button>
             <span id="correction-feedback" class="cf-feedback" aria-live="polite"></span>
           </div>
         </form>
@@ -411,6 +412,7 @@
 
           <div class="contact-form-footer">
             <button type="submit" id="game-submit-btn" class="btn-solid">Enviar jogo</button>
+            <button type="button" id="game-submit-email-btn" class="btn-outline">[enviar por e-mail]</button>
             <span id="game-submit-feedback" class="cf-feedback" aria-live="polite"></span>
           </div>
         </form>
@@ -532,6 +534,22 @@
           </div>
         </section>
       </div>
+    </div>
+  </div>
+
+  <!-- Modal: Últimas Atualizações -->
+  <div id="recent-updates-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog modal-about" role="dialog" aria-modal="true" aria-labelledby="recent-updates-title">
+      <div class="tl-header">
+        <div>
+          <h2 id="recent-updates-title">Últimas atualizações</h2>
+          <p class="tl-subtitle">Últimos 10 jogos adicionados ou atualizados no catálogo</p>
+        </div>
+        <button type="button" class="modal-close-inline" data-close-recent aria-label="Fechar atualizações">
+          [x]
+        </button>
+      </div>
+      <div id="recent-updates-list" class="studio-games-list"></div>
     </div>
   </div>
 

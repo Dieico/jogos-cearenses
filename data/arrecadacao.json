@@ -1,6 +1,6 @@
 {
   "fonte": "Gamalytic (estimativas públicas Steam)",
-  "atualizado_em": "2026-12-14",
+  "atualizado_em": "2026-12-15",
   "moeda": "USD",
   "observacao": "Valores referem-se apenas às estimativas públicas de faturamento bruto (Gross Revenue) na Steam via Gamalytic. Não descontam taxa da loja (30%), impostos ou reembolsos, e não incluem vendas em consoles, Itch.io, mobile ou recursos de editais.",
   "jogos": [
@@ -124,6 +124,23 @@
       "review_score": 92
     },
     {
+      "id": "windowed-realms",
+      "appid": "4281800",
+      "titulo": "Windowed Realms",
+      "estudio": "Tiny Loom Studio",
+      "ano": 2026,
+      "release_date": "13 nov. 2026",
+      "price_usd": 7.99,
+      "gross_revenue_usd": 1700,
+      "revenue_min_usd": 901,
+      "revenue_max_usd": 2500,
+      "revenue_range": "$901 - $2.5K",
+      "copies_sold_est": 277,
+      "copies_sold_label": "277 (145 - 409)",
+      "reviews": 25,
+      "review_score": 96
+    },
+    {
       "id": "teodoro",
       "appid": "1482130",
       "titulo": "Teodoro",
@@ -225,6 +242,23 @@
       "copies_sold_label": "334 (167 - 501)",
       "reviews": 18,
       "review_score": 94
+    },
+    {
+      "id": "rise-of-the-funkys",
+      "appid": "2261100",
+      "titulo": "Rise of the Funkys",
+      "estudio": "Ideal Games, Action 5 Studio",
+      "ano": 2023,
+      "release_date": "3 jul. 2023",
+      "price_usd": 2.99,
+      "gross_revenue_usd": 1,
+      "revenue_min_usd": 1,
+      "revenue_max_usd": 2,
+      "revenue_range": "$1 - $2",
+      "copies_sold_est": 1,
+      "copies_sold_label": "1 (1 - 2)",
+      "reviews": 2,
+      "review_score": 50
     }
   ]
 }

@@ -1963,6 +1963,62 @@
     });
   }
 
+  const openFormByEmail = (formEl, defaultSubject) => {
+    if (!formEl) return;
+    const fd = new FormData(formEl);
+    const subject = String(fd.get("_subject") || defaultSubject || "Jogos Cearenses");
+    const lines = [];
+    for (const [k, v] of fd.entries()) {
+      if (k.startsWith("_")) continue;
+      const val = String(v || "").trim();
+      if (val) lines.push(`${k}: ${val}`);
+    }
+    const body = lines.join("\n");
+    const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(CONTACT_EMAIL)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.open(gmailUrl, "_blank", "noopener,noreferrer");
+  };
+  const subEmailBtn = document.getElementById("game-submit-email-btn");
+  if (subEmailBtn && els.gameSubmitForm) {
+    subEmailBtn.addEventListener("click", () => openFormByEmail(els.gameSubmitForm, "Novo jogo enviado - Jogos Cearenses"));
+  }
+  const corrEmailBtn = document.getElementById("correction-email-btn");
+  if (corrEmailBtn && els.correctionForm) {
+    corrEmailBtn.addEventListener("click", () => openFormByEmail(els.correctionForm, "Correção sugerida - Jogos Cearenses"));
+  }
+
+  const recentModal = document.getElementById("recent-updates-modal");
+  const recentList = document.getElementById("recent-updates-list");
+  if (els.topLastUpdated && recentModal && recentList) {
+    els.topLastUpdated.addEventListener("click", () => {
+      const recent = state.jogos
+        .slice()
+        .reverse()
+        .slice(0, 10);
+      recentList.innerHTML = "";
+      recent.forEach((j) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "studio-game-item";
+        btn.style.cssText = "display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;padding:0.55rem 0.7rem;border:1px solid var(--border);border-radius:8px;background:var(--surface);cursor:pointer;margin-bottom:0.4rem;";
+        const dt = (j.metadados && j.metadados.ultima_validacao) ? formatDateBR(j.metadados.ultima_validacao) : (j.data_lancamento || j.ano || "");
+        btn.innerHTML = `<span><strong>${j.titulo || "Sem título"}</strong> <small style="opacity:0.75;">· ${j.estudio || "—"}</small></span><small style="opacity:0.75;">${dt}</small>`;
+        btn.addEventListener("click", () => {
+          recentModal.hidden = true;
+          openDetailModal(j);
+        });
+        recentList.appendChild(btn);
+      });
+      recentModal.hidden = false;
+      document.body.style.overflow = "hidden";
+    });
+    recentModal.addEventListener("click", (e) => {
+      if (e.target === recentModal || e.target.closest("[data-close-recent]")) {
+        recentModal.hidden = true;
+        document.body.style.overflow = "";
+      }
+    });
+  }
+
   initEmailLinks();
   bindEvents();
   loadCatalog();

@@ -1,6 +1,6 @@
 {
   "licenca": "CC BY 4.0",
-  "atualizado_em": "2026-12-14",
+  "atualizado_em": "2026-12-15",
   "jogos": [
     {
       "id": "magical-blush",
@@ -14481,6 +14481,871 @@
           "lancamento_comercial": null,
           "encerramento": null,
           "estimativa": true
+        }
+      }
+    },
+    {
+      "id": "windowed-realms",
+      "titulo": "Windowed Realms",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "Tiny Loom Studio",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "13 nov. 2026",
+      "status": "Lançado",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "engine": "Godot",
+      "distribuicao": "Pago",
+      "estetica": "Pixel art",
+      "tematica": "Fantasia/Medieval",
+      "idiomas": "",
+      "uso_ia": "",
+      "generos": [
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulação",
+        "Estratégia"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Um reino pequenininho que mora na sua área de trabalho. Seus peões coletam sozinhos, a patrulha defende a vila das invasões e seu exército luta em três reinos enquanto você trabalha ou relaxa.",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4281800/cc537ac6eadaa5e1b7bfe1d0c7c9dd038158d65e/header.jpg?t=1796038096",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "steam": "https://store.steampowered.com/app/4281800/Windowed_Realms/"
+      },
+      "taxonomia": {
+        "generos": [
+          "Casual",
+          "Indie",
+          "RPG",
+          "Simulação",
+          "Estratégia"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [
+          "Pixel art"
+        ],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [
+          "Pago"
+        ],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-15",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/4281800/Windowed_Realms/",
+            "tipo": "declaratoria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-15",
+            "responsavel": "submissao-usuario",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; autor=\"Tiny Loom Studio\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "13 nov. 2026",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
+    },
+    {
+      "id": "keep-them-out",
+      "titulo": "Keep Them Out!",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Spektrø",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "generos": [
+        "Indie",
+        "Ação"
+      ],
+      "plataformas": [
+        "Web",
+        "Windows"
+      ],
+      "engine": "Unity, FL Studio, Paint.net",
+      "idiomas": "Portuguese (Brazil)",
+      "uso_ia": "NoIA",
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#7AB8FF",
+      "links": {
+        "itch": "https://spektrodev.itch.io/keep-them-out"
+      },
+      "tipo": "Digital",
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Ação"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Unity, FL Studio, Paint.net"
+        ],
+        "plataformas": [
+          "Web",
+          "Windows"
+        ],
+        "distribuicao": [
+          "Itch.io"
+        ],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-15",
+        "fontes": [
+          {
+            "url": "https://spektrodev.itch.io/keep-them-out",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-15",
+            "responsavel": "import-itch",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "Submissão direta (itch.io)"
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      }
+    },
+    {
+      "id": "carimbo-carimba",
+      "titulo": "Carimbó?! Carimba!",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Action 5 Studio, Zecos Jr, antdev, RJrMus",
+      "cidade": "Fortaleza",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "Game Jam",
+      "publicadora": "Autopublicado",
+      "engine": "Godot",
+      "distribuicao": "Gratuito",
+      "estetica": "",
+      "tematica": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://action5.itch.io/carimb-carimba"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Godot"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Gratuito"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-15",
+        "fontes": [
+          {
+            "url": "https://action5.itch.io/carimb-carimba",
+            "tipo": "declaratoria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-15",
+            "responsavel": "submissao-usuario",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; autor=\"Action 5 Studio, Zecos Jr, antdev, RJrMus\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      }
+    },
+    {
+      "id": "betrayal-in-space",
+      "titulo": "Betrayal in space",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Action 5 Studio",
+      "cidade": "Fortaleza",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "engine": "Unity",
+      "distribuicao": "Pago",
+      "estetica": "",
+      "tematica": "",
+      "idiomas": "",
+      "uso_ia": "NoIA",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://action5.itch.io/betrayal-in-space"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Unity"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Pago"
+        ],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-15",
+        "fontes": [
+          {
+            "url": "https://action5.itch.io/betrayal-in-space",
+            "tipo": "declaratoria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-15",
+            "responsavel": "submissao-usuario",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; autor=\"Action 5 Studio\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      }
+    },
+    {
+      "id": "rise-of-the-funkys",
+      "titulo": "Rise of the Funkys",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "Ideal Games, Action 5 Studio",
+      "cidade": "Fortaleza",
+      "ano": 2023,
+      "data_lancamento": "3 jul. 2023",
+      "status": "Lançado",
+      "contexto": "Comercial",
+      "publicadora": "Autopublicado",
+      "engine": "Unity",
+      "distribuicao": "Pago",
+      "estetica": "",
+      "tematica": "",
+      "idiomas": "",
+      "uso_ia": "",
+      "generos": [
+        "Ação",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Um jogo beat 'em up side scrolling onde você controla 4 personagens com mecânicas únicas de combate. Passe pelas 6 fases desse mundo dominado pelo crime, onde eventos aleatórios acontecem para apimentar a experiência de combate.",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2261100/header.jpg?t=1794910638",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "steam": "https://store.steampowered.com/app/2261100/Rise_of_the_Funkys/"
+      },
+      "taxonomia": {
+        "generos": [
+          "Ação",
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Unity"
+        ],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [
+          "Pago"
+        ],
+        "origem": [
+          "Comercial"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-15",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/2261100/Rise_of_the_Funkys/",
+            "tipo": "declaratoria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-15",
+            "responsavel": "submissao-usuario",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; autor=\"Ideal Games, Action 5 Studio\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "3 jul. 2023",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
+    },
+    {
+      "id": "wash-sorrows",
+      "titulo": "Wash Sorrows",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Action 5 Studio",
+      "cidade": "Fortaleza",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "engine": "Unity",
+      "distribuicao": "Gratuito",
+      "estetica": "",
+      "tematica": "",
+      "idiomas": "",
+      "uso_ia": "NoIA",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://action5.itch.io/wash-sorrows"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Unity"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Gratuito"
+        ],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-15",
+        "fontes": [
+          {
+            "url": "https://action5.itch.io/wash-sorrows",
+            "tipo": "declaratoria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-15",
+            "responsavel": "submissao-usuario",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; autor=\"Action 5 Studio\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      }
+    },
+    {
+      "id": "mare-alta",
+      "titulo": "Maré Alta",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Action 5 Studio, Zecos Jr",
+      "cidade": "Fortaleza",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "engine": "Unity",
+      "distribuicao": "Gratuito",
+      "estetica": "",
+      "tematica": "",
+      "idiomas": "",
+      "uso_ia": "NoIA",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://action5.itch.io/mare-alta"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [
+          "Unity"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Gratuito"
+        ],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-15",
+        "fontes": [
+          {
+            "url": "https://action5.itch.io/mare-alta",
+            "tipo": "declaratoria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-15",
+            "responsavel": "submissao-usuario",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; autor=\"Action 5 Studio, Zecos Jr\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      }
+    },
+    {
+      "id": "prota-o-jogo",
+      "titulo": "Prota o Jogo",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "Action 5 Studio",
+      "cidade": "Fortaleza",
+      "ano": 2020,
+      "data_lancamento": "16 fev. 2020",
+      "status": "Lançado",
+      "contexto": "Game Jam",
+      "publicadora": "Autopublicado",
+      "engine": "Unity",
+      "distribuicao": "Gratuito",
+      "estetica": "Pixel art",
+      "tematica": "",
+      "idiomas": "PT-BR",
+      "uso_ia": "NoIA",
+      "generos": [
+        "Ação",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "https://m.gjcdn.net/game-thumbnail/500/452680-ccqtqi84-v4.webp",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "site": "https://gamejolt.com/games/protaJogo/452680"
+      },
+      "taxonomia": {
+        "generos": [
+          "Ação",
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [
+          "Pixel art"
+        ],
+        "engines": [
+          "Unity"
+        ],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [
+          "Gratuito"
+        ],
+        "origem": [
+          "Game Jam"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-15",
+        "fontes": [
+          {
+            "url": "https://gamejolt.com/games/protaJogo/452680",
+            "tipo": "declaratoria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-15",
+            "responsavel": "submissao-usuario",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; autor=\"Action 5 Studio\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "16 fev. 2020",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
+    },
+    {
+      "id": "super-caveman",
+      "titulo": "Super Caveman",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Wild Age Game Studio",
+      "cidade": "Fortaleza",
+      "ano": 2028,
+      "data_lancamento": "2028",
+      "status": "Demo",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "engine": "Construct",
+      "distribuicao": "Pago",
+      "estetica": "2D ilustrado",
+      "tematica": "Universal / Ficção",
+      "idiomas": "Inglês",
+      "uso_ia": "NoIA",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "Explore mundos coloridos, supere obstáculos perigosos, colete rubis, descubra esmeraldas e poderes secretos. Inspirado nos grandes clássicos do gênero de plataforma, controle um pequeno e corajoso guerreiro pré histórico e aventure-se por cenários misteriosos, repletos de segredos e batalhe contra chefes em Super Caveman.",
+      "capa": "https://drive.google.com/uc?export=view&id=1qK27LbzyGaMpJ8dQyvOLyxUoF-X8dXd6",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://wildage.itch.io/supercaveman"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [
+          "2D ilustrado"
+        ],
+        "engines": [
+          "Construct"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Pago"
+        ],
+        "origem": [
+          "Acadêmico / TCC"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-15",
+        "fontes": [
+          {
+            "url": "https://wildage.itch.io/supercaveman",
+            "tipo": "declaratoria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-15",
+            "responsavel": "submissao-usuario",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; autor=\"Wild Age Game Studio\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": "2028",
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
+    },
+    {
+      "id": "headball-rivals",
+      "titulo": "Headball Rivals",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Wild Age Game Studio",
+      "cidade": "Fortaleza",
+      "ano": 2028,
+      "data_lancamento": "2028",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "engine": "Construct",
+      "distribuicao": "Gratuito",
+      "estetica": "2D ilustrado",
+      "tematica": "Universal / Ficção",
+      "idiomas": "Inglês",
+      "uso_ia": "Usa IA",
+      "generos": [
+        "Indie",
+        "Esportes",
+        "Futebol"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "Jogo de futebol 1x1 estilo head soccer, desafie seus amigos presencial ou online jogue partidas competitivas maque 3 gols e vença seu oponente.",
+      "capa": "https://drive.google.com/uc?export=view&id=1bELkyG33qR8gz4eEhGvRJlQ4q9d69kwA",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://wildage.itch.io/headballrivals"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "Esportes",
+          "Futebol"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [
+          "2D ilustrado"
+        ],
+        "engines": [
+          "Construct"
+        ],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Gratuito"
+        ],
+        "origem": [
+          "Acadêmico / TCC"
+        ]
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-15",
+        "fontes": [
+          {
+            "url": "https://wildage.itch.io/headballrivals",
+            "tipo": "declaratoria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-15",
+            "responsavel": "submissao-usuario",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; autor=\"Wild Age Game Studio\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "2028",
+          "encerramento": null,
+          "estimativa": false
         }
       }
     }
