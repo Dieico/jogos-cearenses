@@ -1,55 +1,73 @@
-# Metodologia de Validação e Metadados — Jogos Cearenses
+# Nota Metodológica: Curadoria Documental, Rastreabilidade e Análise Quantitativa
 
-Este documento descreve como o portal **Jogos Cearenses** organiza, comprova e classifica a confiabilidade dos dados de cada jogo no catálogo (`data/jogos.json`).
-
----
-
-## 1. Separação entre Dados do Jogo e Metadados
-
-Cada registro em `data/jogos.json` separa:
-- **Dados do jogo (raiz do objeto):** título, estúdio/desenvolvedor, cidade, ano, status, sinopse, capa, links e `taxonomia` padronizada.
-- **Metadados (`metadados`):** informações sobre a **origem, rastreabilidade e validação** daquela ficha:
-  - `validacao_geral`
-  - `fontes`
-  - `vinculo_territorial`
-  - `cronologia`
+**Projeto:** Catálogo Jogos Cearenses (`https://jogoscearenses.com.br`)  
+**Base de dados:** `data/jogos.json` | **Licença:** Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)
 
 ---
 
-## 2. Estados de Validação (`validacao_geral`)
+## 1. Objeto, Escopo e Critérios de Inclusão
 
-1. **Não verificado (`nao_verificado`):** Não há fonte ou evidência suficiente registrada para comprovar os dados.
-2. **Parcialmente verificado (`parcialmente_verificado`):** Existe pelo menos uma fonte primária/oficial (Steam, itch.io, site oficial), mas os campos ainda aguardam conferência humana completa.
-3. **Verificado (`verificado`):** Um curador conferiu os dados contra fontes confiáveis e confirmou título, autoria, datas, status e vínculo com o Ceará.
-4. **Informação divergente (`divergente`):** Existem fontes confiáveis que se contradizem (ex.: datas diferentes entre lojas ou dúvida de autoria) e o registro aguarda desempate.
+O **Catálogo Jogos Cearenses** constitui um acervo digital aberto voltado à documentação, preservação histórica e análise quantitativa da produção de jogos (digitais e analógicos) vinculados ao estado do Ceará.
 
----
+Para fins de delimitação do corpus, adota-se critério territorial compatível com os editais públicos estaduais recentes (Lei Paulo Gustavo — Secult CE / Secultfor e PNAB), incluindo obras que atendam a pelo menos um dos seguintes requisitos:
+1. Desenvolvimento conduzido por estúdio, coletivo ou empresa sediada no Ceará;
+2. Criação ou direção protagonizada por pessoa(s) natural(is) ou residente(s) no Ceará durante o período de produção;
+3. Produção realizada no âmbito de instituições de ensino, oficinas formativas, *game jams* ou editais de fomento no estado.
 
-## 3. Classificação de Fontes (`metadados.fontes`)
-
-Cada fonte registra `url`, `tipo`, `comprova`, `data_consulta`, `responsavel` e `validacao`:
-- **Primária (`primaria`):** página oficial do jogo, loja oficial (Steam, itch.io, Google Play), créditos ou edital público.
-- **Secundária (`secundaria`):** matérias jornalísticas, entrevistas e publicações especializadas.
-- **Declaratória (`declaratoria`):** informações enviadas diretamente pelo desenvolvedor ou colaborador.
-- **Não confirmada (`nao_confirmada`):** informação encontrada sem evidência suficiente.
+Coproduções são admitidas mediante comprovação de participação central cearense nos créditos. Não há restrição temática ou comercial (incluem-se títulos comerciais, independentes gratuitos, protótipos funcionais, *demos*, trabalhos de conclusão de curso e jogos de *game jam*).
 
 ---
 
-## 4. Vínculo Territorial (`metadados.vinculo_territorial`)
+## 2. Arquitetura Documental: Dados da Obra vs. Metadados
 
-Registra de forma transparente por que o jogo integra o acervo cearense (`estudio_cearense`, `desenvolvedor_cearense`, `producao_no_ceara`, `projeto_institucional`, `coproducao`) e a `evidencia` documental correspondente, sem presumir naturalidade pessoal sem comprovação.
+Com o objetivo de preservar a integridade dos registros históricos e evitar a contaminação entre atributos descritivos da obra e atributos de auditoria, cada registro em `data/jogos.json` separa explicitamente:
+
+- **Atributos da obra (nível principal):** identificação (`id`, `titulo`, `tipo`), autoria (`autor_tipo`, `estudio`), territorialidade (`cidade`), cronologia (`ano`, `data_lancamento`), estágio (`status`), contexto de origem (`contexto`), ficha técnica (`engine`, `estetica`, `generos`, `plataformas`, `uso_ia`) e `taxonomia` normalizada.
+- **Metadados de proveniência (`metadados`):** camada dedicada à rastreabilidade, contendo `validacao_geral`, `ultima_validacao`, `fontes`, `vinculo_territorial` e `cronologia`.
+
+Valores originais coletados em fontes primárias são preservados mesmo após a normalização taxonômica, garantindo auditabilidade retroativa.
 
 ---
 
-## 5. Metodologia das Páginas de Análise
+## 3. Protocolo de Validação e Tipologia de Fontes
 
-### Estatísticas (`estatisticas.html`)
-- **Transparência de amostra:** a página informa a data da última atualização (`atualizado_em`), o total de registros considerados e, nos gráficos principais (cidades, gêneros, engines e uso de IA), quantos jogos não possuem o campo preenchido.
-- **Campos múltiplos:** registros com múltiplos desenvolvedores, gêneros ou plataformas separados por vírgula são contabilizados individualmente em cada categoria.
-- **Linha do tempo:** exibe apenas jogos com data/ano cadastrado.
+### 3.1 Estados de Validação (`validacao_geral`)
+Cada registro recebe um indicador de maturidade documental:
+- **`nao_verificado`:** ausência de fonte ou evidência documental suficiente.
+- **`parcialmente_verificado`:** existência de ao menos uma fonte primária oficial (página de loja ou repositório), porém pendente de conferência humana campo a campo.
+- **`verificado`:** conferência manual concluída contra fontes confiáveis, confirmando autoria, cronologia, estágio e vínculo territorial.
+- **`divergente`:** conflito identificado entre fontes confiáveis, demandando arbitragem editorial.
 
-### Arrecadação Steam (`arrecadacao.html`)
-- **Fonte dos números:** estimativas baseadas em dados públicos da Steam e da API/base do **Gamalytic** (faixa mínima e máxima de faturamento bruto e cópias estimadas).
-- **Bruto vs. Líquido (~65%):** o faturamento líquido é uma estimativa aproximada de **65% do valor bruto**, descontando a comissão padrão da loja (~30%) e margem para impostos/reembolsos.
-- **Conversão de moeda (USD → BRL):** quando exibido em Reais, o cálculo usa a cotação do dólar obtida no momento do pedido.
-- **Faixas de preço:** os jogos são agrupados em ticket baixo (`Até $4.99`), médio (`$5–$9.99`) e premium (`$10+`).
+### 3.2 Classificação das Fontes (`metadados.fontes`)
+Cada evidência registra `url`, `tipo`, `comprova`, `data_consulta`, `responsavel` e `validacao`, segundo quatro níveis:
+1. **Fonte primária (`primaria`):** páginas oficiais do jogo, lojas digitais (Steam, itch.io, Google Play), créditos da obra ou editais públicos.
+2. **Fonte secundária (`secundaria`):** reportagens jornalísticas, entrevistas e publicações especializadas.
+3. **Fonte declaratória (`declaratoria`):** informações submetidas diretamente por desenvolvedores ou colaboradores via formulário.
+4. **Fonte não confirmada (`nao_confirmada`):** registro preliminar sem lastro documental suficiente.
+
+---
+
+## 4. Critérios de Pertencimento Territorial (`vinculo_territorial`)
+
+O vínculo com o Ceará é registrado de forma não excludente nas categorias `estudio_cearense`, `desenvolvedor_cearense`, `producao_no_ceara`, `projeto_institucional` e `coproducao`, acompanhado do campo `evidencia`. Evita-se inferir naturalidade ou residência pessoal sem documentação explícita.
+
+---
+
+## 5. Metodologia Quantitativa e Limitações
+
+### 5.1 Estatísticas do Catálogo (`estatisticas.html`)
+- **Transparência amostral:** os painéis informam a data de atualização (`atualizado_em`), o total de registros considerados (`N`) e a contagem explícita de registros sem preenchimento (*missing data*) nas variáveis principais (cidades, gêneros, engines e uso de IA).
+- **Atributos multivalorados:** campos com múltiplos valores separados por vírgula (coautoria, múltiplos gêneros ou plataformas) são desagregados e contabilizados individualmente por ocorrência.
+- **Linha do tempo:** contempla exclusivamente obras com marco temporal identificado (`ano` ou `data_lancamento`), agrupando lançamentos simultâneos (como *game jams*) por data.
+
+### 5.2 Estimativas Comerciais Steam (`arrecadacao.html`)
+- **Fonte e natureza dos dados:** os valores baseiam-se em estimativas públicas da **Steam** e da base **Gamalytic**, expressos em intervalos (mínimo–máximo) de cópias e faturamento bruto.
+- **Faturamento bruto vs. líquido (~65%):** o faturamento líquido estimado aplica um fator aproximado de `0,65` sobre o bruto, descontando a comissão padrão da plataforma (~30%) e margem para impostos, estornos e variações regionais de preço.
+- **Conversão cambial:** a exibição em Reais (BRL) utiliza a cotação do dólar obtida no momento da consulta.
+- **Limitação metodológica:** trata-se de estimativas indiretas sujeitas a margem de erro; não devem ser interpretadas como demonstrações contábeis oficiais dos estúdios.
+
+---
+
+## 6. Citação Recomendada (ABNT)
+
+> JOGOS CEARENSES. **Catálogo aberto de jogos digitais feitos no Ceará**. Disponível em: `<https://jogoscearenses.com.br>`. Acesso em: [data].

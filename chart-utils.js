@@ -421,7 +421,7 @@
     const months = ["jan.", "fev.", "mar.", "abr.", "mai.", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."];
     const now = new Date();
     const abntDate = `${now.getDate()} ${months[now.getMonth()]} ${now.getFullYear()}`;
-    const citation = `JOGOS CEARENSES. Diretório aberto de jogos digitais feitos no Ceará. Disponível em: <https://jogoscearenses.com.br>. Acesso em: ${abntDate}.`;
+    const citation = `JOGOS CEARENSES. Catálogo aberto de jogos digitais feitos no Ceará. Disponível em: <https://jogoscearenses.com.br>. Acesso em: ${abntDate}.`;
 
     const modal = document.createElement("div");
     modal.id = "about-modal";
@@ -438,7 +438,7 @@
         </div>
         <div class="about-body">
           <p>
-            O <strong>Jogos Cearenses</strong> é um diretório independente e aberto dedicado a registrar
+            O <strong>Jogos Cearenses</strong> é um catálogo independente e aberto dedicado a registrar
             jogos digitais feitos por desenvolvedores e estúdios do Ceará — incluindo jogos comerciais, projetos
             de faculdade, game jams, demos e marcos históricos.
           </p>

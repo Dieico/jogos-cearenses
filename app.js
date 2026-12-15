@@ -142,7 +142,7 @@
   function initEmailLinks() {
     const subject = "Novo jogo / Correção - Jogos Cearenses";
     const body = [
-      "Olá! Gostaria de enviar um jogo ou correção para o diretório Jogos Cearenses:",
+      "Olá! Gostaria de enviar um jogo ou correção para o catálogo Jogos Cearenses:",
       "",
       "Nome do jogo: ",
       "Autor: ",
@@ -1216,7 +1216,7 @@
 
   function updateAbntCitation() {
     if (!els.abntCitationText) return;
-    els.abntCitationText.textContent = `JOGOS CEARENSES. Diretório aberto de jogos digitais feitos no Ceará. Disponível em: <https://jogoscearenses.com.br>. Acesso em: ${formatAbntToday()}.`;
+    els.abntCitationText.textContent = `JOGOS CEARENSES. Catálogo aberto de jogos digitais feitos no Ceará. Disponível em: <https://jogoscearenses.com.br>. Acesso em: ${formatAbntToday()}.`;
   }
 
   function openAboutModal() {
