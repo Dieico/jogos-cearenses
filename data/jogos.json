@@ -10880,6 +10880,7 @@
     {
       "id": "noite-das-mascaras",
       "titulo": "Noite das máscaras",
+      "tipo": "Digital",
       "autor_tipo": "Desenvolvedor",
       "estudio": "GGJ Cariri 2026",
       "cidade": "Juazeiro do Norte",
@@ -10887,6 +10888,13 @@
       "data_lancamento": "1 fev. 2026",
       "status": "Protótipo",
       "contexto": "Game Jam (GGJ Cariri 2026)",
+      "publicadora": "Autopublicado",
+      "engine": "",
+      "distribuicao": "",
+      "estetica": "",
+      "tematica": "",
+      "idiomas": "",
+      "uso_ia": "",
       "generos": [
         "Indie",
         "Game Jam"
@@ -10895,7 +10903,7 @@
         "PC"
       ],
       "sinopse": "",
-      "capa": "",
+      "capa": "https://storage-v4.globalgamejam.org/files/styles/sidebar_full/s3/games/2026/870039/featured/Noite%20das%20mascaras.png?VersionId=ZIUgZsv3yeMBBUoTA_Or.aFzv9DAGd0b&itok=r8c8-VVi",
       "cor_destaque": "#0b57d0",
       "links": {
         "site": "https://globalgamejam.org/games/2026/noite-das-mascaras-3"
@@ -10950,8 +10958,7 @@
           "encerramento": null,
           "estimativa": false
         }
-      },
-      "tipo": "Digital"
+      }
     },
     {
       "id": "baile-de-mascaras",
@@ -15177,7 +15184,7 @@
       "estudio": "Wild Age Game Studio",
       "cidade": "Fortaleza",
       "ano": 2028,
-      "data_lancamento": "2028",
+      "data_lancamento": "",
       "status": "Demo",
       "contexto": "Acadêmico / TCC",
       "publicadora": "Autopublicado",
@@ -15195,7 +15202,7 @@
         "Web"
       ],
       "sinopse": "Explore mundos coloridos, supere obstáculos perigosos, colete rubis, descubra esmeraldas e poderes secretos. Inspirado nos grandes clássicos do gênero de plataforma, controle um pequeno e corajoso guerreiro pré histórico e aventure-se por cenários misteriosos, repletos de segredos e batalhe contra chefes em Super Caveman.",
-      "capa": "https://drive.google.com/uc?export=view&id=1qK27LbzyGaMpJ8dQyvOLyxUoF-X8dXd6",
+      "capa": "https://img.itch.zone/aW1hZ2UvNTEyNzcyNC8zMDc0ODExOS5wbmc=/original/tTQ7de.png",
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://wildage.itch.io/supercaveman"
@@ -15265,7 +15272,7 @@
       "estudio": "Wild Age Game Studio",
       "cidade": "Fortaleza",
       "ano": 2028,
-      "data_lancamento": "2028",
+      "data_lancamento": "",
       "status": "Lançado",
       "contexto": "Acadêmico / TCC",
       "publicadora": "Autopublicado",
@@ -15285,7 +15292,7 @@
         "Web"
       ],
       "sinopse": "Jogo de futebol 1x1 estilo head soccer, desafie seus amigos presencial ou online jogue partidas competitivas maque 3 gols e vença seu oponente.",
-      "capa": "https://drive.google.com/uc?export=view&id=1bELkyG33qR8gz4eEhGvRJlQ4q9d69kwA",
+      "capa": "https://img.itch.zone/aW1hZ2UvNDg4Mzk0Ni8zMjM2NzI1MC5wbmc=/original/i%2FXs7P.png",
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://wildage.itch.io/headballrivals"

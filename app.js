@@ -1236,6 +1236,51 @@
 
   let currentFeaturedGame = null;
 
+  function renderRecentFour() {
+    const box = document.getElementById("recent-four");
+    if (!box) return;
+    const recent = state.jogos.slice(-4).reverse();
+    if (!recent.length) {
+      box.hidden = true;
+      return;
+    }
+    box.innerHTML = "";
+    recent.forEach((jogo) => {
+      const card = document.createElement("button");
+      card.type = "button";
+      card.className = "recent-card";
+      const cover = document.createElement("div");
+      cover.className = "recent-card-cover";
+      if (jogo.capa && String(jogo.capa).trim()) {
+        const img = document.createElement("img");
+        img.src = jogo.capa.trim();
+        img.alt = "";
+        img.loading = "lazy";
+        img.addEventListener("error", () => {
+          cover.textContent = (jogo.titulo || "JC").slice(0, 2).toUpperCase();
+        });
+        cover.appendChild(img);
+      } else {
+        cover.textContent = (jogo.titulo || "JC").slice(0, 2).toUpperCase();
+      }
+      const body = document.createElement("div");
+      body.className = "recent-card-body";
+      const h3 = document.createElement("h3");
+      h3.className = "recent-card-title";
+      h3.textContent = jogo.titulo || "Sem título";
+      const meta = document.createElement("p");
+      meta.className = "recent-card-meta";
+      meta.textContent = [jogo.estudio || "—", jogo.ano || ""].filter(Boolean).join(" · ");
+      body.append(h3, meta);
+      card.append(cover, body);
+      card.addEventListener("click", () => openDetailModal(jogo));
+      box.appendChild(card);
+    });
+    box.hidden = false;
+    const titleEl = document.getElementById("recent-four-title");
+    if (titleEl) titleEl.hidden = false;
+  }
+
   function renderFeaturedRandom(avoidCurrent = false) {
     if (!els.featuredRandom || !state.jogos.length) return;
     let pool = state.jogos;
@@ -1693,7 +1738,7 @@
         if (els.topLastUpdated) els.topLastUpdated.hidden = true;
         if (els.topUpdatedSep) els.topUpdatedSep.hidden = true;
       }
-      renderFeaturedRandom(false);
+      renderRecentFour();
       renderCatalog();
       handleInitialDeepLink();
     } catch (error) {
