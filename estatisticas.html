@@ -249,6 +249,19 @@
     </footer>
   </div>
 
+  <div id="st-list-modal" class="modal-backdrop" hidden>
+    <div class="modal-dialog modal-about" role="dialog" aria-modal="true" aria-labelledby="st-list-title">
+      <div class="tl-header">
+        <div>
+          <h2 id="st-list-title"></h2>
+          <p id="st-list-subtitle" class="tl-subtitle"></p>
+        </div>
+        <button type="button" class="modal-close-inline" data-close-st-list aria-label="Fechar lista">[x]</button>
+      </div>
+      <div id="st-list-body" class="studio-games-list"></div>
+    </div>
+  </div>
+
   <!-- Modal: Detalhes do Jogo (usado pela Timeline) -->
   <div id="detail-modal" class="modal-backdrop" hidden>
     <div class="modal-dialog modal-detail" role="dialog" aria-modal="true" aria-labelledby="detail-title">
@@ -318,7 +331,7 @@
   </div>
 
   <script src="./chart-utils.js?v=4" defer></script>
-  <script src="./estatisticas.js?v=8" defer></script>
+  <script src="./estatisticas.js?v=9" defer></script>
   <script src="./timeline.js?v=9" defer></script>
 </body>
 </html>

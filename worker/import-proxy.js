@@ -109,6 +109,63 @@ async function handleItch(body) {
   });
 }
 
+async function handleAppStore(body) {
+  const raw = String(body.url || "").trim();
+  const m = raw.match(/id(\d+)/i);
+  if (!m) return jsonRes({ ok: false, error: "URL da App Store inválida (precisa conter id123456)." }, 400);
+  const res = await fetch(`https://itunes.apple.com/lookup?id=${m[1]}&country=br`);
+  const json = await res.json();
+  const d = json && json.results && json.results[0];
+  if (!d) return jsonRes({ ok: false, error: "Jogo não encontrado na App Store." }, 404);
+  const rel = d.releaseDate ? d.releaseDate.slice(0, 10) : "";
+  const year = rel ? Number(rel.slice(0, 4)) : new Date().getFullYear();
+  return jsonRes({
+    ok: true,
+    jogo: {
+      titulo: d.trackName || "",
+      autor_tipo: "Estúdio",
+      estudio: d.artistName || d.sellerName || "",
+      status: "Lançado",
+      data_lancamento: rel ? `${rel.slice(8, 10)}/${rel.slice(5, 7)}/${rel.slice(0, 4)}` : "",
+      ano: year,
+      plataformas: ["iOS"],
+      generos: (d.genres || []).filter((g) => g !== "Games"),
+      distribuicao: d.price && d.price > 0 ? "Pago" : "Gratuito",
+      capa: d.artworkUrl512 || d.artworkUrl100 || "",
+      sinopse: d.description || "",
+      links: { site: raw },
+    },
+  });
+}
+
+async function handleGooglePlay(body) {
+  const raw = String(body.url || "").trim();
+  const m = raw.match(/[?&]id=([a-zA-Z0-9._]+)/);
+  if (!m) return jsonRes({ ok: false, error: "URL da Google Play inválida (precisa conter ?id=pacote)." }, 400);
+  const cleanUrl = `https://play.google.com/store/apps/details?id=${m[1]}&hl=pt_BR&gl=BR`;
+  const res = await fetch(cleanUrl, { headers: { "User-Agent": "Mozilla/5.0" } });
+  if (!res.ok) return jsonRes({ ok: false, error: `Google Play retornou HTTP ${res.status}` }, 502);
+  const html = await res.text();
+  const titleM = html.match(/<meta[^>]+property="og:title"[^>]+content="([^"]+)"/i);
+  const descM = html.match(/<meta[^>]+property="og:description"[^>]+content="([^"]+)"/i);
+  const imgM = html.match(/<meta[^>]+property="og:image"[^>]+content="([^"]+)"/i);
+  const titulo = decodeHtml(titleM ? titleM[1].replace(/\s*[-–]\s*Apps.*$/i, "") : m[1]);
+  return jsonRes({
+    ok: true,
+    jogo: {
+      titulo,
+      autor_tipo: "Estúdio",
+      estudio: "",
+      status: "Lançado",
+      plataformas: ["Android"],
+      generos: ["Indie"],
+      capa: imgM ? imgM[1] : "",
+      sinopse: decodeHtml(descM ? descM[1] : ""),
+      links: { google_play: cleanUrl },
+    },
+  });
+}
+
 export default {
   async fetch(request) {
     if (request.method === "OPTIONS") {
@@ -121,6 +178,8 @@ export default {
     const body = await request.json().catch(() => ({}));
     if (url.pathname === "/api/import-steam") return handleSteam(body);
     if (url.pathname === "/api/import-itch") return handleItch(body);
+    if (url.pathname === "/api/import-appstore") return handleAppStore(body);
+    if (url.pathname === "/api/import-gplay") return handleGooglePlay(body);
     return jsonRes({ ok: false, error: "Rota não encontrada." }, 404);
   },
 };

@@ -60,6 +60,61 @@
     return `./index.html?${param}=${encodeURIComponent(value)}`;
   }
 
+  let allJogosRef = [];
+  function filterJogosByParam(param, label) {
+    const target = normKey(label);
+    return allJogosRef.filter((j) => {
+      if (param === "genero") return splitList(j.generos).some((g) => normKey(g) === target);
+      if (param === "contexto") return splitList(j.contexto).some((c) => normKey(c) === target);
+      if (param === "plataforma") return splitList(j.plataformas).some((p) => normKey(p) === target);
+      if (param === "cidade") return normKey(j.cidade) === target;
+      if (param === "dev" || param === "estudio") return splitList(j.estudio).some((d) => normKey(d) === target);
+      if (param === "status") return normKey(j.status || "Sem status") === target;
+      if (param === "engine") return normKey(j.engine) === target;
+      if (param === "loja") {
+        const l = j.links || {};
+        if (target === "steam") return Boolean(l.steam);
+        if (target === "itch.io") return Boolean(l.itch);
+        if (target === "google play") return Boolean(l.google_play);
+        if (target === "site") return Boolean(l.site);
+      }
+      return false;
+    });
+  }
+
+  function openStListModal(param, label) {
+    const modal = document.getElementById("st-list-modal");
+    const titleEl = document.getElementById("st-list-title");
+    const subEl = document.getElementById("st-list-subtitle");
+    const bodyEl = document.getElementById("st-list-body");
+    if (!modal || !titleEl || !bodyEl) return;
+    const list = filterJogosByParam(param, label);
+    titleEl.textContent = `${label} (${list.length})`;
+    if (subEl) {
+      subEl.innerHTML = `<a href="${link(param, label)}">[abrir filtrado no catálogo →]</a>`;
+    }
+    bodyEl.innerHTML = "";
+    list.forEach((j) => {
+      const a = document.createElement("a");
+      a.href = `./index.html?jogo=${encodeURIComponent(j.id || "")}`;
+      a.className = "studio-game-item";
+      a.style.cssText = "display:flex;justify-content:space-between;align-items:center;padding:0.5rem 0.7rem;border:1px solid var(--border);border-radius:8px;background:var(--surface);text-decoration:none;color:var(--text);margin-bottom:0.4rem;";
+      a.innerHTML = `<span><strong>${j.titulo || "Sem título"}</strong> <small style="opacity:0.75;">· ${j.estudio || "—"}</small></span><small style="opacity:0.75;">${j.ano || ""}</small>`;
+      bodyEl.appendChild(a);
+    });
+    modal.hidden = false;
+    document.body.style.overflow = "hidden";
+    if (!modal.dataset.wired) {
+      modal.dataset.wired = "1";
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal || e.target.closest("[data-close-st-list]")) {
+          modal.hidden = true;
+          document.body.style.overflow = "";
+        }
+      });
+    }
+  }
+
   function renderBars(el, entries, param, limit) {
     el.innerHTML = "";
     const list = limit ? entries.slice(0, limit) : entries;
@@ -79,7 +134,13 @@
       lbl.className = "st-label";
       lbl.textContent = label;
       lbl.title = label;
-      if (param) lbl.href = link(param, label);
+      if (param) {
+        lbl.href = link(param, label);
+        lbl.addEventListener("click", (e) => {
+          e.preventDefault();
+          openStListModal(param, label);
+        });
+      }
 
       const track = document.createElement("div");
       track.className = "st-track";
@@ -457,6 +518,7 @@
   fetchJsonWithRetry("./data/jogos.json", 3)
     .then((data) => {
       const jogos = data.jogos || [];
+      allJogosRef = jogos;
 
       if (data.atualizado_em) {
         const [y, m, d] = String(data.atualizado_em).split("-");
@@ -495,14 +557,14 @@
           const ks = Object.entries(j.links || {}).filter(([, v]) => v).map(([k]) => LOJA_LABELS[k] || k);
           return ks.length ? ks : ["Sem link"];
         }),
-        null
+        "loja"
       );
       renderBars(document.getElementById("ch-plataformas"), count(jogos, (j) => splitList(j.plataformas)), "plataforma");
       renderBars(document.getElementById("ch-cidades"), cidades, "cidade");
       renderBars(document.getElementById("ch-status"), count(jogos, (j) => [j.status || "Sem status"]), "status");
       renderBars(document.getElementById("ch-devs"), devs, "estudio", 10);
-      renderBars(document.getElementById("ch-generos"), count(jogos, (j) => splitList(j.generos)), null, 10);
-      renderBars(document.getElementById("ch-engine"), count(jogos, (j) => splitList(j.engine)), null);
+      renderBars(document.getElementById("ch-generos"), count(jogos, (j) => splitList(j.generos)), "genero", 10);
+      renderBars(document.getElementById("ch-engine"), count(jogos, (j) => splitList(j.engine)), "engine");
       renderIaOverTime(document.getElementById("ch-ia"), jogos);
 
       const appendMethodNote = (el, text) => {

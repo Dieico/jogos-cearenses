@@ -89,7 +89,7 @@
 
       ${isSubmit ? `
       <label class="cf-field cf-full">
-        <span>Link principal (Steam, itch.io ou site) ${tip("Cole a URL principal do jogo para tentar preencher os dados automaticamente.")}</span>
+        <span>Link principal (Steam, itch.io, App Store, Google Play ou site) ${tip("Cole a URL principal do jogo para tentar preencher os dados automaticamente.")}</span>
         <div style="display:flex; gap:0.5rem; align-items:center;">
           <input type="url" id="${id("link-principal")}" name="Link principal" placeholder="https://store.steampowered.com/app/... ou https://estudio.itch.io/jogo" style="flex:1;" />
           <button type="button" id="${id("fetch-btn")}" class="btn-outline">Puxar dados</button>
@@ -512,13 +512,18 @@
         }
         const isLocal = ["127.0.0.1", "localhost"].includes(window.location.hostname);
         const apiBase = window.JOGOS_IMPORT_API || (isLocal ? "" : "https://jogos-import-proxy.diegolimd3.workers.dev");
+        const workerBase = "https://jogos-import-proxy.diegolimd3.workers.dev";
         const endpoint = url.includes("steampowered.com")
           ? `${apiBase}/api/import-steam`
           : url.includes("itch.io")
             ? `${apiBase}/api/import-itch`
-            : null;
+            : url.includes("apps.apple.com")
+              ? `${workerBase}/api/import-appstore`
+              : url.includes("play.google.com")
+                ? `${workerBase}/api/import-gplay`
+                : null;
         if (!endpoint) {
-          if (msg) msg.textContent = "Link adicionado aos links extras (extração automática suporta Steam e itch.io).";
+          if (msg) msg.textContent = "Link adicionado aos links extras (extração automática suporta Steam, itch.io, App Store e Google Play).";
           return;
         }
         if (msg) msg.textContent = "Puxando dados... 25%";
