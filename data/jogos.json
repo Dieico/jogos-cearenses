@@ -1,6 +1,6 @@
 {
   "licenca": "CC BY 4.0",
-  "atualizado_em": "2026-12-15",
+  "atualizado_em": "2026-12-17",
   "jogos": [
     {
       "id": "magical-blush",
@@ -12301,8 +12301,8 @@
       "idiomas": "",
       "uso_ia": "",
       "sinopse": "",
-      "capa": "",
-      "cor_destaque": "#7AB8FF",
+      "capa": "https://img.itch.zone/aW1nLzIyNzQxOTYzLnBuZw==/315x250%23c/wUFG8%2B.png",
+      "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://action5.itch.io/drages-e-fotos"
       },
@@ -12312,25 +12312,21 @@
           "Indie",
           "Ação"
         ],
-        "subgeneros": [
-          "Game Jam"
-        ],
+        "subgeneros": [],
         "mecanicas": [],
         "estetica": [],
         "engines": [],
         "plataformas": [
           "Windows"
         ],
-        "distribuicao": [
-          "Itch.io"
-        ],
+        "distribuicao": [],
         "origem": [
-          "Game Jam"
+          "Game Jam (Hero Game Brasil)"
         ]
       },
       "metadados": {
         "validacao_geral": "parcialmente_verificado",
-        "ultima_validacao": "2026-12-14",
+        "ultima_validacao": "2026-12-16",
         "fontes": [
           {
             "url": "https://action5.itch.io/drages-e-fotos",
@@ -12339,8 +12335,8 @@
               "existencia",
               "pagina_oficial"
             ],
-            "data_consulta": "2026-12-14",
-            "responsavel": "import-hero-jam",
+            "data_consulta": "2026-12-16",
+            "responsavel": "submissao-usuario",
             "validacao": "parcialmente_verificado"
           }
         ],
@@ -12348,15 +12344,15 @@
           "categorias": [
             "producao_no_ceara"
           ],
-          "evidencia": "Hero Game Brasil Game Jam Edition (itch.io/jam/hero-game-brasil-game-jam-edition)"
+          "evidencia": "cidade=\"Fortaleza\"; autor=\"Action 5 Studio\""
         },
         "cronologia": {
           "inicio_desenvolvimento": null,
-          "primeira_apresentacao": "28 mai. 2024",
-          "lancamento_prototipo": "28 mai. 2024",
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
           "lancamento_demo": null,
           "acesso_antecipado": null,
-          "lancamento_comercial": null,
+          "lancamento_comercial": "28 mai. 2024",
           "encerramento": null,
           "estimativa": false
         }
@@ -14671,8 +14667,8 @@
       "autor_tipo": "Desenvolvedor",
       "estudio": "Action 5 Studio, Zecos Jr, antdev, RJrMus",
       "cidade": "Fortaleza",
-      "ano": null,
-      "data_lancamento": "",
+      "ano": 2026,
+      "data_lancamento": "6 abr. 2026",
       "status": "Lançado",
       "contexto": "Game Jam",
       "publicadora": "Autopublicado",
@@ -14680,7 +14676,7 @@
       "distribuicao": "Gratuito",
       "estetica": "",
       "tematica": "",
-      "idiomas": "",
+      "idiomas": "PT-BR",
       "uso_ia": "",
       "generos": [
         "Indie"
@@ -14690,7 +14686,7 @@
         "Web"
       ],
       "sinopse": "",
-      "capa": "",
+      "capa": "https://img.itch.zone/aW1nLzI1OTY0MDgwLnBuZw==/315x250%23c/TCQQqa.png",
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://action5.itch.io/carimb-carimba"
@@ -14718,16 +14714,16 @@
       },
       "metadados": {
         "validacao_geral": "parcialmente_verificado",
-        "ultima_validacao": "2026-12-15",
+        "ultima_validacao": "2026-12-16",
         "fontes": [
           {
             "url": "https://action5.itch.io/carimb-carimba",
-            "tipo": "declaratoria",
+            "tipo": "primaria",
             "comprova": [
               "existencia",
               "pagina_oficial"
             ],
-            "data_consulta": "2026-12-15",
+            "data_consulta": "2026-12-16",
             "responsavel": "submissao-usuario",
             "validacao": "parcialmente_verificado"
           }
@@ -14744,9 +14740,9 @@
           "lancamento_prototipo": null,
           "lancamento_demo": null,
           "acesso_antecipado": null,
-          "lancamento_comercial": null,
+          "lancamento_comercial": "6 abr. 2026",
           "encerramento": null,
-          "estimativa": true
+          "estimativa": false
         }
       }
     },
@@ -14757,8 +14753,8 @@
       "autor_tipo": "Desenvolvedor",
       "estudio": "Action 5 Studio",
       "cidade": "Fortaleza",
-      "ano": null,
-      "data_lancamento": "",
+      "ano": 2022,
+      "data_lancamento": "30 jul. 2022",
       "status": "Lançado",
       "contexto": "",
       "publicadora": "Autopublicado",
@@ -14776,7 +14772,7 @@
         "Web"
       ],
       "sinopse": "",
-      "capa": "",
+      "capa": "https://img.itch.zone/aW1nLzk2NTY2NTcuanBn/315x250%23c/BarUDC.jpg",
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://action5.itch.io/betrayal-in-space"
@@ -14802,16 +14798,16 @@
       },
       "metadados": {
         "validacao_geral": "parcialmente_verificado",
-        "ultima_validacao": "2026-12-15",
+        "ultima_validacao": "2026-12-16",
         "fontes": [
           {
             "url": "https://action5.itch.io/betrayal-in-space",
-            "tipo": "declaratoria",
+            "tipo": "primaria",
             "comprova": [
               "existencia",
               "pagina_oficial"
             ],
-            "data_consulta": "2026-12-15",
+            "data_consulta": "2026-12-16",
             "responsavel": "submissao-usuario",
             "validacao": "parcialmente_verificado"
           }
@@ -14828,9 +14824,9 @@
           "lancamento_prototipo": null,
           "lancamento_demo": null,
           "acesso_antecipado": null,
-          "lancamento_comercial": null,
+          "lancamento_comercial": "30 jul. 2022",
           "encerramento": null,
-          "estimativa": true
+          "estimativa": false
         }
       }
     },
@@ -14927,8 +14923,8 @@
       "autor_tipo": "Desenvolvedor",
       "estudio": "Action 5 Studio",
       "cidade": "Fortaleza",
-      "ano": null,
-      "data_lancamento": "",
+      "ano": 2020,
+      "data_lancamento": "30 jul. 2020",
       "status": "Lançado",
       "contexto": "",
       "publicadora": "Autopublicado",
@@ -14946,7 +14942,7 @@
         "Web"
       ],
       "sinopse": "",
-      "capa": "",
+      "capa": "https://img.itch.zone/aW1nLzk2NTY3MDEuanBn/315x250%23c/0jmGzn.jpg",
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://action5.itch.io/wash-sorrows"
@@ -14972,16 +14968,16 @@
       },
       "metadados": {
         "validacao_geral": "parcialmente_verificado",
-        "ultima_validacao": "2026-12-15",
+        "ultima_validacao": "2026-12-16",
         "fontes": [
           {
             "url": "https://action5.itch.io/wash-sorrows",
-            "tipo": "declaratoria",
+            "tipo": "primaria",
             "comprova": [
               "existencia",
               "pagina_oficial"
             ],
-            "data_consulta": "2026-12-15",
+            "data_consulta": "2026-12-16",
             "responsavel": "submissao-usuario",
             "validacao": "parcialmente_verificado"
           }
@@ -14998,9 +14994,9 @@
           "lancamento_prototipo": null,
           "lancamento_demo": null,
           "acesso_antecipado": null,
-          "lancamento_comercial": null,
+          "lancamento_comercial": "30 jul. 2020",
           "encerramento": null,
-          "estimativa": true
+          "estimativa": false
         }
       }
     },
@@ -15011,26 +15007,25 @@
       "autor_tipo": "Desenvolvedor",
       "estudio": "Action 5 Studio, Zecos Jr",
       "cidade": "Fortaleza",
-      "ano": null,
-      "data_lancamento": "",
+      "ano": 2026,
+      "data_lancamento": "17 out. 2026",
       "status": "Lançado",
-      "contexto": "",
+      "contexto": "Game Jam",
       "publicadora": "Autopublicado",
       "engine": "Unity",
       "distribuicao": "Gratuito",
       "estetica": "",
       "tematica": "",
-      "idiomas": "",
+      "idiomas": "PT-BR",
       "uso_ia": "NoIA",
       "generos": [
         "Indie"
       ],
       "plataformas": [
-        "PC",
         "Web"
       ],
       "sinopse": "",
-      "capa": "",
+      "capa": "https://img.itch.zone/aW1nLzMwOTcxODg5LnBuZw==/315x250%23c/5PLfAQ.png",
       "cor_destaque": "#0b57d0",
       "links": {
         "itch": "https://action5.itch.io/mare-alta"
@@ -15046,26 +15041,27 @@
           "Unity"
         ],
         "plataformas": [
-          "PC",
           "Web"
         ],
         "distribuicao": [
           "Gratuito"
         ],
-        "origem": []
+        "origem": [
+          "Game Jam"
+        ]
       },
       "metadados": {
         "validacao_geral": "parcialmente_verificado",
-        "ultima_validacao": "2026-12-15",
+        "ultima_validacao": "2026-12-16",
         "fontes": [
           {
             "url": "https://action5.itch.io/mare-alta",
-            "tipo": "declaratoria",
+            "tipo": "primaria",
             "comprova": [
               "existencia",
               "pagina_oficial"
             ],
-            "data_consulta": "2026-12-15",
+            "data_consulta": "2026-12-16",
             "responsavel": "submissao-usuario",
             "validacao": "parcialmente_verificado"
           }
@@ -15082,9 +15078,9 @@
           "lancamento_prototipo": null,
           "lancamento_demo": null,
           "acesso_antecipado": null,
-          "lancamento_comercial": null,
+          "lancamento_comercial": "17 out. 2026",
           "encerramento": null,
-          "estimativa": true
+          "estimativa": false
         }
       }
     },
@@ -15353,6 +15349,650 @@
           "lancamento_comercial": "2028",
           "encerramento": null,
           "estimativa": false
+        }
+      }
+    },
+    {
+      "id": "nonogram-desserts",
+      "titulo": "Nonogram Desserts",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "Supernova Games",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "data_lancamento": "17 out. 2025",
+      "status": "Lançado",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "engine": "",
+      "distribuicao": "Pago",
+      "idiomas": "",
+      "uso_ia": "",
+      "generos": [
+        "Casual",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Mac"
+      ],
+      "sinopse": "Use seu pensamento lógico para pintar lindas imagens neste quebra-cabeça relaxante. O belíssimo visual e a trilha sonora relaxante vão fazer você esquecer todos os seus problemas e se divertir muito!",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3791540/0998d1f8ed6f6d8090b8d165944956087ddfe313/header.jpg?t=1760684423",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "steam": "https://store.steampowered.com/app/3791540/Nonogram_Desserts/"
+      },
+      "taxonomia": {
+        "generos": [
+          "Casual",
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Mac"
+        ],
+        "distribuicao": [
+          "Pago"
+        ],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-16",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/3791540/Nonogram_Desserts/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-16",
+            "responsavel": "submissao-usuario",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; autor=\"Supernova Games\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "17 out. 2025",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
+    },
+    {
+      "id": "nonogram-halloween",
+      "titulo": "Nonogram Halloween",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "Supernova Games",
+      "cidade": "Fortaleza",
+      "ano": 2024,
+      "data_lancamento": "23 out. 2024",
+      "status": "Lançado",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "engine": "",
+      "distribuicao": "Pago",
+      "idiomas": "",
+      "uso_ia": "",
+      "generos": [
+        "Casual",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Mac"
+      ],
+      "sinopse": "Use seu pensamento lógico para pintar lindas imagens neste quebra-cabeça relaxante. O belíssimo visual e a trilha sonora relaxante vão fazer você esquecer todos os seus problemas e se divertir muito!",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3219450/header.jpg?t=1729752458",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "steam": "https://store.steampowered.com/app/3219450/Nonogram_Halloween/"
+      },
+      "taxonomia": {
+        "generos": [
+          "Casual",
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Mac"
+        ],
+        "distribuicao": [
+          "Pago"
+        ],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-16",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/3219450/Nonogram_Halloween/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-16",
+            "responsavel": "submissao-usuario",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; autor=\"Supernova Games\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "23 out. 2024",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
+    },
+    {
+      "id": "cupid-story-first-date",
+      "titulo": "Cupid Story: First Date",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "Supernova Games",
+      "cidade": "Fortaleza",
+      "ano": 2022,
+      "data_lancamento": "7 jan. 2022",
+      "status": "Lançado",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "engine": "",
+      "distribuicao": "Gratuito",
+      "idiomas": "",
+      "uso_ia": "",
+      "generos": [
+        "Indie",
+        "RPG"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Cupid Story é um pequeno RPG / simulação de namoro no universo Cupid Island. A cupido Noelia tem uma missão: conseguir uma namorada para o humano Daniel dentro de 14 dias. Pena que ele não tem talento algum para ajudar na missão dela.",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1825440/header.jpg?t=1762888659",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "steam": "https://store.steampowered.com/app/1825440/Cupid_Story_First_Date/"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "RPG"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [
+          "Gratuito"
+        ],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-16",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/1825440/Cupid_Story_First_Date/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-16",
+            "responsavel": "submissao-usuario",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; autor=\"Supernova Games\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": "7 jan. 2022",
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
+    },
+    {
+      "id": "fourspell-survivors-online",
+      "titulo": "Fourspell Survivors Online",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "Supernova Games",
+      "cidade": "Fortaleza",
+      "ano": null,
+      "data_lancamento": "A ser anunciada",
+      "status": "Em desenvolvimento",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "engine": "",
+      "distribuicao": "Pago",
+      "idiomas": "",
+      "uso_ia": "",
+      "generos": [
+        "Ação",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Mac"
+      ],
+      "sinopse": "Junte-se a amigos online para sobreviver a hordas infinitas de monstros neste jogo estilo \"survivors\" online! Evolua suas magias, derrote chefes e desenvolva os melhores personagens e formações de equipe. Cooperação é a chave para sobreviver nesse roguelike de ação com personagens únicos.",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2158750/header.jpg?t=1788487969",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "steam": "https://store.steampowered.com/app/2158750/Fourspell_Survivors_Online/"
+      },
+      "taxonomia": {
+        "generos": [
+          "Ação",
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Mac"
+        ],
+        "distribuicao": [
+          "Pago"
+        ],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-16",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/2158750/Fourspell_Survivors_Online/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-16",
+            "responsavel": "submissao-usuario",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; autor=\"Supernova Games\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
+    },
+    {
+      "id": "valkyrie-spirits",
+      "titulo": "Valkyrie Spirits",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "Supernova Games",
+      "cidade": "Fortaleza",
+      "ano": null,
+      "data_lancamento": "A ser anunciada",
+      "status": "Em desenvolvimento",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "engine": "",
+      "distribuicao": "Pago",
+      "idiomas": "",
+      "uso_ia": "",
+      "generos": [
+        "Indie",
+        "RPG",
+        "Estratégia"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Valkyrie Arena é um jogo de tática baseado em turnos minimalista sobre espíritos de guerreiros épicos vindos de diferentes pontos no espaço-tempo. Crie as melhores combinações de equipe, adapte-se às situações e use as melhores estratégias para vencer cada batalha na Arena Valquíria!",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1839380/header.jpg?t=1788363639",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "steam": "https://store.steampowered.com/app/1839380/Valkyrie_Spirits/"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie",
+          "RPG",
+          "Estratégia"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [
+          "Pago"
+        ],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-16",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/1839380/Valkyrie_Spirits/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-16",
+            "responsavel": "submissao-usuario",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; autor=\"Supernova Games\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
+    },
+    {
+      "id": "cupid-island",
+      "titulo": "Cupid Island",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "Supernova Games",
+      "cidade": "Fortaleza",
+      "ano": null,
+      "data_lancamento": "A ser anunciada",
+      "status": "Em desenvolvimento",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "engine": "",
+      "distribuicao": "Pago",
+      "idiomas": "",
+      "uso_ia": "",
+      "generos": [
+        "Casual",
+        "Indie",
+        "RPG",
+        "Simulação"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Bem-vindo a Cupid Island, um simulador de vida fofo sobre formar casais e nutrir seus relacionamentos. Como Cupido, você irá descobrir muitos casais diferentes e ajudar suas histórias de amor. Construa, customize e expanda sua ilha usando Amor, Alegria e Paixão produzidos pelos adoráveis moradores",
+      "capa": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1357320/ce94df1a6c1eb896196016dc2a8a783c30088308/header.jpg?t=1788363631",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "steam": "https://store.steampowered.com/app/1357320/Cupid_Island/"
+      },
+      "taxonomia": {
+        "generos": [
+          "Casual",
+          "Indie",
+          "RPG",
+          "Simulação"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC"
+        ],
+        "distribuicao": [
+          "Pago"
+        ],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-16",
+        "fontes": [
+          {
+            "url": "https://store.steampowered.com/app/1357320/Cupid_Island/",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-16",
+            "responsavel": "submissao-usuario",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; autor=\"Supernova Games\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": false
+        }
+      }
+    },
+    {
+      "id": "yablue-nakared",
+      "titulo": "Yablue & Nakared",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Studio 85",
+      "cidade": "Fortaleza",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzc0MzM3NTAucG5n/original/R6izAY.png",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://studio85.itch.io/yablue-and-nakared"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "PC",
+          "Web"
+        ],
+        "distribuicao": [
+          "Gratuito"
+        ],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-17",
+        "fontes": [
+          {
+            "url": "https://studio85.itch.io/yablue-and-nakared",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-17",
+            "responsavel": "submissao-usuario",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; autor=\"Studio 85\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
+        }
+      }
+    },
+    {
+      "id": "morpheus",
+      "titulo": "Morpheus",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Studio 85",
+      "cidade": "Fortaleza",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "Mobile"
+      ],
+      "sinopse": "An 3D adventure-game mobile, called \"Morpheus\"!",
+      "capa": "https://img.itch.zone/aW1nLzQ0MDE4MzkucG5n/original/e%2FYVDH.png",
+      "cor_destaque": "#0b57d0",
+      "links": {
+        "itch": "https://studio85.itch.io/morpheus"
+      },
+      "taxonomia": {
+        "generos": [
+          "Indie"
+        ],
+        "subgeneros": [],
+        "mecanicas": [],
+        "estetica": [],
+        "engines": [],
+        "plataformas": [
+          "Mobile"
+        ],
+        "distribuicao": [
+          "Gratuito"
+        ],
+        "origem": []
+      },
+      "metadados": {
+        "validacao_geral": "parcialmente_verificado",
+        "ultima_validacao": "2026-12-17",
+        "fontes": [
+          {
+            "url": "https://studio85.itch.io/morpheus",
+            "tipo": "primaria",
+            "comprova": [
+              "existencia",
+              "pagina_oficial"
+            ],
+            "data_consulta": "2026-12-17",
+            "responsavel": "submissao-usuario",
+            "validacao": "parcialmente_verificado"
+          }
+        ],
+        "vinculo_territorial": {
+          "categorias": [
+            "producao_no_ceara"
+          ],
+          "evidencia": "cidade=\"Fortaleza\"; autor=\"Studio 85\""
+        },
+        "cronologia": {
+          "inicio_desenvolvimento": null,
+          "primeira_apresentacao": null,
+          "lancamento_prototipo": null,
+          "lancamento_demo": null,
+          "acesso_antecipado": null,
+          "lancamento_comercial": null,
+          "encerramento": null,
+          "estimativa": true
         }
       }
     }

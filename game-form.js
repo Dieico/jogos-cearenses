@@ -82,8 +82,9 @@
     const id = (name) => `${p}-${name}`;
 
     gridEl.innerHTML = `
-      <div class="cf-full" style="border-bottom:1px solid var(--border, #d0d7de); padding-bottom:0.35rem; margin-bottom:0.25rem; font-weight:600;">
-        Link e dados básicos
+      <div class="gf-section-box" data-sec="1">
+      <div class="cf-full gf-section-title" data-sec="1">
+        1. Identificação e Autoria
       </div>
 
       ${isSubmit ? `
@@ -134,6 +135,18 @@
       </label>
 
       <label class="cf-field">
+        <span>Publicadora ${tip("Quem publicou o jogo. Deixe Autopublicado se foi lançado pelo próprio estúdio/dev.")}</span>
+        <input type="text" id="${id("publicadora")}" name="Publicadora" value="${isCorrection ? "" : "Autopublicado"}" placeholder="Ex: Autopublicado, QUByte..." />
+      </label>
+
+      </div>
+
+      <div class="gf-section-box" data-sec="2">
+      <div class="cf-full gf-section-title" data-sec="2">
+        2. Lançamento e Origem
+      </div>
+
+      <label class="cf-field">
         <span>Status ${isSubmit ? "*" : ""} ${tip("Estágio atual do projeto (Lançado, Em desenvolvimento, Demo, Protótipo ou Acesso antecipado).")}</span>
         <select id="${id("status")}" name="Status" ${reqAttr}>
           <option value="">Selecione...</option>
@@ -149,6 +162,13 @@
         <span>Data de lançamento ${tip("Data completa (DD/MM/AAAA) ou apenas o ano (ex: 2026).")}</span>
         <input type="text" id="${id("data")}" name="Data de lançamento" ${isSubmit ? "disabled placeholder=\"Escolha o status primeiro\"" : "placeholder=\"DD/MM/AAAA, 15 mai. 2023 ou 2026\""} />
       </label>
+
+      </div>
+
+      <div class="gf-section-box" data-sec="3">
+      <div class="cf-full gf-section-title" data-sec="3">
+        3. Classificação e Tecnologia
+      </div>
 
       <label class="cf-field cf-full">
         <span>Gênero ${isSubmit ? "*" : ""} (o 1º é o gênero principal; os seguintes após vírgula são subgêneros) ${tip("Liste separados por vírgula. O primeiro define o gênero principal e os demais entram como subgêneros.")}</span>
@@ -183,11 +203,6 @@
       </label>
 
       <label class="cf-field">
-        <span>Publicadora ${tip("Quem publicou o jogo. Deixe Autopublicado se foi lançado pelo próprio estúdio/dev.")}</span>
-        <input type="text" id="${id("publicadora")}" name="Publicadora" value="${isCorrection ? "" : "Autopublicado"}" placeholder="Ex: Autopublicado, QUByte..." />
-      </label>
-
-      <label class="cf-field">
         <span>Uso de IA generativa (opcional) ${tip("Informe se houve uso de IA generativa na produção ou se é NoIA.")}</span>
         <select id="${id("ia")}" name="Uso de IA generativa">
           <option value="">Não informado</option>
@@ -196,14 +211,17 @@
         </select>
       </label>
 
+      </div>
+
+      <div class="gf-section-box" data-sec="4">
+      <div class="cf-full gf-section-title" data-sec="4">
+        4. Descrição, Estética e Links
+      </div>
+
       <label class="cf-field cf-full">
         <span>Descrição / Sinopse ${tip("Resumo curto sobre a proposta, história ou mecânica do jogo.")}</span>
         <textarea id="${id("sinopse")}" name="Descrição / Sinopse" rows="3" placeholder="Conte um pouco sobre o jogo..."></textarea>
       </label>
-
-      <div class="cf-full" style="border-bottom:1px solid var(--border, #d0d7de); padding-bottom:0.35rem; margin-top:0.5rem; margin-bottom:0.25rem; font-weight:600;">
-        Informações Importantes
-      </div>
 
       <label class="cf-field">
         <span>Estética (opcional) ${tip("Estilo visual predominante (ex: Pixel art, Low-poly, 3D estilizado, 2D ilustrado).")}</span>
@@ -236,6 +254,8 @@
         <textarea id="${id("links")}" name="Links" rows="2" placeholder="https://store.steampowered.com/...&#10;https://estudio.itch.io/jogo"></textarea>
       </label>
       `}
+
+      </div>
 
       ${isSubmit ? `
       <div class="cf-full" style="border-bottom:1px solid var(--border, #d0d7de); padding-bottom:0.35rem; margin-top:0.5rem; font-weight:600;">

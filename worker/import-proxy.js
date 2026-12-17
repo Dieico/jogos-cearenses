@@ -56,6 +56,7 @@ async function handleSteam(body) {
       titulo: d.name || "",
       autor_tipo: "Estúdio",
       estudio: (d.developers || []).join(", "),
+      publicadora: (d.publishers || []).join(", ") || "Autopublicado",
       status,
       data_lancamento: relDate,
       ano: yearMatch ? Number(yearMatch[0]) : new Date().getFullYear(),

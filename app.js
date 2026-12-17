@@ -1896,7 +1896,12 @@
         if (!els.gameSubmitForm.reportValidity()) return;
 
         els.gameSubmitBtn.disabled = true;
-        els.gameSubmitBtn.textContent = "Enviando...";
+        let subPct = 10;
+        els.gameSubmitBtn.textContent = `Enviando... ${subPct}%`;
+        const subTimer = setInterval(() => {
+          subPct = Math.min(94, subPct + 2);
+          els.gameSubmitBtn.textContent = `Enviando... ${subPct}%`;
+        }, 750);
         els.gameSubmitFeedback.textContent = "";
 
         try {
@@ -1914,6 +1919,7 @@
           els.gameSubmitFeedback.textContent =
             "Não foi possível enviar agora. Você pode mandar direto para contato@jogoscearenses.com.br.";
         } finally {
+          clearInterval(subTimer);
           els.gameSubmitBtn.disabled = false;
           els.gameSubmitBtn.textContent = "Enviar jogo";
         }
@@ -1951,7 +1957,12 @@
         if (!els.correctionForm.reportValidity()) return;
 
         els.correctionSubmitBtn.disabled = true;
-        els.correctionSubmitBtn.textContent = "Enviando...";
+        let corrPct = 10;
+        els.correctionSubmitBtn.textContent = `Enviando... ${corrPct}%`;
+        const corrTimer = setInterval(() => {
+          corrPct = Math.min(94, corrPct + 2);
+          els.correctionSubmitBtn.textContent = `Enviando... ${corrPct}%`;
+        }, 750);
         els.correctionFeedback.textContent = "";
 
         try {
@@ -1968,6 +1979,7 @@
           els.correctionFeedback.textContent =
             "Não foi possível enviar agora. Você pode mandar direto para contato@jogoscearenses.com.br.";
         } finally {
+          clearInterval(corrTimer);
           els.correctionSubmitBtn.disabled = false;
           els.correctionSubmitBtn.textContent = "Enviar correção";
         }
