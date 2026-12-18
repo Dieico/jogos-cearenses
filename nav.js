@@ -5,7 +5,6 @@
     { href: "./index.html", label: "Catálogo", match: ["", "index.html"] },
     { href: "./estatisticas.html", label: "Estatísticas", match: ["estatisticas.html"] },
     { href: "./arrecadacao.html", label: "Arrecadação", match: ["arrecadacao.html"] },
-    { href: "./apoie.html", label: "Apoie", match: ["apoie.html"] },
   ];
 
   const file = (window.location.pathname.split("/").pop() || "").toLowerCase();
