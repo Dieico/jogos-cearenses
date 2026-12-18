@@ -78,7 +78,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "muse",
@@ -156,7 +157,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "stellar-howl-galactic-repairs",
@@ -231,7 +233,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "85top-traffic-madness",
@@ -249,7 +252,7 @@
       "estetica": "",
       "tematica": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "generos": [
         "Corrida",
         "Arcade",
@@ -390,7 +393,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "vem-exu",
@@ -467,7 +471,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "pontos-culturais-fortaleza",
@@ -550,7 +555,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "herois-do-ceara",
@@ -719,7 +725,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "cordels-and-spells",
@@ -797,7 +804,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "farm-break",
@@ -874,7 +882,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "a-taca-magica",
@@ -892,7 +901,7 @@
       "estetica": "",
       "tematica": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "generos": [
         "Aventura",
         "Retrô"
@@ -1045,7 +1054,7 @@
       "status": "Demo",
       "contexto": "Independente",
       "publicadora": "Autopublicado",
-      "engine": "Aseprite, Godot, FL Studio",
+      "engine": "Godot",
       "distribuicao": "Gratuito",
       "estetica": "",
       "tematica": "",
@@ -1354,7 +1363,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "river-attack",
@@ -1431,7 +1441,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "dragon-mission",
@@ -1504,7 +1515,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "teodoro",
@@ -1577,7 +1589,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "box-s-dream",
@@ -1652,7 +1665,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "arsene-bomber-cosmic",
@@ -1811,7 +1825,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "meu-dinheiro-meu-negocio",
@@ -1882,7 +1897,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "cats-solary",
@@ -1957,7 +1973,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "sale-away",
@@ -2030,7 +2047,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "quintaanoite",
@@ -2104,7 +2122,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "dungeon-unleashed",
@@ -2183,7 +2202,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "cara-nova-ja",
@@ -2281,7 +2301,7 @@
       "estetica": "",
       "tematica": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "generos": [
         "Indie",
         "Aventura",
@@ -2427,7 +2447,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "block-on-block",
@@ -2507,7 +2528,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "spaceinspector",
@@ -2531,7 +2553,7 @@
       },
       "data_lancamento": "23 out. 2023",
       "contexto": "Independente",
-      "engine": "GameMaker, Inkscape, Adobe Photoshop, LMMS",
+      "engine": "GameMaker",
       "idiomas": "Portuguese (Brazil)",
       "taxonomia": {
         "generos": [
@@ -2584,7 +2606,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "merge-clean",
@@ -2659,7 +2682,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "tower-shield",
@@ -2736,7 +2760,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "adon",
@@ -2818,7 +2843,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "aeternum-agonia",
@@ -2897,7 +2923,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "all-hail-the-lich",
@@ -2978,7 +3005,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "analog-tale",
@@ -3054,7 +3082,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "battle-beetle",
@@ -3132,7 +3161,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "bus-experience",
@@ -3210,7 +3240,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "cyberluz",
@@ -3288,7 +3319,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "cybertoothy-adventures",
@@ -3366,7 +3398,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "festa-em-grupo",
@@ -3442,7 +3475,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "horror-in-whitechapel",
@@ -3524,7 +3558,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "manima",
@@ -3602,7 +3637,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "medonho",
@@ -3680,7 +3716,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "project-market",
@@ -3758,7 +3795,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "sanctuary",
@@ -3834,7 +3872,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "shaman-heart",
@@ -3910,7 +3949,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "sliding",
@@ -3986,7 +4026,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "space-opera",
@@ -4064,7 +4105,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "square-wiser",
@@ -4142,7 +4184,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "sukeban-sisters",
@@ -4227,7 +4270,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "zipzaprun",
@@ -4302,7 +4346,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "memorias",
@@ -4380,7 +4425,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "fena-tactical-operations",
@@ -4536,7 +4582,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "queen-slayer",
@@ -4845,7 +4892,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "qg-queer-the-game",
@@ -5009,7 +5057,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "avoren",
@@ -5241,7 +5290,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "filmustus",
@@ -5318,7 +5368,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "histerya",
@@ -5396,7 +5447,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "home-survivor-2000",
@@ -5469,7 +5521,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "lipsu-draw",
@@ -5545,7 +5598,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "onyongami",
@@ -5624,7 +5678,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "phorartia",
@@ -5700,7 +5755,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "sea-har",
@@ -5775,7 +5831,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "the-encounter",
@@ -5850,7 +5907,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "vavalos",
@@ -6015,7 +6073,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "versos-e-feiticos",
@@ -6202,7 +6261,7 @@
       },
       "data_lancamento": "10 out. 2025",
       "contexto": "Independente",
-      "engine": "Unreal Engine, Blender",
+      "engine": "Unreal Engine",
       "idiomas": "Portuguese (Brazil)",
       "uso_ia": "NoIA",
       "taxonomia": {
@@ -6338,7 +6397,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "isa-e-o-coco-encantado",
@@ -6973,7 +7033,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "efeito-sankofa-a-heranca-inventiva",
@@ -7054,7 +7115,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "boteco-3000",
@@ -7136,7 +7198,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "nymori",
@@ -7301,7 +7364,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "inicio-de-reika",
@@ -7459,7 +7523,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "metro-fortal-2040",
@@ -7537,7 +7602,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "subida",
@@ -7766,7 +7832,8 @@
         },
         "ultima_validacao": "2026-12-13"
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "oakpie-bakery",
@@ -8128,7 +8195,7 @@
       "distribuicao": "",
       "tematica": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "generos": [
         "Aventura",
         "Indie"
@@ -8206,7 +8273,7 @@
       "distribuicao": "",
       "tematica": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "generos": [
         "Casual",
         "Indie"
@@ -8286,7 +8353,7 @@
       "distribuicao": "",
       "tematica": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "generos": [
         "Aventura",
         "Casual",
@@ -8368,7 +8435,7 @@
       "distribuicao": "",
       "tematica": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "generos": [
         "Indie",
         "Estratégia"
@@ -8831,7 +8898,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "A vampire survivors about cells killing virus",
       "capa": "https://img.itch.zone/aW1nLzE1NzEwMjY2LnBuZw==/original/B%2BVAlW.png",
       "cor_destaque": "#7AB8FF",
@@ -8865,7 +8932,8 @@
       },
       "contexto": "Comercial",
       "autor_tipo": "Estúdio",
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "nostalgic-lane",
@@ -8884,7 +8952,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "https://img.itch.zone/aW1nLzEyNjY0NjgwLnBuZw==/original/T24B2H.png",
       "cor_destaque": "#7AB8FF",
@@ -8914,7 +8982,7 @@
       ],
       "engine": "GDevelop",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -9000,7 +9068,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -9082,7 +9150,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -9166,7 +9234,7 @@
       ],
       "engine": "GDevelop",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -9254,7 +9322,7 @@
       ],
       "engine": "GDevelop",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -9340,7 +9408,7 @@
       ],
       "engine": "GDevelop",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -9426,7 +9494,7 @@
       ],
       "engine": "GDevelop",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -9511,7 +9579,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -9591,7 +9659,7 @@
       ],
       "engine": "GDevelop",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -9675,7 +9743,7 @@
       ],
       "engine": "GDevelop",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -9927,7 +9995,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -10010,7 +10078,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -10176,7 +10244,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -10259,7 +10327,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -10342,7 +10410,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -10571,7 +10639,8 @@
           "estimativa": false
         }
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "rei-das-mascaras",
@@ -10647,7 +10716,8 @@
           "estimativa": false
         }
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "alter-ego",
@@ -10723,7 +10793,8 @@
           "estimativa": false
         }
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "culture-mask-game",
@@ -10799,7 +10870,8 @@
           "estimativa": false
         }
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "sala-zero",
@@ -10875,7 +10947,8 @@
           "estimativa": false
         }
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "noite-das-mascaras",
@@ -10894,7 +10967,7 @@
       "estetica": "",
       "tematica": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "generos": [
         "Indie",
         "Game Jam"
@@ -11034,7 +11107,8 @@
           "estimativa": false
         }
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "ha-lf-mask",
@@ -11110,7 +11184,8 @@
           "estimativa": false
         }
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "4-faces",
@@ -11129,7 +11204,7 @@
       "estetica": "",
       "tematica": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "generos": [
         "Indie",
         "Game Jam"
@@ -11269,7 +11344,8 @@
           "estimativa": false
         }
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "coracoes-suspeitos",
@@ -11345,7 +11421,8 @@
           "estimativa": false
         }
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "trick-of-masks",
@@ -11421,7 +11498,8 @@
           "estimativa": false
         }
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "a-ascencao-da-mascara",
@@ -11497,7 +11575,8 @@
           "estimativa": false
         }
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "kipea-9",
@@ -11573,7 +11652,8 @@
           "estimativa": false
         }
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "a-face-da-culpa",
@@ -11649,7 +11729,8 @@
           "estimativa": false
         }
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "aku-aku-up-high",
@@ -11725,7 +11806,8 @@
           "estimativa": false
         }
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "fabulas-de-seca-e-chuva",
@@ -11801,7 +11883,8 @@
           "estimativa": false
         }
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "guardioes",
@@ -11877,7 +11960,8 @@
           "estimativa": false
         }
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "masks-of-war",
@@ -11953,7 +12037,8 @@
           "estimativa": false
         }
       },
-      "tipo": "Digital"
+      "tipo": "Digital",
+      "uso_ia": "Sem dados"
     },
     {
       "id": "save-the-dome",
@@ -11972,7 +12057,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -12054,7 +12139,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "Was for a game jam i missed the timing :cold_sweat:",
       "capa": "https://img.itch.zone/aW1nLzExODg4NjE1LnBuZw==/original/SFJ1K0.png",
       "cor_destaque": "#7AB8FF",
@@ -12137,7 +12222,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -12218,7 +12303,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -12299,7 +12384,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "https://img.itch.zone/aW1nLzIyNzQxOTYzLnBuZw==/315x250%23c/wUFG8%2B.png",
       "cor_destaque": "#0b57d0",
@@ -12380,7 +12465,7 @@
       ],
       "engine": "GDevelop",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -12468,7 +12553,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -12554,7 +12639,7 @@
       ],
       "engine": "GDevelop",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -12641,7 +12726,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -12721,9 +12806,9 @@
       "plataformas": [
         "Web"
       ],
-      "engine": "Blender, Construct, ZBrush",
+      "engine": "Construct",
       "idiomas": "Portuguese (Brazil)",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -12807,7 +12892,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -12891,7 +12976,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -12976,7 +13061,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -13059,7 +13144,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -13141,9 +13226,9 @@
         "PC",
         "Web"
       ],
-      "engine": "GameMaker, Adobe Photoshop",
+      "engine": "GameMaker",
       "idiomas": "Portuguese (Brazil)",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -13229,7 +13314,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -13313,7 +13398,7 @@
       ],
       "engine": "GDevelop",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -13400,7 +13485,7 @@
       ],
       "engine": "Godot",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -13655,7 +13740,7 @@
       ],
       "engine": "Godot",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "https://img.itch.zone/aW1nLzIzOTYzNTExLnBuZw==/original/Tah3tD.png",
       "cor_destaque": "#7AB8FF",
@@ -13740,7 +13825,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "Mergulhe em diversão e descobertas!",
       "capa": "https://img.itch.zone/aW1nLzIzOTA1NTI2LnBuZw==/original/FLHrxU.png",
       "cor_destaque": "#7AB8FF",
@@ -13911,7 +13996,7 @@
       ],
       "engine": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "A aventura do descendente de Dragão do Mar",
       "capa": "https://img.itch.zone/aW1nLzIzMzY0ODAxLmpwZWc=/original/1%2BLy33.jpeg",
       "cor_destaque": "#7AB8FF",
@@ -14161,7 +14246,7 @@
       ],
       "engine": "Construct",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "",
       "cor_destaque": "#7AB8FF",
@@ -14329,7 +14414,7 @@
       ],
       "engine": "Godot",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "sinopse": "",
       "capa": "https://img.itch.zone/aW1nLzIzMzY1MjkzLnBuZw==/original/kYN1QQ.png",
       "cor_destaque": "#7AB8FF",
@@ -14504,7 +14589,7 @@
       "estetica": "Pixel art",
       "tematica": "Fantasia/Medieval",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "generos": [
         "Casual",
         "Indie",
@@ -14596,7 +14681,7 @@
         "Web",
         "Windows"
       ],
-      "engine": "Unity, FL Studio, Paint.net",
+      "engine": "Unity",
       "idiomas": "Portuguese (Brazil)",
       "uso_ia": "NoIA",
       "sinopse": "",
@@ -14677,7 +14762,7 @@
       "estetica": "",
       "tematica": "",
       "idiomas": "PT-BR",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "generos": [
         "Indie"
       ],
@@ -14847,7 +14932,7 @@
       "estetica": "",
       "tematica": "",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "generos": [
         "Ação",
         "Indie"
@@ -15367,7 +15452,7 @@
       "engine": "",
       "distribuicao": "Pago",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "generos": [
         "Casual",
         "Indie"
@@ -15449,7 +15534,7 @@
       "engine": "",
       "distribuicao": "Pago",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "generos": [
         "Casual",
         "Indie"
@@ -15531,7 +15616,7 @@
       "engine": "",
       "distribuicao": "Gratuito",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "generos": [
         "Indie",
         "RPG"
@@ -15611,7 +15696,7 @@
       "engine": "",
       "distribuicao": "Pago",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "generos": [
         "Ação",
         "Indie"
@@ -15693,7 +15778,7 @@
       "engine": "",
       "distribuicao": "Pago",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "generos": [
         "Indie",
         "RPG",
@@ -15775,7 +15860,7 @@
       "engine": "",
       "distribuicao": "Pago",
       "idiomas": "",
-      "uso_ia": "",
+      "uso_ia": "Sem dados",
       "generos": [
         "Casual",
         "Indie",
@@ -15919,7 +16004,8 @@
           "encerramento": null,
           "estimativa": true
         }
-      }
+      },
+      "uso_ia": "Sem dados"
     },
     {
       "id": "morpheus",
@@ -15994,7 +16080,8 @@
           "encerramento": null,
           "estimativa": true
         }
-      }
+      },
+      "uso_ia": "Sem dados"
     }
   ]
 }

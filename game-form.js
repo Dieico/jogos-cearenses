@@ -139,6 +139,11 @@
         <input type="text" id="${id("publicadora")}" name="Publicadora" value="${isCorrection ? "" : "Autopublicado"}" placeholder="Ex: Autopublicado, QUByte..." />
       </label>
 
+      <label class="cf-field cf-full">
+        <span>Contexto / Origem / Edital ${tip("Como o projeto nasceu: Comercial, Game Jam, Acadêmico / TCC ou Edital (ex: Lei Paulo Gustavo).")}</span>
+        <input type="text" id="${id("contexto")}" name="Contexto / Origem / Edital" list="gf-contexto-opcoes" placeholder="Ex: Comercial, Game Jam, Acadêmico / TCC ou Lei Paulo Gustavo (Secult CE, 2023)" />
+      </label>
+
       </div>
 
       <div class="gf-section-box" data-sec="2">
@@ -159,7 +164,7 @@
       </label>
 
       <label class="cf-field">
-        <span>Data de lançamento ${tip("Data completa (DD/MM/AAAA) ou apenas o ano (ex: 2026).")}</span>
+        <span id="${id("data-label")}">Data de lançamento ${tip("Data em que o jogo/build ficou disponível para jogar na plataforma (DD/MM/AAAA ou ano). Para jogos em desenvolvimento sem produto disponível, informe previsão opcional ou deixe vazio.")}</span>
         <input type="text" id="${id("data")}" name="Data de lançamento" ${isSubmit ? "disabled placeholder=\"Escolha o status primeiro\"" : "placeholder=\"DD/MM/AAAA, 15 mai. 2023 ou 2026\""} />
       </label>
 
@@ -195,11 +200,6 @@
           <option value="Freemium">Freemium</option>
           <option value="Open Source">Open Source</option>
         </select>
-      </label>
-
-      <label class="cf-field cf-full">
-        <span>Contexto / Origem / Edital ${tip("Como o projeto nasceu: Comercial, Game Jam, Acadêmico / TCC ou Edital (ex: Lei Paulo Gustavo).")}</span>
-        <input type="text" id="${id("contexto")}" name="Contexto / Origem / Edital" list="gf-contexto-opcoes" placeholder="Ex: Comercial, Game Jam, Acadêmico / TCC ou Lei Paulo Gustavo (Secult CE, 2023)" />
       </label>
 
       <label class="cf-field">
@@ -352,12 +352,28 @@
 
     const statusSel = q("status");
     const dataInput = q("data");
+    const dataLabel = q("data-label");
     function updateDateLock() {
       if (!statusSel || !dataInput) return;
+      const val = statusSel.value;
+      const isDev = val === "Em desenvolvimento";
+      if (dataLabel && dataLabel.firstChild && dataLabel.firstChild.nodeType === 3) {
+        dataLabel.firstChild.nodeValue = isDev
+          ? "Previsão de lançamento (opcional) "
+          : "Data de lançamento ";
+      }
       if (isSubmit) {
-        const hasStatus = Boolean(statusSel.value);
+        const hasStatus = Boolean(val);
         dataInput.disabled = !hasStatus;
-        dataInput.placeholder = hasStatus ? "Ex: 09/01/2026 ou 2026" : "Escolha o status primeiro";
+        dataInput.placeholder = !hasStatus
+          ? "Escolha o status primeiro"
+          : isDev
+            ? "Ex: Em breve, 2027 ou deixe vazio"
+            : "Ex: 09/01/2026 ou 2026";
+      } else if (isDev) {
+        dataInput.placeholder = "Ex: Em breve, 2027 ou deixe vazio";
+      } else {
+        dataInput.placeholder = "DD/MM/AAAA, 15 mai. 2023 ou 2026";
       }
     }
     if (statusSel) {

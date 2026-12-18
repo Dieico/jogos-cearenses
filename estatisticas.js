@@ -279,7 +279,7 @@
 
     const detailBox = document.createElement("div");
 
-    const PIE_COLORS = ["#2c4a9e", "#0e5a7a", "#3b82f6", "#c26a00", "#15803d", "#6d28d9", "#be123c", "#475569"];
+    const PIE_COLORS = ["#2563eb", "#0891b2", "#3b82f6", "#ea580c", "#16a34a", "#7c3aed", "#e11d48", "#475569"];
     const totalJogosMap = sortedCities.reduce((s, c) => s + c.jogos.length, 0) || 1;
 
     const selectCity = (cityObj) => {
@@ -293,18 +293,24 @@
       detailBox.innerHTML = "";
       const head = document.createElement("div");
       head.className = "st-map-head";
+      const titleGroup = document.createElement("div");
+      titleGroup.style.display = "flex";
+      titleGroup.style.alignItems = "center";
+      titleGroup.style.gap = "8px";
+      titleGroup.style.flexWrap = "wrap";
       const h3 = document.createElement("h3");
       h3.textContent = `${cityObj.label} — ${cityObj.jogos.length} jogo(s) (${pct}%)`;
       const reg = document.createElement("span");
       reg.className = "st-map-region";
       reg.textContent = regionText;
+      titleGroup.append(h3, reg);
       const dirLink = document.createElement("a");
       dirLink.href = link("cidade", cityObj.label);
-      dirLink.textContent = "[ver jogos no diretório →]";
+      dirLink.textContent = "[ver jogos no catálogo →]";
       dirLink.style.fontSize = "0.8rem";
-      head.append(h3, reg, dirLink);
+      head.append(titleGroup, dirLink);
 
-      // Gráfico de pizza por cidade
+      // Gráfico donut por cidade
       const pieWrap = document.createElement("div");
       pieWrap.className = "ce-pie-wrap";
 
@@ -312,11 +318,13 @@
       pieSvg.setAttribute("viewBox", "0 0 100 100");
       pieSvg.setAttribute("class", "ce-pie-svg");
       pieSvg.setAttribute("role", "img");
-      pieSvg.setAttribute("aria-label", "Gráfico em pizza de jogos por cidade");
+      pieSvg.setAttribute("aria-label", "Gráfico de rosca de jogos por cidade");
 
       const legend = document.createElement("div");
       legend.className = "ce-pie-legend";
 
+      const R_OUT = 44;
+      const R_IN = 27;
       let startAngle = -Math.PI / 2;
       sortedCities.forEach((c, idx) => {
         const frac = c.jogos.length / totalJogosMap;
@@ -325,22 +333,31 @@
         const color = PIE_COLORS[idx % PIE_COLORS.length];
 
         if (sortedCities.length === 1 || frac >= 0.999) {
-          const circ = document.createElementNS(svgNS, "circle");
-          circ.setAttribute("cx", "50");
-          circ.setAttribute("cy", "50");
-          circ.setAttribute("r", "44");
-          circ.setAttribute("fill", color);
-          circ.setAttribute("class", `ce-pie-slice${c.key === cityObj.key ? " is-active" : ""}`);
-          circ.addEventListener("click", () => selectCity(c));
-          pieSvg.appendChild(circ);
+          const path = document.createElementNS(svgNS, "path");
+          path.setAttribute(
+            "d",
+            `M50,${50 - R_OUT} A${R_OUT},${R_OUT} 0 1,1 49.99,${50 - R_OUT} Z M50,${50 - R_IN} A${R_IN},${R_IN} 0 1,0 49.99,${50 - R_IN} Z`
+          );
+          path.setAttribute("fill", color);
+          path.setAttribute("fill-rule", "evenodd");
+          path.setAttribute("class", `ce-pie-slice${c.key === cityObj.key ? " is-active" : ""}`);
+          path.addEventListener("click", () => selectCity(c));
+          pieSvg.appendChild(path);
         } else {
-          const x1 = 50 + 44 * Math.cos(startAngle);
-          const y1 = 50 + 44 * Math.sin(startAngle);
-          const x2 = 50 + 44 * Math.cos(endAngle);
-          const y2 = 50 + 44 * Math.sin(endAngle);
+          const xo1 = 50 + R_OUT * Math.cos(startAngle);
+          const yo1 = 50 + R_OUT * Math.sin(startAngle);
+          const xo2 = 50 + R_OUT * Math.cos(endAngle);
+          const yo2 = 50 + R_OUT * Math.sin(endAngle);
+          const xi1 = 50 + R_IN * Math.cos(endAngle);
+          const yi1 = 50 + R_IN * Math.sin(endAngle);
+          const xi2 = 50 + R_IN * Math.cos(startAngle);
+          const yi2 = 50 + R_IN * Math.sin(startAngle);
           const largeArc = angle > Math.PI ? 1 : 0;
           const path = document.createElementNS(svgNS, "path");
-          path.setAttribute("d", `M50,50 L${x1.toFixed(2)},${y1.toFixed(2)} A44,44 0 ${largeArc},1 ${x2.toFixed(2)},${y2.toFixed(2)} Z`);
+          path.setAttribute(
+            "d",
+            `M${xo1.toFixed(2)},${yo1.toFixed(2)} A${R_OUT},${R_OUT} 0 ${largeArc},1 ${xo2.toFixed(2)},${yo2.toFixed(2)} L${xi1.toFixed(2)},${yi1.toFixed(2)} A${R_IN},${R_IN} 0 ${largeArc},0 ${xi2.toFixed(2)},${yi2.toFixed(2)} Z`
+          );
           path.setAttribute("fill", color);
           path.setAttribute("class", `ce-pie-slice${c.key === cityObj.key ? " is-active" : ""}`);
           const t = document.createElementNS(svgNS, "title");
@@ -355,6 +372,9 @@
         item.className = `ce-pie-item${c.key === cityObj.key ? " is-active" : ""}`;
         item.addEventListener("click", () => selectCity(c));
 
+        const row = document.createElement("div");
+        row.className = "ce-pie-row";
+
         const left = document.createElement("span");
         left.className = "ce-pie-left";
         const sw = document.createElement("span");
@@ -368,9 +388,33 @@
         val.className = "ce-pie-val";
         val.textContent = `${c.jogos.length} (${(frac * 100).toFixed(1).replace(".", ",")}%)`;
 
-        item.append(left, val);
+        row.append(left, val);
+
+        const track = document.createElement("div");
+        track.className = "ce-pie-bar-track";
+        const fill = document.createElement("div");
+        fill.className = "ce-pie-bar-fill";
+        fill.style.width = `${Math.max(2, frac * 100).toFixed(1)}%`;
+        fill.style.background = color;
+        track.appendChild(fill);
+
+        item.append(row, track);
         legend.appendChild(item);
       });
+
+      const pctTxt = document.createElementNS(svgNS, "text");
+      pctTxt.setAttribute("x", "50");
+      pctTxt.setAttribute("y", "49");
+      pctTxt.setAttribute("class", "ce-pie-center-pct");
+      pctTxt.textContent = `${pct}%`;
+
+      const lblTxt = document.createElementNS(svgNS, "text");
+      lblTxt.setAttribute("x", "50");
+      lblTxt.setAttribute("y", "58");
+      lblTxt.setAttribute("class", "ce-pie-center-lbl");
+      lblTxt.textContent = cityObj.label.length > 14 ? `${cityObj.label.slice(0, 13)}…` : cityObj.label;
+
+      pieSvg.append(pctTxt, lblTxt);
 
       pieWrap.append(pieSvg, legend);
       detailBox.append(head, pieWrap);
@@ -446,15 +490,15 @@
     const byYear = new Map();
     for (const j of jogos) {
       const ia = normKey(j.uso_ia);
-      if (!ia || !j.ano) continue;
+      if (!ia || ia === "sem dados" || !j.ano) continue;
       const y = String(j.ano);
       if (!byYear.has(y)) byYear.set(y, { noia: 0, usa: 0 });
       const bucket = byYear.get(y);
       if (ia.includes("noia") || ia.includes("nao")) bucket.noia += 1;
-      else bucket.usa += 1;
+      else if (ia.includes("usa")) bucket.usa += 1;
     }
 
-    const entries = [...byYear.entries()].sort((a, b) => Number(a[0]) - Number(b[0]));
+    const entries = [...byYear.entries()].sort((a, b) => Number(b[0]) - Number(a[0]));
     if (!entries.length) {
       el.innerHTML = `<p class="st-empty">Ainda sem dados preenchidos.</p>`;
       return;
@@ -466,42 +510,56 @@
       '<span><i class="st-ia-dot st-ia-dot-no"></i> NoIA</span>' +
       '<span><i class="st-ia-dot st-ia-dot-yes"></i> Usa IA</span>';
 
-    const cols = document.createElement("div");
-    cols.className = "st-ia-cols";
+    const rows = document.createElement("div");
+    rows.className = "st-ia-rows";
     const maxVal = Math.max(1, ...entries.flatMap(([, b]) => [b.noia, b.usa]));
 
-    for (const [year, b] of entries) {
-      const grp = document.createElement("div");
-      grp.className = "st-ia-group";
-      grp.title = `${year}: NoIA (${b.noia}) · Usa IA (${b.usa})`;
+    const makeSubrow = (label, val, cls) => {
+      const sub = document.createElement("div");
+      sub.className = "st-ia-subrow";
 
-      const pair = document.createElement("div");
-      pair.className = "st-ia-pair";
+      const lbl = document.createElement("span");
+      lbl.className = "st-ia-lbl";
+      lbl.textContent = label;
 
-      const makeBar = (val, cls) => {
-        const wrap = document.createElement("div");
-        wrap.className = "st-ia-barwrap";
-        const v = document.createElement("span");
-        v.className = "st-ia-val";
-        v.textContent = val ? String(val) : "";
+      const track = document.createElement("div");
+      track.className = "st-ia-track";
+      if (val > 0) {
         const bar = document.createElement("div");
-        bar.className = `st-ia-bar ${cls}`;
-        bar.style.height = val ? `${Math.max(4, Math.round((val / maxVal) * 118))}px` : "0px";
-        wrap.append(v, bar);
-        return wrap;
-      };
+        bar.className = `st-ia-hbar ${cls}`;
+        bar.style.width = `${Math.max(4, Math.round((val / maxVal) * 100))}%`;
+        track.appendChild(bar);
+      }
 
-      pair.append(makeBar(b.noia, "st-ia-bar-no"), makeBar(b.usa, "st-ia-bar-yes"));
+      const num = document.createElement("span");
+      num.className = "st-ia-vals";
+      num.textContent = String(val);
+
+      sub.append(lbl, track, num);
+      return sub;
+    };
+
+    for (const [year, b] of entries) {
+      const row = document.createElement("div");
+      row.className = "st-ia-row";
+      row.title = `${year}: Usa IA (${b.usa}) · NoIA (${b.noia})`;
 
       const yr = document.createElement("span");
       yr.className = "st-ia-year";
       yr.textContent = year;
 
-      grp.append(pair, yr);
-      cols.appendChild(grp);
+      const bars = document.createElement("div");
+      bars.className = "st-ia-bars";
+      bars.append(
+        makeSubrow("Usa IA", b.usa, "st-ia-hbar-yes"),
+        makeSubrow("NoIA", b.noia, "st-ia-hbar-no")
+      );
+
+      row.append(yr, bars);
+      rows.appendChild(row);
     }
 
-    el.append(legend, cols);
+    el.append(legend, rows);
   }
 
   function kpi(container, value, label) {
@@ -581,7 +639,7 @@
       const semGenero = jogos.filter((j) => splitList(j.generos).length === 0).length;
       const semEngine = jogos.filter((j) => splitList(j.engine).length === 0).length;
       const semCidade = jogos.filter((j) => splitList(j.cidade).length === 0).length;
-      const semIa = jogos.filter((j) => !j.uso_ia || !String(j.uso_ia).trim()).length;
+      const semIa = jogos.filter((j) => !j.uso_ia || !String(j.uso_ia).trim() || normKey(j.uso_ia) === "sem dados").length;
 
       const updatedLabel = data.atualizado_em
         ? data.atualizado_em.split("-").reverse().join("/")

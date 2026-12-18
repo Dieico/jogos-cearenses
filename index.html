@@ -80,33 +80,24 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@400;600&family=Space+Grotesk:wght@600;700&family=Syne:wght@600;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="./styles.css?v=9" />
+  <link rel="stylesheet" href="./styles.css?v=13" />
 </head>
 <body>
   <a class="skip-link" href="#catalogo">Ir para o índice</a>
 
-  <div class="page-wrap">
-    <header class="dir-header" id="topo">
-      <div class="dir-title-row">
+  <header class="site-topbar" id="topo">
+    <div class="site-topbar-inner">
+      <div class="site-brand">
         <h1 id="hero-title">Índice de /jogos-cearenses/</h1>
-        <nav class="dir-actions" aria-label="Ações da página">
-          <a href="./index.html" class="link-btn is-current" aria-current="page">Catálogo</a>
-          <a href="./estatisticas.html" class="link-btn">Estatísticas</a>
-          <a href="./arrecadacao.html" class="link-btn">Arrecadação</a>
-          <a href="./devlog.html" class="link-btn">DevLog</a>
-          <button type="button" id="open-about-btn" class="link-btn">Sobre</button>
-          <a
-            id="email-submit-link"
-            class="btn-header-cta"
-            href="mailto:contato@jogoscearenses.com.br?subject=Jogos%20Cearenses"
-          >+ Enviar jogo</a>
-        </nav>
+        <p id="hero-subtitle">Acervo independente e aberto de jogos digitais feitos no Ceará.</p>
       </div>
+      <nav class="dir-actions" data-site-nav aria-label="Navegação principal"></nav>
+      <script src="./nav.js"></script>
+    </div>
+  </header>
 
-      <p class="dir-subtitle">
-        <span id="hero-subtitle">Acervo independente e aberto de jogos digitais feitos no Ceará.</span>
-      </p>
-
+  <div class="page-wrap">
+    <div class="dir-header">
       <div class="dir-meta-row">
         <p class="dir-stats" aria-label="Resumo do catálogo">
           <span class="stat-chip"><strong id="stat-jogos">0</strong> jogos</span>
@@ -124,7 +115,7 @@
           >[baixar dados (.json)]</button>
         </div>
       </div>
-    </header>
+    </div>
 
     <hr class="dir-hr" />
 
@@ -245,7 +236,7 @@
         <a
           id="footer-email-link"
           class="link-btn link-btn-accent"
-          href="mailto:contato@jogoscearenses.com.br?subject=Jogos%20Cearenses"
+          href="./enviar.html"
         >[enviar jogo / contato]</a>
       </span>
     </footer>
@@ -355,64 +346,6 @@
             <span id="correction-feedback" class="cf-feedback" aria-live="polite"></span>
           </div>
         </form>
-      </div>
-    </div>
-  </div>
-
-  <!-- Modal: Enviar Jogo / Contato -->
-  <div id="contact-modal" class="modal-backdrop" hidden>
-    <div class="modal-dialog modal-about" role="dialog" aria-modal="true" aria-labelledby="contact-title">
-      <div class="tl-header">
-        <div>
-          <h2 id="contact-title">Enviar jogo / Contato</h2>
-          <p class="tl-subtitle">Sugira um jogo cearense direto por aqui</p>
-        </div>
-        <button type="button" class="modal-close-inline" data-close-contact aria-label="Fechar contato">
-          [x]
-        </button>
-      </div>
-      <div class="about-body">
-        <div id="submit-criteria-gate" style="padding:0.75rem 0;">
-          <p><strong>Antes de enviar: o que entra no catálogo Jogos Cearenses?</strong></p>
-          <p>Seguindo os critérios territoriais dos editais recentes do estado, entra no acervo qualquer jogo digital que atenda a pelo menos um critério:</p>
-          <ul>
-            <li>Desenvolvido por <strong>estúdio ou coletivo sediado no Ceará</strong>;</li>
-            <li>Criado ou dirigido por <strong>pessoa(s) nascida(s) ou residente(s) no Ceará</strong> durante a produção;</li>
-            <li>Produzido em <strong>instituições de ensino, Game Jams ou editais do Ceará</strong>.</li>
-          </ul>
-          <div class="contact-form-footer" style="margin-top:0.75rem;">
-            <button type="button" id="confirm-ceara-btn" class="btn-solid">Sim, meu jogo se encaixa — continuar →</button>
-          </div>
-        </div>
-        <form
-          id="game-submit-form"
-          class="contact-form"
-          action="https://formsubmit.co/contato@jogoscearenses.com.br"
-          method="POST"
-          hidden
-        >
-          <input type="hidden" name="_subject" value="Novo jogo enviado - Jogos Cearenses" />
-          <input type="hidden" name="_template" value="table" />
-          <input type="hidden" name="_captcha" value="false" />
-
-          <div id="submit-form-grid" class="contact-form-grid"></div>
-
-          <div class="contact-form-footer">
-            <button type="submit" id="game-submit-btn" class="btn-solid">Enviar jogo</button>
-            <button type="button" id="game-submit-email-btn" class="btn-outline">[enviar por e-mail]</button>
-            <span id="game-submit-feedback" class="cf-feedback" aria-live="polite"></span>
-          </div>
-        </form>
-
-        <hr class="dir-hr" />
-
-        <div class="contact-general">
-          <p class="contact-general-label">Dúvidas, correções ou contatos gerais:</p>
-          <div class="contact-email-box">
-            <code id="contact-email-text">contato@jogoscearenses.com.br</code>
-            <button type="button" id="copy-email-btn" class="btn-outline">[copiar e-mail]</button>
-          </div>
-        </div>
       </div>
     </div>
   </div>

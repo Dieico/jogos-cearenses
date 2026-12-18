@@ -1838,13 +1838,6 @@
       });
     }
 
-    const handleOpenContact = (event) => {
-      event.preventDefault();
-      openContactModal();
-    };
-    if (els.emailSubmitLink) els.emailSubmitLink.addEventListener("click", handleOpenContact);
-    if (els.footerEmailLink) els.footerEmailLink.addEventListener("click", handleOpenContact);
-
     if (els.contactModal) {
       els.contactModal.addEventListener("click", (event) => {
         if (event.target === els.contactModal || event.target.closest("[data-close-contact]")) {

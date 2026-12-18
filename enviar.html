@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enviar jogo — Jogos Cearenses</title>
+  <meta name="description" content="Envie um novo jogo produzido no Ceará para o catálogo aberto Jogos Cearenses." />
+  <link rel="stylesheet" href="./styles.css?v=13" />
+  <style>
+    .env-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem 1.35rem;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+    .env-head {
+      margin-bottom: 1rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .env-head h2 {
+      margin: 0 0 0.25rem;
+      font-size: 1.2rem;
+    }
+    .env-head p {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-topbar">
+    <div class="site-topbar-inner">
+      <div class="site-brand">
+        <h1>Enviar jogo / Contato</h1>
+        <p>Sugira um jogo cearense para entrar no catálogo aberto</p>
+      </div>
+      <nav class="dir-actions" data-site-nav aria-label="Navegação principal"></nav>
+      <script src="./nav.js"></script>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <section class="env-card">
+      <div class="env-head">
+        <h2>Cadastrar novo jogo</h2>
+        <p>Preencha os dados abaixo ou cole o link da Steam / itch.io para preencher automaticamente.</p>
+      </div>
+
+      <div id="submit-criteria-gate" style="padding:0.25rem 0 0.75rem;">
+        <p><strong>Antes de enviar: o que entra no catálogo Jogos Cearenses?</strong></p>
+        <p>Seguindo os critérios territoriais dos editais recentes do estado, entra no acervo qualquer jogo digital que atenda a pelo menos um critério:</p>
+        <ul>
+          <li>Desenvolvido por <strong>estúdio ou coletivo sediado no Ceará</strong>;</li>
+          <li>Criado ou dirigido por <strong>pessoa(s) nascida(s) ou residente(s) no Ceará</strong> durante a produção;</li>
+          <li>Produzido em <strong>instituições de ensino, Game Jams ou editais do Ceará</strong>.</li>
+        </ul>
+        <div class="contact-form-footer" style="margin-top:0.85rem;">
+          <button type="button" id="confirm-ceara-btn" class="btn-solid">Sim, meu jogo se encaixa — continuar →</button>
+        </div>
+      </div>
+
+      <form
+        id="game-submit-form"
+        class="contact-form"
+        action="https://formsubmit.co/contato@jogoscearenses.com.br"
+        method="POST"
+        hidden
+      >
+        <input type="hidden" name="_subject" value="Novo jogo enviado - Jogos Cearenses" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_captcha" value="false" />
+
+        <div id="submit-form-grid" class="contact-form-grid"></div>
+
+        <div class="contact-form-footer">
+          <button type="submit" id="game-submit-btn" class="btn-solid">Enviar jogo</button>
+          <button type="button" id="game-submit-email-btn" class="btn-outline">[enviar por e-mail]</button>
+          <span id="game-submit-feedback" class="cf-feedback" aria-live="polite"></span>
+        </div>
+      </form>
+
+      <hr class="dir-hr" />
+
+      <div class="contact-general">
+        <p class="contact-general-label">Dúvidas, correções ou contatos gerais:</p>
+        <div class="contact-email-box">
+          <code id="contact-email-text">contato@jogoscearenses.com.br</code>
+          <button type="button" id="copy-email-btn" class="btn-outline">[copiar e-mail]</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./game-form.js?v=2" defer></script>
+  <script src="./enviar.js?v=1" defer></script>
+</body>
+</html>

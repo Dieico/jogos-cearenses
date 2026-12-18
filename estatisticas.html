@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=9" />
+  <link rel="stylesheet" href="./styles.css?v=13" />
   <style>
     body.theme-estatisticas {
       --bg: #f3f5fa;
@@ -72,47 +72,61 @@
     .st-block-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; padding-bottom: 6px; border-bottom: 1px solid var(--border); margin-bottom: 14px; }
     .st-block-title { margin: 0; font-family: var(--font-display, inherit); font-size: 1.12rem; }
     .st-block-sub { margin: 0; font-size: 0.82rem; color: var(--text-muted); }
-    .st-map-wrap { display: grid; grid-template-columns: minmax(250px, 340px) minmax(0, 1fr); gap: 20px; align-items: start; }
-    .st-map-svg { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius, 10px); padding: 10px; }
-    .st-map-svg svg { width: 100%; height: auto; display: block; }
-    .ce-outline { fill: #edeae0; stroke: #b8b3a6; stroke-width: 1.5; }
+    .st-map-wrap { display: grid; grid-template-columns: minmax(250px, 340px) minmax(0, 1fr); gap: 22px; align-items: stretch; }
+    .st-map-svg { background: linear-gradient(160deg, #f8fafc 0%, #eef4fb 100%); border: 1px solid #dbe4f0; border-radius: 12px; padding: 14px; display: flex; align-items: center; justify-content: center; }
+    .st-map-svg svg { width: 100%; height: auto; display: block; filter: drop-shadow(0 6px 14px rgba(15, 23, 42, 0.08)); }
+    .ce-outline { fill: #ffffff; stroke: #94a3b8; stroke-width: 1.5; }
     .ce-pin-group { cursor: pointer; }
-    .ce-pin { fill: var(--accent); fill-opacity: 0.85; stroke: #ffffff; stroke-width: 2; transition: transform 0.15s ease, fill-opacity 0.15s ease; transform-box: fill-box; transform-origin: center; }
-    .ce-pin-group:hover .ce-pin, .ce-pin-group.is-active .ce-pin { fill-opacity: 1; stroke: #161616; stroke-width: 2.5; transform: scale(1.12); }
+    .ce-pin { fill: #2563eb; fill-opacity: 0.9; stroke: #ffffff; stroke-width: 2; transition: transform 0.18s ease, fill 0.18s ease, filter 0.18s ease; transform-box: fill-box; transform-origin: center; }
+    .ce-pin-group:hover .ce-pin, .ce-pin-group.is-active .ce-pin { fill: #0b57d0; fill-opacity: 1; stroke: #ffffff; stroke-width: 2.5; transform: scale(1.14); filter: drop-shadow(0 0 6px rgba(11, 87, 208, 0.45)); }
     .ce-pin-count { font-size: 9px; font-weight: 700; fill: #ffffff; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
-    .ce-pin-label { font-size: 10px; font-weight: 600; fill: var(--text); paint-order: stroke; stroke: #edeae0; stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
-    .st-map-info { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+    .ce-pin-label { font-size: 10px; font-weight: 600; fill: #1e293b; paint-order: stroke; stroke: #ffffff; stroke-width: 3.5px; stroke-linejoin: round; pointer-events: none; }
+    .st-map-info { display: flex; flex-direction: column; justify-content: center; gap: 12px; min-width: 0; }
     .st-map-cities { display: flex; flex-wrap: wrap; gap: 6px; }
     .st-map-city-btn { background: var(--bg); border: 1px solid var(--border); border-radius: 999px; padding: 4px 10px; font-size: 0.8rem; cursor: pointer; }
     .st-map-city-btn:hover { border-color: var(--accent); color: var(--accent); }
     .st-map-city-btn.is-active { background: var(--accent); border-color: var(--accent); color: #ffffff; font-weight: 600; }
-    .st-map-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
-    .st-map-head h3 { margin: 0; font-family: var(--font-display, inherit); font-size: 1.05rem; }
-    .st-map-region { font-size: 0.78rem; color: var(--text-muted); }
+    .st-map-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+    .st-map-head h3 { margin: 0; font-family: var(--font-display, inherit); font-size: 1.08rem; color: #0f172a; }
+    .st-map-region { font-size: 0.76rem; font-weight: 600; color: #1d4ed8; background: #eff6ff; border: 1px solid #bfdbfe; padding: 2px 9px; border-radius: 999px; }
     .st-map-games { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 6px 12px; max-height: 290px; overflow-y: auto; padding-right: 4px; }
     .st-map-game { display: flex; flex-direction: column; padding: 6px 8px; border: 1px solid var(--border); border-radius: 6px; background: var(--bg); font-size: 0.82rem; }
     .st-map-game a { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .st-map-game span { font-size: 0.75rem; color: var(--text-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-    .ce-pie-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 8px; }
-    .ce-pie-svg { width: 220px; height: 220px; flex-shrink: 0; transform: perspective(480px) rotateX(32deg); filter: drop-shadow(0 8px 0 rgba(16, 26, 43, 0.16)); }
-    .ce-pie-slice { cursor: pointer; transition: opacity 0.15s ease, transform 0.15s ease; transform-origin: center; }
-    .ce-pie-slice:hover, .ce-pie-slice.is-active { opacity: 0.92; stroke: #161616; stroke-width: 0.7; }
-    .ce-pie-legend { display: flex; flex-direction: column; gap: 6px; min-width: 180px; flex: 1; }
-    .ce-pie-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 0.82rem; padding: 4px 8px; border-radius: 6px; cursor: pointer; border: 1px solid transparent; }
-    .ce-pie-item:hover { background: var(--bg); }
-    .ce-pie-item.is-active { background: var(--bg); border-color: var(--accent); font-weight: 600; }
-    .ce-pie-left { display: inline-flex; align-items: center; gap: 7px; min-width: 0; }
-    .ce-pie-swatch { width: 11px; height: 11px; border-radius: 3px; flex-shrink: 0; }
-    .ce-pie-val { font-variant-numeric: tabular-nums; color: var(--text-muted); white-space: nowrap; }
-    .st-ia-legend { display: flex; gap: 14px; font-size: 0.78rem; color: var(--text-muted); margin-bottom: 8px; }
+    .ce-pie-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin-top: 12px; }
+    .ce-pie-svg { width: 205px; height: 205px; flex-shrink: 0; }
+    .ce-pie-slice { cursor: pointer; stroke: #ffffff; stroke-width: 1.4; transition: opacity 0.15s ease, transform 0.18s ease; transform-origin: 50px 50px; }
+    .ce-pie-slice:hover { opacity: 0.88; }
+    .ce-pie-slice.is-active { transform: scale(1.035); filter: drop-shadow(0 2px 6px rgba(15, 23, 42, 0.2)); }
+    .ce-pie-center-pct { font-size: 13px; font-weight: 800; fill: #0f172a; text-anchor: middle; }
+    .ce-pie-center-lbl { font-size: 6.2px; font-weight: 600; fill: #64748b; text-anchor: middle; }
+    .ce-pie-legend { display: flex; flex-direction: column; gap: 8px; min-width: 220px; flex: 1; }
+    .ce-pie-item { display: flex; flex-direction: column; gap: 5px; font-size: 0.84rem; padding: 8px 11px; border-radius: 9px; cursor: pointer; border: 1px solid #e2e8f0; background: #ffffff; transition: border-color 0.15s ease, background 0.15s ease, transform 0.12s ease; }
+    .ce-pie-item:hover { background: #f8fafc; border-color: #cbd5e1; }
+    .ce-pie-item.is-active { background: #eff6ff; border-color: #60a5fa; font-weight: 600; }
+    .ce-pie-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .ce-pie-left { display: inline-flex; align-items: center; gap: 8px; min-width: 0; color: #1e293b; }
+    .ce-pie-swatch { width: 10px; height: 10px; border-radius: 999px; flex-shrink: 0; }
+    .ce-pie-val { font-variant-numeric: tabular-nums; color: #475569; font-weight: 600; white-space: nowrap; }
+    .ce-pie-bar-track { height: 4px; border-radius: 999px; background: #e2e8f0; overflow: hidden; }
+    .ce-pie-bar-fill { height: 100%; border-radius: 999px; }
+    .st-ia-legend { display: flex; gap: 14px; font-size: 0.78rem; color: var(--text-muted); margin-bottom: 10px; }
     .st-ia-legend span { display: inline-flex; align-items: center; gap: 5px; }
     .st-ia-dot { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
     .st-ia-dot-no { background: var(--accent); }
     .st-ia-dot-yes { background: #c26a00; }
-    .st-ia-cols { display: flex; align-items: flex-end; gap: 12px; height: 185px; padding-top: 18px; overflow-x: auto; }
-    .st-ia-group { flex: 1 0 46px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
-    .st-ia-pair { display: flex; align-items: flex-end; gap: 4px; height: 145px; }
-    .st-ia-barwrap { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+    .st-ia-rows { display: flex; flex-direction: column; gap: 10px; }
+    .st-ia-row { display: grid; grid-template-columns: 46px minmax(0, 1fr); align-items: start; gap: 10px; font-size: 0.82rem; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+    .st-ia-row:last-child { border-bottom: 0; padding-bottom: 0; }
+    .st-ia-year { font-weight: 700; color: var(--text); font-variant-numeric: tabular-nums; padding-top: 2px; }
+    .st-ia-bars { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+    .st-ia-subrow { display: grid; grid-template-columns: 52px minmax(0, 1fr) 28px; align-items: center; gap: 8px; }
+    .st-ia-lbl { font-size: 0.76rem; color: var(--text-muted); }
+    .st-ia-track { height: 12px; background: var(--bg); border-radius: 4px; overflow: hidden; }
+    .st-ia-hbar { height: 100%; border-radius: 4px; }
+    .st-ia-hbar-no { background: var(--accent); }
+    .st-ia-hbar-yes { background: #c26a00; }
+    .st-ia-vals { font-size: 0.76rem; color: var(--text-muted); font-variant-numeric: tabular-nums; text-align: right; }
     .st-ia-val { font-size: 0.7rem; font-weight: 600; margin-bottom: 2px; }
     .st-ia-bar { width: 14px; border-radius: 3px 3px 0 0; }
     .st-ia-bar-no { background: var(--accent); }
@@ -122,22 +136,21 @@
   </style>
 </head>
 <body class="theme-estatisticas">
-  <div class="page-wrap page-wrap-wide">
-    <header class="dir-header">
-      <div class="dir-title-row">
+  <header class="site-topbar">
+    <div class="site-topbar-inner">
+      <div class="site-brand">
         <h1>Índice de /jogos-cearenses/estatisticas/</h1>
-        <nav class="dir-actions" aria-label="Ações da página">
-          <a href="./index.html" class="link-btn">Catálogo</a>
-          <a href="./estatisticas.html" class="link-btn is-current" aria-current="page">Estatísticas</a>
-          <a href="./arrecadacao.html" class="link-btn">Arrecadação</a>
-          <a href="./devlog.html" class="link-btn">DevLog</a>
-          <button type="button" id="open-about-btn" class="link-btn">Sobre</button>
-          <a href="./index.html#enviar" class="btn-header-cta">+ Enviar jogo</a>
-        </nav>
+        <p>Números abertos da cena de jogos do Ceará, gerados automaticamente a partir do acervo.</p>
       </div>
-      <p class="dir-subtitle">Números abertos da cena de jogos do Ceará, gerados automaticamente a partir do acervo. Clique em qualquer barra para ver os jogos.</p>
+      <nav class="dir-actions" data-site-nav aria-label="Navegação principal"></nav>
+      <script src="./nav.js"></script>
+    </div>
+  </header>
+
+  <div class="page-wrap page-wrap-wide">
+    <div class="dir-header">
       <p class="dir-stats" id="st-updated"></p>
-    </header>
+    </div>
 
     <hr class="dir-hr" />
 

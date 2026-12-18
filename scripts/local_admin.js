@@ -28,11 +28,7 @@
     <button type="button" id="la-arrec-btn" class="link-btn">[atualizar arrecadação]</button>
     <button type="button" id="la-publish-btn" class="link-btn">[publicar no GitHub]</button>
   `;
-  if (header === document.body) {
-    document.body.prepend(bar);
-  } else {
-    header.prepend(bar);
-  }
+  document.body.prepend(bar);
 
   // Modal dinâmico Adicionar / Editar jogo
   const modal = document.createElement("div");
