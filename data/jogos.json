@@ -16082,6 +16082,197 @@
         }
       },
       "uso_ia": "Sem dados"
+    },
+    {
+      "id": "the-inner-journey",
+      "titulo": "The Inner Journey",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "WyllMota, Zecos Jr, Ana Carollyne, Karine Mota, Maemi No Yume, Chris Mendes, Mari, Jeffer Mota",
+      "cidade": "Fortaleza",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzgwMTU4OTkucG5n/315x250%23c/nQ6fyg.png",
+      "cor_destaque": "",
+      "links": [
+        {
+          "label": "itch.io",
+          "url": "https://wyllmota.itch.io/the-inner-journey"
+        }
+      ],
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": "Unity"
+      },
+      "uso_ia": "NoIA"
+    },
+    {
+      "id": "the-big-builder-wolf",
+      "titulo": "The Big Builder Wolf",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "WyllMota, Ana Galli, Chris Mendes, Rodrigo Soares, Karine Mota, Jeff Mota",
+      "cidade": "Fortaleza",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzkzMDM2MzMucG5n/315x250%23c/EeHuNV.png",
+      "cor_destaque": "",
+      "links": [
+        {
+          "label": "itch.io",
+          "url": "https://wyllmota.itch.io/the-big-builder-wolf"
+        }
+      ],
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "jogo-kin-kat",
+      "titulo": "Jogo Kin Kat",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "WyllMota, Maria Luiza, Ana Lara",
+      "cidade": "Fortaleza",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzEyNjE4NjE2LnBuZw==/315x250%23c/uK9%2Bf%2B.png",
+      "cor_destaque": "",
+      "links": [
+        {
+          "label": "itch.io",
+          "url": "https://wyllmota.itch.io/jogo-kin-kat"
+        }
+      ],
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "gp-f1-wyllclub",
+      "titulo": "GP F1 - WyllClub",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "WyllMota",
+      "cidade": "Fortaleza",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzg3NDQ4NTUuanBn/315x250%23c/qwpOKe.jpg",
+      "cor_destaque": "",
+      "links": [
+        {
+          "label": "itch.io",
+          "url": "https://wyllmota.itch.io/gp-f1-wyllclub"
+        }
+      ],
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": "Scratch"
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "pulapula-ograo-multiplayer",
+      "titulo": "PulaPula Ogrão Multiplayer",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "WyllMota",
+      "cidade": "Fortaleza",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzg3NDQ4MzMuanBn/315x250%23c/FSJBNn.jpg",
+      "cor_destaque": "",
+      "links": [
+        {
+          "label": "itch.io",
+          "url": "https://wyllmota.itch.io/pulapula-ogro-multiplay"
+        }
+      ],
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": "Scratch"
+      },
+      "uso_ia": "Sem dados"
     }
   ]
 }
