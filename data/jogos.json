@@ -16583,6 +16583,45 @@
         "engine": ""
       },
       "uso_ia": "Sem dados"
+    },
+    {
+      "id": "just-start-a-market",
+      "titulo": "Just Start a Market",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Raviel Plant",
+      "cidade": "Reriutaba",
+      "ano": 2025,
+      "data_lancamento": "20/07/2025",
+      "status": "Lançado",
+      "contexto": "Game Jam",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Simulador"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "Você foi demitido(a) de seu emprego, e vê uma oportunidade de começar do zero. Você decide abrir um mercado e começar a vender coizinhas",
+      "capa": "https://img.itch.zone/aW1nLzIyMzYzMTE5LnBuZw==/315x250%23c/hVrfNr.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://raviel-plant.itch.io/just-start-a-market"
+      },
+      "taxonomia": {
+        "estetica": "Pixel art",
+        "tematica": "Universal / Ficção",
+        "idiomas": [
+          "PT-BR",
+          "Inglês"
+        ]
+      },
+      "metadados": {
+        "engine": "Godot"
+      },
+      "uso_ia": "NoIA"
     }
   ]
 }
