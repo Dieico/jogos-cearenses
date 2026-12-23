@@ -17301,6 +17301,42 @@
         "engine": ""
       },
       "uso_ia": "Sem dados"
+    },
+    {
+      "id": "mergulho-no-ceu-2",
+      "titulo": "Mergulho no céu 2!",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Dayv117",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "data_lancamento": "16/06/2025",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Nave",
+        "Ação"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzIxNzE0NDEzLnBuZw==/315x250%23c/IV5S8%2F.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://dayv117.itch.io/mergulho-no-ceu-2"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": "Godot"
+      },
+      "uso_ia": "Sem dados"
     }
   ]
 }
