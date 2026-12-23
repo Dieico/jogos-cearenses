@@ -16731,6 +16731,576 @@
         "engine": ""
       },
       "uso_ia": "Sem dados"
+    },
+    {
+      "id": "sombra-no-campus",
+      "titulo": "Sombra no Campus",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "IDEIA Game Lab (IFCE Jaguaruana)",
+      "cidade": "Jaguaruana",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzI3MzYwNjUwLnBuZw==/315x250%23c/5C0FPM.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://ideiagamelab.itch.io/sombra-no-campus"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": [
+          "PT-BR"
+        ]
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "frutinha-do-vale",
+      "titulo": "Frutinha do Vale",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "IDEIA Game Lab (IFCE Jaguaruana)",
+      "cidade": "Jaguaruana",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Aventura",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzI3MzYwNTMyLnBuZw==/315x250%23c/kAm25N.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://ideiagamelab.itch.io/frutinha-do-vale"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": [
+          "PT-BR"
+        ]
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "code-dash",
+      "titulo": "Code Dash",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "IDEIA Game Lab (IFCE Jaguaruana)",
+      "cidade": "Jaguaruana",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Ação",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzI3MzYwMzk1LnBuZw==/315x250%23c/RJSP91.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://ideiagamelab.itch.io/code-dash"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": [
+          "PT-BR"
+        ]
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "pixel-word-rpg-2d",
+      "titulo": "Pixel Word RPG 2D",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "IDEIA Game Lab (IFCE Jaguaruana)",
+      "cidade": "Jaguaruana",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Aventura",
+        "RPG",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzI3MzYwMjA5LnBuZw==/315x250%23c/2HGtME.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://ideiagamelab.itch.io/pixel-word-rpg-2d"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": [
+          "PT-BR"
+        ]
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "road-thrusters-mayhem",
+      "titulo": "Road Thrusters Mayhem",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "IDEIA Game Lab (IFCE Jaguaruana)",
+      "cidade": "Jaguaruana",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Ação",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzI3MzYwMDgzLnBuZw==/315x250%23c/t27Jtp.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://ideiagamelab.itch.io/road-thrusters-mayhem"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": [
+          "PT-BR"
+        ]
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "o-resgate-1-0",
+      "titulo": "O Resgate 1.0",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "IDEIA Game Lab (IFCE Jaguaruana)",
+      "cidade": "Jaguaruana",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Aventura",
+        "Indie"
+      ],
+      "plataformas": [
+        "Mobile"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzI3MzYwMDIzLnBuZw==/315x250%23c/CGks6f.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://ideiagamelab.itch.io/o-resgate-10"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": [
+          "PT-BR"
+        ]
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "crash-2d",
+      "titulo": "Crash 2D",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "IDEIA Game Lab (IFCE Jaguaruana)",
+      "cidade": "Jaguaruana",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Aventura",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzI3MzU5OTU0LnBuZw==/315x250%23c/Txltb8.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://ideiagamelab.itch.io/crash-2d"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": [
+          "PT-BR"
+        ]
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "cat-adventure",
+      "titulo": "Cat Adventure",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "IDEIA Game Lab (IFCE Jaguaruana)",
+      "cidade": "Jaguaruana",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Aventura",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzI3MzU5ODgwLnBuZw==/315x250%23c/XMZg%2FG.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://ideiagamelab.itch.io/cat-adventure"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": [
+          "PT-BR"
+        ]
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "sai-fora-v",
+      "titulo": "Sai Fora V",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "IDEIA Game Lab (IFCE Jaguaruana)",
+      "cidade": "Jaguaruana",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Educativo",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Demonstrar para crianças, de forma divertida e educativa, os principais sintomas da Covid-19.",
+      "capa": "https://img.itch.zone/aW1nLzE4NjM5MDkzLnBuZw==/315x250%23c/IJJ94c.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://ideiagamelab.itch.io/sai-fora"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": [
+          "PT-BR"
+        ]
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "dark-chemistry",
+      "titulo": "Dark Chemistry",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "IDEIA Game Lab (IFCE Jaguaruana)",
+      "cidade": "Jaguaruana",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Plataforma",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Uma pegada souls com um personagem que precisa passar por inimigos em um vale misterioso à luz de uma lua sombria.",
+      "capa": "https://img.itch.zone/aW1nLzE4NjM4OTczLnBuZw==/315x250%23c/aC9ZPL.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://ideiagamelab.itch.io/dark-chemistry"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": [
+          "PT-BR"
+        ]
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "disastronuts",
+      "titulo": "Disastronuts",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "IDEIA Game Lab (IFCE Jaguaruana)",
+      "cidade": "Jaguaruana",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Plataforma",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Mistura de três palavras: disaster + astronauts + nuts.",
+      "capa": "https://img.itch.zone/aW1nLzE4NjA4MzQ4LnBuZw==/315x250%23c/fRjg%2FA.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://ideiagamelab.itch.io/disastronuts"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": [
+          "PT-BR"
+        ]
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "attack-of-the-skulls",
+      "titulo": "Attack of the Skulls",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "IDEIA Game Lab (IFCE Jaguaruana)",
+      "cidade": "Jaguaruana",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Ação",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Chegar até o fim da fase passando por plataformas difíceis e inimigos no caminho.",
+      "capa": "https://img.itch.zone/aW1nLzE4NjA4MTY4LnBuZw==/315x250%23c/ydPSD5.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://ideiagamelab.itch.io/attack-of-the-skulls"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": [
+          "PT-BR"
+        ]
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "nexo-temporal",
+      "titulo": "Nexo Temporal",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "IDEIA Game Lab (IFCE Jaguaruana)",
+      "cidade": "Jaguaruana",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Educativo",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Jogo de associar personagens a fatos históricos e artísticos da Era Moderna.",
+      "capa": "https://img.itch.zone/aW1nLzE4NjUxODUxLnBuZw==/315x250%23c/BXz6pe.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://ideiagamelab.itch.io/nexo-temporal"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": [
+          "PT-BR"
+        ]
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "reliquias-do-brasil",
+      "titulo": "Relíquias do Brasil",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "IDEIA Game Lab (IFCE Jaguaruana)",
+      "cidade": "Jaguaruana",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Educativo",
+        "Indie"
+      ],
+      "plataformas": [
+        "Mobile"
+      ],
+      "sinopse": "Viaje pelos estados do Brasil para recuperar as relíquias e recompor a coleção do museu.",
+      "capa": "https://img.itch.zone/aW1nLzE4NjUxOTc0LnBuZw==/315x250%23c/ZEBvKk.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://ideiagamelab.itch.io/relquias-do-brasil"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": [
+          "PT-BR"
+        ]
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "tabuleiro-evolutivo",
+      "titulo": "Tabuleiro Evolutivo",
+      "tipo": "Digital",
+      "autor_tipo": "Estúdio",
+      "estudio": "IDEIA Game Lab (IFCE Jaguaruana)",
+      "cidade": "Jaguaruana",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Educativo",
+        "Indie"
+      ],
+      "plataformas": [
+        "Mobile"
+      ],
+      "sinopse": "Um jogo de tabuleiro que junta História e Matemática de forma divertida!",
+      "capa": "https://img.itch.zone/aW1nLzE4NjUyMDMwLnBuZw==/315x250%23c/NnQ1k1.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://ideiagamelab.itch.io/tabuleiro-evolutivo"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": [
+          "PT-BR"
+        ]
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
     }
   ]
 }
