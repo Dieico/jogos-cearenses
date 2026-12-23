@@ -16622,6 +16622,115 @@
         "engine": "Godot"
       },
       "uso_ia": "NoIA"
+    },
+    {
+      "id": "torre-da-ilusao",
+      "titulo": "Torre da Ilusão",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Dayv117",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "20/04/2026",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Plataforma",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://dayv117.itch.io/torre-da-ilusao"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": "Godot"
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "herdeira-do-sertao",
+      "titulo": "herdeira do sertao",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "felp, Dayv117",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "01/02/2026",
+      "status": "Lançado",
+      "contexto": "Game Jam",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzI1MzI5MzUyLnBuZw==/original/x00c%2B1.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://felp-2006.itch.io/herdeira-do-sertao"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "360",
+      "titulo": "360!",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Dayv117, Aitsuki",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "data_lancamento": "22/06/2025",
+      "status": "Lançado",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Tiro",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://dayv117.itch.io/360"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
     }
   ]
 }
