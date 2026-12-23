@@ -16435,6 +16435,48 @@
         "engine": ""
       },
       "uso_ia": "Sem dados"
+    },
+    {
+      "id": "sapecarimbo-girino-run",
+      "titulo": "Sapecarimbo - Girino Run",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Cururu Games",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "02/03/2026",
+      "status": "Lançado",
+      "contexto": "Felpo GameJam",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Action",
+        "Puzzle",
+        "Casual",
+        "Hidden Object"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "Escape das chineladas da sua mãe e carimbe a casa inteira.",
+      "capa": "https://img.itch.zone/aW1nLzI1OTE2MTM3LnBuZw==/original/5mCgzw.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://cururugames.itch.io/sapecarimbo-girinorun",
+        "instagram": "https://www.instagram.com/cururugamestudio/"
+      },
+      "taxonomia": {
+        "estetica": "2D ilustrado",
+        "tematica": "Universal / Ficção",
+        "idiomas": [
+          "PT-BR"
+        ]
+      },
+      "metadados": {
+        "engine": "Godot"
+      },
+      "uso_ia": "NoIA"
     }
   ]
 }
