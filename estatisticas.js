@@ -198,6 +198,7 @@
     acarau: [-2.8856, -40.1200, "Litoral Norte"],
     camocim: [-2.9022, -40.8411, "Litoral Norte"],
     sobral: [-3.6861, -40.3497, "Sertão de Sobral"],
+    reriutaba: [-4.1419, -40.5819, "Sertão de Sobral"],
     tiangua: [-3.7322, -40.9919, "Serra da Ibiapaba"],
     ubajara: [-3.8544, -40.9211, "Serra da Ibiapaba"],
     caninde: [-4.3589, -39.3117, "Sertão de Canindé"],
