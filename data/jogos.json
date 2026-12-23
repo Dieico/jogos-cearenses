@@ -16330,6 +16330,111 @@
         "engine": "Scratch"
       },
       "uso_ia": "Sem dados"
+    },
+    {
+      "id": "dingo-hell-v1-0-0",
+      "titulo": "Dingo Hell v1.0.0",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "abakaxitos",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "2026",
+      "status": "Lançado",
+      "contexto": "Game Jam",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzM0NDM0OTU3LnBuZw==/315x250%23c/teoZn%2F.png",
+      "cor_destaque": "",
+      "links": [
+        "https://abakaxitos.itch.io/dingo-hell-v100"
+      ],
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "verao-x-neve",
+      "titulo": "Verão X Neve",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Dieico",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "2026",
+      "status": "Lançado",
+      "contexto": "Game Jam",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzM0NDUwNjg2LnBuZw==/315x250%23c/N4SO48.png",
+      "cor_destaque": "",
+      "links": [
+        "https://dieico.itch.io/vero-x-neve"
+      ],
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "pisca-pisca",
+      "titulo": "Pisca-pisca",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Kayuusha",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "2026",
+      "status": "Lançado",
+      "contexto": "Game Jam",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "",
+      "links": [
+        "https://kayuusha.itch.io/pisca-pisca"
+      ],
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
     }
   ]
 }
