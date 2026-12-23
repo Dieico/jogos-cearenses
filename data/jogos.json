@@ -16258,6 +16258,78 @@
         "engine": "Scratch"
       },
       "uso_ia": "Sem dados"
+    },
+    {
+      "id": "engenheiro-simulator",
+      "titulo": "Engenheiro Simulator",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Action 5 Studio",
+      "cidade": "Fortaleza",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "Game Jam",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Puzzle"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "Game for Magalu 2022 gamejam.",
+      "capa": "https://img.itch.zone/aW1nLzkzMDI5NTgucG5n/original/jsu4Lo.png",
+      "cor_destaque": "",
+      "links": [
+        "https://action5.itch.io/engenheiro-simulator"
+      ],
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": [
+          "PT-BR"
+        ]
+      },
+      "metadados": {
+        "engine": "Unity"
+      },
+      "uso_ia": "NoIA"
+    },
+    {
+      "id": "pepitas-de-ouro-com-acessibilidade-wyllmota",
+      "titulo": "Pepitas de ouro - com Acessibilidade - WyllMota",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "WyllMota",
+      "cidade": "Fortaleza",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzIzNzc3NTA2LnBuZw==/315x250%23c/8Kv%2Ba9.png",
+      "cor_destaque": "",
+      "links": [
+        "https://wyllmota.itch.io/pepitas-de-ouro-wyllmota"
+      ],
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": "Scratch"
+      },
+      "uso_ia": "Sem dados"
     }
   ]
 }
