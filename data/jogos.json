@@ -16477,6 +16477,112 @@
         "engine": "Godot"
       },
       "uso_ia": "NoIA"
+    },
+    {
+      "id": "zappman-jam-edition",
+      "titulo": "Zappman (jam edition)",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "toonwitch isa",
+      "cidade": "Fortaleza",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "Game Jam",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzYyOTY2NzcucG5n/original/qur3jt.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://toonwitch-isa.itch.io/zappman-jam-edition"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "caminhos-da-juventude-cuca",
+      "titulo": "Caminhos da Juventude - CUCA",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Dayv117",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "22/08/2026",
+      "status": "Lançado",
+      "contexto": "Game Jam",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzMzNTQ0NDU5LnBuZw==/original/KXJeCL.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://dayv117.itch.io/caminhos-da-juventude"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "arquivos-do-nordeste",
+      "titulo": "Arquivos do Nordeste",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Dayv117, Vanessa hilario, Ansu0",
+      "cidade": "Fortaleza",
+      "ano": 2026,
+      "data_lancamento": "08/05/2026",
+      "status": "Lançado",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzI3Mzk4ODM2LnBuZw==/original/av9kjy.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://dayv117.itch.io/arquivos-do-nordeste"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
     }
   ]
 }
