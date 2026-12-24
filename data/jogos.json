@@ -17337,6 +17337,258 @@
         "engine": "Godot"
       },
       "uso_ia": "Sem dados"
+    },
+    {
+      "id": "labirinto-2d-jogo-teste",
+      "titulo": "Labirinto 2D - Jogo Teste",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Dayv117",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "data_lancamento": "05/06/2025",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Action",
+        "Indie"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "sinopse": "Teste de jogabilidade",
+      "capa": "https://img.itch.zone/aW1nLzIxNTMwMjgxLnBuZw==/original/ZsAS%2Fe.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://dayv117.itch.io/labirinto-2d-jogo-teste"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": "Godot"
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "codigo-fantasma",
+      "titulo": "Codigo Fantasma",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Dayv117",
+      "cidade": "Fortaleza",
+      "ano": null,
+      "data_lancamento": "",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "sinopse": "topdawn, ghost, robots, action",
+      "capa": "https://img.itch.zone/aW1nLzIwNjQ5OTM3LnBuZw==/original/u8j42Q.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://dayv117.itch.io/codigo-fantasma"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": "Godot"
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "mergulho-no-ceu",
+      "titulo": "Mergulho no céu!",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Dayv117",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "data_lancamento": "19/02/2025",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Shooter",
+        "Nave"
+      ],
+      "plataformas": [
+        "Web"
+      ],
+      "sinopse": "Shoot n up, Nave, Alien",
+      "capa": "https://img.itch.zone/aW1nLzE5OTMyOTI5LnBuZw==/original/yIuAUr.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://dayv117.itch.io/merguho-no-ceu"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "jogo-velha-dayv",
+      "titulo": "JOGO VELHA! - Dayv",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Dayv117",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "data_lancamento": "09/02/2025",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzE5Nzk2NzM2LnBuZw==/original/B5ag2n.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://dayv117.itch.io/jogo-velha-dayv"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "jokenpo",
+      "titulo": "JoKenPo",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Dayv117",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "data_lancamento": "31/01/2025",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://dayv117.itch.io/jokenpo"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "copia-snake-dayv",
+      "titulo": "Copia Snake Dayv",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Dayv117",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "data_lancamento": "24/01/2025",
+      "status": "Lançado",
+      "contexto": "Acadêmico / TCC",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://dayv117.itch.io/snake-dayv"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
+    },
+    {
+      "id": "piulin",
+      "titulo": "Piulin",
+      "tipo": "Digital",
+      "autor_tipo": "Desenvolvedor",
+      "estudio": "Studio Lapada, jorismarbarroso",
+      "cidade": "Fortaleza",
+      "ano": 2025,
+      "data_lancamento": "14/06/2025",
+      "status": "Lançado",
+      "contexto": "",
+      "publicadora": "Autopublicado",
+      "distribuicao": "Gratuito",
+      "generos": [
+        "Metroivania",
+        "Indie"
+      ],
+      "plataformas": [
+        "PC",
+        "Web"
+      ],
+      "sinopse": "",
+      "capa": "https://img.itch.zone/aW1nLzIxODI4MzMwLnBuZw==/315x250%23c/cBPbq6.png",
+      "cor_destaque": "",
+      "links": {
+        "itch": "https://jorismarbarroso.itch.io/piulin"
+      },
+      "taxonomia": {
+        "estetica": "",
+        "tematica": "",
+        "idiomas": []
+      },
+      "metadados": {
+        "engine": ""
+      },
+      "uso_ia": "Sem dados"
     }
   ]
 }
